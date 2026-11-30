@@ -4,12 +4,25 @@ This repository contains the source of the marketing and purchase website
 for the "Grab All Files" browser extension (https://grab-all-files.app).
 It is published for transparency and reference only.
 
-No license — express or implied — is granted to copy, modify, redistribute,
+No license, express or implied, is granted to copy, modify, redistribute,
 host, deploy, or create derivative works from any file in this repository,
 including (without limitation) the HTML, CSS, JavaScript, copy text, images,
-icons, and overall site design.
+icons, screenshots, illustrations and overall site design. This includes
+using artificial intelligence or machine-learning tools to reproduce, adapt
+or re-create the site, its text, images or design from these files.
 
-The names "Grab All Files" and the associated logos are unregistered marks
-of the copyright holder.
+The names "Grab All Files" and "Grab All Files Pro" and the associated logos
+are trademarks of the copyright holder (unregistered). They may not be used
+to identify another product or service.
+
+This notice protects the expression in these files. It does not restrict
+anyone from independently creating their own website or software with
+similar ideas or features, and it does not limit any use that applicable
+law permits without a license (for example Article 30-4 of the Copyright
+Act of Japan, or fair use).
+
+The browser extension itself is licensed separately under its own
+proprietary license, and the Terms of Service at
+https://grab-all-files.app/terms.html apply to both.
 
 For licensing inquiries, contact: support@grab-all-files.app
