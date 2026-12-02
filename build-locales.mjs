@@ -737,6 +737,14 @@ function sourceDate(rel) {
 }
 const laterDate = (a, b) => (!a ? b : !b ? a : a > b ? a : b);
 
+// Footer language row: mark the page's own language (aria-current + bold via CSS).
+function markFooterLang(html, L) {
+  return html.replace(/(<nav class="wrap footer-langs"[^>]*>)([\s\S]*?)(<\/nav>)/, (m, o, body, c) => {
+    const want = BCP47[L] || L;
+    body = body.replace(/ aria-current="page"/g, '').replace(new RegExp('(<a [^>]*\\slang="' + want + '")'), '$1 aria-current="page"');
+    return o + body + c;
+  });
+}
 function writeIfChanged(dest, content, { repairLineEndings = false } = {}) {
   // Older CRLF templates could leave orphaned CRs when generated scripts were
   // removed and reinserted. Clean generated output while preserving existing
@@ -837,6 +845,7 @@ for (const page of PAGES) {
     if (page.src === SEC_SRC) out = out.replace(/href="(\/(?:contact\/|privacy-policy\.html|terms\.html|legal\.html))(?:\?lang=[A-Za-z_]+)?" data-href="(contact|privacy|terms|legal)"/g,
       (m, p, k) => `href="${p}?lang=${L}" data-href="${k}"`);
     if (page.rel === '') out = localizeIndexMeta(out, L, META);
+    if (page.rel === '') out = markFooterLang(out, L);
     const dest = path.join(ROOT, L, page.src);
     const changed = writeIfChanged(dest, out, { repairLineEndings });
     const u = url(L, page.rel);
@@ -865,6 +874,7 @@ for (const page of PAGES) {
   if (page.source) {
     // Generated English root: same nine-language strip as the /<L>/ copies.
     if (!process.env.GAF_NO_STRIP) en = stripOtherLanguages(en, 'en');
+    if (page.rel === '') en = markFooterLang(en, 'en');
     assertNotHandEdited(page.src, page.source);
     en = stampGenerated(en, page.source);
   }

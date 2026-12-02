@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- generated from _src/index.html by build-locales.mjs; edit that file, not this one; sha256:4c91e4bd2d786c83636bbb5a8bfbbcb5fc2a17fdc0d043d2ef0dfdee77277432 -->
+<!-- generated from _src/index.html by build-locales.mjs; edit that file, not this one; sha256:bc218c0976627346124a9763db7081d43016fd8fe0d9008b6281c120ed07ef4c -->
 <html lang="en">
 <head>
   <script>window.__FORCE_LANG__="en";</script>
@@ -654,17 +654,43 @@
 
     /* Use cases */
     .usecase-grid { display: grid; gap: 1rem; grid-template-columns: repeat(2, 1fr); }
+    /* Use-case guides (2026-12-02): three labelled groups (the extension's own tool names, as on /use-cases/),
+       links that read as links (stronger border + arrow), and on phones each long group shows 5 + "Show all". */
+    .usecase-guides { display: grid; gap: 2rem; margin-top: 2.6rem; }
+    .uc-group-title { display: flex; align-items: center; gap: 0.55rem; margin: 0 0 0.85rem; color: var(--text-strong); font-family: var(--font-display); font-size: 1.15rem; line-height: 1.3; }
+    .uc-group-count { display: inline-flex; align-items: center; justify-content: center; min-width: 1.75rem; height: 1.75rem; padding: 0 0.45rem; border-radius: 999px; background: var(--accent-soft); color: var(--accent-soft-text); font-family: var(--font-body); font-size: 0.78rem; font-weight: 700; }
+    .usecase-guide-links { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.7rem; }
+    .usecase-guide-links a { position: relative; display: flex; align-items: center; min-height: 48px; box-sizing: border-box; padding: 0.7rem 2.3rem 0.7rem 0.95rem; background: var(--surface); border: 1px solid var(--border-strong); border-radius: 10px; color: var(--text-strong); font-size: 0.9rem; font-weight: 650; line-height: 1.35; text-decoration: none; transition: border-color 0.15s ease, background 0.15s ease; }
+    .usecase-guide-links a::after { content: "\2192"; position: absolute; right: 0.95rem; top: 50%; transform: translateY(-50%); color: var(--primary); font-weight: 700; transition: transform 0.15s ease; }
+    .usecase-guide-links a:hover { border-color: var(--primary); background: color-mix(in srgb, var(--primary) 5%, var(--surface)); }
+    .usecase-guide-links a:hover::after { transform: translate(3px, -50%); }
+    .usecase-guides > .usecase-all { justify-self: center; display: inline-flex; align-items: center; min-height: 44px; padding: 0 1.4rem; border: 1px solid var(--primary); border-radius: 999px; color: var(--primary); font-weight: 700; text-decoration: none; }
+    .usecase-guides > .usecase-all:hover { background: var(--primary); color: var(--primary-text); }
+    .uc-more { display: none; }
+    @media (max-width: 900px) { .usecase-guide-links { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 720px) {
+      .usecase-guide-links { grid-template-columns: 1fr; }
+      .uc-group.is-collapsible:not(.is-open) .usecase-guide-links a:nth-child(n+6) { display: none; }
+      .uc-group.is-collapsible:not(.is-open) .uc-more { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 44px; margin-top: 0.7rem; border: 1px dashed var(--border-strong); border-radius: 10px; background: none; color: var(--primary); font: inherit; font-size: 0.9rem; font-weight: 700; cursor: pointer; }
+    }
+    /* Footer language row: link colour like the other footer links, the current language marked,
+       44px tap height, a globe in front, one rule instead of two, and a 2-column grid on phones. */
+    footer .footer-langs { margin-top: 1.8rem; padding-top: 0.9rem; border-top: 1px solid var(--footer-border); display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.1rem; }
+    footer .footer-langs::before { content: ""; width: 16px; height: 16px; flex: none; background: var(--footer-meta); -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z'/%3E%3C/svg%3E") center / contain no-repeat; }
+    footer .footer-langs a { display: inline-flex; align-items: center; min-height: 44px; font-size: 0.86rem; color: var(--footer-link); text-decoration: none; }
+    footer .footer-langs a:hover { text-decoration: underline; text-underline-offset: 0.2em; }
+    footer .footer-langs a[aria-current] { color: var(--footer-h); font-weight: 700; }
+    footer .footer-langs + .meta { margin-top: 0.9rem; padding-top: 0; border-top: 0; }
+    footer .meta p { max-width: 78ch; }
+    @media (max-width: 560px) {
+      footer .footer-langs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 1rem; }
+      footer .footer-langs::before { grid-column: 1 / -1; margin: 0.35rem 0 0.15rem; }
+    }
     @media (max-width: 720px) { .usecase-grid { grid-template-columns: 1fr; } }
     .usecase-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.4rem; }
     .usecase-card h3 { font-size: 1rem; color: var(--text-strong); font-weight: 600; margin-bottom: 0.45rem; display: flex; align-items: center; gap: 0.5rem; }
     .usecase-card h3 .icon { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 7px; background: var(--accent-soft); color: var(--accent-icon); font-size: 0.95rem; }
     .usecase-card p { font-size: 0.9rem; color: var(--text-muted); }
-    .usecase-guide-links { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.7rem; margin-top: 1rem; }
-    .usecase-guide-links a { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 0.8rem 0.9rem; color: var(--text-strong); font-size: 0.88rem; font-weight: 650; line-height: 1.35; text-decoration: none; }
-    .usecase-guide-links a:hover { border-color: var(--primary); color: var(--primary); }
-    .usecase-guide-links .usecase-all { grid-column: 1 / -1; text-align: center; }
-    @media (max-width: 900px) { .usecase-guide-links { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-    @media (max-width: 520px) { .usecase-guide-links { grid-template-columns: 1fr; } }
 
     /* Steps */
     .steps { display: grid; gap: 1rem; grid-template-columns: repeat(3, 1fr); counter-reset: step; }
@@ -740,9 +766,6 @@
     footer .brand-block p { font-size: 0.85rem; color: var(--footer-text); margin-top: 0.8rem; line-height: 1.6; }
     footer .meta { margin-top: 2.2rem; padding-top: 1.4rem; border-top: 1px solid var(--footer-border); font-size: 0.78rem; color: var(--footer-meta); display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
     footer .meta p { font-size: 0.78rem; color: var(--footer-meta); margin: 0; }
-    footer .footer-langs { margin-top: 1.8rem; padding-top: 1.2rem; border-top: 1px solid var(--footer-border); display: flex; flex-wrap: wrap; gap: 0.45rem 1.1rem; align-items: center; }
-    footer .footer-langs a { font-size: 0.82rem; color: var(--footer-text); }
-    footer .footer-langs a:hover { color: var(--footer-link); }
     /* ── Mobile overflow safety + hardening (added) ─────────── */
     body { overflow-x: hidden; }
     @supports (overflow-x: clip) { body { overflow-x: clip; } }
@@ -994,12 +1017,6 @@
     .latest-badge { flex-direction: row; align-items: baseline; justify-content: flex-start; gap: 0.6rem; width: fit-content; padding: 0.45rem 0.95rem; border-radius: 999px; }
     .latest-badge strong { font-size: 1.5rem; }
     .latest-copy p { columns: 2 22rem; column-gap: 2.2rem; }
-    /* Use-case links: last row centred instead of one chip stranded on the left */
-    .usecase-guide-links { display: flex; flex-wrap: wrap; justify-content: center; }
-    .usecase-guide-links a { flex: 0 1 calc((100% - 1.4rem) / 3); box-sizing: border-box; }
-    .usecase-guide-links .usecase-all { flex: 1 1 100%; margin-top: 0.4rem; background: none; border-color: transparent; color: var(--primary); }
-    @media (max-width: 900px) { .usecase-guide-links a { flex-basis: calc((100% - 0.7rem) / 2); } }
-    @media (max-width: 520px) { .usecase-guide-links a { flex-basis: 100%; } }
     /* Pricing: plans get the full width; the three facts sit below them in a row */
     .pricing-split { grid-template-columns: 1fr; gap: 1.5rem; }
     .pricing-aside { grid-template-columns: repeat(3, minmax(0, 1fr)); align-content: start; }
@@ -1404,51 +1421,68 @@
         
         
         
-        <div class="usecase-guide-links" aria-label="Use-case guides">
-          <a href="use-cases/download-product-catalogs-and-datasheets.html"><span data-lang="en" class="active">Product catalogs &amp; datasheets</span></a>
-          <a href="use-cases/download-ir-and-financial-report-pdfs.html"><span data-lang="en" class="active">IR &amp; financial report PDFs</span></a>
-          <a href="use-cases/download-tender-and-application-documents.html"><span data-lang="en" class="active">Tender &amp; application documents</span></a>
-          <a href="use-cases/export-file-links-to-csv.html"><span data-lang="en" class="active">File links to CSV</span></a>
-          <a href="use-cases/download-sds-and-technical-documents.html"><span data-lang="en" class="active">SDS &amp; technical documents</span></a>
-          <a href="use-cases/download-arxiv-pdfs-and-research-files.html"><span data-lang="en" class="active">arXiv PDFs &amp; research files</span></a>
-          <a href="use-cases/web-tables-to-csv-for-excel-ai.html"><span data-lang="en" class="active">Web tables to CSV</span></a>
-          <a href="use-cases/save-and-compare-document-revisions.html"><span data-lang="en" class="active">Save &amp; compare revisions</span></a>
-          <a href="use-cases/rename-and-organize-bulk-pdf-downloads.html"><span data-lang="en" class="active">Name &amp; organize PDF downloads</span></a>
-          <a href="use-cases/collect-public-government-documents.html"><span data-lang="en" class="active">Public guidance &amp; documents</span></a>
-          <a href="use-cases/save-web-pages-as-markdown.html"><span data-lang="en" class="active">Web sources as Markdown</span></a>
-          <a href="use-cases/save-online-manuals-and-knowledge-pages.html"><span data-lang="en" class="active">Save manuals &amp; knowledge pages</span></a>
-          <a href="use-cases/web-pages-for-reading-and-ai-analysis.html"><span data-lang="en" class="active">Collect, read &amp; analyze with AI</span></a>
-          <a href="use-cases/collect-and-analyze-web-comments.html"><span data-lang="en" class="active">Save &amp; analyze comments</span></a>
-          <a href="use-cases/combine-web-pages-into-one-html.html"><span data-lang="en" class="active">Combine pages into HTML</span></a>
-          <a href="use-cases/combine-local-html-files-into-one.html"><span data-lang="en" class="active">Local HTML files into one</span></a>
-          <a href="use-cases/save-web-pages-with-original-design.html"><span data-lang="en" class="active">Pages with the original design</span></a>
-          <a href="use-cases/download-all-pdfs.html"><span data-lang="en" class="active">Download all PDFs</span></a>
-          <a href="use-cases/bulk-download-images.html"><span data-lang="en" class="active">Bulk-download images</span></a>
-          <a href="use-cases/download-files-from-webpage.html"><span data-lang="en" class="active">Download files from a page</span></a>
-          <a href="use-cases/internal-portal-downloads.html"><span data-lang="en" class="active">Internal portals &amp; LMS</span></a>
-          <a href="use-cases/merge-pdfs-locally.html"><span data-lang="en" class="active">Merge PDFs locally</span></a>
-          <a href="use-cases/save-entire-website.html"><span data-lang="en" class="active">Save an entire website</span></a>
-          <a href="use-cases/website-to-notebooklm-chatgpt-claude.html"><span data-lang="en" class="active">Give a site to NotebookLM, ChatGPT or Claude</span></a>
-          <a href="use-cases/save-all-blog-and-news-articles.html"><span data-lang="en" class="active">Save all blog and news articles</span></a>
-          <a href="use-cases/archive-website-before-it-closes.html"><span data-lang="en" class="active">Archive a site before it closes</span></a>
-          <a href="use-cases/save-pages-and-files-behind-login.html"><span data-lang="en" class="active">Save pages and files behind a login</span></a>
-          <a href="use-cases/bulk-download-word-excel-powerpoint.html"><span data-lang="en" class="active">Bulk download Word, Excel, PowerPoint</span></a>
-          <a href="use-cases/follow-next-page-links-and-collect.html"><span data-lang="en" class="active">Follow “Next” links and collect</span></a>
-          <a href="use-cases/save-infinite-scroll-pages.html"><span data-lang="en" class="active">Save infinite-scroll pages</span></a>
-          <a href="use-cases/download-multiple-files-as-zip.html"><span data-lang="en" class="active">Download many files as one ZIP</span></a>
-          <a href="use-cases/download-linked-video-and-audio-files.html"><span data-lang="en" class="active">Download linked video and audio files</span></a>
-          <a href="use-cases/save-pages-with-source-url-and-date.html"><span data-lang="en" class="active">Save pages with source URL and date</span></a>
-          <a href="use-cases/download-insurance-policy-documents.html"><span data-lang="en" class="active">Insurance policy documents</span></a>
-          <a href="use-cases/collect-law-case-and-patent-pdfs.html"><span data-lang="en" class="active">Law, case and patent PDFs</span></a>
-          <a href="use-cases/save-course-materials-and-syllabi.html"><span data-lang="en" class="active">Course materials and syllabi</span></a>
-          <a href="use-cases/collect-real-estate-and-drawing-pdfs.html"><span data-lang="en" class="active">Property and drawing PDFs</span></a>
-          <a href="use-cases/track-competitor-prices-and-product-pages.html"><span data-lang="en" class="active">Competitor prices and product pages</span></a>
-          <a href="use-cases/what-grab-all-files-can-and-cannot-do.html"><span data-lang="en" class="active">What it can and cannot do</span></a>
-          <a href="use-cases/crawler-vs-page-saver-vs-download-manager.html"><span data-lang="en" class="active">Crawler vs page saver vs download manager</span></a>
-          <a href="use-cases/bulk-download-extension-for-firefox-and-edge.html"><span data-lang="en" class="active">Chrome, Edge and Firefox</span></a>
-          <a href="use-cases/grab-all-files-faq.html"><span data-lang="en" class="active">Grab All Files FAQ</span></a>
+        <div class="usecase-guides" aria-label="Use-case guides">
+          <section class="uc-group" aria-labelledby="ucg-files">
+            <h3 class="uc-group-title" id="ucg-files"><span data-lang="en" class="active">File downloader</span> <span class="uc-group-count">21</span></h3>
+            <div class="usecase-guide-links">
+              <a href="use-cases/download-product-catalogs-and-datasheets.html"><span data-lang="en" class="active">Product catalogs &amp; datasheets</span></a>
+              <a href="use-cases/download-ir-and-financial-report-pdfs.html"><span data-lang="en" class="active">IR &amp; financial report PDFs</span></a>
+              <a href="use-cases/download-tender-and-application-documents.html"><span data-lang="en" class="active">Tender &amp; application documents</span></a>
+              <a href="use-cases/export-file-links-to-csv.html"><span data-lang="en" class="active">File links to CSV</span></a>
+              <a href="use-cases/download-sds-and-technical-documents.html"><span data-lang="en" class="active">SDS &amp; technical documents</span></a>
+              <a href="use-cases/download-arxiv-pdfs-and-research-files.html"><span data-lang="en" class="active">arXiv PDFs &amp; research files</span></a>
+              <a href="use-cases/rename-and-organize-bulk-pdf-downloads.html"><span data-lang="en" class="active">Name &amp; organize PDF downloads</span></a>
+              <a href="use-cases/collect-public-government-documents.html"><span data-lang="en" class="active">Public guidance &amp; documents</span></a>
+              <a href="use-cases/download-all-pdfs.html"><span data-lang="en" class="active">Download all PDFs</span></a>
+              <a href="use-cases/bulk-download-images.html"><span data-lang="en" class="active">Bulk-download images</span></a>
+              <a href="use-cases/download-files-from-webpage.html"><span data-lang="en" class="active">Download files from a page</span></a>
+              <a href="use-cases/internal-portal-downloads.html"><span data-lang="en" class="active">Internal portals &amp; LMS</span></a>
+              <a href="use-cases/merge-pdfs-locally.html"><span data-lang="en" class="active">Merge PDFs locally</span></a>
+              <a href="use-cases/bulk-download-word-excel-powerpoint.html"><span data-lang="en" class="active">Bulk download Word, Excel, PowerPoint</span></a>
+              <a href="use-cases/follow-next-page-links-and-collect.html"><span data-lang="en" class="active">Follow “Next” links and collect</span></a>
+              <a href="use-cases/download-multiple-files-as-zip.html"><span data-lang="en" class="active">Download many files as one ZIP</span></a>
+              <a href="use-cases/download-linked-video-and-audio-files.html"><span data-lang="en" class="active">Download linked video and audio files</span></a>
+              <a href="use-cases/download-insurance-policy-documents.html"><span data-lang="en" class="active">Insurance policy documents</span></a>
+              <a href="use-cases/collect-law-case-and-patent-pdfs.html"><span data-lang="en" class="active">Law, case and patent PDFs</span></a>
+              <a href="use-cases/save-course-materials-and-syllabi.html"><span data-lang="en" class="active">Course materials and syllabi</span></a>
+              <a href="use-cases/collect-real-estate-and-drawing-pdfs.html"><span data-lang="en" class="active">Property and drawing PDFs</span></a>
+            </div>
+          </section>
+          <section class="uc-group" aria-labelledby="ucg-pages">
+            <h3 class="uc-group-title" id="ucg-pages"><span data-lang="en" class="active">Combine pages into HTML</span> <span class="uc-group-count">17</span></h3>
+            <div class="usecase-guide-links">
+              <a href="use-cases/web-tables-to-csv-for-excel-ai.html"><span data-lang="en" class="active">Web tables to CSV</span></a>
+              <a href="use-cases/save-and-compare-document-revisions.html"><span data-lang="en" class="active">Save &amp; compare revisions</span></a>
+              <a href="use-cases/save-web-pages-as-markdown.html"><span data-lang="en" class="active">Web sources as Markdown</span></a>
+              <a href="use-cases/save-online-manuals-and-knowledge-pages.html"><span data-lang="en" class="active">Save manuals &amp; knowledge pages</span></a>
+              <a href="use-cases/web-pages-for-reading-and-ai-analysis.html"><span data-lang="en" class="active">Collect, read &amp; analyze with AI</span></a>
+              <a href="use-cases/collect-and-analyze-web-comments.html"><span data-lang="en" class="active">Save &amp; analyze comments</span></a>
+              <a href="use-cases/combine-web-pages-into-one-html.html"><span data-lang="en" class="active">Combine pages into HTML</span></a>
+              <a href="use-cases/combine-local-html-files-into-one.html"><span data-lang="en" class="active">Local HTML files into one</span></a>
+              <a href="use-cases/save-web-pages-with-original-design.html"><span data-lang="en" class="active">Pages with the original design</span></a>
+              <a href="use-cases/save-entire-website.html"><span data-lang="en" class="active">Save an entire website</span></a>
+              <a href="use-cases/website-to-notebooklm-chatgpt-claude.html"><span data-lang="en" class="active">Give a site to NotebookLM, ChatGPT or Claude</span></a>
+              <a href="use-cases/save-all-blog-and-news-articles.html"><span data-lang="en" class="active">Save all blog and news articles</span></a>
+              <a href="use-cases/archive-website-before-it-closes.html"><span data-lang="en" class="active">Archive a site before it closes</span></a>
+              <a href="use-cases/save-pages-and-files-behind-login.html"><span data-lang="en" class="active">Save pages and files behind a login</span></a>
+              <a href="use-cases/save-infinite-scroll-pages.html"><span data-lang="en" class="active">Save infinite-scroll pages</span></a>
+              <a href="use-cases/save-pages-with-source-url-and-date.html"><span data-lang="en" class="active">Save pages with source URL and date</span></a>
+              <a href="use-cases/track-competitor-prices-and-product-pages.html"><span data-lang="en" class="active">Competitor prices and product pages</span></a>
+            </div>
+          </section>
+          <section class="uc-group" aria-labelledby="ucg-info">
+            <h3 class="uc-group-title" id="ucg-info"><span data-lang="en" class="active">Choosing the right tool</span> <span class="uc-group-count">4</span></h3>
+            <div class="usecase-guide-links">
+              <a href="use-cases/what-grab-all-files-can-and-cannot-do.html"><span data-lang="en" class="active">What it can and cannot do</span></a>
+              <a href="use-cases/crawler-vs-page-saver-vs-download-manager.html"><span data-lang="en" class="active">Crawler vs page saver vs download manager</span></a>
+              <a href="use-cases/bulk-download-extension-for-firefox-and-edge.html"><span data-lang="en" class="active">Chrome, Edge and Firefox</span></a>
+              <a href="use-cases/grab-all-files-faq.html"><span data-lang="en" class="active">Grab All Files FAQ</span></a>
+            </div>
+          </section>
           <a href="use-cases/" class="usecase-all"><span data-lang="en" class="active">Use cases →</span></a>
+          <template id="uc-more-label"><span data-lang="en" class="active">Show all</span></template>
         </div>
+        <script>(function(){var t=document.getElementById("uc-more-label");if(!t)return;var d=document.createElement("div");d.innerHTML=t.innerHTML;var a=d.querySelector(".active")||d.firstElementChild,label=a?a.textContent:"Show all";document.querySelectorAll(".uc-group").forEach(function(g){var links=g.querySelectorAll(".usecase-guide-links a");if(links.length<7)return;g.classList.add("is-collapsible");var b=document.createElement("button");b.type="button";b.className="uc-more";b.setAttribute("aria-expanded","false");b.textContent=label+" ("+links.length+")";b.addEventListener("click",function(){g.classList.add("is-open");b.setAttribute("aria-expanded","true");links[5].focus();});g.appendChild(b);});})();</script>
       </div>
     </section>
 
@@ -1718,7 +1752,7 @@
       </div>
     </div>
     <nav class="wrap footer-langs" aria-label="Languages">
-      <a href="/" lang="en" data-keep-root="1">English</a>
+      <a href="/" lang="en" aria-current="page" data-keep-root="1">English</a>
       <a href="/ja/" lang="ja">日本語</a>
       <a href="/es/" lang="es">Español</a>
       <a href="/fr/" lang="fr">Français</a>
