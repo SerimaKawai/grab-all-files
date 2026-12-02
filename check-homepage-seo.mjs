@@ -35,7 +35,7 @@ const planTerms = {
 
 const combineHeadlines = {
   // en/ja: since 2026-10-20 the H1 states the value and the lead states Free 1 page / Pro several pages.
-  en: 'Free saves one selected page; combining several pages is a Pro feature',
+  en: 'Free saves one selected page. Combining several pages is a Pro feature',
   ja: '無料プランは選んだ1ページを保存でき、複数ページの結合はProの機能です',
   es: 'El plan gratuito guarda 1 página. Pro combina varias',
   fr: 'Pro en regroupe plusieurs dans un HTML',
