@@ -1388,6 +1388,12 @@
 
     postJson(payload).then(function(r) {
       if (r.ok && r.body && r.body.ok) {
+        if (window.gafAnalytics && window.gafAnalytics.trackEvent) {
+          window.gafAnalytics.trackEvent('contact_submit', {
+            category: String(payload.category || 'other').toLowerCase().replace(/[^a-z0-9_-]/g, ''),
+            page_lang: currentLang.toLowerCase().replace('_', '-')
+          });
+        }
         showStatus('success', t.success + (t.successNote ? '\n' + t.successNote : ''));
         clearEmailSuggestion();
         document.getElementById('contact-form').reset();

@@ -776,6 +776,9 @@
     }).then(function(data) {
       if (timer) clearTimeout(timer);
       if (!data || !data.url) throw new Error('no url');
+      if (window.gafAnalytics && window.gafAnalytics.trackBeginCheckout) {
+        window.gafAnalytics.trackBeginCheckout(PURCHASE_SRC, lang);
+      }
       window.location.href = data.url;
     }).catch(function() {
       if (timer) clearTimeout(timer);

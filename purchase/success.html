@@ -504,10 +504,45 @@
         return res.json();
       });
     }
+    function trackVerifiedPurchase(sid, data) {
+      if (!sid) return;
+      // Ignore Stripe test sessions unless ?ga_debug=1 is explicitly set.
+      var isDebug = false;
+      try { isDebug = /(?:^|[?&])ga_debug=1(?:&|$)/.test(window.location.search || ''); } catch (_) {}
+      if (/^cs_test_/.test(sid) && !isDebug) return;
+      hashSessionId(sid).then(function(tid) {
+        // De-dupe across reloads/re-opens: GA4's transaction_id dedup is not a
+        // hard cross-session guarantee, so guard with a flag keyed on the hash.
+        try {
+          var flag = tid ? 'gaf-tracked-' + tid : 'gaf-tracked-nohash';
+          var store = tid ? localStorage : sessionStorage;
+          if (store.getItem(flag)) return;
+          store.setItem(flag, '1');
+        } catch (_) {}
+        var opts = {};
+        if (data && typeof data.amount_total === 'number' && data.amount_total > 0) {
+          opts.value = Math.round(data.amount_total) / 100;
+        }
+        if (data && typeof data.currency === 'string' && /^[a-zA-Z]{3}$/.test(data.currency)) {
+          opts.currency = data.currency.toUpperCase();
+        }
+        function fire() {
+          if (window.gafAnalytics && window.gafAnalytics.trackPurchase) {
+            // tid is null when Web Crypto is unavailable; analytics.js then uses
+            // its own 'no-session-<time>' id. The session id itself is never passed.
+            window.gafAnalytics.trackPurchase(tid, opts);
+          }
+        }
+        // analytics.js is deferred: it runs before DOMContentLoaded (no need to wait for load).
+        if (window.gafAnalytics || document.readyState !== 'loading') fire();
+        else document.addEventListener('DOMContentLoaded', fire, { once: true });
+      });
+    }
     function pollForLicense(sessionId, attempt) {
       fetchLicenseOnce(sessionId).then(function(data) {
         if (data && data.status === 'ready' && typeof data.license_key === 'string') {
           showLicenseKey(data.license_key);
+          trackVerifiedPurchase(sessionId, data);
           return;
         }
         if (data && data.status === 'pending') {
@@ -526,13 +561,6 @@
       });
     }
     (function initLicenseFetch() {
-      var sid = getSessionId();
-      if (!sid) return;
-      showPendingState();
-      pollForLicense(sid, 1);
-    })();
-
-    (function initPurchaseTracking() {
       // Older versions stored the raw session id as a de-dupe key; drop those.
       try {
         for (var i = localStorage.length - 1; i >= 0; i--) {
@@ -542,26 +570,8 @@
       } catch (_) {}
       var sid = getSessionId();
       if (!sid) return;
-      hashSessionId(sid).then(function(tid) {
-        // De-dupe across reloads/re-opens: GA4's transaction_id dedup is not a
-        // hard cross-session guarantee, so guard with a flag keyed on the hash.
-        try {
-          var flag = tid ? 'gaf-tracked-' + tid : 'gaf-tracked-nohash';
-          var store = tid ? localStorage : sessionStorage;
-          if (store.getItem(flag)) return;
-          store.setItem(flag, '1');
-        } catch (_) {}
-        function fire() {
-          if (window.gafAnalytics && window.gafAnalytics.trackPurchase) {
-            // tid is null when Web Crypto is unavailable; analytics.js then uses
-            // its own 'no-session-<time>' id. The session id itself is never passed.
-            window.gafAnalytics.trackPurchase(tid);
-          }
-        }
-        // analytics.js is deferred: it defines gafAnalytics after parsing ends.
-        if (window.gafAnalytics || document.readyState === 'complete') fire();
-        else window.addEventListener('load', fire, { once: true });
-      });
+      showPendingState();
+      pollForLicense(sid, 1);
     })();
 
     (function initResend() {

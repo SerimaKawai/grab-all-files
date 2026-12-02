@@ -1291,6 +1291,13 @@
     }).then(function(r) {
       if (timer) clearTimeout(timer);
       if (r.ok && r.body && r.body.ok) {
+        if (window.gafAnalytics && window.gafAnalytics.trackEvent) {
+          window.gafAnalytics.trackEvent('uninstall_survey_submit', {
+            reason_count: reasons.length,
+            notify_optin: notifyRequested ? 1 : 0,
+            page_lang: currentLang.toLowerCase().replace('_', '-')
+          });
+        }
         document.getElementById('survey-form').style.display = 'none';
         document.getElementById('thankyou').classList.add('show');
         if (notifyRequested) {
