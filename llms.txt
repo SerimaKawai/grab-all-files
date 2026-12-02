@@ -168,7 +168,7 @@ Guide: https://grab-all-files.app/use-cases/save-web-pages-as-markdown.html
 - Archive a site before it closes: https://grab-all-files.app/use-cases/archive-website-before-it-closes.html
   A site is closing or being rebuilt: decide what to save first, keep pages with their original look in a folder, take the PDFs and Office files, and know what cannot be saved.
 - Save pages and files behind a login: https://grab-all-files.app/use-cases/save-pages-and-files-behind-login.html
-  Save pages and documents from a member site, supplier portal or course site with your own account. Uses your browser's sign-in; passwords and cookies are not collected.
+  Save pages and documents from a member site, supplier portal or course site with your own account. Uses your browser's sign-in. Passwords and cookies are not collected.
 - Bulk download Word, Excel, PowerPoint: https://grab-all-files.app/use-cases/bulk-download-word-excel-powerpoint.html
   Find the Word, Excel and PowerPoint files linked on a page, filter by Documents, Spreadsheets or Presentations, and save them. Free: 10 files per download.
 - Follow “Next” links and collect: https://grab-all-files.app/use-cases/follow-next-page-links-and-collect.html
@@ -190,7 +190,7 @@ Guide: https://grab-all-files.app/use-cases/save-web-pages-as-markdown.html
 - Property and drawing PDFs: https://grab-all-files.app/use-cases/collect-real-estate-and-drawing-pdfs.html
   Save property outlines, floor plans, specification sheets and disclosure PDFs and images from pages you have the right to use, sorted by site and type, with a CSV list.
 - Competitor prices and product pages: https://grab-all-files.app/use-cases/track-competitor-prices-and-product-pages.html
-  A routine for saving competitors' price tables and product pages each month, turning tables into CSV, and reading a change report. You run it by hand; there is no scheduler.
+  A routine for saving competitors' price tables and product pages each month, turning tables into CSV, and reading a change report. You run it by hand. There is no scheduler.
 - What it can and cannot do: https://grab-all-files.app/use-cases/what-grab-all-files-can-and-cannot-do.html
   The numbers in one table: 10 files per download on Free, 100 linked files per run on Pro, 100,000 pages per crawl, 256 MB per ZIP. Plus what it cannot save.
 - Crawler vs page saver vs download manager: https://grab-all-files.app/use-cases/crawler-vs-page-saver-vs-download-manager.html

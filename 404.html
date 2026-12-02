@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>Page not found | Grab All Files</title>
+  <link rel="icon" href="/favicon-128.png">
+  <script>(function(){try{var t=localStorage.getItem('gaf-theme');if(t!=='light'&&t!=='dark')t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';document.documentElement.setAttribute('data-theme',t);}catch(_){}})();</script>
+  <link rel="stylesheet" href="/bloom-site.css">
+  <style>
+    body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; background: var(--bg); color: var(--text); font-family: var(--font-body); line-height: 1.6; }
+    header { padding: 1rem 1.25rem; }
+    .brand { display: inline-flex; align-items: center; gap: 0.55rem; min-height: 44px; color: var(--text-strong); font-weight: 700; text-decoration: none; }
+    .brand img { width: 28px; height: 28px; border-radius: 7px; }
+    main { flex: 1; display: grid; place-items: center; padding: 2rem 1.25rem 4rem; }
+    .card { max-width: 34rem; width: 100%; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; box-shadow: var(--shadow-card); padding: 2rem 1.75rem; text-align: center; }
+    .code { margin: 0; color: var(--primary); font-family: var(--font-display); font-weight: 700; font-size: 3rem; line-height: 1; }
+    h1 { margin: 0.75rem 0 0.5rem; color: var(--text-strong); font-family: var(--font-display); font-size: 1.6rem; line-height: 1.25; }
+    p.lead { margin: 0 auto; max-width: 30rem; color: var(--text-muted); }
+    nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem; margin-top: 1.5rem; }
+    nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 1.1rem; border-radius: 999px; border: 1px solid var(--border-strong); background: var(--surface); color: var(--text-strong); font-weight: 600; text-decoration: none; }
+    nav a.primary { background: var(--primary); border-color: var(--primary); color: var(--primary-text); }
+    nav a:hover { border-color: var(--primary); }
+  </style>
+</head>
+<body>
+  <header><a class="brand" id="home-brand" href="/"><img src="/favicon-128.png" alt="" width="28" height="28"><span>Grab All Files</span></a></header>
+  <main>
+    <div class="card">
+      <p class="code">404</p>
+      <h1 id="t-title">Page not found</h1>
+      <p class="lead" id="t-lead">The page you were looking for does not exist or has moved. Try one of these instead.</p>
+      <nav>
+        <a class="primary" id="l-home" href="/">Home</a>
+        <a id="l-cases" href="/use-cases/">Use cases</a>
+        <a id="l-sec" href="/security.html">Security</a>
+      </nav>
+    </div>
+  </main>
+  <script>
+  (function () {
+    var T = {
+      en: ['Page not found', 'The page you were looking for does not exist or has moved. Try one of these instead.', 'Home', 'Use cases', 'Security'],
+      ja: ['ページが見つかりません', 'お探しのページは存在しないか、移動しました。次のページからお探しください。', 'ホーム', '用途別', 'セキュリティ'],
+      es: ['Página no encontrada', 'La página que buscas no existe o se ha movido. Prueba con una de estas.', 'Inicio', 'Casos de uso', 'Seguridad'],
+      fr: ['Page introuvable', 'La page que vous cherchez n’existe pas ou a été déplacée. Essayez plutôt l’une de celles-ci.', 'Accueil', 'Cas d’usage', 'Sécurité'],
+      de: ['Seite nicht gefunden', 'Die gesuchte Seite gibt es nicht oder sie wurde verschoben. Versuchen Sie eine dieser Seiten.', 'Startseite', 'Anwendungsfälle', 'Sicherheit'],
+      it: ['Pagina non trovata', 'La pagina che cerchi non esiste o è stata spostata. Prova una di queste.', 'Home', 'Casi d’uso', 'Sicurezza'],
+      ko: ['페이지를 찾을 수 없습니다', '찾으시는 페이지가 없거나 옮겨졌습니다. 아래 페이지에서 찾아보세요.', '홈', '사용 사례', '보안'],
+      pt_BR: ['Página não encontrada', 'A página que você procura não existe ou foi movida. Tente uma destas.', 'Início', 'Casos de uso', 'Segurança'],
+      zh_CN: ['找不到页面', '您要找的页面不存在或已移动。请从以下页面继续浏览。', '首页', '用途', '安全'],
+      zh_TW: ['找不到頁面', '您要找的頁面不存在或已移動。請從以下頁面繼續瀏覽。', '首頁', '用途', '安全']
+    };
+    var BCP = { pt_BR: 'pt-BR', zh_CN: 'zh-CN', zh_TW: 'zh-TW' };
+    var L = null;
+    var m = (location.pathname || '').match(/^\/(ja|es|fr|de|it|ko|pt_BR|zh_CN|zh_TW)\//);
+    if (m) L = m[1];
+    if (!L) { try { var s = localStorage.getItem('gaf-lang'); if (T[s]) L = s; } catch (_) {} }
+    if (!L) {
+      var n = (navigator.language || '').toLowerCase();
+      L = n.indexOf('ja') === 0 ? 'ja' : n.indexOf('ko') === 0 ? 'ko' : n.indexOf('de') === 0 ? 'de' : n.indexOf('es') === 0 ? 'es' :
+        n.indexOf('fr') === 0 ? 'fr' : n.indexOf('it') === 0 ? 'it' : n.indexOf('pt') === 0 ? 'pt_BR' :
+        (n === 'zh-tw' || n === 'zh-hk' || n.indexOf('zh-hant') === 0) ? 'zh_TW' : n.indexOf('zh') === 0 ? 'zh_CN' : 'en';
+    }
+    var t = T[L], base = L === 'en' ? '/' : '/' + L + '/';
+    document.documentElement.lang = BCP[L] || L;
+    document.title = t[0] + ' | Grab All Files';
+    document.getElementById('t-title').textContent = t[0];
+    document.getElementById('t-lead').textContent = t[1];
+    var home = document.getElementById('l-home'); home.textContent = t[2]; home.href = base;
+    document.getElementById('home-brand').href = base;
+    var c = document.getElementById('l-cases'); c.textContent = t[3]; c.href = base + 'use-cases/';
+    var sec = document.getElementById('l-sec'); sec.textContent = t[4]; sec.href = base + 'security.html';
+  })();
+  </script>
+</body>
+</html>

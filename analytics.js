@@ -118,6 +118,13 @@
     allow_ad_personalization_signals: false
   };
   if (debugMode) cfg.debug_mode = true;
+  // The uninstall survey's address carries the extension version, language,
+  // days since install and plan for the survey itself; GA only gets the bare path.
+  try {
+    if (/\/uninstall\//i.test(window.location.pathname || '')) {
+      cfg.page_location = window.location.origin + window.location.pathname;
+    }
+  } catch (_) {}
   gtag('config', GA_MEASUREMENT_ID, cfg);
 
   var s = document.createElement('script');

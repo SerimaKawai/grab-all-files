@@ -233,6 +233,26 @@ function localizeUseCaseChrome(html, ui) {
   return setMetaContent(h, 'property', 'og:image:alt', 'Grab All Files');
 }
 
+/* 2026-12-02: guide pages no longer download use-case.js (3.5 MB, ~990 KB gzip)
+ * just to re-render the body that is already baked into #case-root. What the
+ * runtime still did — theme init/toggle, the selected language in the menu and
+ * the checkout link's ?lang= — is baked here or done by a ~0.6 KB inline script.
+ * use-case.js stays in the repo as the build-time source for prerender-cases.mjs.
+ * Idempotent: the English guide files are rewritten in place and reused as the base. */
+const CASE_RUNTIME = '<script id="case-runtime">(function(){var d=document.documentElement,K="gaf-theme",M=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)");'
+  + 'function s(){try{var t=localStorage.getItem(K);if(t==="light"||t==="dark")return t}catch(_){}return null}'
+  + 'function g(){return s()||(M&&M.matches?"dark":"light")}d.setAttribute("data-theme",g());'
+  + 'try{M.addEventListener("change",function(){if(!s())d.setAttribute("data-theme",g())})}catch(_){}'
+  + 'var b=document.getElementById("theme-toggle");if(b)b.addEventListener("click",function(){var t=g()==="dark"?"light":"dark";d.setAttribute("data-theme",t);try{localStorage.setItem(K,t)}catch(_){}})})();</script>';
+function staticCaseRuntime(html, L) {
+  let h = html.replace(/<script defer src="\/use-cases\/use-case\.js[^"]*"><\/script>/, CASE_RUNTIME);
+  if (!h.includes('id="case-runtime"')) throw new Error('guide page: neither use-case.js nor the inline runtime found');
+  h = h.replace(/(<select id="lang-sel"[^>]*>)([\s\S]*?)(<\/select>)/, (m, a, opts, c) =>
+    a + opts.replace(/ selected(?=[ >])/g, '').replace(`<option value="${L}">`, `<option value="${L}" selected>`) + c);
+  h = h.replace(/href="(?:\.\.)?\/purchase\/(?:\?lang=[A-Za-z_]+)?" data-lang-href="purchase"/g, `href="/purchase/?lang=${L}" data-lang-href="purchase"`);
+  return h;
+}
+
 function bakeCase(html, data, L, ui) {
   let h = html;
   h = h.replace(/<title>[\s\S]*?<\/title>/, () => `<title>${textEsc(data.title)}</title>`);
@@ -264,7 +284,7 @@ function bakeCase(html, data, L, ui) {
     const re = new RegExp(`(<[^<>]*\\sdata-ui="${key}"[^<>]*>)([^<]*)`, 'g');
     h = h.replace(re, (m, open) => open + textEsc(text));
   }
-  return localizeUseCaseChrome(h, ui);
+  return staticCaseRuntime(localizeUseCaseChrome(h, ui), L);
 }
 
 /* security.html renders its body through #security-root.innerHTML and swaps the
@@ -302,7 +322,23 @@ function bakeSecurity(html, data, L) {
   if (data.footer) {
     h = h.replace(/(<p id="footer-copy">)([^<]*)/, (m, open) => open + textEsc(data.footer));
   }
+  if (L !== 'en') h = staticSecurityRuntime(h, L);
   return localizeChromeLabels(h, L);
+}
+
+/* 2026-12-02: the /<L>/security.html copies are fully baked, so they no longer ship
+ * the ~69 KB ten-language render script. Kept: theme toggle (inline runtime), the
+ * selected language, and ?lang= on the shared pages it used to add at runtime.
+ * The English /security.html keeps the script: it is the source prerender-security.mjs reads. */
+function staticSecurityRuntime(html, L) {
+  let h = html.replace(/<script>\s*\(function\(\) \{\s*var SUPPORTED = \[[\s\S]*?<\/script>/,
+    CASE_RUNTIME.replace('id="case-runtime"', 'id="security-runtime"'));
+  if (!h.includes('id="security-runtime"')) throw new Error('security.html: render script not found');
+  h = h.replace(/(<select id="lang-sel"[^>]*>)([\s\S]*?)(<\/select>)/, (m, a, opts, c) =>
+    a + opts.replace(/ selected(?=[ >])/g, '').replace(`<option value="${L}">`, `<option value="${L}" selected>`) + c);
+  h = h.replace(/href="(\/(?:contact\/|privacy-policy\.html|terms\.html|legal\.html))(?:\?lang=[A-Za-z_]+)?" data-href="(contact|privacy|terms|legal)"/g,
+    (m, p, k) => `href="${p}?lang=${L}" data-href="${k}"`);
+  return h;
 }
 
 /* The /use-cases/ hub: a real parent page for the use-case guides, which previously
@@ -796,6 +832,10 @@ for (const page of PAGES) {
     if (page.src === HUB_SRC) { base = bakeHub(base, L, tables, prerendered); hubCount++; }
     if (page.src === SEC_SRC) { base = bakeSecurity(base, prerenderedSecurity[L], L); secCount++; }
     let out = genLocale(base, page, L);
+    // Shared (non-localized) pages linked from security.html still need the language
+    // its removed render script used to append (genLocale writes the final paths).
+    if (page.src === SEC_SRC) out = out.replace(/href="(\/(?:contact\/|privacy-policy\.html|terms\.html|legal\.html))(?:\?lang=[A-Za-z_]+)?" data-href="(contact|privacy|terms|legal)"/g,
+      (m, p, k) => `href="${p}?lang=${L}" data-href="${k}"`);
     if (page.rel === '') out = localizeIndexMeta(out, L, META);
     const dest = path.join(ROOT, L, page.src);
     const changed = writeIfChanged(dest, out, { repairLineEndings });
