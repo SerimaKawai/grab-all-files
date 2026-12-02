@@ -179,8 +179,10 @@ function rewritePaths(html, srcDir, L) {
     stash.push(body);
     return `${open}${NUL}B${stash.length - 1}${NUL}${close}`;
   });
-  html = html.replace(/(?<![-\w])((?:href|src)=)"([^"]*)"/g, (m, attr, v) => {
+  html = html.replace(/(?<![-\w])((?:href|src)=)"([^"]*)"/g, (m, attr, v, offset, full) => {
     if (v === '' || /^(https?:|\/\/|#|mailto:|tel:|data:|javascript:)/i.test(v)) return m;
+    // Preserve explicit root-English links in the 10-language footer nav (data-keep-root="1").
+    if (v === '/' && full.slice(offset, offset + 80).includes('data-keep-root="1"')) return m;
     const cut = v.search(/[?#]/);
     const pathPart = cut >= 0 ? v.slice(0, cut) : v;
     const suffix = cut >= 0 ? v.slice(cut) : '';

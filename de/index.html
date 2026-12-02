@@ -761,6 +761,9 @@
     footer .brand-block p { font-size: 0.85rem; color: var(--footer-text); margin-top: 0.8rem; line-height: 1.6; }
     footer .meta { margin-top: 2.2rem; padding-top: 1.4rem; border-top: 1px solid var(--footer-border); font-size: 0.78rem; color: var(--footer-meta); display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
     footer .meta p { font-size: 0.78rem; color: var(--footer-meta); margin: 0; }
+    footer .footer-langs { margin-top: 1.8rem; padding-top: 1.2rem; border-top: 1px solid var(--footer-border); display: flex; flex-wrap: wrap; gap: 0.45rem 1.1rem; align-items: center; }
+    footer .footer-langs a { font-size: 0.82rem; color: var(--footer-text); }
+    footer .footer-langs a:hover { color: var(--footer-link); }
     /* ── Mobile overflow safety + hardening (added) ─────────── */
     body { overflow-x: hidden; }
     @supports (overflow-x: clip) { body { overflow-x: clip; } }
@@ -1445,6 +1448,26 @@
           <a href="/de/use-cases/download-files-from-webpage.html"><span data-lang="de" class="active">Dateien einer Seite</span></a>
           <a href="/de/use-cases/internal-portal-downloads.html"><span data-lang="de" class="active">Interne Portale &amp; LMS</span></a>
           <a href="/de/use-cases/merge-pdfs-locally.html"><span data-lang="de" class="active">PDFs lokal zusammenführen</span></a>
+          <a href="/de/use-cases/save-entire-website.html"><span data-lang="de" class="active">Eine ganze Website speichern</span></a>
+          <a href="/de/use-cases/website-to-notebooklm-chatgpt-claude.html"><span data-lang="de" class="active">Eine Website für NotebookLM, ChatGPT oder Claude aufbereiten</span></a>
+          <a href="/de/use-cases/save-all-blog-and-news-articles.html"><span data-lang="de" class="active">Alle Blog- und Nachrichtenartikel speichern</span></a>
+          <a href="/de/use-cases/archive-website-before-it-closes.html"><span data-lang="de" class="active">Eine Website vor der Schließung archivieren</span></a>
+          <a href="/de/use-cases/save-pages-and-files-behind-login.html"><span data-lang="de" class="active">Seiten und Dateien hinter einer Anmeldung speichern</span></a>
+          <a href="/de/use-cases/bulk-download-word-excel-powerpoint.html"><span data-lang="de" class="active">Word, Excel, PowerPoint gesammelt herunterladen</span></a>
+          <a href="/de/use-cases/follow-next-page-links-and-collect.html"><span data-lang="de" class="active">„Weiter“-Links folgen und sammeln</span></a>
+          <a href="/de/use-cases/save-infinite-scroll-pages.html"><span data-lang="de" class="active">Seiten mit endlosem Scrollen speichern</span></a>
+          <a href="/de/use-cases/download-multiple-files-as-zip.html"><span data-lang="de" class="active">Viele Dateien als eine ZIP speichern</span></a>
+          <a href="/de/use-cases/download-linked-video-and-audio-files.html"><span data-lang="de" class="active">Verlinkte Video- und Audiodateien herunterladen</span></a>
+          <a href="/de/use-cases/save-pages-with-source-url-and-date.html"><span data-lang="de" class="active">Seiten mit Quell-URL und Datum speichern</span></a>
+          <a href="/de/use-cases/download-insurance-policy-documents.html"><span data-lang="de" class="active">Versicherungsunterlagen herunterladen</span></a>
+          <a href="/de/use-cases/collect-law-case-and-patent-pdfs.html"><span data-lang="de" class="active">Gesetze, Urteile und Patente als PDF</span></a>
+          <a href="/de/use-cases/save-course-materials-and-syllabi.html"><span data-lang="de" class="active">Kursmaterialien und Lehrpläne speichern</span></a>
+          <a href="/de/use-cases/collect-real-estate-and-drawing-pdfs.html"><span data-lang="de" class="active">Exposés und Zeichnungen als PDF</span></a>
+          <a href="/de/use-cases/track-competitor-prices-and-product-pages.html"><span data-lang="de" class="active">Preise und Produktseiten der Konkurrenz</span></a>
+          <a href="/de/use-cases/what-grab-all-files-can-and-cannot-do.html"><span data-lang="de" class="active">Was es kann und was nicht</span></a>
+          <a href="/de/use-cases/crawler-vs-page-saver-vs-download-manager.html"><span data-lang="de" class="active">Website-Kopierer, Seiten-Speicher, Download-Manager</span></a>
+          <a href="/de/use-cases/bulk-download-extension-for-firefox-and-edge.html"><span data-lang="de" class="active">Chrome, Edge und Firefox</span></a>
+          <a href="/de/use-cases/grab-all-files-faq.html"><span data-lang="de" class="active">Häufige Fragen zu Grab All Files</span></a>
           <a href="/de/use-cases/" class="usecase-all"><span data-lang="de" class="active">Anwendungsfälle →</span></a>
         </div>
       </div>
@@ -1712,10 +1735,21 @@
           <li><a href="/terms.html"><span data-lang="de" class="active">Nutzungsbedingungen</span></a></li>
           <li><a href="/de/security.html"><span data-lang="de" class="active">Sicherheit und Berechtigungen</span></a></li>
           <li><a href="/privacy-policy.html"><span data-lang="de" class="active">Datenschutz</span></a></li>
-          <li><a href="/tokushoho.html"><span data-lang="de" class="active">Angaben nach japanischem Handelsrecht</span></a></li>
         </ul>
       </div>
     </div>
+    <nav class="wrap footer-langs" aria-label="Languages">
+      <a href="/" lang="en" data-keep-root="1">English</a>
+      <a href="/ja/" lang="ja">日本語</a>
+      <a href="/es/" lang="es">Español</a>
+      <a href="/fr/" lang="fr">Français</a>
+      <a href="/de/" lang="de">Deutsch</a>
+      <a href="/it/" lang="it">Italiano</a>
+      <a href="/ko/" lang="ko">한국어</a>
+      <a href="/pt_BR/" lang="pt-BR">Português (Brasil)</a>
+      <a href="/zh_CN/" lang="zh-CN">简体中文</a>
+      <a href="/zh_TW/" lang="zh-TW">繁體中文</a>
+    </nav>
     <div class="wrap meta">
       <p>
         
@@ -1730,14 +1764,14 @@
         
       </p>
       <p>
-        <span data-lang=“en” class=“active”>Sold by <strong>Serima Kawai</strong> (sole proprietor, Japan). Independent product, not affiliated with Google, Microsoft, or Mozilla. “Google Chrome” and “Chrome Web Store” are trademarks of Google LLC. “Microsoft Edge” and “Microsoft Edge Add-ons” are trademarks of Microsoft Corporation. “Firefox” is a trademark of the Mozilla Foundation.</span>
+        
         
         
         
         <span data-lang="de" class="active">Verkauft von <strong>Serima Kawai</strong> (Einzelunternehmer, Japan). Unabhängiges Produkt, nicht mit Google, Microsoft oder Mozilla verbunden. „Google Chrome“ und „Chrome Web Store“ sind Marken von Google LLC. „Microsoft Edge“ und „Microsoft Edge Add-ons“ sind Marken der Microsoft Corporation. „Firefox“ ist eine Marke der Mozilla Foundation.</span>
-        <span data-lang=«it»>Venduto da <strong>Serima Kawai</strong> (lavoratore autonomo, Giappone). Prodotto indipendente, non affiliato a Google, Microsoft o Mozilla. «Google Chrome» e «Chrome Web Store» sono marchi di Google LLC. «Microsoft Edge» e «Microsoft Edge Add-ons» sono marchi di Microsoft Corporation. «Firefox» è un marchio di Mozilla Foundation.</span>
-        <span data-lang=“ko”>판매자: <strong>Serima Kawai</strong> (개인 사업자, 일본). 독립 제품이며 Google, Microsoft 또는 Mozilla와 제휴하지 않습니다. “Google Chrome” 및 “Chrome 웹 스토어”는 Google LLC의 상표입니다. “Microsoft Edge” 및 “Microsoft Edge 추가 기능”은 Microsoft Corporation의 상표입니다. “Firefox”는 Mozilla Foundation의 상표입니다.</span>
-        <span data-lang=“pt_BR”>Vendido por <strong>Serima Kawai</strong> (autônomo, Japão). Produto independente, sem afiliação com Google, Microsoft ou Mozilla. “Google Chrome” e “Chrome Web Store” são marcas registradas da Google LLC. “Microsoft Edge” e “Microsoft Edge Add-ons” são marcas registradas da Microsoft Corporation. “Firefox” é uma marca da Mozilla Foundation.</span>
+        
+        
+        
         
         
       </p>
