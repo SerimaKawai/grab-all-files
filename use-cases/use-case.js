@@ -964,7 +964,7 @@
                 "Open Grab All Files and switch to “Combine pages into HTML”. Under how far to collect, choose to look for linked pages, or use a sitemap or a pasted URL list for more control.",
                 "Check the candidate list. Remove pages you do not need and put the rest in the order you want.",
                 "Choose “Keep the original look” and the form “Site copy in a folder” (or a ZIP if you are on Firefox), then pick the destination folder and start.",
-                "If the pages link to PDFs or Office files, they are saved next to the pages: up to 100 per run on Pro, with a button on the result screen for the rest."
+                "If the pages link to PDFs or Office files, they are saved next to the pages. Pro saves all of them in the same run."
               ]
             },
             {
@@ -989,7 +989,7 @@
                 [
                   "Linked PDFs and Office files",
                   "10 per run, then “Save the next 10 files”",
-                  "100 per run, then the same button"
+                  "All of them, in the same run"
                 ],
                 [
                   "Forms of the saved file",
@@ -1151,7 +1151,7 @@
                 "Grab All Files を開き、「ページをHTMLにまとめる」に切り替えます。どこまで集めるかで「リンク先のページも探す」を選びます。細かく決めたいときは、サイトマップや貼り付けた URL の一覧も使えます。",
                 "候補の一覧を確かめ、要らないページを外し、残りを読みたい順に並べます。",
                 "見た目で「元の見た目のまま」、保存の形で「サイトの形でフォルダに保存」（Firefox なら ZIP）を選び、保存先のフォルダを決めて始めます。",
-                "ページから PDF や Office 文書にリンクしていれば、ページと並べて保存されます。Pro は1回100件まで。残りは結果画面のボタンで続けます。"
+                "ページから PDF や Office 文書にリンクしていれば、ページと並べて保存されます。Pro は同じ収集ですべて保存します。"
               ]
             },
             {
@@ -1176,7 +1176,7 @@
                 [
                   "リンク先の PDF・Office 文書",
                   "1回10件。続きは結果画面のボタンで10件ずつ",
-                  "1回100件。続きは同じボタンで"
+                  "同じ収集ですべて保存"
                 ],
                 [
                   "保存の形",
@@ -1338,7 +1338,7 @@
                 "Abre Grab All Files y cambia a «Combinar páginas en HTML». En hasta dónde recopilar, elige buscar las páginas enlazadas, o usa un mapa del sitio o una lista de URL pegada para tener más control.",
                 "Revisa la lista de candidatas. Quita las páginas que no necesites y pon el resto en el orden que quieras.",
                 "Elige «Mantener el aspecto original» y la forma «Copia del sitio en una carpeta» (o un ZIP si usas Firefox), luego elige la carpeta de destino y empieza.",
-                "Si las páginas enlazan a PDF o archivos de Office, se guardan junto a las páginas: hasta 100 por ejecución con Pro, con un botón en la pantalla de resultados para el resto."
+                "Si las páginas enlazan a PDF o archivos de Office, se guardan junto a las páginas. Pro los guarda todos en la misma ejecución."
               ]
             },
             {
@@ -1363,7 +1363,7 @@
                 [
                   "PDF y archivos de Office enlazados",
                   "10 por ejecución, luego «Guardar los siguientes 10 archivos»",
-                  "100 por ejecución, luego el mismo botón"
+                  "Todos, en la misma ejecución"
                 ],
                 [
                   "Formas del archivo guardado",
@@ -1525,7 +1525,7 @@
                 "Ouvrez Grab All Files et passez à « Regrouper les pages en HTML ». Sous « jusqu’où collecter », choisissez de chercher les pages liées, ou utilisez un plan du site ou une liste d’URL collées pour mieux contrôler.",
                 "Vérifiez la liste des pages candidates. Retirez les pages inutiles et mettez les autres dans l’ordre voulu.",
                 "Choisissez « Garder l’apparence d’origine » et la forme « Copie du site dans un dossier » (ou un ZIP sous Firefox), puis indiquez le dossier de destination et lancez.",
-                "Si les pages renvoient vers des PDF ou des fichiers Office, ils sont enregistrés à côté des pages : jusqu’à 100 par passage avec Pro, avec un bouton sur l’écran de résultat pour le reste."
+                "Si les pages renvoient vers des PDF ou des fichiers Office, ils sont enregistrés à côté des pages. Pro les enregistre tous dans le même passage."
               ]
             },
             {
@@ -1550,7 +1550,7 @@
                 [
                   "PDF et fichiers Office liés",
                   "10 par passage, puis « Enregistrer les 10 fichiers suivants »",
-                  "100 par passage, puis le même bouton"
+                  "Tous, dans le même passage"
                 ],
                 [
                   "Formes du fichier enregistré",
@@ -1712,7 +1712,7 @@
                 "Öffnen Sie Grab All Files und wechseln Sie zu „Seiten als HTML bündeln“. Wählen Sie unter „wie weit gesammelt wird“ die Suche nach verlinkten Seiten, oder nutzen Sie eine Sitemap oder eine eingefügte URL-Liste für mehr Kontrolle.",
                 "Prüfen Sie die Kandidatenliste. Entfernen Sie Seiten, die Sie nicht brauchen, und bringen Sie den Rest in die gewünschte Reihenfolge.",
                 "Wählen Sie „Ursprüngliches Aussehen behalten“ und die Form „Website-Kopie in einem Ordner“ (oder eine ZIP, wenn Sie Firefox nutzen), wählen Sie dann den Zielordner und starten Sie.",
-                "Verlinken die Seiten auf PDFs oder Office-Dateien, werden diese neben den Seiten gespeichert: mit Pro bis zu 100 pro Durchlauf, für den Rest gibt es auf dem Ergebnisbildschirm eine Schaltfläche."
+                "Verlinken die Seiten auf PDFs oder Office-Dateien, werden diese neben den Seiten gespeichert. Pro speichert alle im selben Durchlauf."
               ]
             },
             {
@@ -1737,7 +1737,7 @@
                 [
                   "Verlinkte PDFs und Office-Dateien",
                   "10 pro Durchlauf, dann „Nächste 10 Dateien speichern“",
-                  "100 pro Durchlauf, dann dieselbe Schaltfläche"
+                  "Alle, im selben Durchlauf"
                 ],
                 [
                   "Formen der gespeicherten Datei",
@@ -1899,7 +1899,7 @@
                 "Apri Grab All Files e passa a «Unisci pagine in HTML». In «fino a che punto raccogliere» scegli di cercare le pagine collegate, oppure usa una mappa del sito o un elenco di URL incollati per avere più controllo.",
                 "Controlla l’elenco delle pagine candidate. Togli quelle che non ti servono e metti le altre nell’ordine che preferisci.",
                 "Scegli «Mantieni l’aspetto originale» e la forma «Copia del sito in una cartella» (o uno ZIP se usi Firefox), poi scegli la cartella di destinazione e avvia.",
-                "Se le pagine rimandano a PDF o file Office, vengono salvati accanto alle pagine: fino a 100 per esecuzione con Pro, con un pulsante nella schermata del risultato per il resto."
+                "Se le pagine rimandano a PDF o file Office, vengono salvati accanto alle pagine. Pro li salva tutti nella stessa esecuzione."
               ]
             },
             {
@@ -1924,7 +1924,7 @@
                 [
                   "PDF e file Office collegati",
                   "10 per esecuzione, poi «Salva i prossimi 10 file»",
-                  "100 per esecuzione, poi lo stesso pulsante"
+                  "Tutti, nella stessa esecuzione"
                 ],
                 [
                   "Forme del file salvato",
@@ -2086,7 +2086,7 @@
                 "Grab All Files를 열고 “페이지를 HTML로 합치기”로 바꿉니다. 수집 범위에서 “링크된 페이지도 찾기”를 고릅니다. 더 세밀하게 정하려면 사이트맵이나 붙여넣은 URL 목록도 쓸 수 있습니다.",
                 "후보 목록을 확인하고, 필요 없는 페이지는 빼고, 나머지를 읽고 싶은 순서로 정렬합니다.",
                 "“원래 모양 그대로”와 저장 형태 “폴더에 사이트 형태로 저장”(Firefox라면 ZIP)을 고르고, 저장할 폴더를 정해 시작합니다.",
-                "페이지가 PDF나 Office 문서로 링크되어 있으면 페이지 옆에 함께 저장됩니다. Pro는 1회에 최대 100개이며, 나머지는 결과 화면의 버튼으로 이어서 저장합니다."
+                "페이지가 PDF나 Office 문서로 링크되어 있으면 페이지 옆에 함께 저장됩니다. Pro는 같은 실행에서 모두 저장합니다."
               ]
             },
             {
@@ -2111,7 +2111,7 @@
                 [
                   "링크된 PDF·Office 문서",
                   "1회 10개. 이어서 “다음 파일 10개 저장”",
-                  "1회 100개. 이어서 같은 버튼"
+                  "같은 실행에서 전부"
                 ],
                 [
                   "저장 형태",
@@ -2273,7 +2273,7 @@
                 "Abra o Grab All Files e mude para “Juntar páginas em HTML”. Em até onde coletar, escolha procurar as páginas ligadas, ou use um mapa do site ou uma lista de URLs colada para ter mais controle.",
                 "Confira a lista de candidatas. Remova as páginas de que não precisa e coloque as demais na ordem que quiser.",
                 "Escolha “Manter a aparência original” e a forma “Cópia do site em uma pasta” (ou um ZIP, se você usa o Firefox), depois escolha a pasta de destino e inicie.",
-                "Se as páginas tiverem links para PDFs ou arquivos do Office, eles são salvos ao lado das páginas: até 100 por execução no Pro, com um botão na tela de resultado para o restante."
+                "Se as páginas tiverem links para PDFs ou arquivos do Office, eles são salvos ao lado das páginas. O Pro salva todos na mesma execução."
               ]
             },
             {
@@ -2298,7 +2298,7 @@
                 [
                   "PDFs e arquivos do Office vinculados",
                   "10 por execução, depois “Salvar os próximos 10 arquivos”",
-                  "100 por execução, depois o mesmo botão"
+                  "Todos, na mesma execução"
                 ],
                 [
                   "Formas do arquivo salvo",
@@ -2460,7 +2460,7 @@
                 "打开 Grab All Files，切换到“将网页合并为 HTML”。在收集范围中，选择查找已链接的页面，或使用站点地图或粘贴的网址列表以便更精细地控制。",
                 "检查候选列表。去掉不需要的页面，并把其余页面排成想要的顺序。",
                 "选择“保持原样”和“按网站结构保存到文件夹”这种形式（Firefox 用户选择 ZIP），然后选好目标文件夹并开始。",
-                "如果页面链接了 PDF 或 Office 文件，它们会保存在页面旁边：Pro 每次操作最多 100 个，其余的可通过结果画面上的按钮继续保存。"
+                "如果页面链接了 PDF 或 Office 文件，它们会保存在页面旁边。Pro 在同一次操作中全部保存。"
               ]
             },
             {
@@ -2485,7 +2485,7 @@
                 [
                   "已链接的 PDF 和 Office 文件",
                   "每次操作 10 个，之后可用“保存接下来的 10 个文件”继续",
-                  "每次操作 100 个，之后使用同一个按钮"
+                  "在同一次操作中全部保存"
                 ],
                 [
                   "保存文件的形式",
@@ -2647,7 +2647,7 @@
                 "開啟 Grab All Files，切換到「將網頁合併為 HTML」。在收集範圍中，選擇尋找連結的頁面，若想更精確控制，可使用網站地圖或貼上網址清單。",
                 "檢查候選清單。移除不需要的頁面，並將其餘頁面排成想要的順序。",
                 "選擇「保持原樣」，形式選擇「依網站結構儲存到資料夾」（Firefox 請改用 ZIP），再選擇儲存資料夾並開始。",
-                "如果頁面連結到 PDF 或 Office 檔案，這些檔案會儲存在頁面旁邊：Pro 每次執行最多 100 個，其餘的可在結果畫面按按鈕繼續儲存。"
+                "如果頁面連結到 PDF 或 Office 檔案，這些檔案會儲存在頁面旁邊。Pro 在同一次執行中全部儲存。"
               ]
             },
             {
@@ -2672,7 +2672,7 @@
                 [
                   "連結的 PDF 與 Office 檔案",
                   "每次執行 10 個，之後可按「儲存接下來的10個檔案」",
-                  "每次執行 100 個，之後可按同一個按鈕"
+                  "在同一次執行中全部儲存"
                 ],
                 [
                   "儲存檔案的形式",
@@ -5766,7 +5766,7 @@
                 [
                   "2",
                   "PDFs and Word, Excel and PowerPoint files that the pages link to",
-                  "Tick the option to save linked files with the pages (10 per run on Free, 100 on Pro). Or use Bulk File Download with a depth of 1 to 5, filter by type, and save a ZIP."
+                  "Tick the option to save linked files with the pages (10 per run on Free, all of them on Pro). Or use Bulk File Download with a depth of 1 to 5, filter by type, and save a ZIP."
                 ],
                 [
                   "3",
@@ -5833,7 +5833,7 @@
               "items": [
                 "Write down the start pages: the home page, the document library, the news archive, the contact page.",
                 "Sign in first if part of the site is for members. If the session expires during a long run, the run pauses. Sign in again and press Resume. Pages already saved stay.",
-                "Count the linked documents early. Linked files are saved 10 per run on Free and 100 on Pro, with a button on the result screen for the rest, so a library of hundreds of files takes several rounds.",
+                "Count the linked documents early. On Free, linked files are saved 10 per run, with a button on the result screen for the rest, so a library of hundreds of files takes several rounds. Pro saves all of them in one run.",
                 "Open the saved copy with the network off. Click through a few pages and check that the links between saved pages open the saved files.",
                 "Keep the date. With “Keep the original look” and “HTML with contents and search”, the source URL and capture time appear under each page’s title."
               ]
@@ -5875,7 +5875,7 @@
             },
             {
               "q": "Are PDFs and Word files saved too?",
-              "a": "Yes. Files linked from the pages can be saved with the pages (10 per run on Free, 100 on Pro), or collected with Bulk File Download. Their text is not merged into the HTML. The page keeps the link."
+              "a": "Yes. Files linked from the pages can be saved with the pages (10 per run on Free, all of them on Pro), or collected with Bulk File Download. Their text is not merged into the HTML. The page keeps the link."
             },
             {
               "q": "Can it save video from the site?",
@@ -5914,7 +5914,7 @@
                 [
                   "2",
                   "ページからリンクされた PDF と Word・Excel・PowerPoint のファイル",
-                  "リンク先ファイルをページと一緒に保存するオプションを使う（無料は1回10件、Pro は100件）。または「ファイル一括ダウンロード」で深さ1〜5にして、種類で絞り込み、ZIP で保存。"
+                  "リンク先ファイルをページと一緒に保存するオプションを使う（無料は1回10件、Pro はすべて）。または「ファイル一括ダウンロード」で深さ1〜5にして、種類で絞り込み、ZIP で保存。"
                 ],
                 [
                   "3",
@@ -5981,7 +5981,7 @@
               "items": [
                 "起点にするページを書き出します。トップページ、資料の置き場、お知らせの一覧、連絡先のページなど。",
                 "会員向けの部分があるなら、先にログインします。長い処理の途中でログインが切れると一時停止するので、ログインし直して「再開」を押します。保存済みのページは残ります。",
-                "リンク先の文書の数を早めに数えます。リンク先ファイルは無料で1回10件、Pro で100件ずつ保存し、残りは結果画面のボタンで続けます。数百件の資料があれば何回かに分かれます。",
+                "リンク先の文書の数を早めに数えます。無料ではリンク先ファイルを1回10件ずつ保存し、残りは結果画面のボタンで続けるので、数百件の資料があれば何回かに分かれます。Pro は1回ですべて保存します。",
                 "保存したコピーを、ネットワークを切って開きます。いくつかのページをたどり、保存したページ同士のリンクが保存したファイルを開くことを確かめます。",
                 "日付を残します。「元の見た目のまま」の「目次・検索付きHTML」では、各ページのタイトルの下に、元の URL と取得日時が出ます。"
               ]
@@ -6023,7 +6023,7 @@
             },
             {
               "q": "PDF や Word も保存されますか？",
-              "a": "はい。ページからリンクされたファイルは、ページと一緒に保存するか（無料は1回10件、Pro は100件）、「ファイル一括ダウンロード」で集められます。文書の本文は HTML には入らず、ページにはリンクが残ります。"
+              "a": "はい。ページからリンクされたファイルは、ページと一緒に保存するか（無料は1回10件、Pro はすべて）、「ファイル一括ダウンロード」で集められます。文書の本文は HTML には入らず、ページにはリンクが残ります。"
             },
             {
               "q": "サイトの動画も保存できますか？",
@@ -6062,7 +6062,7 @@
                 [
                   "2",
                   "PDF y archivos de Word, Excel y PowerPoint que enlazan las páginas",
-                  "Marca la opción de guardar los archivos enlazados junto con las páginas (10 por ejecución con el plan gratuito, 100 con Pro). O usa el Descargador de archivos con una profundidad de 1 a 5, filtra por tipo y guarda un ZIP."
+                  "Marca la opción de guardar los archivos enlazados junto con las páginas (10 por ejecución con el plan gratuito, todos con Pro). O usa el Descargador de archivos con una profundidad de 1 a 5, filtra por tipo y guarda un ZIP."
                 ],
                 [
                   "3",
@@ -6129,7 +6129,7 @@
               "items": [
                 "Anota las páginas de partida: la página de inicio, la biblioteca de documentos, el archivo de noticias, la página de contacto.",
                 "Inicia sesión antes si una parte del sitio es para socios. Si la sesión caduca durante una ejecución larga, la ejecución se detiene. Vuelve a iniciar sesión y pulsa Reanudar. Las páginas ya guardadas se conservan.",
-                "Cuenta pronto los documentos enlazados. Los archivos enlazados se guardan de 10 en 10 por ejecución con el plan gratuito y de 100 en 100 con Pro, con un botón en la pantalla de resultados para el resto, así que una biblioteca de cientos de archivos requiere varias rondas.",
+                "Cuenta pronto los documentos enlazados. Con el plan gratuito, los archivos enlazados se guardan de 10 en 10 por ejecución, con un botón en la pantalla de resultados para el resto, así que una biblioteca de cientos de archivos requiere varias rondas. Pro los guarda todos en una sola ejecución.",
                 "Abre la copia guardada sin conexión a la red. Navega por unas cuantas páginas y comprueba que los enlaces entre las páginas guardadas abren los archivos guardados.",
                 "Conserva la fecha. Con «Mantener el aspecto original» y «HTML con índice y búsqueda», la URL de origen y la hora de captura aparecen bajo el título de cada página."
               ]
@@ -6171,7 +6171,7 @@
             },
             {
               "q": "¿También se guardan los PDF y los archivos de Word?",
-              "a": "Sí. Los archivos enlazados desde las páginas pueden guardarse junto con ellas (10 por ejecución con el plan gratuito, 100 con Pro), o recopilarse con el Descargador de archivos. Su texto no se fusiona en el HTML. La página conserva el enlace."
+              "a": "Sí. Los archivos enlazados desde las páginas pueden guardarse junto con ellas (10 por ejecución con el plan gratuito, todos con Pro), o recopilarse con el Descargador de archivos. Su texto no se fusiona en el HTML. La página conserva el enlace."
             },
             {
               "q": "¿Puede guardar vídeo del sitio?",
@@ -6210,7 +6210,7 @@
                 [
                   "2",
                   "Les PDF et les fichiers Word, Excel et PowerPoint vers lesquels les pages renvoient",
-                  "Cochez l’option d’enregistrer les fichiers liés avec les pages (10 par passage avec la version gratuite, 100 avec Pro). Ou utilisez le téléchargeur de fichiers avec une profondeur de 1 à 5, filtrez par type et enregistrez un ZIP."
+                  "Cochez l’option d’enregistrer les fichiers liés avec les pages (10 par passage avec la version gratuite, tous avec Pro). Ou utilisez le téléchargeur de fichiers avec une profondeur de 1 à 5, filtrez par type et enregistrez un ZIP."
                 ],
                 [
                   "3",
@@ -6277,7 +6277,7 @@
               "items": [
                 "Notez les pages de départ : l’accueil, la bibliothèque de documents, les archives d’actualités, la page de contact.",
                 "Connectez-vous d’abord si une partie du site est réservée aux membres. Si la session expire pendant un long passage, le passage se met en pause. Reconnectez-vous et cliquez sur « Reprendre ». Les pages déjà enregistrées sont conservées.",
-                "Comptez tôt les documents liés. Les fichiers liés sont enregistrés par 10 par passage avec la version gratuite et par 100 avec Pro, avec un bouton sur l’écran de résultat pour le reste. Une bibliothèque de centaines de fichiers demande donc plusieurs tours.",
+                "Comptez tôt les documents liés. Avec la version gratuite, les fichiers liés sont enregistrés par 10 par passage, avec un bouton sur l’écran de résultat pour le reste. Une bibliothèque de centaines de fichiers demande donc plusieurs tours. Pro les enregistre tous en un seul passage.",
                 "Ouvrez la copie enregistrée avec le réseau coupé. Parcourez quelques pages et vérifiez que les liens entre les pages enregistrées ouvrent les fichiers enregistrés.",
                 "Gardez la date. Avec « Garder l’apparence d’origine » et « HTML avec sommaire et recherche », l’URL source et l’heure de capture apparaissent sous le titre de chaque page."
               ]
@@ -6319,7 +6319,7 @@
             },
             {
               "q": "Les PDF et les fichiers Word sont-ils aussi enregistrés ?",
-              "a": "Oui. Les fichiers liés depuis les pages peuvent être enregistrés avec les pages (10 par passage avec la version gratuite, 100 avec Pro), ou collectés avec le téléchargeur de fichiers. Leur texte n’est pas fusionné dans le HTML. La page garde le lien."
+              "a": "Oui. Les fichiers liés depuis les pages peuvent être enregistrés avec les pages (10 par passage avec la version gratuite, tous avec Pro), ou collectés avec le téléchargeur de fichiers. Leur texte n’est pas fusionné dans le HTML. La page garde le lien."
             },
             {
               "q": "Peut-il enregistrer les vidéos du site ?",
@@ -6358,7 +6358,7 @@
                 [
                   "2",
                   "PDFs sowie Word-, Excel- und PowerPoint-Dateien, auf die die Seiten verlinken",
-                  "Haken Sie die Option an, verlinkte Dateien mit den Seiten zu speichern (10 pro Durchlauf kostenlos, 100 mit Pro). Oder nutzen Sie den Datei-Downloader mit Tiefe 1 bis 5, filtern Sie nach Typ und speichern Sie eine ZIP."
+                  "Haken Sie die Option an, verlinkte Dateien mit den Seiten zu speichern (10 pro Durchlauf kostenlos, alle mit Pro). Oder nutzen Sie den Datei-Downloader mit Tiefe 1 bis 5, filtern Sie nach Typ und speichern Sie eine ZIP."
                 ],
                 [
                   "3",
@@ -6425,7 +6425,7 @@
               "items": [
                 "Notieren Sie die Startseiten: die Startseite, die Dokumentenbibliothek, das Nachrichtenarchiv, die Kontaktseite.",
                 "Melden Sie sich zuerst an, wenn ein Teil der Website Mitgliedern vorbehalten ist. Läuft die Sitzung während eines langen Durchlaufs ab, pausiert der Durchlauf. Melden Sie sich erneut an und drücken Sie „Fortsetzen“. Bereits gespeicherte Seiten bleiben erhalten.",
-                "Zählen Sie die verlinkten Dokumente früh. Verlinkte Dateien werden kostenlos zu 10 pro Durchlauf gespeichert, mit Pro zu 100, für den Rest gibt es auf dem Ergebnisbildschirm eine Schaltfläche. Eine Bibliothek mit Hunderten Dateien braucht daher mehrere Runden.",
+                "Zählen Sie die verlinkten Dokumente früh. Kostenlos werden verlinkte Dateien zu 10 pro Durchlauf gespeichert, für den Rest gibt es auf dem Ergebnisbildschirm eine Schaltfläche. Eine Bibliothek mit Hunderten Dateien braucht daher mehrere Runden. Pro speichert alle in einem Durchlauf.",
                 "Öffnen Sie die gespeicherte Kopie ohne Netzwerk. Klicken Sie ein paar Seiten durch und prüfen Sie, ob die Links zwischen gespeicherten Seiten die gespeicherten Dateien öffnen.",
                 "Halten Sie das Datum fest. Mit „Ursprüngliches Aussehen behalten“ und „HTML mit Inhaltsverzeichnis und Suche“ erscheinen die Quell-URL und der Erfassungszeitpunkt unter dem Titel jeder Seite."
               ]
@@ -6467,7 +6467,7 @@
             },
             {
               "q": "Werden auch PDFs und Word-Dateien gespeichert?",
-              "a": "Ja. Dateien, auf die die Seiten verlinken, lassen sich mit den Seiten speichern (10 pro Durchlauf kostenlos, 100 mit Pro) oder mit dem Datei-Downloader sammeln. Ihr Text wird nicht ins HTML eingefügt. Die Seite behält den Link."
+              "a": "Ja. Dateien, auf die die Seiten verlinken, lassen sich mit den Seiten speichern (10 pro Durchlauf kostenlos, alle mit Pro) oder mit dem Datei-Downloader sammeln. Ihr Text wird nicht ins HTML eingefügt. Die Seite behält den Link."
             },
             {
               "q": "Kann es Video von der Website speichern?",
@@ -6506,7 +6506,7 @@
                 [
                   "2",
                   "PDF e file Word, Excel e PowerPoint a cui le pagine rimandano",
-                  "Spunta l’opzione per salvare i file collegati insieme alle pagine (10 per esecuzione nella versione gratuita, 100 con Pro). Oppure usa il Downloader di file con una profondità da 1 a 5, filtra per tipo e salva uno ZIP."
+                  "Spunta l’opzione per salvare i file collegati insieme alle pagine (10 per esecuzione nella versione gratuita, tutti con Pro). Oppure usa il Downloader di file con una profondità da 1 a 5, filtra per tipo e salva uno ZIP."
                 ],
                 [
                   "3",
@@ -6573,7 +6573,7 @@
               "items": [
                 "Annota le pagine di partenza: la home page, la biblioteca dei documenti, l’archivio delle notizie, la pagina dei contatti.",
                 "Accedi prima se una parte del sito è riservata agli iscritti. Se la sessione scade durante un’esecuzione lunga, l’esecuzione si ferma. Accedi di nuovo e premi «Riprendi». Le pagine già salvate restano.",
-                "Conta presto i documenti collegati. I file collegati vengono salvati 10 per esecuzione nella versione gratuita e 100 con Pro, con un pulsante nella schermata del risultato per il resto, quindi una biblioteca di centinaia di file richiede più passaggi.",
+                "Conta presto i documenti collegati. Nella versione gratuita i file collegati vengono salvati 10 per esecuzione, con un pulsante nella schermata del risultato per il resto, quindi una biblioteca di centinaia di file richiede più passaggi. Pro li salva tutti in un’unica esecuzione.",
                 "Apri la copia salvata con la rete spenta. Naviga tra alcune pagine e controlla che i link tra le pagine salvate aprano i file salvati.",
                 "Conserva la data. Con «Mantieni l’aspetto originale» e «HTML con indice e ricerca», l’URL di origine e il momento di acquisizione compaiono sotto il titolo di ogni pagina."
               ]
@@ -6615,7 +6615,7 @@
             },
             {
               "q": "Vengono salvati anche i PDF e i file Word?",
-              "a": "Sì. I file collegati dalle pagine si possono salvare insieme alle pagine (10 per esecuzione nella versione gratuita, 100 con Pro), oppure raccogliere con il Downloader di file. Il loro testo non viene unito all’HTML. La pagina conserva il link."
+              "a": "Sì. I file collegati dalle pagine si possono salvare insieme alle pagine (10 per esecuzione nella versione gratuita, tutti con Pro), oppure raccogliere con il Downloader di file. Il loro testo non viene unito all’HTML. La pagina conserva il link."
             },
             {
               "q": "Può salvare i video del sito?",
@@ -6654,7 +6654,7 @@
                 [
                   "2",
                   "페이지가 링크한 PDF와 Word, Excel, PowerPoint 파일",
-                  "링크된 파일을 페이지와 함께 저장하는 옵션을 켭니다(무료 1회 10개, Pro 100개). 또는 “파일 일괄 다운로드”에서 깊이 1~5로 유형별로 걸러 ZIP으로 저장합니다."
+                  "링크된 파일을 페이지와 함께 저장하는 옵션을 켭니다(무료 1회 10개, Pro는 전부). 또는 “파일 일괄 다운로드”에서 깊이 1~5로 유형별로 걸러 ZIP으로 저장합니다."
                 ],
                 [
                   "3",
@@ -6721,7 +6721,7 @@
               "items": [
                 "시작 페이지를 적어 둡니다. 홈 페이지, 자료실, 뉴스 아카이브, 연락처 페이지입니다.",
                 "사이트 일부가 회원 전용이라면 먼저 로그인합니다. 긴 작업 도중 세션이 만료되면 작업이 일시 정지되므로, 다시 로그인한 뒤 “재개”를 누릅니다. 이미 저장한 페이지는 남아 있습니다.",
-                "링크된 문서의 수는 일찍 세어 둡니다. 링크된 파일은 무료는 1회 10개, Pro는 100개씩 저장되고 나머지는 결과 화면의 버튼으로 이어 가므로, 수백 개 파일이 있는 자료실이라면 여러 번 나누어 해야 합니다.",
+                "링크된 문서의 수는 일찍 세어 둡니다. 무료는 링크된 파일을 1회 10개씩 저장하고 나머지는 결과 화면의 버튼으로 이어 가므로, 수백 개 파일이 있는 자료실이라면 여러 번 나누어 해야 합니다. Pro는 한 번에 모두 저장합니다.",
                 "네트워크를 끈 상태에서 저장한 사본을 열어 봅니다. 몇 페이지를 클릭해 보며 저장한 페이지끼리의 링크가 저장된 파일을 여는지 확인합니다.",
                 "날짜를 남겨 둡니다. “원래 모양 그대로”와 “목차·검색 기능이 있는 HTML”을 쓰면 각 페이지 제목 아래에 출처 URL과 수집 시각이 표시됩니다."
               ]
@@ -6763,7 +6763,7 @@
             },
             {
               "q": "PDF와 Word 파일도 저장되나요?",
-              "a": "네. 페이지에서 링크된 파일은 페이지와 함께(무료 1회 10개, Pro 100개) 저장하거나 “파일 일괄 다운로드”로 모을 수 있습니다. 그 텍스트는 HTML에 합쳐지지 않으며, 페이지에는 링크가 남습니다."
+              "a": "네. 페이지에서 링크된 파일은 페이지와 함께(무료 1회 10개, Pro는 전부) 저장하거나 “파일 일괄 다운로드”로 모을 수 있습니다. 그 텍스트는 HTML에 합쳐지지 않으며, 페이지에는 링크가 남습니다."
             },
             {
               "q": "사이트의 동영상도 저장할 수 있나요?",
@@ -6802,7 +6802,7 @@
                 [
                   "2",
                   "PDFs e arquivos Word, Excel e PowerPoint para os quais as páginas têm links",
-                  "Marque a opção de salvar os arquivos vinculados junto com as páginas (10 por execução no plano gratuito, 100 no Pro). Ou use o Baixador de arquivos com profundidade de 1 a 5, filtre por tipo e salve um ZIP."
+                  "Marque a opção de salvar os arquivos vinculados junto com as páginas (10 por execução no plano gratuito, todos no Pro). Ou use o Baixador de arquivos com profundidade de 1 a 5, filtre por tipo e salve um ZIP."
                 ],
                 [
                   "3",
@@ -6869,7 +6869,7 @@
               "items": [
                 "Anote as páginas de partida: a página inicial, a biblioteca de documentos, o arquivo de notícias, a página de contato.",
                 "Entre primeiro no site se parte dele for para membros. Se a sessão expirar durante uma execução longa, a execução pausa. Entre de novo e clique em Retomar. As páginas já salvas permanecem.",
-                "Conte os documentos vinculados logo no início. Os arquivos vinculados são salvos 10 por execução no plano gratuito e 100 no Pro, com um botão na tela de resultado para o restante, então uma biblioteca de centenas de arquivos exige várias rodadas.",
+                "Conte os documentos vinculados logo no início. No plano gratuito, os arquivos vinculados são salvos 10 por execução, com um botão na tela de resultado para o restante, então uma biblioteca de centenas de arquivos exige várias rodadas. O Pro salva todos em uma única execução.",
                 "Abra a cópia salva com a rede desligada. Clique em algumas páginas e confira se os links entre as páginas salvas abrem os arquivos salvos.",
                 "Guarde a data. Com “Manter a aparência original” e “HTML com índice e pesquisa”, a URL de origem e a hora da captura aparecem sob o título de cada página."
               ]
@@ -6911,7 +6911,7 @@
             },
             {
               "q": "Os PDFs e os arquivos Word também são salvos?",
-              "a": "Sim. Os arquivos vinculados a partir das páginas podem ser salvos junto com elas (10 por execução no plano gratuito, 100 no Pro), ou coletados com o Baixador de arquivos. O texto deles não é incorporado ao HTML. A página mantém o link."
+              "a": "Sim. Os arquivos vinculados a partir das páginas podem ser salvos junto com elas (10 por execução no plano gratuito, todos no Pro), ou coletados com o Baixador de arquivos. O texto deles não é incorporado ao HTML. A página mantém o link."
             },
             {
               "q": "Ele consegue salvar vídeo do site?",
@@ -6950,7 +6950,7 @@
                 [
                   "2",
                   "页面链接的 PDF 以及 Word、Excel 和 PowerPoint 文件",
-                  "勾选随页面一起保存已链接文件的选项（免费版每次 10 个，Pro 每次 100 个）。或者使用文件批量下载，深度设为 1 到 5，按类型筛选，并保存为 ZIP。"
+                  "勾选随页面一起保存已链接文件的选项（免费版每次 10 个，Pro 全部保存）。或者使用文件批量下载，深度设为 1 到 5，按类型筛选，并保存为 ZIP。"
                 ],
                 [
                   "3",
@@ -7017,7 +7017,7 @@
               "items": [
                 "写下起始页面：首页、文档库、新闻存档、联系页面。",
                 "如果网站的一部分仅供会员使用，请先登录。如果长时间运行期间会话过期，运行会暂停。重新登录后按“继续”即可。已保存的页面会保留。",
-                "尽早统计链接的文档数量。已链接的文件免费版每次保存 10 个，Pro 每次保存 100 个，其余的可通过结果画面上的按钮继续，因此有数百个文件的文档库需要分几轮完成。",
+                "尽早统计链接的文档数量。免费版每次保存 10 个已链接的文件，其余的可通过结果画面上的按钮继续，因此有数百个文件的文档库需要分几轮完成。Pro 一次就能全部保存。",
                 "断开网络后打开保存的副本。点开几个页面，检查已保存页面之间的链接是否会打开保存的文件。",
                 "记下日期。使用“保持原样”和“带目录和搜索的HTML”时，来源网址和获取时间会显示在每个页面标题的下方。"
               ]
@@ -7059,7 +7059,7 @@
             },
             {
               "q": "PDF 和 Word 文件也会保存吗？",
-              "a": "会。页面链接的文件可以随页面一起保存（免费版每次 10 个，Pro 每次 100 个），也可以用文件批量下载来收集。它们的文本不会合并进 HTML。页面保留的是链接。"
+              "a": "会。页面链接的文件可以随页面一起保存（免费版每次 10 个，Pro 全部保存），也可以用文件批量下载来收集。它们的文本不会合并进 HTML。页面保留的是链接。"
             },
             {
               "q": "能保存网站上的视频吗？",
@@ -7098,7 +7098,7 @@
                 [
                   "2",
                   "頁面連結的 PDF，以及 Word、Excel 和 PowerPoint 檔案",
-                  "勾選將連結的檔案與頁面一起儲存的選項（免費版每次執行 10 個，Pro 100 個）。或使用「檔案批次下載」，深度設為 1 到 5，依類型篩選，並儲存成 ZIP。"
+                  "勾選將連結的檔案與頁面一起儲存的選項（免費版每次執行 10 個，Pro 全部儲存）。或使用「檔案批次下載」，深度設為 1 到 5，依類型篩選，並儲存成 ZIP。"
                 ],
                 [
                   "3",
@@ -7165,7 +7165,7 @@
               "items": [
                 "寫下起點頁面：首頁、文件庫、新聞存檔、聯絡頁面。",
                 "如果網站有一部分是會員專屬，請先登入。如果長時間執行期間登入工作階段過期，執行會暫停。請重新登入後按「繼續」。已儲存的頁面會保留。",
-                "及早計算連結的文件數量。連結的檔案免費版每次執行儲存 10 個，Pro 為 100 個，其餘的可在結果畫面按按鈕繼續儲存，因此有數百個檔案的文件庫需要進行好幾輪。",
+                "及早計算連結的文件數量。免費版每次執行儲存 10 個連結的檔案，其餘的可在結果畫面按按鈕繼續儲存，因此有數百個檔案的文件庫需要進行好幾輪。Pro 一次就能全部儲存。",
                 "關閉網路後開啟儲存的副本。點擊幾個頁面，確認已儲存頁面之間的連結會開啟已儲存的檔案。",
                 "記下日期。使用「保持原樣」和「附目錄及搜尋的HTML」時，來源網址與擷取時間會顯示在每個頁面標題的下方。"
               ]
@@ -7207,7 +7207,7 @@
             },
             {
               "q": "PDF 和 Word 檔案也會一起儲存嗎？",
-              "a": "會。頁面連結的檔案可以與頁面一起儲存（免費版每次執行 10 個，Pro 100 個），也可以用「檔案批次下載」收集。它們的文字不會合併進 HTML，頁面保留的是連結。"
+              "a": "會。頁面連結的檔案可以與頁面一起儲存（免費版每次執行 10 個，Pro 全部儲存），也可以用「檔案批次下載」收集。它們的文字不會合併進 HTML，頁面保留的是連結。"
             },
             {
               "q": "可以儲存網站上的影片嗎？",
@@ -7255,7 +7255,7 @@
                 "Sign in to the site in the browser where Grab All Files is installed (Chrome, Edge or Firefox). Keep that tab open.",
                 "To save documents: open the page that lists them, open Grab All Files, and use “Bulk File Download”. The files it finds are shown in a list. Filter by type, size or date, tick the ones you want, and save.",
                 "To save the pages themselves: switch to “Combine pages into HTML”, choose how to look for pages (this page's links, the same path, a sitemap or pasted URLs), check the candidate list, and save. The pages are saved as your browser displays them, so content shown only after sign-in is included.",
-                "If the pages link to PDF or Office files, the page collector can save them next to the pages: 10 per run on Free, 100 on Pro."
+                "If the pages link to PDF or Office files, the page collector can save them next to the pages: 10 per run on Free, all of them on Pro."
               ]
             },
             {
@@ -7391,7 +7391,7 @@
                 "Grab All Files を入れたブラウザ（Chrome・Edge・Firefox）で、対象のサイトにログインします。そのタブは開いたままにします。",
                 "資料を保存するとき：資料が並んでいるページを開き、Grab All Files の「ファイル一括ダウンロード」を使います。見つかったファイルが一覧に出るので、種類・サイズ・日付で絞り込み、保存したいものにチェックを入れて保存します。",
                 "ページそのものを保存するとき：「ページをHTMLにまとめる」に切り替え、ページの探し方（このページのリンク・同じパス配下・サイトマップ・貼り付けた URL）を選び、候補の一覧を確かめて保存します。ブラウザが表示したとおりに保存するので、ログイン後にだけ見える内容も入ります。",
-                "ページが PDF や Office 文書にリンクしているときは、ページ収集でページと並べて保存できます。無料は1回10件、Pro は1回100件です。"
+                "ページが PDF や Office 文書にリンクしているときは、ページ収集でページと並べて保存できます。無料は1回10件、Pro はすべてです。"
               ]
             },
             {
@@ -7527,7 +7527,7 @@
                 "Inicia sesión en el sitio en el navegador donde tienes instalado Grab All Files (Chrome, Edge o Firefox). Deja esa pestaña abierta.",
                 "Para guardar documentos: abre la página que los lista, abre Grab All Files y usa «Descargador de archivos». Los archivos que encuentra aparecen en una lista. Filtra por tipo, tamaño o fecha, marca los que quieras y guarda.",
                 "Para guardar las páginas en sí: cambia a «Combinar páginas en HTML», elige cómo buscar páginas (los enlaces de esta página, la misma ruta, un mapa del sitio o URL pegadas), revisa la lista de candidatas y guarda. Las páginas se guardan tal como las muestra tu navegador, así que se incluye el contenido que solo aparece tras iniciar sesión.",
-                "Si las páginas enlazan a archivos PDF u Office, el recopilador de páginas puede guardarlos junto a las páginas: 10 por ejecución en el plan gratuito y 100 en Pro."
+                "Si las páginas enlazan a archivos PDF u Office, el recopilador de páginas puede guardarlos junto a las páginas: 10 por ejecución en el plan gratuito y todos en Pro."
               ]
             },
             {
@@ -7663,7 +7663,7 @@
                 "Connectez-vous au site dans le navigateur où Grab All Files est installé (Chrome, Edge ou Firefox). Gardez cet onglet ouvert.",
                 "Pour enregistrer des documents : ouvrez la page qui les liste, ouvrez Grab All Files et utilisez le « Téléchargeur de fichiers ». Les fichiers trouvés s’affichent dans une liste. Filtrez par type, taille ou date, cochez ceux que vous voulez et enregistrez.",
                 "Pour enregistrer les pages elles-mêmes : passez à « Regrouper les pages en HTML », choisissez comment chercher les pages (liens de cette page, même chemin, plan du site ou URL collées), vérifiez la liste des candidates et enregistrez. Les pages sont enregistrées telles que votre navigateur les affiche. Le contenu visible seulement après connexion est donc inclus.",
-                "Si les pages renvoient vers des PDF ou des fichiers Office, le collecteur de pages peut les enregistrer à côté des pages : 10 par passage avec la version gratuite, 100 avec Pro."
+                "Si les pages renvoient vers des PDF ou des fichiers Office, le collecteur de pages peut les enregistrer à côté des pages : 10 par passage avec la version gratuite, tous avec Pro."
               ]
             },
             {
@@ -7799,7 +7799,7 @@
                 "Melden Sie sich bei der Website in dem Browser an, in dem Grab All Files installiert ist (Chrome, Edge oder Firefox). Lassen Sie diesen Tab geöffnet.",
                 "Dokumente speichern: Öffnen Sie die Seite, die sie auflistet, öffnen Sie Grab All Files und nutzen Sie den „Datei-Downloader“. Die gefundenen Dateien erscheinen in einer Liste. Filtern Sie nach Typ, Größe oder Datum, haken Sie die gewünschten an und speichern Sie.",
                 "Die Seiten selbst speichern: Wechseln Sie zu „Seiten als HTML bündeln“, wählen Sie, wie Seiten gesucht werden (die Links dieser Seite, der gleiche Pfad, eine Sitemap oder eingefügte URLs), prüfen Sie die Kandidatenliste und speichern Sie. Die Seiten werden so gespeichert, wie Ihr Browser sie anzeigt, sodass auch Inhalte enthalten sind, die erst nach der Anmeldung erscheinen.",
-                "Verlinken die Seiten auf PDF- oder Office-Dateien, kann der Seitensammler sie neben den Seiten speichern: 10 pro Durchlauf kostenlos, 100 mit Pro."
+                "Verlinken die Seiten auf PDF- oder Office-Dateien, kann der Seitensammler sie neben den Seiten speichern: 10 pro Durchlauf kostenlos, alle mit Pro."
               ]
             },
             {
@@ -7935,7 +7935,7 @@
                 "Accedi al sito nel browser in cui è installato Grab All Files (Chrome, Edge o Firefox). Tieni aperta quella scheda.",
                 "Per salvare i documenti: apri la pagina che li elenca, apri Grab All Files e usa il «Downloader di file». I file trovati compaiono in un elenco. Filtra per tipo, dimensione o data, spunta quelli che vuoi e salva.",
                 "Per salvare le pagine stesse: passa a «Unisci pagine in HTML», scegli come cercare le pagine (i link di questa pagina, lo stesso percorso, una mappa del sito o URL incollati), controlla l’elenco delle pagine candidate e salva. Le pagine vengono salvate come le mostra il browser, quindi è incluso anche il contenuto visibile solo dopo l’accesso.",
-                "Se le pagine rimandano a PDF o file Office, il raccoglitore di pagine può salvarli accanto alle pagine: 10 per esecuzione nella versione gratuita, 100 con Pro."
+                "Se le pagine rimandano a PDF o file Office, il raccoglitore di pagine può salvarli accanto alle pagine: 10 per esecuzione nella versione gratuita, tutti con Pro."
               ]
             },
             {
@@ -8071,7 +8071,7 @@
                 "Grab All Files가 설치된 브라우저(Chrome, Edge, Firefox)에서 사이트에 로그인합니다. 그 탭은 열어 둡니다.",
                 "문서를 저장하려면: 문서가 나열된 페이지를 열고 Grab All Files를 열어 “파일 일괄 다운로드”를 씁니다. 찾은 파일이 목록으로 표시됩니다. 유형, 크기, 날짜로 거르고 원하는 것을 체크해 저장합니다.",
                 "페이지 자체를 저장하려면: “페이지를 HTML로 합치기”로 바꾸고, 페이지를 찾는 방법(이 페이지의 링크, 같은 경로, 사이트맵 또는 붙여넣은 URL)을 고른 뒤 후보 목록을 확인하고 저장합니다. 페이지는 브라우저에 표시된 그대로 저장되므로 로그인한 뒤에만 보이는 내용도 포함됩니다.",
-                "페이지가 PDF나 Office 파일로 링크되어 있다면, 페이지 수집 기능이 그 파일을 페이지 옆에 저장할 수 있습니다. 무료는 1회 10개, Pro는 100개입니다."
+                "페이지가 PDF나 Office 파일로 링크되어 있다면, 페이지 수집 기능이 그 파일을 페이지 옆에 저장할 수 있습니다. 무료는 1회 10개, Pro는 전부입니다."
               ]
             },
             {
@@ -8207,7 +8207,7 @@
                 "Entre no site no navegador em que o Grab All Files está instalado (Chrome, Edge ou Firefox). Mantenha essa aba aberta.",
                 "Para salvar documentos: abra a página que os lista, abra o Grab All Files e use o “Baixador de arquivos”. Os arquivos encontrados aparecem em uma lista. Filtre por tipo, tamanho ou data, marque os que quer e salve.",
                 "Para salvar as próprias páginas: mude para “Juntar páginas em HTML”, escolha como procurar as páginas (os links desta página, o mesmo caminho, um mapa do site ou URLs coladas), confira a lista de candidatas e salve. As páginas são salvas como o seu navegador as mostra, então o conteúdo exibido só depois do login está incluído.",
-                "Se as páginas tiverem links para PDFs ou arquivos do Office, o coletor de páginas pode salvá-los ao lado das páginas: 10 por execução no plano gratuito, 100 no Pro."
+                "Se as páginas tiverem links para PDFs ou arquivos do Office, o coletor de páginas pode salvá-los ao lado das páginas: 10 por execução no plano gratuito, todos no Pro."
               ]
             },
             {
@@ -8343,7 +8343,7 @@
                 "在安装了 Grab All Files 的浏览器（Chrome、Edge 或 Firefox）中登录网站。保持该标签页打开。",
                 "保存文档：打开列出文档的页面，打开 Grab All Files，使用“文件批量下载”。找到的文件会显示在列表中。按类型、大小或日期筛选，勾选需要的文件并保存。",
                 "保存页面本身：切换到“将网页合并为 HTML”，选择查找页面的方式（本页的链接、相同路径、站点地图或粘贴的网址），检查候选列表并保存。页面按浏览器显示的样子保存，因此登录后才显示的内容也会包含在内。",
-                "如果页面链接了 PDF 或 Office 文件，页面收集功能可以把它们保存在页面旁边：免费版每次 10 个，Pro 每次 100 个。"
+                "如果页面链接了 PDF 或 Office 文件，页面收集功能可以把它们保存在页面旁边：免费版每次 10 个，Pro 全部保存。"
               ]
             },
             {
@@ -8479,7 +8479,7 @@
                 "在安裝了 Grab All Files 的瀏覽器（Chrome、Edge 或 Firefox）中登入該網站，並保持該分頁開啟。",
                 "要儲存文件：開啟列出文件的頁面，開啟 Grab All Files，使用「檔案批次下載」。找到的檔案會顯示在清單中。依類型、大小或日期篩選，勾選要儲存的檔案後儲存。",
                 "要儲存網頁本身：切換到「將網頁合併為 HTML」，選擇尋找頁面的方式（本頁的連結、相同的路徑、網站地圖或貼上的網址），確認候選清單後儲存。網頁會依瀏覽器顯示的樣子儲存，因此登入後才會顯示的內容也會包含在內。",
-                "如果這些網頁連結到 PDF 或 Office 檔案，網頁收集功能可以把它們與網頁一起儲存：免費版每次 10 個，Pro 每次 100 個。"
+                "如果這些網頁連結到 PDF 或 Office 檔案，網頁收集功能可以把它們與網頁一起儲存：免費版每次 10 個，Pro 全部儲存。"
               ]
             },
             {
@@ -8680,12 +8680,12 @@
                 [
                   "Limit per run",
                   "Free: 10 files. Pro: no limit",
-                  "Free: 10 files. Pro: 100 files"
+                  "Free: 10 files. Pro: all of them"
                 ],
                 [
                   "Continuing",
                   "Free: select the next files and press save again",
-                  "A button on the result screen saves the next ones. Pro asks first when there are more than 100."
+                  "On Free, a button on the result screen saves the next ones. Pro saves them all in the same run."
                 ],
                 [
                   "Good for",
@@ -8739,7 +8739,7 @@
             },
             {
               "q": "Can it save Office files together with the web pages that link to them?",
-              "a": "Yes. Combine pages into HTML can save linked PDF and Office files with the pages: 10 per run on Free, 100 on Pro."
+              "a": "Yes. Combine pages into HTML can save linked PDF and Office files with the pages: 10 per run on Free, all of them on Pro."
             },
             {
               "q": "Are my files uploaded anywhere?",
@@ -8822,12 +8822,12 @@
                 [
                   "1回の上限",
                   "無料は10件。Pro は上限なし",
-                  "無料は10件。Pro は100件"
+                  "無料は10件。Pro はすべて"
                 ],
                 [
                   "続けるとき",
                   "無料は次のファイルを選んで、もう一度保存",
-                  "結果画面のボタンで続きを保存。Pro は100件を超えるとき先に聞きます"
+                  "無料は結果画面のボタンで続きを保存。Pro は同じ収集ですべて保存します"
                 ],
                 [
                   "向いている場面",
@@ -8881,7 +8881,7 @@
             },
             {
               "q": "Office 文書を、リンク元の Web ページと一緒に保存できますか？",
-              "a": "できます。「ページをHTMLにまとめる」は、リンク先の PDF や Office 文書をページと一緒に保存できます。無料は1回10件、Pro は1回100件です。"
+              "a": "できます。「ページをHTMLにまとめる」は、リンク先の PDF や Office 文書をページと一緒に保存できます。無料は1回10件、Pro はすべてです。"
             },
             {
               "q": "ファイルはどこかにアップロードされますか？",
@@ -8964,12 +8964,12 @@
                 [
                   "Límite por ejecución",
                   "Gratis: 10 archivos. Pro: sin límite",
-                  "Gratis: 10 archivos. Pro: 100 archivos"
+                  "Gratis: 10 archivos. Pro: todos"
                 ],
                 [
                   "Cómo continuar",
                   "Gratis: selecciona los siguientes archivos y vuelve a pulsar guardar",
-                  "Un botón de la pantalla de resultados guarda los siguientes. Pro pregunta antes si hay más de 100."
+                  "Con el plan gratuito, un botón de la pantalla de resultados guarda los siguientes. Pro los guarda todos en la misma ejecución."
                 ],
                 [
                   "Ideal para",
@@ -9023,7 +9023,7 @@
             },
             {
               "q": "¿Puede guardar los archivos Office junto con las páginas web que los enlazan?",
-              "a": "Sí. Combinar páginas en HTML puede guardar con las páginas los archivos PDF y Office enlazados: 10 por ejecución en el plan gratuito y 100 en Pro."
+              "a": "Sí. Combinar páginas en HTML puede guardar con las páginas los archivos PDF y Office enlazados: 10 por ejecución en el plan gratuito y todos en Pro."
             },
             {
               "q": "¿Se suben mis archivos a algún sitio?",
@@ -9106,12 +9106,12 @@
                 [
                   "Limite par lancement",
                   "Gratuit : 10 fichiers. Pro : sans limite",
-                  "Gratuit : 10 fichiers. Pro : 100 fichiers"
+                  "Gratuit : 10 fichiers. Pro : tous"
                 ],
                 [
                   "Pour continuer",
                   "Gratuit : sélectionnez les fichiers suivants et appuyez de nouveau sur enregistrer",
-                  "Un bouton de l’écran de résultat enregistre les suivants. Pro demande d’abord confirmation au-delà de 100."
+                  "Avec la version gratuite, un bouton de l’écran de résultat enregistre les suivants. Pro les enregistre tous dans le même passage."
                 ],
                 [
                   "Convient pour",
@@ -9165,7 +9165,7 @@
             },
             {
               "q": "Peut-il enregistrer les fichiers Office avec les pages web qui y renvoient ?",
-              "a": "Oui. Regrouper les pages en HTML peut enregistrer les PDF et fichiers Office liés avec les pages : 10 par lancement en version gratuite, 100 en Pro."
+              "a": "Oui. Regrouper les pages en HTML peut enregistrer les PDF et fichiers Office liés avec les pages : 10 par lancement en version gratuite, tous en Pro."
             },
             {
               "q": "Mes fichiers sont-ils envoyés quelque part ?",
@@ -9248,12 +9248,12 @@
                 [
                   "Grenze pro Durchlauf",
                   "Kostenlos: 10 Dateien. Pro: keine Grenze",
-                  "Kostenlos: 10 Dateien. Pro: 100 Dateien"
+                  "Kostenlos: 10 Dateien. Pro: alle"
                 ],
                 [
                   "Weitermachen",
                   "Kostenlos: die nächsten Dateien auswählen und erneut speichern",
-                  "Eine Schaltfläche auf dem Ergebnisbildschirm speichert die nächsten. Pro fragt zuerst, wenn es mehr als 100 sind."
+                  "Kostenlos speichert eine Schaltfläche auf dem Ergebnisbildschirm die nächsten. Pro speichert alle im selben Durchlauf."
                 ],
                 [
                   "Gut für",
@@ -9307,7 +9307,7 @@
             },
             {
               "q": "Kann es Office-Dateien zusammen mit den Webseiten speichern, die auf sie verlinken?",
-              "a": "Ja. „Seiten als HTML bündeln“ kann verlinkte PDF- und Office-Dateien mit den Seiten speichern: 10 pro Durchlauf kostenlos, 100 mit Pro."
+              "a": "Ja. „Seiten als HTML bündeln“ kann verlinkte PDF- und Office-Dateien mit den Seiten speichern: 10 pro Durchlauf kostenlos, alle mit Pro."
             },
             {
               "q": "Werden meine Dateien irgendwohin hochgeladen?",
@@ -9390,12 +9390,12 @@
                 [
                   "Limite per esecuzione",
                   "Gratis: 10 file. Pro: nessun limite",
-                  "Gratis: 10 file. Pro: 100 file"
+                  "Gratis: 10 file. Pro: tutti"
                 ],
                 [
                   "Per continuare",
                   "Gratis: seleziona i file successivi e premi di nuovo il pulsante di salvataggio",
-                  "Un pulsante nella schermata del risultato salva i successivi. Pro chiede conferma prima se i file sono più di 100."
+                  "Nella versione gratuita un pulsante nella schermata del risultato salva i successivi. Pro li salva tutti nella stessa esecuzione."
                 ],
                 [
                   "Adatto a",
@@ -9449,7 +9449,7 @@
             },
             {
               "q": "Posso salvare i file Office insieme alle pagine web che li collegano?",
-              "a": "Sì. «Unisci pagine in HTML» può salvare insieme alle pagine i PDF e i file Office collegati: 10 per esecuzione nella versione gratuita, 100 in Pro."
+              "a": "Sì. «Unisci pagine in HTML» può salvare insieme alle pagine i PDF e i file Office collegati: 10 per esecuzione nella versione gratuita, tutti in Pro."
             },
             {
               "q": "I miei file vengono caricati da qualche parte?",
@@ -9532,12 +9532,12 @@
                 [
                   "1회 제한",
                   "무료: 10개. Pro: 제한 없음",
-                  "무료: 10개. Pro: 100개"
+                  "무료: 10개. Pro: 전부"
                 ],
                 [
                   "이어서 하기",
                   "무료: 다음 파일을 선택해 다시 저장을 누름",
-                  "결과 화면의 버튼으로 다음 파일을 저장합니다. Pro는 100개를 넘으면 먼저 묻습니다."
+                  "무료는 결과 화면의 버튼으로 다음 파일을 저장합니다. Pro는 같은 실행에서 모두 저장합니다."
                 ],
                 [
                   "알맞은 용도",
@@ -9591,7 +9591,7 @@
             },
             {
               "q": "Office 파일을 그것을 링크한 웹 페이지와 함께 저장할 수 있나요?",
-              "a": "네. 페이지를 HTML로 합치기에서 링크된 PDF·Office 파일을 페이지와 함께 저장할 수 있습니다. 무료는 1회 10개, Pro는 100개입니다."
+              "a": "네. 페이지를 HTML로 합치기에서 링크된 PDF·Office 파일을 페이지와 함께 저장할 수 있습니다. 무료는 1회 10개, Pro는 전부입니다."
             },
             {
               "q": "내 파일이 어딘가에 업로드되나요?",
@@ -9674,12 +9674,12 @@
                 [
                   "Limite por execução",
                   "Plano gratuito: 10 arquivos. Pro: sem limite",
-                  "Plano gratuito: 10 arquivos. Pro: 100 arquivos"
+                  "Plano gratuito: 10 arquivos. Pro: todos"
                 ],
                 [
                   "Continuação",
                   "Plano gratuito: selecione os próximos arquivos e clique em salvar de novo",
-                  "Um botão na tela de resultado salva os seguintes. O Pro pergunta antes quando há mais de 100."
+                  "No plano gratuito, um botão na tela de resultado salva os seguintes. O Pro salva todos na mesma execução."
                 ],
                 [
                   "Bom para",
@@ -9733,7 +9733,7 @@
             },
             {
               "q": "Ele salva os arquivos do Office junto com as páginas que têm links para eles?",
-              "a": "Sim. O Juntar páginas em HTML pode salvar junto com as páginas os PDFs e arquivos do Office vinculados: 10 por execução no plano gratuito, 100 no Pro."
+              "a": "Sim. O Juntar páginas em HTML pode salvar junto com as páginas os PDFs e arquivos do Office vinculados: 10 por execução no plano gratuito, todos no Pro."
             },
             {
               "q": "Meus arquivos são enviados para algum lugar?",
@@ -9816,12 +9816,12 @@
                 [
                   "每次运行的上限",
                   "免费版：10 个文件。Pro：无上限",
-                  "免费版：10 个文件。Pro：100 个文件"
+                  "免费版：10 个文件。Pro：全部"
                 ],
                 [
                   "继续保存",
                   "免费版：选择接下来的文件，再按一次保存",
-                  "结果画面上的按钮可保存接下来的文件。超过 100 个时，Pro 会先询问。"
+                  "免费版可用结果画面上的按钮保存接下来的文件。Pro 在同一次操作中全部保存。"
                 ],
                 [
                   "适合的用途",
@@ -9875,7 +9875,7 @@
             },
             {
               "q": "能把 Office 文件和链接它们的网页一起保存吗？",
-              "a": "能。将网页合并为 HTML 可以把链接的 PDF 和 Office 文件连同页面一起保存：免费版每次 10 个，Pro 每次 100 个。"
+              "a": "能。将网页合并为 HTML 可以把链接的 PDF 和 Office 文件连同页面一起保存：免费版每次 10 个，Pro 全部保存。"
             },
             {
               "q": "我的文件会被上传到别处吗？",
@@ -9958,12 +9958,12 @@
                 [
                   "每次執行的上限",
                   "免費版：10 個檔案。Pro：沒有上限",
-                  "免費版：10 個檔案。Pro：100 個檔案"
+                  "免費版：10 個檔案。Pro：全部"
                 ],
                 [
                   "繼續的方式",
                   "免費版：選取接下來的檔案，再按一次儲存",
-                  "結果畫面上的按鈕會儲存接下來的檔案。超過 100 個時，Pro 會先詢問。"
+                  "免費版可用結果畫面上的按鈕儲存接下來的檔案。Pro 在同一次執行中全部儲存。"
                 ],
                 [
                   "適合的情況",
@@ -10017,7 +10017,7 @@
             },
             {
               "q": "可以把 Office 檔案與連結它們的網頁一起儲存嗎？",
-              "a": "可以。將網頁合併為 HTML 可以把連結的 PDF 與 Office 檔案連同網頁一起儲存：免費版每次 10 個，Pro 每次 100 個。"
+              "a": "可以。將網頁合併為 HTML 可以把連結的 PDF 與 Office 檔案連同網頁一起儲存：免費版每次 10 個，Pro 全部儲存。"
             },
             {
               "q": "我的檔案會被上傳到任何地方嗎？",
@@ -10487,7 +10487,7 @@
         },
         "fr": {
           "title": "Collecter fichiers et pages via les liens « Suivant » | Grab All Files",
-          "desc": "Liste répartie sur plusieurs pages ? Grab All Files suit « Suivant » pour les fichiers (Pro) et pour les pages (gratuit : candidates trouvées, Pro : tout enregistré d’un coup).",
+          "desc": "Liste répartie sur plusieurs pages ? Grab All Files suit « Suivant » pour les fichiers (Pro) et pour les pages (gratuit : candidates trouvées, Pro : tout enregistré).",
           "eyebrow": "Listes paginées",
           "h1": "Une liste répartie sur plusieurs pages : Pro suit « Suivant » pour les fichiers, et la collecte de pages le suit aussi en version gratuite, pour trouver des candidates.",
           "lead": "Les archives d’actualités, les bibliothèques de documents et les résultats de recherche sont souvent répartis sur une page 1, 2, 3, etc. Suivre « Suivant » automatiquement pour les fichiers est une fonction Pro. En version gratuite, l’analyse des fichiers ne lit que ce qui est à l’écran. La collecte de pages suit « Suivant » aussi en version gratuite pour trouver des candidates, mais n’enregistre qu’une page par lancement. Comme les deux outils diffèrent par ce qu’ils collectent et par les limites des versions gratuite et Pro, le tableau ci-dessous les met d’abord côte à côte.",
@@ -25323,7 +25323,7 @@
       "copy": {
         "en": {
           "title": "What Grab All Files can and cannot do: limits and unsupported pages | Grab All Files",
-          "desc": "The numbers in one table: 10 files per download on Free, 100 linked files per run on Pro, 100,000 pages per crawl, 256 MB per ZIP. Plus what it cannot save.",
+          "desc": "The numbers in one table: 10 files per download on Free, a 1-hour pause after 30 files in an hour, 100,000 pages per crawl, 256 MB per ZIP. Plus what it cannot save.",
           "eyebrow": "Limits and fit",
           "h1": "What Grab All Files can and cannot do, with the numbers.",
           "lead": "Grab All Files is a browser extension for Chrome, Edge, and Firefox that finds files on web pages and saves pages as HTML. Below is a plain breakdown of its limits, how Free and Pro differ, and which pages or files call for a different kind of tool.",
@@ -25345,19 +25345,19 @@
                   "Files saved in one go (file downloader)",
                   "10 on Free, no cap on Pro",
                   "The files you select for one save: download, ZIP, PDF merge or CSV. On Free you select the next 10 and press the button again.",
-                  "This is the difference between the plans for the file downloader."
+                  "This is the difference between the plans for the file downloader. Free also pauses saving for 1 hour after 30 files within an hour."
                 ],
                 [
                   "Pages saved in one run (page collector)",
                   "1 on Free. As many as you select on Pro",
                   "Pages saved into the HTML. On Free you pick one candidate. You can add pages one at a time to the HTML you saved last time.",
-                  "Over 100 pages on Pro, it first asks whether to pause every 100 pages."
+                  "Over 100 pages on Pro, it first asks whether to pause every 100 pages. Free pauses for 1 hour after 5 web pages within an hour."
                 ],
                 [
                   "Linked files saved with the HTML",
-                  "10 on Free. 100 on Pro, per run",
+                  "10 per run on Free. All of them on Pro",
                   "PDF, Word, Excel and similar files that the saved pages link to. A button on the result screen saves the next batch.",
-                  "On Pro it asks first when more than 100 are linked."
+                  "Pro has no count limit for linked files."
                 ],
                 [
                   "Pages in one crawl",
@@ -25393,9 +25393,9 @@
             },
             {
               "t": "text",
-              "h": "What the “100” limit on Pro actually applies to",
+              "h": "Pro has no file-count limit",
               "p": [
-                "Pro does not have a limit on how many files you download. Its 100 is the number of linked files saved next to the HTML per run in “Combine pages into HTML”: the PDFs and Office files that your saved pages point to. Free saves 10 of those per run. If more are linked, the result screen has a button for the next batch.",
+                "Pro does not have a limit on how many files you download, and in “Combine pages into HTML” it saves all the linked files next to the HTML in one run: the PDFs and Office files that your saved pages point to. Free saves 10 of those per run. If more are linked, the result screen has a button for the next batch. Free also pauses saving for 1 hour after 30 files within an hour, and after 5 web pages within an hour. Pro has no pause.",
                 "Two other numbers are easy to confuse with it. 100,000 is the page limit of one crawl, and 100 is also the number of “Next” pages a Pro scan follows with the longest “Scroll time” setting. All three are separate settings."
               ]
             },
@@ -25534,7 +25534,7 @@
             },
             {
               "q": "Is Pro limited to 100 downloads?",
-              "a": "No. The file downloader has no file-count cap on Pro. The 100 is the number of linked files saved next to the HTML in one run of “Combine pages into HTML”. A button on the result screen saves the next batch."
+              "a": "No. Pro has no file-count cap in the file downloader, and “Combine pages into HTML” saves all the linked files next to the HTML in one run. Free saves 10 linked files per run, with a button on the result screen for the next batch."
             },
             {
               "q": "How many pages can it crawl?",
@@ -25556,7 +25556,7 @@
         },
         "ja": {
           "title": "Grab All Files でできること・できないこと：上限と保存できないもの | Grab All Files",
-          "desc": "上限を1つの表に。無料は1回10件、Pro はリンク先ファイル1回100件、巡回は1回10万ページ、ZIP は256MB。保存できないものも書きます。",
+          "desc": "上限を1つの表に。無料は1回10件で、1時間に30件で1時間休止。巡回は1回10万ページ、ZIP は256MB。保存できないものも書きます。",
           "eyebrow": "上限と向き不向き",
           "h1": "Grab All Files でできること・できないこと。数字つきで。",
           "lead": "Grab All Files は、Chrome・Edge・Firefox 向けの拡張機能で、ページ内のファイル一括保存とページの HTML 化を行います。以下では、件数上限、無料プランと Pro の違い、保存できないページやファイル、および別の種類のツールが向く場面を一覧でまとめています。",
@@ -25578,19 +25578,19 @@
                   "1回に保存するファイル（ファイル一括ダウンロード）",
                   "無料は10件、Pro は上限なし",
                   "1回の保存（ダウンロード・ZIP・PDF結合・CSV）で選んだファイルの数。無料は次の10件を選び、もう一度ボタンを押します。",
-                  "ファイル一括ダウンロードでの、プランの違いはここです。"
+                  "ファイル一括ダウンロードでの、プランの違いはここです。無料は1時間に30件保存すると1時間休止します。"
                 ],
                 [
                   "1回に保存するページ（ページ収集）",
                   "無料は1ページ、Pro は選んだ数だけ",
                   "HTML に保存するページの数。無料は候補から1ページを選びます。前回保存した HTML に1ページずつ足せます。",
-                  "Pro で100ページを超えるときは、100ページごとに一時停止するかを先に聞きます。"
+                  "Pro で100ページを超えるときは、100ページごとに一時停止するかを先に聞きます。無料は1時間に5ページ保存すると1時間休止します。"
                 ],
                 [
                   "HTML と一緒に保存するリンク先ファイル",
-                  "無料は10件、Pro は100件（1回）",
+                  "無料は1回10件、Pro はすべて",
                   "保存したページがリンクしている PDF・Word・Excel などの数。結果画面のボタンで次の分を保存します。",
-                  "Pro は、100件を超えてリンクされているときは先に聞きます。"
+                  "Pro には、リンク先ファイルの件数の上限はありません。"
                 ],
                 [
                   "1回の巡回で読むページ",
@@ -25626,9 +25626,9 @@
             },
             {
               "t": "text",
-              "h": "Pro の「100件」は何の上限か",
+              "h": "Pro にファイル数の上限はありません",
               "p": [
-                "Pro には、ダウンロードするファイル数の上限はありません。Pro の100は、「ページをHTMLにまとめる」で、HTML と並べて1回に保存するリンク先ファイル（保存したページがリンクする PDF や Office 文書）の数です。無料は1回10件です。それより多くリンクされているときは、結果画面のボタンで次の分を保存します。",
+                "Pro には、ダウンロードするファイル数の上限はありません。「ページをHTMLにまとめる」でも、HTML と並べて保存するリンク先ファイル（保存したページがリンクする PDF や Office 文書）を1回ですべて保存します。無料は1回10件で、それより多くリンクされているときは、結果画面のボタンで次の分を保存します。無料は、1時間に30件保存すると1時間、1時間に5ページ保存するとページの保存も1時間休止します。Pro に休止はありません。",
                 "間違えやすい数字がほかに2つあります。100,000は1回の巡回で読むページの上限です。100は、Pro のスキャンが「読み込み時間」を最長にしたとき「次へ」でたどるページ数でもあります。3つは別々の設定です。"
               ]
             },
@@ -25767,7 +25767,7 @@
             },
             {
               "q": "Pro は100件までしかダウンロードできないのですか？",
-              "a": "いいえ。Pro のファイル一括ダウンロードに、件数の上限はありません。100は、「ページをHTMLにまとめる」の1回で、HTML と並べて保存するリンク先ファイルの数です。結果画面のボタンで次の分を保存できます。"
+              "a": "いいえ。Pro のファイル一括ダウンロードに件数の上限はなく、「ページをHTMLにまとめる」でも HTML と並べて保存するリンク先ファイルを1回ですべて保存します。無料はリンク先ファイルを1回10件保存し、結果画面のボタンで次の分を保存できます。"
             },
             {
               "q": "何ページまで巡回できますか？",
@@ -25789,7 +25789,7 @@
         },
         "es": {
           "title": "Qué puede y qué no puede hacer Grab All Files: límites y páginas no compatibles | Grab All Files",
-          "desc": "Las cifras en una tabla: 10 archivos por descarga en el plan gratuito, 100 enlazados por ejecución con Pro, 100.000 páginas por rastreo, 256 MB por ZIP. Y qué no guarda.",
+          "desc": "Las cifras en una tabla: 10 archivos por descarga gratis, pausa de 1 hora tras 30 en una hora, 100.000 páginas por rastreo, 256 MB por ZIP. Y qué no guarda.",
           "eyebrow": "Límites y encaje",
           "h1": "Qué puede y qué no puede hacer Grab All Files, con las cifras.",
           "lead": "Grab All Files es una extensión de navegador para Chrome, Edge y Firefox. Encuentra archivos en páginas web y guarda páginas como HTML. Esta página recoge sus límites, lo que cambian el plan gratuito y Pro, y las páginas y los archivos que no puede guardar, con el tipo de herramienta que conviene usar en esos casos.",
@@ -25811,19 +25811,19 @@
                   "Archivos guardados de una vez (Descargador de archivos)",
                   "10 en el plan gratuito, sin tope con Pro",
                   "Los archivos que seleccionas para un guardado: descarga, ZIP, unión de PDF o CSV. En el plan gratuito seleccionas los 10 siguientes y vuelves a pulsar el botón.",
-                  "Es la diferencia entre los planes en el Descargador de archivos."
+                  "Es la diferencia entre los planes en el Descargador de archivos. El plan gratuito también pausa el guardado 1 hora tras 30 archivos en una hora."
                 ],
                 [
                   "Páginas guardadas en una ejecución (recopilador de páginas)",
                   "1 en el plan gratuito. Las que selecciones con Pro",
                   "Páginas guardadas en el HTML. En el plan gratuito eliges una candidata. Puedes añadir páginas de una en una al HTML que guardaste la vez anterior.",
-                  "Con más de 100 páginas en Pro, antes pregunta si quieres hacer una pausa cada 100 páginas."
+                  "Con más de 100 páginas en Pro, antes pregunta si quieres hacer una pausa cada 100 páginas. El plan gratuito se pausa 1 hora tras 5 páginas web en una hora."
                 ],
                 [
                   "Archivos enlazados guardados junto con el HTML",
-                  "10 en el plan gratuito. 100 con Pro, por ejecución",
+                  "10 por ejecución en el plan gratuito. Todos con Pro",
                   "PDF, Word, Excel y archivos similares que enlazan las páginas guardadas. Un botón de la pantalla de resultados guarda el siguiente lote.",
-                  "Con Pro, pregunta antes si hay más de 100 enlazados."
+                  "Pro no tiene límite de cantidad para los archivos enlazados."
                 ],
                 [
                   "Páginas en un rastreo",
@@ -25859,9 +25859,9 @@
             },
             {
               "t": "text",
-              "h": "A qué se aplica el límite de «100» de Pro",
+              "h": "Pro no tiene límite de archivos",
               "p": [
-                "Pro no limita cuántos archivos descargas. Su 100 es el número de archivos enlazados que se guardan junto al HTML en cada ejecución de «Combinar páginas en HTML»: los PDF y los archivos de Office a los que apuntan las páginas guardadas. El plan gratuito guarda 10 de ellos por ejecución. Si hay más enlazados, la pantalla de resultados tiene un botón para el siguiente lote.",
+                "Pro no limita cuántos archivos descargas, y en «Combinar páginas en HTML» guarda todos los archivos enlazados junto al HTML en una sola ejecución: los PDF y los archivos de Office a los que apuntan las páginas guardadas. El plan gratuito guarda 10 de ellos por ejecución. Si hay más enlazados, la pantalla de resultados tiene un botón para el siguiente lote. El plan gratuito también pausa el guardado 1 hora tras 30 archivos en una hora, y tras 5 páginas web en una hora. Pro no tiene pausa.",
                 "Hay otras dos cifras fáciles de confundir con esta. 100.000 es el límite de páginas de un rastreo, y 100 es también el número de páginas «Siguiente» que sigue un escaneo con Pro con el ajuste «Tiempo de desplazamiento» más largo. Las tres son ajustes independientes."
               ]
             },
@@ -26000,7 +26000,7 @@
             },
             {
               "q": "¿Pro está limitado a 100 descargas?",
-              "a": "No. El Descargador de archivos no tiene tope de archivos con Pro. El 100 es el número de archivos enlazados que se guardan junto al HTML en una ejecución de «Combinar páginas en HTML». Un botón de la pantalla de resultados guarda el siguiente lote."
+              "a": "No. El Descargador de archivos no tiene tope de archivos con Pro, y «Combinar páginas en HTML» guarda todos los archivos enlazados junto al HTML en una sola ejecución. El plan gratuito guarda 10 archivos enlazados por ejecución, con un botón en la pantalla de resultados para el siguiente lote."
             },
             {
               "q": "¿Cuántas páginas puede rastrear?",
@@ -26022,7 +26022,7 @@
         },
         "fr": {
           "title": "Ce que Grab All Files peut et ne peut pas faire : limites et pages non prises en charge | Grab All Files",
-          "desc": "Les chiffres en un tableau : 10 fichiers par téléchargement en gratuit, 100 fichiers liés en Pro, 100 000 pages par exploration, ZIP de 256 Mo. Et ce qu’il ne peut pas faire.",
+          "desc": "Les chiffres en un tableau : 10 fichiers par téléchargement en gratuit, pause d’1 h après 30 en une heure, 100 000 pages par exploration, ZIP de 256 Mo. Et les limites.",
           "eyebrow": "Limites et adéquation",
           "h1": "Ce que Grab All Files peut et ne peut pas faire, chiffres à l’appui.",
           "lead": "Grab All Files est une extension de navigateur pour Chrome, Edge et Firefox. Elle trouve les fichiers présents sur les pages web et enregistre des pages en HTML. Cette page énumère ses limites, ce que changent la version gratuite et Pro, ainsi que les pages et fichiers qu’elle ne peut pas enregistrer, avec le type d’outil à utiliser dans ces cas.",
@@ -26044,19 +26044,19 @@
                   "Fichiers enregistrés en une fois (téléchargeur de fichiers)",
                   "10 en gratuit. Aucun plafond en Pro",
                   "Les fichiers que vous sélectionnez pour un enregistrement : téléchargement, ZIP, fusion de PDF ou CSV. En gratuit, vous sélectionnez les 10 suivants et appuyez de nouveau sur le bouton.",
-                  "C’est la différence entre les offres pour le téléchargeur de fichiers."
+                  "C’est la différence entre les offres pour le téléchargeur de fichiers. La version gratuite suspend aussi l’enregistrement pendant 1 heure après 30 fichiers en une heure."
                 ],
                 [
                   "Pages enregistrées en un passage (collecteur de pages)",
                   "1 en gratuit. Autant que vous en sélectionnez en Pro",
                   "Pages enregistrées dans le HTML. En gratuit, vous choisissez une page candidate. Vous pouvez ajouter des pages une par une au HTML enregistré la fois précédente.",
-                  "Au-delà de 100 pages en Pro, il demande d’abord s’il faut faire une pause toutes les 100 pages."
+                  "Au-delà de 100 pages en Pro, il demande d’abord s’il faut faire une pause toutes les 100 pages. La version gratuite est suspendue pendant 1 heure après 5 pages web en une heure."
                 ],
                 [
                   "Fichiers liés enregistrés avec le HTML",
-                  "10 en gratuit. 100 en Pro, par passage",
+                  "10 par passage en gratuit. Tous en Pro",
                   "PDF, Word, Excel et fichiers similaires vers lesquels pointent les pages enregistrées. Un bouton de l’écran de résultat enregistre le lot suivant.",
-                  "En Pro, il demande d’abord confirmation quand plus de 100 fichiers sont liés."
+                  "Pro n’a pas de limite de nombre pour les fichiers liés."
                 ],
                 [
                   "Pages dans une exploration",
@@ -26092,9 +26092,9 @@
             },
             {
               "t": "text",
-              "h": "À quoi s’applique la limite de « 100 » de Pro",
+              "h": "Pro n’a pas de limite de fichiers",
               "p": [
-                "Pro n’a pas de limite sur le nombre de fichiers téléchargés. Son 100 est le nombre de fichiers liés enregistrés à côté du HTML par passage dans « Regrouper les pages en HTML » : les PDF et fichiers Office vers lesquels pointent vos pages enregistrées. La version gratuite en enregistre 10 par passage. S’il y en a davantage, l’écran de résultat propose un bouton pour le lot suivant.",
+                "Pro n’a pas de limite sur le nombre de fichiers téléchargés, et dans « Regrouper les pages en HTML » il enregistre tous les fichiers liés à côté du HTML en un seul passage : les PDF et fichiers Office vers lesquels pointent vos pages enregistrées. La version gratuite en enregistre 10 par passage. S’il y en a davantage, l’écran de résultat propose un bouton pour le lot suivant. La version gratuite suspend aussi l’enregistrement pendant 1 heure après 30 fichiers en une heure, et après 5 pages web en une heure. Pro n’a pas de pause.",
                 "Deux autres nombres se confondent facilement avec lui. 100 000 est la limite de pages d’une exploration, et 100 est aussi le nombre de pages « Suivant » qu’une analyse Pro suit avec le réglage « Durée de défilement » le plus long. Ces trois valeurs sont des réglages distincts."
               ]
             },
@@ -26233,7 +26233,7 @@
             },
             {
               "q": "Pro est-il limité à 100 téléchargements ?",
-              "a": "Non. Le téléchargeur de fichiers n’a aucun plafond de nombre de fichiers en Pro. Le 100 est le nombre de fichiers liés enregistrés à côté du HTML lors d’un passage de « Regrouper les pages en HTML ». Un bouton de l’écran de résultat enregistre le lot suivant."
+              "a": "Non. Le téléchargeur de fichiers n’a aucun plafond de nombre de fichiers en Pro, et « Regrouper les pages en HTML » enregistre tous les fichiers liés à côté du HTML en un seul passage. La version gratuite enregistre 10 fichiers liés par passage, avec un bouton sur l’écran de résultat pour le lot suivant."
             },
             {
               "q": "Combien de pages peut-il explorer ?",
@@ -26255,7 +26255,7 @@
         },
         "de": {
           "title": "Was Grab All Files kann und nicht kann: Grenzen und nicht unterstützte Seiten | Grab All Files",
-          "desc": "Die Zahlen in einer Tabelle: 10 Dateien pro Download kostenlos, 100 verlinkte Dateien pro Durchlauf mit Pro, 100.000 Seiten pro Crawl, 256 MB pro ZIP. Und was nicht geht.",
+          "desc": "Die Zahlen in einer Tabelle: 10 Dateien pro Download kostenlos, 1 Stunde Pause nach 30 Dateien in einer Stunde, 100.000 Seiten pro Crawl, 256 MB pro ZIP. Und was nicht geht.",
           "eyebrow": "Grenzen und Eignung",
           "h1": "Was Grab All Files kann und nicht kann, mit den Zahlen.",
           "lead": "Grab All Files ist eine Browser-Erweiterung für Chrome, Edge und Firefox. Sie findet Dateien auf Webseiten und speichert Seiten als HTML. Diese Seite listet ihre Grenzen auf, was die kostenlose Version und Pro ändern und welche Seiten und Dateien sie nicht speichern kann, jeweils mit der Art von Werkzeug, die dafür passt.",
@@ -26277,19 +26277,19 @@
                   "Auf einmal gespeicherte Dateien (Datei-Downloader)",
                   "10 kostenlos, keine Obergrenze mit Pro",
                   "Die Dateien, die Sie für ein Speichern auswählen: Download, ZIP, PDF-Zusammenführung oder CSV. Kostenlos wählen Sie die nächsten 10 aus und drücken die Schaltfläche erneut.",
-                  "Das ist der Unterschied zwischen den Tarifen beim Datei-Downloader."
+                  "Das ist der Unterschied zwischen den Tarifen beim Datei-Downloader. Die kostenlose Version pausiert das Speichern außerdem für 1 Stunde nach 30 Dateien innerhalb einer Stunde."
                 ],
                 [
                   "In einem Durchlauf gespeicherte Seiten (Seitensammler)",
                   "1 kostenlos. So viele, wie Sie auswählen, mit Pro",
                   "Ins HTML gespeicherte Seiten. Kostenlos wählen Sie einen Kandidaten. Sie können dem zuletzt gespeicherten HTML einzeln Seiten hinzufügen.",
-                  "Ab 100 Seiten mit Pro fragt es zuerst, ob nach jeweils 100 Seiten pausiert werden soll."
+                  "Ab 100 Seiten mit Pro fragt es zuerst, ob nach jeweils 100 Seiten pausiert werden soll. Die kostenlose Version pausiert nach 5 Webseiten innerhalb einer Stunde für 1 Stunde."
                 ],
                 [
                   "Mit dem HTML gespeicherte verlinkte Dateien",
-                  "10 kostenlos. 100 mit Pro, pro Durchlauf",
+                  "10 pro Durchlauf kostenlos. Alle mit Pro",
                   "PDF-, Word-, Excel- und ähnliche Dateien, auf die die gespeicherten Seiten verlinken. Eine Schaltfläche auf dem Ergebnisbildschirm speichert den nächsten Stapel.",
-                  "Mit Pro fragt es zuerst, wenn mehr als 100 verlinkt sind."
+                  "Pro hat keine Mengengrenze für verlinkte Dateien."
                 ],
                 [
                   "Seiten in einem Crawl",
@@ -26325,9 +26325,9 @@
             },
             {
               "t": "text",
-              "h": "Wofür die Grenze von „100“ bei Pro gilt",
+              "h": "Pro hat keine Dateigrenze",
               "p": [
-                "Pro hat keine Begrenzung, wie viele Dateien Sie herunterladen. Die 100 ist die Zahl der verlinkten Dateien, die pro Durchlauf in „Seiten als HTML bündeln“ neben dem HTML gespeichert werden: die PDFs und Office-Dateien, auf die Ihre gespeicherten Seiten zeigen. Die kostenlose Version speichert davon 10 pro Durchlauf. Sind mehr verlinkt, hat der Ergebnisbildschirm eine Schaltfläche für den nächsten Stapel.",
+                "Pro hat keine Begrenzung, wie viele Dateien Sie herunterladen, und speichert in „Seiten als HTML bündeln“ alle verlinkten Dateien in einem Durchlauf neben dem HTML: die PDFs und Office-Dateien, auf die Ihre gespeicherten Seiten zeigen. Die kostenlose Version speichert davon 10 pro Durchlauf. Sind mehr verlinkt, hat der Ergebnisbildschirm eine Schaltfläche für den nächsten Stapel. Die kostenlose Version pausiert das Speichern außerdem für 1 Stunde nach 30 Dateien innerhalb einer Stunde und nach 5 Webseiten innerhalb einer Stunde. Pro hat keine Pause.",
                 "Zwei andere Zahlen lassen sich leicht damit verwechseln. 100.000 ist die Seitengrenze eines Crawls, und 100 ist auch die Zahl der „Weiter“-Seiten, denen ein Pro-Scan mit der längsten Einstellung „Scroll-Zeit“ folgt. Alle drei sind getrennte Einstellungen."
               ]
             },
@@ -26466,7 +26466,7 @@
             },
             {
               "q": "Ist Pro auf 100 Downloads begrenzt?",
-              "a": "Nein. Der Datei-Downloader hat mit Pro keine Obergrenze für die Dateizahl. Die 100 ist die Zahl der verlinkten Dateien, die in einem Durchlauf von „Seiten als HTML bündeln“ neben dem HTML gespeichert werden. Eine Schaltfläche auf dem Ergebnisbildschirm speichert den nächsten Stapel."
+              "a": "Nein. Der Datei-Downloader hat mit Pro keine Obergrenze für die Dateizahl, und „Seiten als HTML bündeln“ speichert alle verlinkten Dateien in einem Durchlauf neben dem HTML. Die kostenlose Version speichert 10 verlinkte Dateien pro Durchlauf, mit einer Schaltfläche auf dem Ergebnisbildschirm für den nächsten Stapel."
             },
             {
               "q": "Wie viele Seiten kann es crawlen?",
@@ -26488,7 +26488,7 @@
         },
         "it": {
           "title": "Cosa Grab All Files può e non può fare: limiti e pagine non supportate | Grab All Files",
-          "desc": "I numeri in una tabella: 10 file per download nella versione gratuita, 100 file collegati per esecuzione in Pro, 100.000 pagine per scansione, 256 MB per ZIP. Cosa non salva.",
+          "desc": "I numeri in una tabella: 10 file per download nella versione gratuita, pausa di 1 ora dopo 30 file in un’ora, 100.000 pagine per scansione, 256 MB per ZIP. Cosa non salva.",
           "eyebrow": "Limiti e idoneità",
           "h1": "Cosa Grab All Files può e non può fare, con i numeri.",
           "lead": "Grab All Files è un’estensione per Chrome, Edge e Firefox. Trova i file nelle pagine web e salva le pagine come HTML. Questa pagina elenca i suoi limiti, cosa cambiano la versione gratuita e Pro, e le pagine e i file che non può salvare, con il tipo di strumento da usare in quei casi.",
@@ -26510,19 +26510,19 @@
                   "File salvati in una volta (downloader di file)",
                   "10 nella versione gratuita, nessun limite in Pro",
                   "I file selezionati per un salvataggio: download, ZIP, unione PDF o CSV. Nella versione gratuita selezioni i 10 successivi e premi di nuovo il pulsante.",
-                  "È la differenza tra i piani per il downloader di file."
+                  "È la differenza tra i piani per il downloader di file. La versione gratuita ferma anche il salvataggio per 1 ora dopo 30 file in un’ora."
                 ],
                 [
                   "Pagine salvate in un’esecuzione (raccolta di pagine)",
                   "1 nella versione gratuita. Quante ne selezioni in Pro",
                   "Pagine salvate nell’HTML. Nella versione gratuita scegli una pagina candidata. Puoi aggiungere le pagine una alla volta all’HTML salvato l’ultima volta.",
-                  "Oltre 100 pagine in Pro, prima chiede se fare una pausa ogni 100 pagine."
+                  "Oltre 100 pagine in Pro, prima chiede se fare una pausa ogni 100 pagine. La versione gratuita si ferma per 1 ora dopo 5 pagine web in un’ora."
                 ],
                 [
                   "File collegati salvati con l’HTML",
-                  "10 nella versione gratuita. 100 in Pro, per esecuzione",
+                  "10 per esecuzione nella versione gratuita. Tutti in Pro",
                   "PDF, Word, Excel e file simili a cui rimandano le pagine salvate. Un pulsante nella schermata del risultato salva il gruppo successivo.",
-                  "In Pro chiede prima quando i file collegati sono più di 100."
+                  "Pro non ha limiti di numero per i file collegati."
                 ],
                 [
                   "Pagine in una scansione",
@@ -26558,9 +26558,9 @@
             },
             {
               "t": "text",
-              "h": "A cosa si riferisce il limite «100» di Pro",
+              "h": "Pro non ha limiti di file",
               "p": [
-                "Pro non ha un limite al numero di file che scarichi. Il suo 100 è il numero di file collegati salvati accanto all’HTML per esecuzione in «Unisci pagine in HTML»: i PDF e i file Office a cui rimandano le pagine salvate. La versione gratuita ne salva 10 per esecuzione. Se ce ne sono di più, la schermata del risultato ha un pulsante per il gruppo successivo.",
+                "Pro non ha un limite al numero di file che scarichi, e in «Unisci pagine in HTML» salva tutti i file collegati accanto all’HTML in un’unica esecuzione: i PDF e i file Office a cui rimandano le pagine salvate. La versione gratuita ne salva 10 per esecuzione. Se ce ne sono di più, la schermata del risultato ha un pulsante per il gruppo successivo. La versione gratuita ferma anche il salvataggio per 1 ora dopo 30 file in un’ora, e dopo 5 pagine web in un’ora. Pro non ha pause.",
                 "Altri due numeri si confondono facilmente con questo. 100.000 è il limite di pagine di una scansione, e 100 è anche il numero di pagine «Avanti» che una scansione Pro segue con l’impostazione «Tempo di scorrimento» più lunga. Sono tre impostazioni distinte."
               ]
             },
@@ -26699,7 +26699,7 @@
             },
             {
               "q": "Pro è limitato a 100 download?",
-              "a": "No. In Pro il downloader di file non ha un limite al numero di file. Il 100 è il numero di file collegati salvati accanto all’HTML in un’esecuzione di «Unisci pagine in HTML». Un pulsante nella schermata del risultato salva il gruppo successivo."
+              "a": "No. In Pro il downloader di file non ha un limite al numero di file, e «Unisci pagine in HTML» salva tutti i file collegati accanto all’HTML in un’unica esecuzione. La versione gratuita salva 10 file collegati per esecuzione, con un pulsante nella schermata del risultato per il gruppo successivo."
             },
             {
               "q": "Quante pagine può scansionare?",
@@ -26721,7 +26721,7 @@
         },
         "ko": {
           "title": "Grab All Files로 할 수 있는 일과 없는 일: 제한과 지원하지 않는 페이지 | Grab All Files",
-          "desc": "숫자를 표 하나로: 무료는 다운로드당 10개, Pro는 1회 링크 파일 100개, 수집 1회 100,000페이지, ZIP당 256MB. 저장할 수 없는 것도 정리했습니다.",
+          "desc": "숫자를 표 하나로: 무료는 다운로드당 10개, 1시간에 30개 후 1시간 일시 중지, 수집 1회 100,000페이지, ZIP당 256MB. 저장할 수 없는 것도 정리했습니다.",
           "eyebrow": "제한과 적합성",
           "h1": "Grab All Files로 할 수 있는 일과 할 수 없는 일을 숫자와 함께.",
           "lead": "Grab All Files는 Chrome, Edge, Firefox에서 웹 페이지의 파일을 일괄 저장하고 페이지를 HTML로 묶어 주는 확장 프로그램입니다. 아래에서 주요 한도와 무료·Pro의 차이, 저장할 수 없는 유형, 그리고 그럴 때 대신 쓰기 좋은 도구 종류를 한눈에 확인할 수 있습니다.",
@@ -26743,19 +26743,19 @@
                   "한 번에 저장하는 파일(파일 다운로드)",
                   "무료 10개. Pro는 상한 없음",
                   "1회 저장을 위해 선택한 파일: 다운로드, ZIP, PDF 병합, CSV. 무료는 다음 10개를 선택해 버튼을 다시 누릅니다.",
-                  "파일 다운로드에서 두 플랜이 다른 점입니다."
+                  "파일 다운로드에서 두 플랜이 다른 점입니다. 무료는 1시간 안에 30개를 저장하면 저장이 1시간 동안 일시 중지됩니다."
                 ],
                 [
                   "1회에 저장하는 페이지(페이지 수집)",
                   "무료 1개. Pro는 선택한 만큼",
                   "HTML에 저장되는 페이지. 무료는 후보를 하나 고르며, 지난번에 저장한 HTML에 페이지를 하나씩 추가할 수 있습니다.",
-                  "Pro에서 100페이지를 넘으면 100페이지마다 일시 정지할지 먼저 묻습니다."
+                  "Pro에서 100페이지를 넘으면 100페이지마다 일시 정지할지 먼저 묻습니다. 무료는 1시간 안에 웹페이지 5개를 저장하면 1시간 동안 일시 중지됩니다."
                 ],
                 [
                   "HTML과 함께 저장하는 링크된 파일",
-                  "무료 10개. Pro 100개(1회당)",
+                  "무료 1회 10개. Pro는 전부",
                   "저장한 페이지가 링크하는 PDF, Word, Excel 등의 파일. 결과 화면의 버튼으로 다음 묶음을 저장합니다.",
-                  "Pro는 링크된 것이 100개를 넘으면 먼저 묻습니다."
+                  "Pro에는 링크된 파일의 개수 제한이 없습니다."
                 ],
                 [
                   "수집 1회의 페이지 수",
@@ -26791,9 +26791,9 @@
             },
             {
               "t": "text",
-              "h": "Pro의 “100”은 무엇의 한도인가",
+              "h": "Pro에는 파일 수 제한이 없습니다",
               "p": [
-                "Pro에는 다운로드하는 파일 수의 제한이 없습니다. 100은 “페이지를 HTML로 합치기”에서 1회에 HTML 옆에 저장되는 링크된 파일의 수입니다. 저장한 페이지가 가리키는 PDF와 Office 파일입니다. 무료는 1회에 그것을 10개 저장합니다. 더 많이 링크되어 있다면 결과 화면에 다음 묶음을 위한 버튼이 있습니다.",
+                "Pro에는 다운로드하는 파일 수의 제한이 없으며, “페이지를 HTML로 합치기”에서도 HTML 옆에 저장되는 링크된 파일(저장한 페이지가 가리키는 PDF와 Office 파일)을 한 번에 모두 저장합니다. 무료는 1회에 그것을 10개 저장합니다. 더 많이 링크되어 있다면 결과 화면에 다음 묶음을 위한 버튼이 있습니다. 무료는 1시간 안에 30개를 저장하거나 웹페이지 5개를 저장하면 1시간 동안 저장을 일시 중지합니다. Pro에는 일시 중지가 없습니다.",
                 "혼동하기 쉬운 숫자가 두 개 더 있습니다. 100,000은 수집 1회의 페이지 한도이고, 100은 가장 긴 “스크롤 시간” 설정에서 Pro 스캔이 따라가는 “다음” 페이지 수이기도 합니다. 세 가지는 서로 별개의 설정입니다."
               ]
             },
@@ -26932,7 +26932,7 @@
             },
             {
               "q": "Pro는 다운로드가 100개로 제한되나요?",
-              "a": "아니요. Pro의 파일 다운로드에는 파일 수 상한이 없습니다. 100은 “페이지를 HTML로 합치기”를 1회 실행할 때 HTML 옆에 저장되는 링크된 파일의 수입니다. 결과 화면의 버튼으로 다음 묶음을 저장합니다."
+              "a": "아니요. Pro의 파일 다운로드에는 파일 수 상한이 없고, “페이지를 HTML로 합치기”도 HTML 옆에 저장되는 링크된 파일을 한 번에 모두 저장합니다. 무료는 링크된 파일을 1회 10개 저장하며, 결과 화면의 버튼으로 다음 묶음을 저장합니다."
             },
             {
               "q": "몇 페이지까지 수집할 수 있나요?",
@@ -26954,7 +26954,7 @@
         },
         "pt_BR": {
           "title": "O que o Grab All Files faz e não faz: limites e páginas não suportadas | Grab All Files",
-          "desc": "Os números em uma tabela: 10 arquivos por download no plano gratuito, 100 vinculados por execução no Pro, 100.000 páginas por varredura, 256 MB por ZIP. E o que ele não salva.",
+          "desc": "Os números em uma tabela: 10 arquivos por download grátis, pausa de 1 hora após 30 em uma hora, 100.000 páginas por varredura, 256 MB por ZIP. E o que não salva.",
           "eyebrow": "Limites e adequação",
           "h1": "O que o Grab All Files faz e não faz, com os números.",
           "lead": "O Grab All Files é uma extensão de navegador para Chrome, Edge e Firefox. Ele encontra arquivos em páginas da web e salva páginas como HTML. Esta página lista os limites dele, o que muda entre o plano gratuito e o Pro, e as páginas e arquivos que ele não consegue salvar, com o tipo de ferramenta a usar nesses casos.",
@@ -26976,19 +26976,19 @@
                   "Arquivos salvos de uma vez (baixador de arquivos)",
                   "10 no plano gratuito, sem limite no Pro",
                   "Os arquivos que você seleciona para um salvamento: download, ZIP, mesclagem de PDFs ou CSV. No plano gratuito você seleciona os próximos 10 e clica no botão de novo.",
-                  "Esta é a diferença entre os planos para o baixador de arquivos."
+                  "Esta é a diferença entre os planos para o baixador de arquivos. O plano gratuito também pausa o salvamento por 1 hora depois de 30 arquivos em uma hora."
                 ],
                 [
                   "Páginas salvas em uma execução (coletor de páginas)",
                   "1 no plano gratuito. Quantas você selecionar no Pro",
                   "Páginas salvas no HTML. No plano gratuito você escolhe uma candidata. Pode acrescentar páginas, uma de cada vez, ao HTML que salvou da última vez.",
-                  "Acima de 100 páginas no Pro, ele pergunta primeiro se deve pausar a cada 100 páginas."
+                  "Acima de 100 páginas no Pro, ele pergunta primeiro se deve pausar a cada 100 páginas. O plano gratuito fica pausado por 1 hora depois de 5 páginas da web em uma hora."
                 ],
                 [
                   "Arquivos vinculados salvos com o HTML",
-                  "10 no plano gratuito. 100 no Pro, por execução",
+                  "10 por execução no plano gratuito. Todos no Pro",
                   "PDFs, arquivos Word, Excel e semelhantes para os quais as páginas salvas têm links. Um botão na tela de resultado salva o próximo lote.",
-                  "No Pro ele pergunta primeiro quando há mais de 100 vinculados."
+                  "O Pro não tem limite de quantidade para arquivos vinculados."
                 ],
                 [
                   "Páginas em uma varredura",
@@ -27024,9 +27024,9 @@
             },
             {
               "t": "text",
-              "h": "A que se aplica o limite de “100” do Pro",
+              "h": "O Pro não tem limite de arquivos",
               "p": [
-                "O Pro não tem limite de quantos arquivos você baixa. O 100 dele é o número de arquivos vinculados salvos ao lado do HTML por execução em “Juntar páginas em HTML”: os PDFs e arquivos do Office para os quais as suas páginas salvas apontam. O plano gratuito salva 10 deles por execução. Se houver mais vinculados, a tela de resultado tem um botão para o próximo lote.",
+                "O Pro não tem limite de quantos arquivos você baixa, e em “Juntar páginas em HTML” salva todos os arquivos vinculados ao lado do HTML em uma única execução: os PDFs e arquivos do Office para os quais as suas páginas salvas apontam. O plano gratuito salva 10 deles por execução. Se houver mais vinculados, a tela de resultado tem um botão para o próximo lote. O plano gratuito também pausa o salvamento por 1 hora depois de 30 arquivos em uma hora, e depois de 5 páginas da web em uma hora. O Pro não tem pausa.",
                 "Outros dois números são fáceis de confundir com ele. 100.000 é o limite de páginas de uma varredura, e 100 também é o número de páginas “Próximo” que uma varredura do Pro segue com a configuração mais longa de “Tempo de rolagem”. Os três são configurações separadas."
               ]
             },
@@ -27165,7 +27165,7 @@
             },
             {
               "q": "O Pro é limitado a 100 downloads?",
-              "a": "Não. O baixador de arquivos não tem limite de quantidade de arquivos no Pro. O 100 é o número de arquivos vinculados salvos ao lado do HTML em uma execução de “Juntar páginas em HTML”. Um botão na tela de resultado salva o próximo lote."
+              "a": "Não. O baixador de arquivos não tem limite de quantidade de arquivos no Pro, e o “Juntar páginas em HTML” salva todos os arquivos vinculados ao lado do HTML em uma única execução. O plano gratuito salva 10 arquivos vinculados por execução, com um botão na tela de resultado para o próximo lote."
             },
             {
               "q": "Quantas páginas ele consegue varrer?",
@@ -27187,7 +27187,7 @@
         },
         "zh_CN": {
           "title": "Grab All Files 能做什么、不能做什么：限制与不支持的页面 | Grab All Files",
-          "desc": "用一张表列出各项数字：免费版每次下载10个文件，Pro每次运行100个链接文件，每次搜索10万页，每个ZIP 256 MB。并说明无法保存的内容。",
+          "desc": "用一张表列出各项数字：免费版每次下载10个文件，1小时内保存30个后暂停1小时，每次搜索10万页，每个ZIP 256 MB。并说明无法保存的内容。",
           "eyebrow": "限制与适用范围",
           "h1": "Grab All Files 能做什么、不能做什么，附具体数字。",
           "lead": "Grab All Files 是适用于 Chrome、Edge 和 Firefox 的浏览器扩展程序。能找出网页上的文件，并把页面保存为 HTML。本页列出它的限制、免费版和 Pro 的区别，以及它无法保存的页面和文件，并说明这些情况该用哪一类工具。",
@@ -27209,19 +27209,19 @@
                   "一次保存的文件数（文件批量下载）",
                   "免费版 10 个。Pro 无上限",
                   "您为一次保存所选的文件：下载、ZIP、PDF 合并或 CSV。使用免费版时，选择接下来的 10 个并再按一次按钮。",
-                  "这是文件批量下载在两种方案之间的区别。"
+                  "这是文件批量下载在两种方案之间的区别。免费版在 1 小时内保存 30 个文件后，会暂停保存 1 小时。"
                 ],
                 [
                   "一次运行保存的页面数（页面收集）",
                   "免费版 1 个。Pro 为您所选的全部",
                   "保存到 HTML 中的页面。使用免费版时您选择一个候选，可以一次一个地把页面添加到上次保存的 HTML 中。",
-                  "Pro 超过 100 页时，会先询问是否每 100 页暂停一次。"
+                  "Pro 超过 100 页时，会先询问是否每 100 页暂停一次。免费版在 1 小时内保存 5 个网页后，会暂停 1 小时。"
                 ],
                 [
                   "随 HTML 一起保存的链接文件",
-                  "每次运行，免费版 10 个。Pro 100 个",
+                  "免费版每次 10 个。Pro 全部保存",
                   "保存的页面所链接的 PDF、Word、Excel 等文件。结果画面上的按钮可以保存下一批。",
-                  "Pro 在链接的文件超过 100 个时会先询问。"
+                  "Pro 对链接的文件没有数量上限。"
                 ],
                 [
                   "一次搜索的页面数",
@@ -27257,9 +27257,9 @@
             },
             {
               "t": "text",
-              "h": "Pro 的“100”限制的是什么",
+              "h": "Pro 没有文件数量上限",
               "p": [
-                "Pro 对下载的文件数量没有限制。它的 100 是“将网页合并为 HTML”中每次运行保存在 HTML 旁边的链接文件数：即您保存的页面所指向的 PDF 和 Office 文件。免费版每次运行保存其中 10 个。如果链接的文件更多，结果画面上有保存下一批的按钮。",
+                "Pro 对下载的文件数量没有限制，在“将网页合并为 HTML”中也会一次把所有链接文件保存在 HTML 旁边：即您保存的页面所指向的 PDF 和 Office 文件。免费版每次运行保存其中 10 个。如果链接的文件更多，结果画面上有保存下一批的按钮。免费版在 1 小时内保存 30 个文件或 5 个网页后，还会暂停保存 1 小时。Pro 没有暂停。",
                 "另外有两个数字容易与它混淆。100,000 是一次搜索的页面上限，而 100 也是 Pro 扫描在最长的“滚动时间”设置下跟随的“下一个”页面数。这三者是各自独立的设置。"
               ]
             },
@@ -27398,7 +27398,7 @@
             },
             {
               "q": "Pro 限制 100 次下载吗？",
-              "a": "不。文件批量下载在 Pro 中没有文件数量上限。100 是“将网页合并为 HTML”一次运行中保存在 HTML 旁边的链接文件数。结果画面上的按钮可以保存下一批。"
+              "a": "不。文件批量下载在 Pro 中没有文件数量上限，“将网页合并为 HTML”也会一次把所有链接文件保存在 HTML 旁边。免费版每次运行保存 10 个链接文件，结果画面上的按钮可以保存下一批。"
             },
             {
               "q": "它最多能搜索多少页？",
@@ -27420,7 +27420,7 @@
         },
         "zh_TW": {
           "title": "Grab All Files 能做與不能做的事：上限與無法儲存的內容 | Grab All Files",
-          "desc": "用一張表列出上限：免費版每次下載 10 個檔案、Pro 每次 100 個連結檔案、每次爬取 100,000 頁、ZIP 256 MB，並說明無法儲存的內容。",
+          "desc": "用一張表列出上限：免費版每次下載 10 個檔案、1 小時內儲存 30 個後暫停 1 小時、每次爬取 100,000 頁、ZIP 256 MB，並說明無法儲存的內容。",
           "eyebrow": "上限與適用範圍",
           "h1": "Grab All Files 能做與不能做的事，附上實際數字。",
           "lead": "Grab All Files 是適用於 Chrome、Edge 和 Firefox 的瀏覽器擴充功能，可找出網頁中的檔案並儲存，也能將網頁儲存為 HTML。本頁整理了各項上限、免費版與 Pro 的差異，以及無法儲存的網頁和檔案，並說明這些情況適合使用哪一類工具。",
@@ -27442,19 +27442,19 @@
                   "單次儲存的檔案（檔案批次下載）",
                   "免費版 10 個。Pro 無上限",
                   "單次儲存（下載、ZIP、PDF 合併或 CSV）所選的檔案數。免費版請選取接下來的 10 個，再按一次按鈕。",
-                  "檔案批次下載中，兩種方案的差別就在這裡。"
+                  "檔案批次下載中，兩種方案的差別就在這裡。免費版在 1 小時內儲存 30 個檔案後，會暫停儲存 1 小時。"
                 ],
                 [
                   "單次執行儲存的頁面（網頁收集）",
                   "免費版 1 頁。Pro 為所選的頁數",
                   "儲存到 HTML 中的頁面數。免費版從候選頁面中選 1 頁，之後可以一次一頁地加入上次儲存的 HTML。",
-                  "Pro 超過 100 頁時，會先詢問是否每 100 頁暫停一次。"
+                  "Pro 超過 100 頁時，會先詢問是否每 100 頁暫停一次。免費版在 1 小時內儲存 5 個網頁後，會暫停 1 小時。"
                 ],
                 [
                   "隨 HTML 一併儲存的連結檔案",
-                  "免費版 10 個。Pro 每次執行 100 個",
+                  "免費版每次 10 個。Pro 全部儲存",
                   "所儲存的頁面連結到的 PDF、Word、Excel 等檔案。結果畫面上的按鈕可儲存下一批。",
-                  "Pro 在連結檔案超過 100 個時會先詢問。"
+                  "Pro 對連結的檔案沒有數量上限。"
                 ],
                 [
                   "單次爬取讀取的頁面",
@@ -27490,9 +27490,9 @@
             },
             {
               "t": "text",
-              "h": "Pro 的「100」限制的是什麼",
+              "h": "Pro 沒有檔案數上限",
               "p": [
-                "Pro 沒有下載檔案數的上限。Pro 的 100，是指在「將網頁合併為 HTML」中，每次執行與 HTML 一併儲存的連結檔案數量：也就是您所儲存的頁面所連結的 PDF 和 Office 檔案。免費版每次儲存 10 個。若連結的檔案更多，結果畫面上有按鈕可儲存下一批。",
+                "Pro 沒有下載檔案數的上限，在「將網頁合併為 HTML」中也會一次把所有連結檔案與 HTML 一併儲存：也就是您所儲存的頁面所連結的 PDF 和 Office 檔案。免費版每次儲存 10 個。若連結的檔案更多，結果畫面上有按鈕可儲存下一批。免費版在 1 小時內儲存 30 個檔案或 5 個網頁後，還會暫停儲存 1 小時。Pro 沒有暫停。",
                 "另外有兩個數字容易混淆。100,000 是單次爬取的頁數上限。100 也是 Pro 掃描在「捲動時間」設為最長時透過「下一頁」追蹤的頁數。這三項是各自獨立的設定。"
               ]
             },
@@ -27631,7 +27631,7 @@
             },
             {
               "q": "Pro 是否限制只能下載 100 個？",
-              "a": "不是。Pro 的檔案批次下載沒有檔案數上限。100 是指「將網頁合併為 HTML」每次執行時，與 HTML 一併儲存的連結檔案數量。結果畫面上的按鈕可儲存下一批。"
+              "a": "不是。Pro 的檔案批次下載沒有檔案數上限，「將網頁合併為 HTML」也會一次把所有連結檔案與 HTML 一併儲存。免費版每次執行儲存 10 個連結檔案，結果畫面上的按鈕可儲存下一批。"
             },
             {
               "q": "最多可以爬取多少頁？",
