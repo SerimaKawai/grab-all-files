@@ -21,7 +21,7 @@
     en: {
       home: "Home",
       useCases: "Use cases",
-      useCasesTitle: "Use cases — download & combine pages",
+      useCasesTitle: "Use cases: download & combine pages",
       useCasesDesc: "Step-by-step guides for Grab All Files: download PDFs, images and files in bulk, export file lists, and combine web pages into one HTML file.",
       useCasesIntro: "Pick the task you have in mind. Each guide shows the real steps, the labels you will see in the extension, and what the Free plan covers: 10 files per download and one page per collection.",
       security: "Security",
@@ -39,12 +39,12 @@
       edge: "Edge Add-ons",
       firefox: "Firefox Add-ons",
       purchase: "Purchase",
-      license: "Pro — $19.99 one-time: no file cap + multi-page HTML",
-      trial: "Free — 10 files per download + 1 chosen page as HTML",
+      license: "Pro: $19.99 one-time: no file cap + multi-page HTML",
+      trial: "Free: 10 files per download + 1 chosen page as HTML",
       local: "PDF merge, ZIP, and CSV run locally in the browser",
       privacy: "Files download directly from the source site to your device",
       ctaTitle: "Try Grab All Files on your browser.",
-      ctaText: "Free saves up to 10 files per download in the file downloader, and one chosen page per run when you combine pages into HTML. That page’s linked files are saved 10 at a time with “Save the next 10 files”. Pro ($19.99 one-time, up to 3 devices) removes the per-download cap and combines multiple pages into one HTML.",
+      ctaText: "Free saves up to 10 files or one HTML page per run. For files linked from that page, use “Save the next 10 files” to continue. Once 30 files have been saved in the past hour, counting downloads and linked files together, new file saves pause for one hour. HTML saves have a separate limit of 5 pages per hour. Pro ($19.99 once, up to 3 browser profiles) lifts these Free limits and combines multiple pages into one HTML file. Safety limits still apply.",
       skip: "Skip to content",
       primaryNav: "Primary navigation",
       themeToggle: "Toggle theme",
@@ -54,7 +54,7 @@
     ja: {
       home: "ホーム",
       useCases: "用途別",
-      useCasesTitle: "用途別 — 一括ダウンロードとページのHTML化",
+      useCasesTitle: "用途別：一括ダウンロードとページのHTML化",
       useCasesDesc: "Grab All Filesの用途別ガイド。PDF・画像・ファイルの一括ダウンロード、ファイル一覧のCSV出力、複数のWebページを1つのHTMLにまとめる手順を実際の画面で紹介します。",
       useCasesIntro: "目的に近いガイドを選んでください。各ガイドで、実際の手順、拡張機能に表示される名前、無料プランでできる範囲（1回のダウンロードで10件、ページ収集は1回1ページ）を紹介します。",
       security: "セキュリティ",
@@ -77,7 +77,7 @@
       local: "PDF結合・ZIP化・CSV出力はブラウザ内でローカル処理",
       privacy: "ファイルは元サイトから端末へ直接ダウンロード",
       ctaTitle: "実際のページで Grab All Files を試せます。",
-      ctaText: "無料プランは、ファイル一括ダウンロードでは1回のダウンロードで10件まで、ページのHTML化では1回に選んだ1ページを保存できます。そのページから直接リンクされたファイルは「次のファイル10件を保存」で10件ずつ保存します。Pro（$19.99・買い切り、3台まで）は1回あたりの件数上限がなく、複数ページを1つのHTMLにまとめられます。",
+      ctaText: "無料プランはファイルを1回10件まで、HTMLを1回1ページ保存できます。ページのリンク先ファイルは「次の10件を保存」で続きを保存できます。一括保存とリンク先を合わせて直近1時間に30件のファイルを保存すると、新しいファイルの保存を1時間休止します。HTML保存は別枠で1時間に5ページまでです。Pro（買い切り$19.99、ブラウザープロファイル3つまで）はこれらの無料枠を解除し、複数ページを1つのHTMLにまとめられます。安全上の上限は適用されます。",
       skip: "本文へスキップ",
       primaryNav: "メインナビゲーション",
       themeToggle: "表示テーマを切り替え",
@@ -87,7 +87,7 @@
     es: {
       home: "Inicio",
       useCases: "Casos de uso",
-      useCasesTitle: "Casos de uso — descargar y unir páginas",
+      useCasesTitle: "Casos de uso: descargar y unir páginas",
       useCasesDesc: "Guías paso a paso de Grab All Files: descarga masiva de PDF, imágenes y archivos, exportación de listas de archivos y unión de páginas web en un solo HTML.",
       useCasesIntro: "Elige la tarea que tienes en mente. Cada guía muestra los pasos reales, los nombres que verás en la extensión y lo que cubre el plan gratuito: 10 archivos por descarga y una página por recopilación.",
       security: "Seguridad",
@@ -110,7 +110,7 @@
       local: "PDF, ZIP y CSV se procesan localmente en el navegador",
       privacy: "Los archivos se descargan del sitio fuente a tu dispositivo",
       ctaTitle: "Prueba Grab All Files en tu navegador.",
-      ctaText: "El plan gratuito guarda hasta 10 archivos por descarga en el descargador de archivos y una página elegida por vez al combinar páginas en HTML. Los archivos enlazados de esa página se guardan de 10 en 10 con «Guardar los siguientes 10 archivos». Pro ($19.99, pago único, hasta 3 dispositivos) elimina el límite por descarga y combina varias páginas en un HTML.",
+      ctaText: "El plan gratuito guarda hasta 10 archivos o una página HTML por vez. Para continuar con los archivos enlazados, pulsa «Guardar los siguientes 10 archivos». Al guardar 30 archivos en la última hora, sumando descargas y archivos enlazados, se pausa durante una hora el guardado de nuevos archivos. El HTML tiene un límite aparte de 5 páginas por hora. Pro ($19.99, pago único, hasta 3 perfiles de navegador) elimina estos límites y combina varias páginas en un HTML. Se mantienen los límites de seguridad.",
       skip: "Saltar al contenido",
       primaryNav: "Navegación principal",
       themeToggle: "Cambiar tema",
@@ -120,7 +120,7 @@
     fr: {
       home: "Accueil",
       useCases: "Cas d’usage",
-      useCasesTitle: "Cas d’usage — télécharger et réunir",
+      useCasesTitle: "Cas d’usage : télécharger et réunir",
       useCasesDesc: "Guides pas à pas de Grab All Files : téléchargement en masse de PDF, d’images et de fichiers, export de listes de fichiers et regroupement de pages web en un HTML.",
       useCasesIntro: "Choisissez la tâche qui vous intéresse. Chaque guide présente les étapes réelles, les libellés affichés dans l’extension et ce que couvre la version gratuite : 10 fichiers par téléchargement et une page par collecte.",
       security: "Sécurité",
@@ -143,7 +143,7 @@
       local: "PDF, ZIP et CSV restent traités localement dans le navigateur",
       privacy: "Les fichiers se téléchargent du site source vers votre appareil",
       ctaTitle: "Essayez Grab All Files dans votre navigateur.",
-      ctaText: "La version gratuite enregistre jusqu’à 10 fichiers par téléchargement dans le téléchargeur de fichiers, et une page choisie par passage pour regrouper des pages en HTML. Les fichiers liés de cette page sont enregistrés par 10 avec « Enregistrer les 10 fichiers suivants ». Pro (19,99 $, achat unique, jusqu’à 3 appareils) supprime la limite par téléchargement et regroupe plusieurs pages en un HTML.",
+      ctaText: "La version gratuite enregistre jusqu’à 10 fichiers ou une page HTML à la fois. Pour continuer avec les fichiers liés, cliquez sur « Enregistrer les 10 fichiers suivants ». Après 30 fichiers enregistrés dans la dernière heure, téléchargements et fichiers liés confondus, l’enregistrement de nouveaux fichiers est suspendu pendant une heure. Le quota HTML est distinct : 5 pages par heure. Pro (19,99 $ en un seul paiement, jusqu’à 3 profils de navigateur) lève ces quotas et réunit plusieurs pages dans un HTML. Les limites de sécurité restent applicables.",
       skip: "Aller au contenu",
       primaryNav: "Navigation principale",
       themeToggle: "Changer de thème",
@@ -176,7 +176,7 @@
       local: "PDF, ZIP und CSV werden lokal im Browser verarbeitet",
       privacy: "Dateien werden direkt von der Quellseite auf Ihr Gerät geladen",
       ctaTitle: "Testen Sie Grab All Files in Ihrem Browser.",
-      ctaText: "Die kostenlose Version speichert im Datei-Downloader bis zu 10 Dateien pro Download und beim Bündeln von Seiten eine gewählte Seite pro Durchgang. Deren verlinkte Dateien werden mit „Nächste 10 Dateien speichern“ in Zehnergruppen gespeichert. Pro (19,99 $, einmalig, bis zu 3 Geräte) hebt das Download-Limit auf und bündelt mehrere Seiten in einem HTML.",
+      ctaText: "Kostenlos speichern Sie pro Vorgang bis zu 10 Dateien oder eine HTML-Seite. Für weitere verlinkte Dateien klicken Sie auf „Nächste 10 Dateien speichern“. Sobald Sie in der letzten Stunde insgesamt 30 Dateien aus Downloads und Seitenlinks gespeichert haben, pausiert das Speichern neuer Dateien für eine Stunde. Für HTML gilt ein eigenes Limit von 5 Seiten pro Stunde. Pro (einmalig 19,99 $, bis zu 3 Browserprofile) hebt diese Tarifgrenzen auf und bündelt mehrere Seiten in einer HTML-Datei. Die Sicherheitsgrenzen gelten weiterhin.",
       skip: "Zum Inhalt springen",
       primaryNav: "Hauptnavigation",
       themeToggle: "Darstellung wechseln",
@@ -186,7 +186,7 @@
     it: {
       home: "Home",
       useCases: "Casi d’uso",
-      useCasesTitle: "Casi d’uso — scaricare e unire",
+      useCasesTitle: "Casi d’uso: scaricare e unire",
       useCasesDesc: "Guide passo passo di Grab All Files: scaricare in blocco PDF, immagini e file, esportare elenchi di file e unire pagine web in un unico file HTML.",
       useCasesIntro: "Scegli l’attività che ti interessa. Ogni guida mostra i passaggi reali, le etichette che vedrai nell’estensione e cosa include la versione gratuita: 10 file per download e una pagina per raccolta.",
       security: "Sicurezza",
@@ -209,7 +209,7 @@
       local: "PDF, ZIP e CSV vengono elaborati localmente nel browser",
       privacy: "I file vengono scaricati dal sito sorgente al dispositivo",
       ctaTitle: "Prova Grab All Files nel tuo browser.",
-      ctaText: "La versione gratuita salva fino a 10 file per download nel downloader di file e una pagina scelta per volta quando unisci pagine in HTML. I file collegati di quella pagina si salvano 10 alla volta con «Salva i prossimi 10 file». Pro ($19.99, una tantum, fino a 3 dispositivi) elimina il limite per download e unisce più pagine in un unico HTML.",
+      ctaText: "Il piano gratuito salva fino a 10 file o una pagina HTML alla volta. Per continuare con i file collegati, premi «Salva i prossimi 10 file». Dopo 30 file salvati nell’ultima ora, contando insieme download e file collegati, il salvataggio di nuovi file si ferma per un’ora. Le pagine HTML hanno un limite separato di 5 all’ora. Pro ($19.99 una tantum, fino a 3 profili del browser) rimuove questi limiti e unisce più pagine in un file HTML. Restano i limiti di sicurezza.",
       skip: "Vai al contenuto",
       primaryNav: "Navigazione principale",
       themeToggle: "Cambia tema",
@@ -219,7 +219,7 @@
     ko: {
       home: "홈",
       useCases: "사용 사례",
-      useCasesTitle: "용도별 — 일괄 다운로드와 HTML화",
+      useCasesTitle: "용도별: 일괄 다운로드와 HTML화",
       useCasesDesc: "Grab All Files 용도별 가이드. PDF·이미지·파일 일괄 다운로드, 파일 목록 CSV 내보내기, 여러 웹페이지를 하나의 HTML로 합치는 방법을 실제 화면으로 안내합니다.",
       useCasesIntro: "하려는 작업에 맞는 가이드를 고르세요. 각 가이드에서 실제 단계, 확장 프로그램에 표시되는 이름, 무료 플랜의 범위(다운로드당 10개, 수집당 1페이지)를 안내합니다.",
       security: "보안",
@@ -242,7 +242,7 @@
       local: "PDF 병합, ZIP, CSV는 브라우저에서 로컬 처리",
       privacy: "파일은 원본 사이트에서 기기로 직접 다운로드됩니다",
       ctaTitle: "브라우저에서 Grab All Files를 사용해 보세요.",
-      ctaText: "무료 플랜은 파일 일괄 다운로드에서 다운로드당 최대 10개, 페이지를 HTML로 합칠 때는 한 번에 선택한 1페이지를 저장합니다. 그 페이지에 직접 링크된 파일은 “다음 파일 10개 저장”으로 10개씩 저장합니다. Pro($19.99, 1회 결제, 최대 3대)는 다운로드당 제한이 없고 여러 페이지를 하나의 HTML로 합칩니다.",
+      ctaText: "무료 플랜은 한 번에 파일 최대 10개 또는 HTML 1페이지를 저장합니다. 페이지에 연결된 파일은 “다음 파일 10개 저장”으로 이어서 저장하세요. 일괄 다운로드와 연결된 파일을 합쳐 최근 1시간 동안 30개를 저장하면 새 파일 저장이 1시간 동안 일시 정지됩니다. HTML은 별도로 시간당 5페이지까지 저장할 수 있습니다. Pro($19.99 일회성 결제, 브라우저 프로필 최대 3개)는 이 무료 한도를 해제하고 여러 페이지를 HTML 하나로 합칩니다. 안전을 위한 상한은 적용됩니다.",
       skip: "본문으로 건너뛰기",
       primaryNav: "주요 탐색",
       themeToggle: "테마 전환",
@@ -275,7 +275,7 @@
       local: "PDF, ZIP e CSV são processados localmente no navegador",
       privacy: "Os arquivos são baixados do site fonte para o seu dispositivo",
       ctaTitle: "Teste o Grab All Files no seu navegador.",
-      ctaText: "A versão gratuita salva até 10 arquivos por download no baixador de arquivos e uma página escolhida por vez ao juntar páginas em HTML. Os arquivos vinculados dessa página são salvos de 10 em 10 com “Salvar os próximos 10 arquivos”. O Pro ($19.99, compra única, até 3 dispositivos) remove o limite por download e junta várias páginas em um HTML.",
+      ctaText: "O plano gratuito salva até 10 arquivos ou uma página HTML por vez. Para continuar com os arquivos vinculados, clique em “Salvar os próximos 10 arquivos”. Ao salvar 30 arquivos na última hora, somando downloads e arquivos vinculados, o salvamento de novos arquivos pausa por uma hora. O HTML tem um limite separado de 5 páginas por hora. O Pro ($19.99 em pagamento único, até 3 perfis de navegador) remove esses limites e reúne várias páginas em um HTML. Os limites de segurança continuam valendo.",
       skip: "Ir para o conteúdo",
       primaryNav: "Navegação principal",
       themeToggle: "Alternar tema",
@@ -285,7 +285,7 @@
     zh_CN: {
       home: "首页",
       useCases: "用途",
-      useCasesTitle: "用途 — 批量下载与网页合并",
+      useCasesTitle: "用途：批量下载与网页合并",
       useCasesDesc: "Grab All Files用途指南：批量下载PDF、图片和文件，导出文件清单CSV，以及把多个网页合并为一个HTML，结合实际界面逐步说明。",
       useCasesIntro: "请选择与您的任务最接近的指南。每篇指南都介绍实际步骤、扩展程序中显示的名称，以及免费版的范围：每次下载 10 个文件，每次收集 1 个页面。",
       security: "安全",
@@ -308,7 +308,7 @@
       local: "PDF 合并、ZIP 和 CSV 均在浏览器本地处理",
       privacy: "文件从源网站直接下载到您的设备",
       ctaTitle: "在浏览器中试用 Grab All Files。",
-      ctaText: "免费版在文件批量下载中每次下载最多保存 10 个文件，将网页合并为 HTML 时每次保存 1 个选定页面。该页面直接链接的文件可用“保存接下来的 10 个文件”每次保存 10 个。Pro（$19.99，一次性购买，最多 3 台设备）没有每次下载的上限，并可将多个页面合并为一个 HTML。",
+      ctaText: "免费版每次最多保存 10 个文件或 1 个 HTML 页面。要继续保存页面链接的文件，请点“保存接下来的 10 个文件”。批量下载和页面链接的文件合并计数，最近 1 小时内成功保存 30 个后，暂停保存新文件 1 小时。HTML 页面单独计数，每小时最多 5 页。Pro（一次性支付 19.99 美元，最多 3 个浏览器配置文件）解除这些免费额度，可将多个页面合并为一个 HTML 文件。安全上限仍然适用。",
       skip: "跳至主要内容",
       primaryNav: "主导航",
       themeToggle: "切换主题",
@@ -318,7 +318,7 @@
     zh_TW: {
       home: "首頁",
       useCases: "用途",
-      useCasesTitle: "用途 — 批次下載與網頁合併",
+      useCasesTitle: "用途：批次下載與網頁合併",
       useCasesDesc: "Grab All Files用途指南：批次下載PDF、圖片和檔案，匯出檔案清單CSV，以及把多個網頁合併為一個HTML，搭配實際畫面逐步說明。",
       useCasesIntro: "請選擇與您的任務最接近的指南。每篇指南都介紹實際步驟、擴充功能中顯示的名稱，以及免費版的範圍：每次下載 10 個檔案，每次收集 1 個頁面。",
       security: "安全",
@@ -341,7 +341,7 @@
       local: "PDF 合併、ZIP 和 CSV 均在瀏覽器本機處理",
       privacy: "檔案從來源網站直接下載到您的裝置",
       ctaTitle: "在瀏覽器中試用 Grab All Files。",
-      ctaText: "免費版在檔案批次下載中每次下載最多儲存 10 個檔案，將網頁合併為 HTML 時每次儲存 1 個選定頁面。該頁面直接連結的檔案可用「儲存接下來的 10 個檔案」每次儲存 10 個。Pro（$19.99，一次購買，最多 3 台裝置）沒有每次下載的上限，並可將多個頁面合併為一個 HTML。",
+      ctaText: "免費版每次最多儲存 10 個檔案或 1 個 HTML 頁面。要繼續儲存頁面連結的檔案，請按「儲存接下來的 10 個檔案」。批次下載與頁面連結的檔案合併計數，最近 1 小時內成功儲存 30 個後，暫停儲存新檔案 1 小時。HTML 頁面另外計數，每小時最多 5 頁。Pro（一次支付 19.99 美元，最多 3 個瀏覽器設定檔）解除這些免費額度，並可將多個頁面合併成一個 HTML 檔案。安全上限仍然適用。",
       skip: "跳至主要內容",
       primaryNav: "主要導覽",
       themeToggle: "切換主題",
@@ -960,7 +960,7 @@
               "h": "Steps, with Pro",
               "num": true,
               "items": [
-                "Sign in to the site in the same browser if it needs a sign-in, and open the page you want to start from — usually the home page or the table of contents.",
+                "Sign in to the site in the same browser if it needs a sign-in, and open the page you want to start from, usually the home page or the table of contents.",
                 "Open Grab All Files and switch to “Combine pages into HTML”. Under how far to collect, choose to look for linked pages, or use a sitemap or a pasted URL list for more control.",
                 "Check the candidate list. Remove pages you do not need and put the rest in the order you want.",
                 "Choose “Keep the original look” and the form “Site copy in a folder” (or a ZIP if you are on Firefox), then pick the destination folder and start.",
@@ -1010,7 +1010,7 @@
               "t": "text",
               "h": "When the site has thousands of pages",
               "p": [
-                "Grab All Files reads each page inside your browser, one after another. Because of this, it can save signed-in and JavaScript pages. The trade-off is speed: a site of several thousand pages takes a long time. If you need thousands of pages, or want to re-download only the files that changed since last time, use a desktop website copier. Those programs request pages directly from the server, which is faster for large public sites but cannot see pages that need your sign-in or are built in the browser."
+                "Grab All Files reads each page inside your browser, one after another. Because of this, it can save signed-in and JavaScript pages. The trade-off is speed: a site of several thousand pages takes a long time. If you need thousands of pages, or want to sync a whole site's changes on a schedule, use a desktop website copier. Those programs request pages directly from the server, which is faster for large public sites but cannot see pages that need your sign-in or are built in the browser."
               ]
             },
             {
@@ -1197,7 +1197,7 @@
               "t": "text",
               "h": "何千ページもあるサイトのとき",
               "p": [
-                "Grab All Files は、ブラウザの中で1ページずつ読んでいきます。そのため、ログイン後のページや JavaScript のページも保存できます。一方で、何千ページもあるサイトは時間がかかります。何千ページも必要なときや、前回から変わったファイルだけを取り直したいときは、パソコン用のサイト複製ソフトを使ってください。サーバーから直接ページを取るので大きな公開サイトでは速い一方、ログインが要るページやブラウザの中で作られるページは見えません。"
+                "Grab All Files は、ブラウザの中で1ページずつ読んでいきます。そのため、ログイン後のページや JavaScript のページも保存できます。一方で、何千ページもあるサイトは時間がかかります。何千ページも必要なときや、サイト全体の変更分を定期的に自動同期したいときは、パソコン用のサイト複製ソフトを使ってください。サーバーから直接ページを取るので大きな公開サイトでは速い一方、ログインが要るページやブラウザの中で作られるページは見えません。"
               ]
             },
             {
@@ -1384,7 +1384,7 @@
               "t": "text",
               "h": "Cuando el sitio tiene miles de páginas",
               "p": [
-                "Grab All Files lee cada página dentro de tu navegador, una tras otra. Por eso puede guardar páginas con inicio de sesión y páginas de JavaScript. A cambio, un sitio de varios miles de páginas tarda mucho. Si necesitas miles de páginas, o quieres volver a descargar solo los archivos que han cambiado desde la última vez, usa un copiador de sitios de escritorio. Esos programas piden las páginas directamente al servidor, lo que es más rápido para sitios públicos grandes, pero no pueden ver las páginas que requieren tu inicio de sesión o que se construyen en el navegador."
+                "Grab All Files lee cada página dentro de tu navegador, una tras otra. Por eso puede guardar páginas con inicio de sesión y páginas de JavaScript. A cambio, un sitio de varios miles de páginas tarda mucho. Si necesitas miles de páginas, o quieres sincronizar periódicamente los cambios de todo un sitio, usa un copiador de sitios de escritorio. Esos programas piden las páginas directamente al servidor, lo que es más rápido para sitios públicos grandes, pero no pueden ver las páginas que requieren tu inicio de sesión o que se construyen en el navegador."
               ]
             },
             {
@@ -1571,7 +1571,7 @@
               "t": "text",
               "h": "Quand le site compte des milliers de pages",
               "p": [
-                "Grab All Files lit chaque page dans votre navigateur, l’une après l’autre. Il peut ainsi enregistrer les pages avec connexion et celles en JavaScript. En contrepartie, un site de plusieurs milliers de pages prend beaucoup de temps. Si vous avez besoin de milliers de pages, ou si vous voulez ne retélécharger que les fichiers modifiés depuis la dernière fois, utilisez un outil de copie de sites pour ordinateur. Ces programmes demandent les pages directement au serveur, ce qui est plus rapide pour les grands sites publics, mais ils ne voient pas les pages qui exigent votre connexion ou qui sont construites dans le navigateur."
+                "Grab All Files lit chaque page dans votre navigateur, l’une après l’autre. Il peut ainsi enregistrer les pages avec connexion et celles en JavaScript. En contrepartie, un site de plusieurs milliers de pages prend beaucoup de temps. Si vous avez besoin de milliers de pages, ou si vous souhaitez synchroniser automatiquement les changements de tout un site à intervalles réguliers, utilisez un outil de copie de sites pour ordinateur. Ces programmes demandent les pages directement au serveur, ce qui est plus rapide pour les grands sites publics, mais ils ne voient pas les pages qui exigent votre connexion ou qui sont construites dans le navigateur."
               ]
             },
             {
@@ -1758,7 +1758,7 @@
               "t": "text",
               "h": "Wenn die Website Tausende Seiten hat",
               "p": [
-                "Grab All Files liest jede Seite in Ihrem Browser, eine nach der anderen. Dadurch kann es angemeldete und JavaScript-Seiten speichern. Der Nachteil: Eine Website mit mehreren Tausend Seiten dauert lange. Brauchen Sie Tausende Seiten oder möchten Sie nur die seit dem letzten Mal geänderten Dateien erneut herunterladen, nutzen Sie einen Website-Kopierer für den Desktop. Solche Programme fordern Seiten direkt beim Server an, was bei großen öffentlichen Websites schneller ist, aber keine Seiten sehen kann, die Ihre Anmeldung brauchen oder erst im Browser aufgebaut werden."
+                "Grab All Files liest jede Seite in Ihrem Browser, eine nach der anderen. Dadurch kann es angemeldete und JavaScript-Seiten speichern. Der Nachteil: Eine Website mit mehreren Tausend Seiten dauert lange. Brauchen Sie Tausende Seiten oder möchten Sie die Änderungen einer ganzen Website nach Zeitplan synchronisieren, nutzen Sie einen Website-Kopierer für den Desktop. Solche Programme fordern Seiten direkt beim Server an, was bei großen öffentlichen Websites schneller ist, aber keine Seiten sehen kann, die Ihre Anmeldung brauchen oder erst im Browser aufgebaut werden."
               ]
             },
             {
@@ -1945,7 +1945,7 @@
               "t": "text",
               "h": "Quando il sito ha migliaia di pagine",
               "p": [
-                "Grab All Files legge ogni pagina dentro il tuo browser, una dopo l’altra. Per questo può salvare pagine con accesso e pagine JavaScript. In compenso, un sito di diverse migliaia di pagine richiede molto tempo. Se ti servono migliaia di pagine, o vuoi riscaricare solo i file cambiati dall’ultima volta, usa uno strumento desktop per copiare siti. Questi programmi richiedono le pagine direttamente al server, il che è più veloce per i grandi siti pubblici, ma non possono vedere le pagine che richiedono il tuo accesso o che vengono costruite nel browser."
+                "Grab All Files legge ogni pagina dentro il tuo browser, una dopo l’altra. Per questo può salvare pagine con accesso e pagine JavaScript. In compenso, un sito di diverse migliaia di pagine richiede molto tempo. Se ti servono migliaia di pagine, o vuoi sincronizzare periodicamente le modifiche di un intero sito, usa uno strumento desktop per copiare siti. Questi programmi richiedono le pagine direttamente al server, il che è più veloce per i grandi siti pubblici, ma non possono vedere le pagine che richiedono il tuo accesso o che vengono costruite nel browser."
               ]
             },
             {
@@ -2132,7 +2132,7 @@
               "t": "text",
               "h": "사이트가 수천 페이지일 때",
               "p": [
-                "Grab All Files는 브라우저 안에서 페이지를 하나씩 차례로 읽습니다. 그래서 로그인 후의 페이지나 JavaScript 페이지도 저장할 수 있습니다. 대신 수천 페이지짜리 사이트는 시간이 오래 걸립니다. 수천 페이지가 필요하거나 지난번 이후 바뀐 파일만 다시 받고 싶다면 PC용 웹사이트 복사 프로그램을 쓰세요. 이런 프로그램은 서버에서 직접 페이지를 가져오므로 큰 공개 사이트에서는 빠르지만, 로그인이 필요한 페이지나 브라우저 안에서 만들어지는 페이지는 볼 수 없습니다."
+                "Grab All Files는 브라우저 안에서 페이지를 하나씩 차례로 읽습니다. 그래서 로그인 후의 페이지나 JavaScript 페이지도 저장할 수 있습니다. 대신 수천 페이지짜리 사이트는 시간이 오래 걸립니다. 수천 페이지가 필요하거나 사이트 전체의 변경 사항을 정기적으로 자동 동기화하려면 PC용 웹사이트 복사 프로그램을 쓰세요. 이런 프로그램은 서버에서 직접 페이지를 가져오므로 큰 공개 사이트에서는 빠르지만, 로그인이 필요한 페이지나 브라우저 안에서 만들어지는 페이지는 볼 수 없습니다."
               ]
             },
             {
@@ -2319,7 +2319,7 @@
               "t": "text",
               "h": "Quando o site tem milhares de páginas",
               "p": [
-                "O Grab All Files lê cada página dentro do seu navegador, uma depois da outra. Por isso ele consegue salvar páginas com login e páginas feitas com JavaScript. Em compensação, um site de vários milhares de páginas leva muito tempo. Se você precisa de milhares de páginas, ou quer baixar de novo só os arquivos que mudaram desde a última vez, use um copiador de sites para computador. Esses programas pedem as páginas direto ao servidor, o que é mais rápido em sites públicos grandes, mas eles não enxergam páginas que exigem o seu login ou que são montadas no navegador."
+                "O Grab All Files lê cada página dentro do seu navegador, uma depois da outra. Por isso ele consegue salvar páginas com login e páginas feitas com JavaScript. Em compensação, um site de vários milhares de páginas leva muito tempo. Se você precisa de milhares de páginas, ou quer sincronizar periodicamente as mudanças de um site inteiro, use um copiador de sites para computador. Esses programas pedem as páginas direto ao servidor, o que é mais rápido em sites públicos grandes, mas eles não enxergam páginas que exigem o seu login ou que são montadas no navegador."
               ]
             },
             {
@@ -2506,7 +2506,7 @@
               "t": "text",
               "h": "网站有数千页时",
               "p": [
-                "Grab All Files 在浏览器中逐页读取每个页面。因此它能保存需要登录的页面和 JavaScript 页面。但有几千页的网站会花很长时间。如果您需要几千页，或只想重新下载上次之后有变化的文件，请使用桌面版网站复制工具。这类程序直接向服务器请求页面，对大型公开网站更快，但看不到需要您登录的页面或在浏览器中生成的页面。"
+                "Grab All Files 在浏览器中逐页读取每个页面。因此它能保存需要登录的页面和 JavaScript 页面。但有几千页的网站会花很长时间。如果您需要几千页，或想定期自动同步整个网站的更改，请使用桌面版网站复制工具。这类程序直接向服务器请求页面，对大型公开网站更快，但看不到需要您登录的页面或在浏览器中生成的页面。"
               ]
             },
             {
@@ -2693,7 +2693,7 @@
               "t": "text",
               "h": "網站有數千頁時",
               "p": [
-                "Grab All Files 會在瀏覽器中逐頁讀取每個頁面。因此它能儲存登入後的頁面和 JavaScript 頁面。不過，數千頁的網站會需要很長的時間。如果您需要處理數千頁，或想只重新下載上次之後有變動的檔案，請使用桌面版的網站複製軟體。這類軟體直接向伺服器要求頁面，處理大型公開網站比較快，但看不到需要您登入或在瀏覽器中才會產生的頁面。"
+                "Grab All Files 會在瀏覽器中逐頁讀取每個頁面。因此它能儲存登入後的頁面和 JavaScript 頁面。不過，數千頁的網站會需要很長的時間。如果您需要處理數千頁，或想定期自動同步整個網站的變更，請使用桌面版的網站複製軟體。這類軟體直接向伺服器要求頁面，處理大型公開網站比較快，但看不到需要您登入或在瀏覽器中才會產生的頁面。"
               ]
             },
             {
@@ -4088,7 +4088,7 @@
               "items": [
                 "開啟網站的首頁，或您關心的區段的索引頁。如果頁面需要登入，請先在同一個瀏覽器中登入。",
                 "開啟 Grab All Files，切換到「將網頁合併為 HTML」，並選擇收集來源：頁面的連結、網站地圖、相同的路徑，或貼上的網址清單。檢查候選清單，移除不想讀取的頁面。",
-                "在輸出設定中，開啟「AI分析資料（附出處的Markdown）」並選擇輸出格式。「主要本文（預設）」會保留文章內容，並排除選單和廣告。",
+                "在輸出設定中，開啟「AI分析資料（附出處的Markdown）」並選擇輸出格式。「主要內文（預設）」會保留文章內容，並排除選單和廣告。",
                 "執行收集。完成後，按「儲存AI分析ZIP」或「儲存為單一Markdown」。「複製給AI的提示詞」會複製一段現成的提示詞，可直接貼到聊天中。",
                 "自己開啟 NotebookLM、ChatGPT、Claude 或其他服務，加入檔案並貼上提示詞。閱讀回答時，請對照它所引用頁面的 source_url 和 captured_at 加以核對。"
               ]
@@ -5833,7 +5833,7 @@
               "items": [
                 "Write down the start pages: the home page, the document library, the news archive, the contact page.",
                 "Sign in first if part of the site is for members. If the session expires during a long run, the run pauses. Sign in again and press Resume. Pages already saved stay.",
-                "Count the linked documents early. On Free, linked files are saved 10 per run, with a button on the result screen for the rest, so a library of hundreds of files takes several rounds. Pro saves all of them in one run.",
+                "Count the linked documents early. On Free, linked files are saved 10 per run, with a button on the result screen for the rest, so a library of hundreds of files takes several rounds. On Free, new file saves pause for 1 hour after 30 successful saves in the last hour, counting the scanner and files linked from collected pages together. Pro saves all of them in one run.",
                 "Open the saved copy with the network off. Click through a few pages and check that the links between saved pages open the saved files.",
                 "Keep the date. With “Keep the original look” and “HTML with contents and search”, the source URL and capture time appear under each page’s title."
               ]
@@ -5981,7 +5981,7 @@
               "items": [
                 "起点にするページを書き出します。トップページ、資料の置き場、お知らせの一覧、連絡先のページなど。",
                 "会員向けの部分があるなら、先にログインします。長い処理の途中でログインが切れると一時停止するので、ログインし直して「再開」を押します。保存済みのページは残ります。",
-                "リンク先の文書の数を早めに数えます。無料ではリンク先ファイルを1回10件ずつ保存し、残りは結果画面のボタンで続けるので、数百件の資料があれば何回かに分かれます。Pro は1回ですべて保存します。",
+                "リンク先の文書の数を早めに数えます。無料ではリンク先ファイルを1回10件ずつ保存し、残りは結果画面のボタンで続けるので、数百件の資料があれば何回かに分かれます。無料プランでは、スキャナーとページ収集のリンク先で保存に成功したファイルが直近1時間で計30件に達すると、新たなファイルの保存を1時間休止します。Pro は1回ですべて保存します。",
                 "保存したコピーを、ネットワークを切って開きます。いくつかのページをたどり、保存したページ同士のリンクが保存したファイルを開くことを確かめます。",
                 "日付を残します。「元の見た目のまま」の「目次・検索付きHTML」では、各ページのタイトルの下に、元の URL と取得日時が出ます。"
               ]
@@ -6129,7 +6129,7 @@
               "items": [
                 "Anota las páginas de partida: la página de inicio, la biblioteca de documentos, el archivo de noticias, la página de contacto.",
                 "Inicia sesión antes si una parte del sitio es para socios. Si la sesión caduca durante una ejecución larga, la ejecución se detiene. Vuelve a iniciar sesión y pulsa Reanudar. Las páginas ya guardadas se conservan.",
-                "Cuenta pronto los documentos enlazados. Con el plan gratuito, los archivos enlazados se guardan de 10 en 10 por ejecución, con un botón en la pantalla de resultados para el resto, así que una biblioteca de cientos de archivos requiere varias rondas. Pro los guarda todos en una sola ejecución.",
+                "Cuenta pronto los documentos enlazados. Con el plan gratuito, los archivos enlazados se guardan de 10 en 10 por ejecución, con un botón en la pantalla de resultados para el resto, así que una biblioteca de cientos de archivos requiere varias rondas. En el plan gratuito, al guardar correctamente 30 archivos en la última hora entre el escáner y los enlaces de las páginas recopiladas, se pausa el guardado de nuevos archivos durante 1 hora. Pro los guarda todos en una sola ejecución.",
                 "Abre la copia guardada sin conexión a la red. Navega por unas cuantas páginas y comprueba que los enlaces entre las páginas guardadas abren los archivos guardados.",
                 "Conserva la fecha. Con «Mantener el aspecto original» y «HTML con índice y búsqueda», la URL de origen y la hora de captura aparecen bajo el título de cada página."
               ]
@@ -6277,7 +6277,7 @@
               "items": [
                 "Notez les pages de départ : l’accueil, la bibliothèque de documents, les archives d’actualités, la page de contact.",
                 "Connectez-vous d’abord si une partie du site est réservée aux membres. Si la session expire pendant un long passage, le passage se met en pause. Reconnectez-vous et cliquez sur « Reprendre ». Les pages déjà enregistrées sont conservées.",
-                "Comptez tôt les documents liés. Avec la version gratuite, les fichiers liés sont enregistrés par 10 par passage, avec un bouton sur l’écran de résultat pour le reste. Une bibliothèque de centaines de fichiers demande donc plusieurs tours. Pro les enregistre tous en un seul passage.",
+                "Comptez tôt les documents liés. Avec la version gratuite, les fichiers liés sont enregistrés par 10 par passage, avec un bouton sur l’écran de résultat pour le reste. Une bibliothèque de centaines de fichiers demande donc plusieurs tours. Avec la version gratuite, après 30 fichiers enregistrés avec succès en une heure, scanner et liens des pages collectées confondus, l’enregistrement de nouveaux fichiers est suspendu pendant 1 heure. Pro les enregistre tous en un seul passage.",
                 "Ouvrez la copie enregistrée avec le réseau coupé. Parcourez quelques pages et vérifiez que les liens entre les pages enregistrées ouvrent les fichiers enregistrés.",
                 "Gardez la date. Avec « Garder l’apparence d’origine » et « HTML avec sommaire et recherche », l’URL source et l’heure de capture apparaissent sous le titre de chaque page."
               ]
@@ -6425,7 +6425,7 @@
               "items": [
                 "Notieren Sie die Startseiten: die Startseite, die Dokumentenbibliothek, das Nachrichtenarchiv, die Kontaktseite.",
                 "Melden Sie sich zuerst an, wenn ein Teil der Website Mitgliedern vorbehalten ist. Läuft die Sitzung während eines langen Durchlaufs ab, pausiert der Durchlauf. Melden Sie sich erneut an und drücken Sie „Fortsetzen“. Bereits gespeicherte Seiten bleiben erhalten.",
-                "Zählen Sie die verlinkten Dokumente früh. Kostenlos werden verlinkte Dateien zu 10 pro Durchlauf gespeichert, für den Rest gibt es auf dem Ergebnisbildschirm eine Schaltfläche. Eine Bibliothek mit Hunderten Dateien braucht daher mehrere Runden. Pro speichert alle in einem Durchlauf.",
+                "Zählen Sie die verlinkten Dokumente früh. Kostenlos werden verlinkte Dateien zu 10 pro Durchlauf gespeichert, für den Rest gibt es auf dem Ergebnisbildschirm eine Schaltfläche. Eine Bibliothek mit Hunderten Dateien braucht daher mehrere Runden. Im kostenlosen Tarif pausiert das Speichern neuer Dateien für 1 Stunde, sobald in der letzten Stunde insgesamt 30 Dateien über den Scanner und die Links gesammelter Seiten erfolgreich gespeichert wurden. Pro speichert alle in einem Durchlauf.",
                 "Öffnen Sie die gespeicherte Kopie ohne Netzwerk. Klicken Sie ein paar Seiten durch und prüfen Sie, ob die Links zwischen gespeicherten Seiten die gespeicherten Dateien öffnen.",
                 "Halten Sie das Datum fest. Mit „Ursprüngliches Aussehen behalten“ und „HTML mit Inhaltsverzeichnis und Suche“ erscheinen die Quell-URL und der Erfassungszeitpunkt unter dem Titel jeder Seite."
               ]
@@ -6573,7 +6573,7 @@
               "items": [
                 "Annota le pagine di partenza: la home page, la biblioteca dei documenti, l’archivio delle notizie, la pagina dei contatti.",
                 "Accedi prima se una parte del sito è riservata agli iscritti. Se la sessione scade durante un’esecuzione lunga, l’esecuzione si ferma. Accedi di nuovo e premi «Riprendi». Le pagine già salvate restano.",
-                "Conta presto i documenti collegati. Nella versione gratuita i file collegati vengono salvati 10 per esecuzione, con un pulsante nella schermata del risultato per il resto, quindi una biblioteca di centinaia di file richiede più passaggi. Pro li salva tutti in un’unica esecuzione.",
+                "Conta presto i documenti collegati. Nella versione gratuita i file collegati vengono salvati 10 per esecuzione, con un pulsante nella schermata del risultato per il resto, quindi una biblioteca di centinaia di file richiede più passaggi. Nel piano gratuito, dopo 30 file salvati correttamente nell’ultima ora tra scanner e collegamenti delle pagine raccolte, il salvataggio di nuovi file si ferma per 1 ora. Pro li salva tutti in un’unica esecuzione.",
                 "Apri la copia salvata con la rete spenta. Naviga tra alcune pagine e controlla che i link tra le pagine salvate aprano i file salvati.",
                 "Conserva la data. Con «Mantieni l’aspetto originale» e «HTML con indice e ricerca», l’URL di origine e il momento di acquisizione compaiono sotto il titolo di ogni pagina."
               ]
@@ -6721,7 +6721,7 @@
               "items": [
                 "시작 페이지를 적어 둡니다. 홈 페이지, 자료실, 뉴스 아카이브, 연락처 페이지입니다.",
                 "사이트 일부가 회원 전용이라면 먼저 로그인합니다. 긴 작업 도중 세션이 만료되면 작업이 일시 정지되므로, 다시 로그인한 뒤 “재개”를 누릅니다. 이미 저장한 페이지는 남아 있습니다.",
-                "링크된 문서의 수는 일찍 세어 둡니다. 무료는 링크된 파일을 1회 10개씩 저장하고 나머지는 결과 화면의 버튼으로 이어 가므로, 수백 개 파일이 있는 자료실이라면 여러 번 나누어 해야 합니다. Pro는 한 번에 모두 저장합니다.",
+                "링크된 문서의 수는 일찍 세어 둡니다. 무료는 링크된 파일을 1회 10개씩 저장하고 나머지는 결과 화면의 버튼으로 이어 가므로, 수백 개 파일이 있는 자료실이라면 여러 번 나누어 해야 합니다. 무료 플랜에서는 최근 1시간 동안 스캐너와 수집한 페이지의 링크에서 저장에 성공한 파일이 총 30개에 이르면 새 파일 저장이 1시간 동안 중지됩니다. Pro는 한 번에 모두 저장합니다.",
                 "네트워크를 끈 상태에서 저장한 사본을 열어 봅니다. 몇 페이지를 클릭해 보며 저장한 페이지끼리의 링크가 저장된 파일을 여는지 확인합니다.",
                 "날짜를 남겨 둡니다. “원래 모양 그대로”와 “목차·검색 기능이 있는 HTML”을 쓰면 각 페이지 제목 아래에 출처 URL과 수집 시각이 표시됩니다."
               ]
@@ -6869,7 +6869,7 @@
               "items": [
                 "Anote as páginas de partida: a página inicial, a biblioteca de documentos, o arquivo de notícias, a página de contato.",
                 "Entre primeiro no site se parte dele for para membros. Se a sessão expirar durante uma execução longa, a execução pausa. Entre de novo e clique em Retomar. As páginas já salvas permanecem.",
-                "Conte os documentos vinculados logo no início. No plano gratuito, os arquivos vinculados são salvos 10 por execução, com um botão na tela de resultado para o restante, então uma biblioteca de centenas de arquivos exige várias rodadas. O Pro salva todos em uma única execução.",
+                "Conte os documentos vinculados logo no início. No plano gratuito, os arquivos vinculados são salvos 10 por execução, com um botão na tela de resultado para o restante, então uma biblioteca de centenas de arquivos exige várias rodadas. No plano gratuito, ao salvar com sucesso 30 arquivos na última hora, somando a varredura e os links das páginas coletadas, o salvamento de novos arquivos fica pausado por 1 hora. O Pro salva todos em uma única execução.",
                 "Abra a cópia salva com a rede desligada. Clique em algumas páginas e confira se os links entre as páginas salvas abrem os arquivos salvos.",
                 "Guarde a data. Com “Manter a aparência original” e “HTML com índice e pesquisa”, a URL de origem e a hora da captura aparecem sob o título de cada página."
               ]
@@ -7017,7 +7017,7 @@
               "items": [
                 "写下起始页面：首页、文档库、新闻存档、联系页面。",
                 "如果网站的一部分仅供会员使用，请先登录。如果长时间运行期间会话过期，运行会暂停。重新登录后按“继续”即可。已保存的页面会保留。",
-                "尽早统计链接的文档数量。免费版每次保存 10 个已链接的文件，其余的可通过结果画面上的按钮继续，因此有数百个文件的文档库需要分几轮完成。Pro 一次就能全部保存。",
+                "尽早统计链接的文档数量。免费版每次保存 10 个已链接的文件，其余的可通过结果页面上的按钮继续，因此有数百个文件的文档库需要分几轮完成。免费版在最近 1 小时内通过扫描器和已收集页面的链接合计成功保存 30 个文件后，会暂停保存新文件 1 小时。Pro 一次就能全部保存。",
                 "断开网络后打开保存的副本。点开几个页面，检查已保存页面之间的链接是否会打开保存的文件。",
                 "记下日期。使用“保持原样”和“带目录和搜索的HTML”时，来源网址和获取时间会显示在每个页面标题的下方。"
               ]
@@ -7165,7 +7165,7 @@
               "items": [
                 "寫下起點頁面：首頁、文件庫、新聞存檔、聯絡頁面。",
                 "如果網站有一部分是會員專屬，請先登入。如果長時間執行期間登入工作階段過期，執行會暫停。請重新登入後按「繼續」。已儲存的頁面會保留。",
-                "及早計算連結的文件數量。免費版每次執行儲存 10 個連結的檔案，其餘的可在結果畫面按按鈕繼續儲存，因此有數百個檔案的文件庫需要進行好幾輪。Pro 一次就能全部儲存。",
+                "及早計算連結的文件數量。免費版每次執行儲存 10 個連結的檔案，其餘的可在結果畫面按按鈕繼續儲存，因此有數百個檔案的文件庫需要進行好幾輪。免費版在最近 1 小時內透過掃描器和已收集頁面的連結合計成功儲存 30 個檔案後，會暫停儲存新檔案 1 小時。Pro 一次就能全部儲存。",
                 "關閉網路後開啟儲存的副本。點擊幾個頁面，確認已儲存頁面之間的連結會開啟已儲存的檔案。",
                 "記下日期。使用「保持原樣」和「附目錄及搜尋的HTML」時，來源網址與擷取時間會顯示在每個頁面標題的下方。"
               ]
@@ -8735,7 +8735,7 @@
             },
             {
               "q": "How many Office files can I save for free?",
-              "a": "On a page with 50 forms, Free saves them in five rounds of 10: select the next ones and press save again. Pro saves all 50 at once."
+              "a": "For 50 forms, select and save 10 at a time on Free, for a minimum of five batches. On Free, new file saves pause for 1 hour after 30 successful saves in the last hour, counting the scanner and files linked from collected pages together. Pro saves all 50 at once."
             },
             {
               "q": "Can it save Office files together with the web pages that link to them?",
@@ -8877,7 +8877,7 @@
             },
             {
               "q": "無料では Office 文書を何件まで保存できますか？",
-              "a": "様式が50件並ぶページなら、無料は10件ずつ5回に分けて保存します。次のファイルを選んで、もう一度保存を押します。Pro は50件を一度に保存します。"
+              "a": "様式50件をすべて保存する場合、無料では10件ずつ選び、最短5回に分けて保存します。無料プランでは、スキャナーとページ収集のリンク先で保存に成功したファイルが直近1時間で計30件に達すると、新たなファイルの保存を1時間休止します。Pro は50件を一度に保存します。"
             },
             {
               "q": "Office 文書を、リンク元の Web ページと一緒に保存できますか？",
@@ -9019,7 +9019,7 @@
             },
             {
               "q": "¿Cuántos archivos Office puedo guardar gratis?",
-              "a": "En una página con 50 formularios, el plan gratuito los guarda en cinco tandas de 10: selecciona los siguientes y vuelve a pulsar guardar. Pro guarda los 50 de una vez."
+              "a": "Para guardar 50 formularios con el plan gratuito, selecciona y guarda 10 a la vez en un mínimo de cinco tandas. En el plan gratuito, al guardar correctamente 30 archivos en la última hora entre el escáner y los enlaces de las páginas recopiladas, se pausa el guardado de nuevos archivos durante 1 hora. Pro guarda los 50 de una vez."
             },
             {
               "q": "¿Puede guardar los archivos Office junto con las páginas web que los enlazan?",
@@ -9161,7 +9161,7 @@
             },
             {
               "q": "Combien de fichiers Office puis-je enregistrer gratuitement ?",
-              "a": "Sur une page de 50 formulaires, la version gratuite les enregistre en cinq fois 10 : sélectionnez les suivants et appuyez de nouveau sur enregistrer. Pro enregistre les 50 d’un coup."
+              "a": "Pour 50 formulaires, sélectionnez et enregistrez 10 fichiers à la fois avec la version gratuite, soit au moins cinq lots. Avec la version gratuite, après 30 fichiers enregistrés avec succès en une heure, scanner et liens des pages collectées confondus, l’enregistrement de nouveaux fichiers est suspendu pendant 1 heure. Pro enregistre les 50 d’un coup."
             },
             {
               "q": "Peut-il enregistrer les fichiers Office avec les pages web qui y renvoient ?",
@@ -9303,7 +9303,7 @@
             },
             {
               "q": "Wie viele Office-Dateien kann ich kostenlos speichern?",
-              "a": "Bei einer Seite mit 50 Formularen speichert die kostenlose Version sie in fünf Runden zu je 10: die nächsten auswählen und erneut speichern. Pro speichert alle 50 auf einmal."
+              "a": "Für 50 Formulare wählen und speichern Sie im kostenlosen Tarif jeweils 10 Dateien in mindestens fünf Durchgängen. Im kostenlosen Tarif pausiert das Speichern neuer Dateien für 1 Stunde, sobald in der letzten Stunde insgesamt 30 Dateien über den Scanner und die Links gesammelter Seiten erfolgreich gespeichert wurden. Pro speichert alle 50 auf einmal."
             },
             {
               "q": "Kann es Office-Dateien zusammen mit den Webseiten speichern, die auf sie verlinken?",
@@ -9445,7 +9445,7 @@
             },
             {
               "q": "Quanti file Office posso salvare gratis?",
-              "a": "In una pagina con 50 moduli, la versione gratuita li salva in cinque tornate da 10: seleziona i successivi e premi di nuovo il pulsante di salvataggio. Pro salva tutti i 50 in una volta."
+              "a": "Per 50 moduli, con la versione gratuita seleziona e salva 10 file alla volta, in almeno cinque passaggi. Nel piano gratuito, dopo 30 file salvati correttamente nell’ultima ora tra scanner e collegamenti delle pagine raccolte, il salvataggio di nuovi file si ferma per 1 ora. Pro salva tutti i 50 in una volta."
             },
             {
               "q": "Posso salvare i file Office insieme alle pagine web che li collegano?",
@@ -9587,7 +9587,7 @@
             },
             {
               "q": "무료로 Office 파일을 몇 개까지 저장할 수 있나요?",
-              "a": "서식이 50개 있는 페이지라면 무료는 10개씩 다섯 번에 나누어 저장합니다. 다음 파일을 선택하고 저장을 다시 누르면 됩니다. Pro는 50개를 한 번에 저장합니다."
+              "a": "서식 50개를 모두 저장하려면 무료 플랜에서 10개씩 선택해 최소 다섯 번 저장해야 합니다. 무료 플랜에서는 최근 1시간 동안 스캐너와 수집한 페이지의 링크에서 저장에 성공한 파일이 총 30개에 이르면 새 파일 저장이 1시간 동안 중지됩니다. Pro는 50개를 한 번에 저장합니다."
             },
             {
               "q": "Office 파일을 그것을 링크한 웹 페이지와 함께 저장할 수 있나요?",
@@ -9729,7 +9729,7 @@
             },
             {
               "q": "Quantos arquivos do Office posso salvar no plano gratuito?",
-              "a": "Em uma página com 50 formulários, o plano gratuito os salva em cinco rodadas de 10: selecione os próximos e clique em salvar de novo. O Pro salva os 50 de uma vez."
+              "a": "Para salvar 50 formulários no plano gratuito, selecione e salve 10 por vez em pelo menos cinco lotes. No plano gratuito, ao salvar com sucesso 30 arquivos na última hora, somando a varredura e os links das páginas coletadas, o salvamento de novos arquivos fica pausado por 1 hora. O Pro salva os 50 de uma vez."
             },
             {
               "q": "Ele salva os arquivos do Office junto com as páginas que têm links para eles?",
@@ -9821,7 +9821,7 @@
                 [
                   "继续保存",
                   "免费版：选择接下来的文件，再按一次保存",
-                  "免费版可用结果画面上的按钮保存接下来的文件。Pro 在同一次操作中全部保存。"
+                  "免费版可用结果页面上的按钮保存接下来的文件。Pro 在同一次操作中全部保存。"
                 ],
                 [
                   "适合的用途",
@@ -9871,7 +9871,7 @@
             },
             {
               "q": "免费版可以保存多少个 Office 文件？",
-              "a": "如果页面上有 50 个表格，免费版分五轮、每轮 10 个保存：选择接下来的文件，再按一次保存。Pro 可一次保存全部 50 个。"
+              "a": "免费版每次最多选择并保存 10 个表格，保存全部 50 个至少需要五次。免费版在最近 1 小时内通过扫描器和已收集页面的链接合计成功保存 30 个文件后，会暂停保存新文件 1 小时。Pro 可一次保存全部 50 个。"
             },
             {
               "q": "能把 Office 文件和链接它们的网页一起保存吗？",
@@ -10013,7 +10013,7 @@
             },
             {
               "q": "免費版可以儲存多少個 Office 檔案？",
-              "a": "在有 50 份表單的頁面上，免費版會分五次、每次 10 個儲存：選取接下來的檔案，再按一次儲存。Pro 會一次儲存全部 50 個。"
+              "a": "免費版每次最多選取並儲存 10 份表單，儲存全部 50 份至少需要五次。免費版在最近 1 小時內透過掃描器和已收集頁面的連結合計成功儲存 30 個檔案後，會暫停儲存新檔案 1 小時。Pro 會一次儲存全部 50 個。"
             },
             {
               "q": "可以把 Office 檔案與連結它們的網頁一起儲存嗎？",
@@ -13178,7 +13178,7 @@
             },
             {
               "q": "How many files can go into one ZIP for free?",
-              "a": "10. A set of 30 reports becomes three ZIP files of 10: select the next 10 and press ZIP again."
+              "a": "10. A set of 30 reports becomes three ZIP files of 10: select the next 10 and press ZIP again. On Free, new file saves pause for 1 hour after 30 successful saves in the last hour, counting the scanner and files linked from collected pages together."
             },
             {
               "q": "What is the biggest ZIP it can make?",
@@ -13327,7 +13327,7 @@
             },
             {
               "q": "無料では、1つの ZIP に何件入れられますか？",
-              "a": "10件です。30件ある報告書なら、10件ずつ3つの ZIP ファイルになります。次の10件を選んで、もう一度 ZIP を押します。"
+              "a": "10件です。30件ある報告書なら、10件ずつ3つの ZIP ファイルになります。次の10件を選んで、もう一度 ZIP を押します。無料プランでは、スキャナーとページ収集のリンク先で保存に成功したファイルが直近1時間で計30件に達すると、新たなファイルの保存を1時間休止します。"
             },
             {
               "q": "作れる ZIP の最大サイズは？",
@@ -13476,7 +13476,7 @@
             },
             {
               "q": "¿Cuántos archivos caben en un ZIP con el plan gratuito?",
-              "a": "10. Un conjunto de 30 informes se convierte en tres ZIP de 10: selecciona los 10 siguientes y vuelve a pulsar ZIP."
+              "a": "10. Un conjunto de 30 informes se convierte en tres ZIP de 10: selecciona los 10 siguientes y vuelve a pulsar ZIP. En el plan gratuito, al guardar correctamente 30 archivos en la última hora entre el escáner y los enlaces de las páginas recopiladas, se pausa el guardado de nuevos archivos durante 1 hora."
             },
             {
               "q": "¿Cuál es el ZIP más grande que puede crear?",
@@ -13625,7 +13625,7 @@
             },
             {
               "q": "Combien de fichiers peut contenir un ZIP en version gratuite ?",
-              "a": "10. Un lot de 30 rapports donne trois fichiers ZIP de 10 : sélectionnez les 10 suivants et appuyez de nouveau sur ZIP."
+              "a": "10. Un lot de 30 rapports donne trois fichiers ZIP de 10 : sélectionnez les 10 suivants et appuyez de nouveau sur ZIP. Avec la version gratuite, après 30 fichiers enregistrés avec succès en une heure, scanner et liens des pages collectées confondus, l’enregistrement de nouveaux fichiers est suspendu pendant 1 heure."
             },
             {
               "q": "Quel est le plus gros ZIP possible ?",
@@ -13774,7 +13774,7 @@
             },
             {
               "q": "Wie viele Dateien passen kostenlos in eine ZIP?",
-              "a": "10. Aus 30 Berichten werden drei ZIP-Dateien mit je 10: Wählen Sie die nächsten 10 aus und drücken Sie erneut „ZIP“."
+              "a": "10. Aus 30 Berichten werden drei ZIP-Dateien mit je 10: Wählen Sie die nächsten 10 aus und drücken Sie erneut „ZIP“. Im kostenlosen Tarif pausiert das Speichern neuer Dateien für 1 Stunde, sobald in der letzten Stunde insgesamt 30 Dateien über den Scanner und die Links gesammelter Seiten erfolgreich gespeichert wurden."
             },
             {
               "q": "Wie groß darf eine ZIP höchstens sein?",
@@ -13923,7 +13923,7 @@
             },
             {
               "q": "Quanti file possono entrare in uno ZIP gratis?",
-              "a": "10. Un insieme di 30 report diventa tre file ZIP da 10: seleziona i 10 successivi e premi di nuovo ZIP."
+              "a": "10. Un insieme di 30 report diventa tre file ZIP da 10: seleziona i 10 successivi e premi di nuovo ZIP. Nel piano gratuito, dopo 30 file salvati correttamente nell’ultima ora tra scanner e collegamenti delle pagine raccolte, il salvataggio di nuovi file si ferma per 1 ora."
             },
             {
               "q": "Qual è lo ZIP più grande che può creare?",
@@ -14072,7 +14072,7 @@
             },
             {
               "q": "무료로 ZIP 하나에 몇 개까지 넣을 수 있나요?",
-              "a": "10개입니다. 보고서 30개라면 10개짜리 ZIP 세 개가 됩니다. 다음 10개를 선택해 ZIP을 다시 누르세요."
+              "a": "10개입니다. 보고서 30개라면 10개짜리 ZIP 세 개가 됩니다. 다음 10개를 선택해 ZIP을 다시 누르세요. 무료 플랜에서는 최근 1시간 동안 스캐너와 수집한 페이지의 링크에서 저장에 성공한 파일이 총 30개에 이르면 새 파일 저장이 1시간 동안 중지됩니다."
             },
             {
               "q": "만들 수 있는 가장 큰 ZIP은 얼마인가요?",
@@ -14221,7 +14221,7 @@
             },
             {
               "q": "Quantos arquivos cabem em um ZIP no plano gratuito?",
-              "a": "10. Um conjunto de 30 relatórios vira três arquivos ZIP de 10: selecione os próximos 10 e clique em ZIP de novo."
+              "a": "10. Um conjunto de 30 relatórios vira três arquivos ZIP de 10: selecione os próximos 10 e clique em ZIP de novo. No plano gratuito, ao salvar com sucesso 30 arquivos na última hora, somando a varredura e os links das páginas coletadas, o salvamento de novos arquivos fica pausado por 1 hora."
             },
             {
               "q": "Qual é o maior ZIP que ele consegue fazer?",
@@ -14370,7 +14370,7 @@
             },
             {
               "q": "免费版一个 ZIP 里最多可以放多少个文件？",
-              "a": "10 个。30 份报告会变成三个各含 10 个文件的 ZIP：选择接下来的 10 个，再按一次 ZIP。"
+              "a": "10 个。30 份报告会变成三个各含 10 个文件的 ZIP：选择接下来的 10 个，再按一次 ZIP。免费版在最近 1 小时内通过扫描器和已收集页面的链接合计成功保存 30 个文件后，会暂停保存新文件 1 小时。"
             },
             {
               "q": "能生成的最大 ZIP 是多大？",
@@ -14519,7 +14519,7 @@
             },
             {
               "q": "免費版一個 ZIP 最多能放幾個檔案？",
-              "a": "10 個。30 份報告會變成每個 10 個檔案的三個 ZIP：選取接下來的 10 個，再按一次 ZIP 即可。"
+              "a": "10 個。30 份報告會變成每個 10 個檔案的三個 ZIP：選取接下來的 10 個，再按一次 ZIP 即可。免費版在最近 1 小時內透過掃描器和已收集頁面的連結合計成功儲存 30 個檔案後，會暫停儲存新檔案 1 小時。"
             },
             {
               "q": "最大能製作多大的 ZIP？",
@@ -19278,7 +19278,7 @@
           "faq": [
             {
               "q": "Can I download all search results as PDFs?",
-              "a": "Most of the PDFs the scan finds on the pages it reads can be saved. PDFs behind DRM or inside a browser's built-in PDF viewer cannot. On Free, one save takes 10 selected files, so a long result list goes in rounds. Pro has no limit per save and can scroll and follow “Next” pages. For very large sets, use the provider's bulk download or API."
+              "a": "Most of the PDFs the scan finds on the pages it reads can be saved. PDFs behind DRM or inside a browser's built-in PDF viewer cannot. On Free, one save takes 10 selected files, so a long result list goes in rounds. Pro has no limit per save and can scroll and follow “Next” pages. For very large sets, use the provider's bulk download or API. On Free, new file saves pause for 1 hour after 30 successful saves in the last hour, counting the scanner and files linked from collected pages together."
             },
             {
               "q": "Will the PDFs be named by title?",
@@ -19428,7 +19428,7 @@
           "faq": [
             {
               "q": "検索結果をすべて PDF で保存できますか？",
-              "a": "スキャンが読んだページで見つかった PDF の多くは保存できます。DRM がかかったものや、ブラウザ内蔵の PDF ビューアの中のものは保存できません。無料プランは 1 回の保存で選んだ 10 件までなので、長い結果は何回かに分けます。Pro は 1 回の件数に上限がなく、自動スクロールと「次へ」のページもたどれます。とても大きな件数は、提供元の一括ダウンロードや API を使ってください。"
+              "a": "スキャンが読んだページで見つかった PDF の多くは保存できます。DRM がかかったものや、ブラウザ内蔵の PDF ビューアの中のものは保存できません。無料プランは 1 回の保存で選んだ 10 件までなので、長い結果は何回かに分けます。Pro は 1 回の件数に上限がなく、自動スクロールと「次へ」のページもたどれます。とても大きな件数は、提供元の一括ダウンロードや API を使ってください。無料プランでは、スキャナーとページ収集のリンク先で保存に成功したファイルが直近1時間で計30件に達すると、新たなファイルの保存を1時間休止します。"
             },
             {
               "q": "PDF をタイトルで名前付けできますか？",
@@ -19578,7 +19578,7 @@
           "faq": [
             {
               "q": "¿Puedo descargar como PDF todos los resultados de una búsqueda?",
-              "a": "La mayoría de los PDF que el escaneo encuentra en las páginas que lee se pueden guardar. Los PDF con DRM o dentro del visor de PDF integrado del navegador no. En el plan gratuito, cada guardado admite 10 archivos seleccionados, así que una lista larga se guarda por tandas. Pro no tiene límite por guardado y puede desplazarse y seguir las páginas «Siguiente». Para conjuntos muy grandes, usa la descarga masiva o la API del proveedor."
+              "a": "La mayoría de los PDF que el escaneo encuentra en las páginas que lee se pueden guardar. Los PDF con DRM o dentro del visor de PDF integrado del navegador no. En el plan gratuito, cada guardado admite 10 archivos seleccionados, así que una lista larga se guarda por tandas. Pro no tiene límite por guardado y puede desplazarse y seguir las páginas «Siguiente». Para conjuntos muy grandes, usa la descarga masiva o la API del proveedor. En el plan gratuito, al guardar correctamente 30 archivos en la última hora entre el escáner y los enlaces de las páginas recopiladas, se pausa el guardado de nuevos archivos durante 1 hora."
             },
             {
               "q": "¿Los PDF se nombrarán por título?",
@@ -19728,7 +19728,7 @@
           "faq": [
             {
               "q": "Puis-je télécharger tous les résultats de recherche en PDF ?",
-              "a": "La plupart des PDF que l’analyse trouve sur les pages lues peuvent être enregistrés. Ceux protégés par DRM ou ouverts dans la visionneuse PDF intégrée d’un navigateur ne le peuvent pas. En version gratuite, un enregistrement prend 10 fichiers sélectionnés, donc une longue liste de résultats se fait par tours. Pro n’a pas de limite par enregistrement et peut faire défiler et suivre les pages « Suivant ». Pour de très gros ensembles, utilisez le téléchargement en masse ou l’API du fournisseur."
+              "a": "La plupart des PDF que l’analyse trouve sur les pages lues peuvent être enregistrés. Ceux protégés par DRM ou ouverts dans la visionneuse PDF intégrée d’un navigateur ne le peuvent pas. En version gratuite, un enregistrement prend 10 fichiers sélectionnés, donc une longue liste de résultats se fait par tours. Pro n’a pas de limite par enregistrement et peut faire défiler et suivre les pages « Suivant ». Pour de très gros ensembles, utilisez le téléchargement en masse ou l’API du fournisseur. Avec la version gratuite, après 30 fichiers enregistrés avec succès en une heure, scanner et liens des pages collectées confondus, l’enregistrement de nouveaux fichiers est suspendu pendant 1 heure."
             },
             {
               "q": "Les PDF seront-ils nommés par titre ?",
@@ -19878,7 +19878,7 @@
           "faq": [
             {
               "q": "Kann ich alle Suchergebnisse als PDF herunterladen?",
-              "a": "Die meisten PDFs, die der Scan auf den gelesenen Seiten findet, lassen sich speichern. PDFs hinter DRM oder im integrierten PDF-Viewer eines Browsers nicht. In der kostenlosen Version nimmt ein Speichern 10 ausgewählte Dateien auf, eine lange Ergebnisliste geht also in Runden. Pro hat keine Grenze pro Speichern und kann scrollen und „Weiter“-Seiten folgen. Für sehr große Mengen nutzen Sie den Massendownload oder die API des Anbieters."
+              "a": "Die meisten PDFs, die der Scan auf den gelesenen Seiten findet, lassen sich speichern. PDFs hinter DRM oder im integrierten PDF-Viewer eines Browsers nicht. In der kostenlosen Version nimmt ein Speichern 10 ausgewählte Dateien auf, eine lange Ergebnisliste geht also in Runden. Pro hat keine Grenze pro Speichern und kann scrollen und „Weiter“-Seiten folgen. Für sehr große Mengen nutzen Sie den Massendownload oder die API des Anbieters. Im kostenlosen Tarif pausiert das Speichern neuer Dateien für 1 Stunde, sobald in der letzten Stunde insgesamt 30 Dateien über den Scanner und die Links gesammelter Seiten erfolgreich gespeichert wurden."
             },
             {
               "q": "Werden die PDFs nach Titel benannt?",
@@ -20028,7 +20028,7 @@
           "faq": [
             {
               "q": "Posso scaricare tutti i risultati di ricerca come PDF?",
-              "a": "La maggior parte dei PDF che la scansione trova nelle pagine che legge può essere salvata. I PDF protetti da DRM o dentro il visualizzatore PDF integrato di un browser no. Nella versione gratuita un salvataggio comprende 10 file selezionati, quindi un lungo elenco di risultati va a tornate. Pro non ha limiti per salvataggio e può scorrere e seguire le pagine «Avanti». Per insiemi molto grandi, usa il download di massa o l’API del fornitore."
+              "a": "La maggior parte dei PDF che la scansione trova nelle pagine che legge può essere salvata. I PDF protetti da DRM o dentro il visualizzatore PDF integrato di un browser no. Nella versione gratuita un salvataggio comprende 10 file selezionati, quindi un lungo elenco di risultati va a tornate. Pro non ha limiti per salvataggio e può scorrere e seguire le pagine «Avanti». Per insiemi molto grandi, usa il download di massa o l’API del fornitore. Nel piano gratuito, dopo 30 file salvati correttamente nell’ultima ora tra scanner e collegamenti delle pagine raccolte, il salvataggio di nuovi file si ferma per 1 ora."
             },
             {
               "q": "I PDF saranno rinominati col titolo?",
@@ -20178,7 +20178,7 @@
           "faq": [
             {
               "q": "검색 결과 전체를 PDF로 다운로드할 수 있나요?",
-              "a": "스캔이 읽는 페이지에서 찾은 PDF 대부분은 저장할 수 있습니다. DRM이 걸린 PDF나 브라우저 내장 PDF 뷰어 안의 PDF는 저장할 수 없습니다. 무료는 1회 저장에 선택한 10개이므로 긴 결과 목록은 여러 번에 나누어 저장하고, Pro는 저장당 제한이 없으며 스크롤하고 “다음” 페이지도 따라갑니다. 매우 큰 묶음은 제공처의 일괄 다운로드나 API를 쓰세요."
+              "a": "스캔이 읽는 페이지에서 찾은 PDF 대부분은 저장할 수 있습니다. DRM이 걸린 PDF나 브라우저 내장 PDF 뷰어 안의 PDF는 저장할 수 없습니다. 무료는 1회 저장에 선택한 10개이므로 긴 결과 목록은 여러 번에 나누어 저장하고, Pro는 저장당 제한이 없으며 스크롤하고 “다음” 페이지도 따라갑니다. 매우 큰 묶음은 제공처의 일괄 다운로드나 API를 쓰세요. 무료 플랜에서는 최근 1시간 동안 스캐너와 수집한 페이지의 링크에서 저장에 성공한 파일이 총 30개에 이르면 새 파일 저장이 1시간 동안 중지됩니다."
             },
             {
               "q": "PDF에 제목으로 이름이 붙나요?",
@@ -20328,7 +20328,7 @@
           "faq": [
             {
               "q": "Posso baixar todos os resultados de uma busca como PDFs?",
-              "a": "A maioria dos PDFs que a varredura encontra nas páginas que ela lê pode ser salva. PDFs protegidos por DRM ou dentro do visualizador de PDF embutido de um navegador não podem. No plano gratuito, um salvamento leva 10 arquivos selecionados, então uma lista longa de resultados vai em rodadas. O Pro não tem limite por salvamento e pode rolar e seguir páginas “Próximo”. Para conjuntos muito grandes, use o download em massa ou a API do provedor."
+              "a": "A maioria dos PDFs que a varredura encontra nas páginas que ela lê pode ser salva. PDFs protegidos por DRM ou dentro do visualizador de PDF embutido de um navegador não podem. No plano gratuito, um salvamento leva 10 arquivos selecionados, então uma lista longa de resultados vai em rodadas. O Pro não tem limite por salvamento e pode rolar e seguir páginas “Próximo”. Para conjuntos muito grandes, use o download em massa ou a API do provedor. No plano gratuito, ao salvar com sucesso 30 arquivos na última hora, somando a varredura e os links das páginas coletadas, o salvamento de novos arquivos fica pausado por 1 hora."
             },
             {
               "q": "Os PDFs serão nomeados pelo título?",
@@ -20478,7 +20478,7 @@
           "faq": [
             {
               "q": "能把所有搜索结果都下载为 PDF 吗？",
-              "a": "扫描在它读取的页面上找到的大部分 PDF 都可以保存。受 DRM 保护或位于浏览器内置 PDF 查看器中的 PDF 无法保存。使用免费版时，一次保存 10 个所选文件，因此很长的结果列表需要分几轮。Pro 每次保存没有上限，还可以滚动并跟随“下一个”页面。数量非常庞大时，请使用提供方的批量下载或 API。"
+              "a": "扫描在它读取的页面上找到的大部分 PDF 都可以保存。受 DRM 保护或位于浏览器内置 PDF 查看器中的 PDF 无法保存。使用免费版时，一次保存 10 个所选文件，因此很长的结果列表需要分几轮。Pro 每次保存没有上限，还可以滚动并跟随“下一个”页面。数量非常庞大时，请使用提供方的批量下载或 API。免费版在最近 1 小时内通过扫描器和已收集页面的链接合计成功保存 30 个文件后，会暂停保存新文件 1 小时。"
             },
             {
               "q": "PDF 会按标题命名吗？",
@@ -20628,7 +20628,7 @@
           "faq": [
             {
               "q": "可以把所有搜尋結果都下載成 PDF 嗎？",
-              "a": "掃描在所讀取頁面上找到的 PDF，大多數都能儲存。受 DRM 保護的 PDF，或位於瀏覽器內建 PDF 檢視器中的 PDF，則無法儲存。免費版每次儲存最多 10 個所選檔案，所以很長的結果清單需要分幾次進行。Pro 每次儲存沒有數量限制，並能自動捲動、追蹤「下一頁」。數量非常龐大時，請使用提供單位的批次下載或 API。"
+              "a": "掃描在所讀取頁面上找到的 PDF，大多數都能儲存。受 DRM 保護的 PDF，或位於瀏覽器內建 PDF 檢視器中的 PDF，則無法儲存。免費版每次儲存最多 10 個所選檔案，所以很長的結果清單需要分幾次進行。Pro 每次儲存沒有數量限制，並能自動捲動、追蹤「下一頁」。數量非常龐大時，請使用提供單位的批次下載或 API。免費版在最近 1 小時內透過掃描器和已收集頁面的連結合計成功儲存 30 個檔案後，會暫停儲存新檔案 1 小時。"
             },
             {
               "q": "PDF 可以用標題來命名嗎？",
@@ -22459,7 +22459,7 @@
             },
             {
               "q": "Is there a limit on the free plan?",
-              "a": "Free saves up to 10 selected files at a time, so a listing with 30 floor plans takes three rounds of selecting and saving. Pro removes the limit per save."
+              "a": "Free saves up to 10 selected files at a time, so a listing with 30 floor plans takes three rounds of selecting and saving. On Free, new file saves pause for 1 hour after 30 successful saves in the last hour, counting the scanner and files linked from collected pages together. Pro removes the limit per save."
             }
           ]
         },
@@ -22618,7 +22618,7 @@
             },
             {
               "q": "無料プランに制限はありますか？",
-              "a": "無料プランは 1 回に選んだ 10 件まで保存できます。図面が 30 枚ある物件なら、選んで保存する作業を 3 回行います。Pro は 1 回の件数の上限がありません。"
+              "a": "無料プランは 1 回に選んだ 10 件まで保存できます。図面が 30 枚ある物件なら、選んで保存する作業を 3 回行います。無料プランでは、スキャナーとページ収集のリンク先で保存に成功したファイルが直近1時間で計30件に達すると、新たなファイルの保存を1時間休止します。Pro は 1 回の件数の上限がありません。"
             }
           ]
         },
@@ -22777,7 +22777,7 @@
             },
             {
               "q": "¿Hay un límite en el plan gratuito?",
-              "a": "El plan gratuito guarda hasta 10 archivos seleccionados a la vez, así que un anuncio con 30 planos requiere tres rondas de selección y guardado. Pro elimina el límite por guardado."
+              "a": "El plan gratuito guarda hasta 10 archivos seleccionados a la vez, así que un anuncio con 30 planos requiere tres rondas de selección y guardado. En el plan gratuito, al guardar correctamente 30 archivos en la última hora entre el escáner y los enlaces de las páginas recopiladas, se pausa el guardado de nuevos archivos durante 1 hora. Pro elimina el límite por guardado."
             }
           ]
         },
@@ -22936,7 +22936,7 @@
             },
             {
               "q": "Y a-t-il une limite dans la version gratuite ?",
-              "a": "La version gratuite enregistre jusqu’à 10 fichiers sélectionnés à la fois : une annonce avec 30 plans d’étage demande donc trois tours de sélection et d’enregistrement. Pro supprime la limite par enregistrement."
+              "a": "La version gratuite enregistre jusqu’à 10 fichiers sélectionnés à la fois : une annonce avec 30 plans d’étage demande donc trois tours de sélection et d’enregistrement. Avec la version gratuite, après 30 fichiers enregistrés avec succès en une heure, scanner et liens des pages collectées confondus, l’enregistrement de nouveaux fichiers est suspendu pendant 1 heure. Pro supprime la limite par enregistrement."
             }
           ]
         },
@@ -23095,7 +23095,7 @@
             },
             {
               "q": "Gibt es in der kostenlosen Version eine Grenze?",
-              "a": "Die kostenlose Version speichert bis zu 10 ausgewählte Dateien auf einmal, ein Angebot mit 30 Grundrissen braucht also drei Runden aus Auswählen und Speichern. Pro hebt die Grenze pro Speichern auf."
+              "a": "Die kostenlose Version speichert bis zu 10 ausgewählte Dateien auf einmal, ein Angebot mit 30 Grundrissen braucht also drei Runden aus Auswählen und Speichern. Im kostenlosen Tarif pausiert das Speichern neuer Dateien für 1 Stunde, sobald in der letzten Stunde insgesamt 30 Dateien über den Scanner und die Links gesammelter Seiten erfolgreich gespeichert wurden. Pro hebt die Grenze pro Speichern auf."
             }
           ]
         },
@@ -23254,7 +23254,7 @@
             },
             {
               "q": "C’è un limite nella versione gratuita?",
-              "a": "La versione gratuita salva fino a 10 file selezionati per volta, quindi un annuncio con 30 planimetrie richiede tre tornate di selezione e salvataggio. Pro elimina il limite per salvataggio."
+              "a": "La versione gratuita salva fino a 10 file selezionati per volta, quindi un annuncio con 30 planimetrie richiede tre tornate di selezione e salvataggio. Nel piano gratuito, dopo 30 file salvati correttamente nell’ultima ora tra scanner e collegamenti delle pagine raccolte, il salvataggio di nuovi file si ferma per 1 ora. Pro elimina il limite per salvataggio."
             }
           ]
         },
@@ -23413,7 +23413,7 @@
             },
             {
               "q": "무료 플랜에 제한이 있나요?",
-              "a": "무료는 한 번에 선택한 파일 최대 10개를 저장하므로, 평면도가 30개인 매물은 선택하고 저장하는 일을 세 번 해야 합니다. Pro는 저장당 제한이 없습니다."
+              "a": "무료는 한 번에 선택한 파일 최대 10개를 저장하므로, 평면도가 30개인 매물은 선택하고 저장하는 일을 세 번 해야 합니다. 무료 플랜에서는 최근 1시간 동안 스캐너와 수집한 페이지의 링크에서 저장에 성공한 파일이 총 30개에 이르면 새 파일 저장이 1시간 동안 중지됩니다. Pro는 저장당 제한이 없습니다."
             }
           ]
         },
@@ -23572,7 +23572,7 @@
             },
             {
               "q": "Há um limite no plano gratuito?",
-              "a": "O plano gratuito salva até 10 arquivos selecionados por vez, então um anúncio com 30 plantas leva três rodadas de seleção e salvamento. O Pro remove o limite por salvamento."
+              "a": "O plano gratuito salva até 10 arquivos selecionados por vez, então um anúncio com 30 plantas leva três rodadas de seleção e salvamento. No plano gratuito, ao salvar com sucesso 30 arquivos na última hora, somando a varredura e os links das páginas coletadas, o salvamento de novos arquivos fica pausado por 1 hora. O Pro remove o limite por salvamento."
             }
           ]
         },
@@ -23731,7 +23731,7 @@
             },
             {
               "q": "免费版有限制吗？",
-              "a": "免费版一次最多保存 10 个所选文件，所以有 30 张户型图的房源需要分三轮选择和保存。Pro 取消每次保存的限制。"
+              "a": "免费版一次最多保存 10 个所选文件，所以有 30 张户型图的房源需要分三轮选择和保存。免费版在最近 1 小时内通过扫描器和已收集页面的链接合计成功保存 30 个文件后，会暂停保存新文件 1 小时。Pro 取消每次保存的限制。"
             }
           ]
         },
@@ -23760,7 +23760,7 @@
               "t": "art",
               "h": "檔案會存到哪裡",
               "p": [
-                "PDF 與圖片的儲存選項相同。請選擇符合您日後查找方式的資料夾分類。"
+                "PDF 與圖片的儲存選項相同。請選擇符合您日後尋找方式的資料夾分類。"
               ],
               "items": [
                 [
@@ -23890,7 +23890,7 @@
             },
             {
               "q": "免費版有限制嗎？",
-              "a": "免費版每次最多儲存 10 個所選檔案，所以刊登了 30 張平面圖的物件，需要選取與儲存三輪。Pro 取消每次儲存的上限。"
+              "a": "免費版每次最多儲存 10 個所選檔案，所以刊登了 30 張平面圖的物件，需要選取與儲存三輪。免費版在最近 1 小時內透過掃描器和已收集頁面的連結合計成功儲存 30 個檔案後，會暫停儲存新檔案 1 小時。Pro 取消每次儲存的上限。"
             }
           ]
         }
@@ -25323,7 +25323,7 @@
       "copy": {
         "en": {
           "title": "What Grab All Files can and cannot do: limits and unsupported pages | Grab All Files",
-          "desc": "The numbers in one table: 10 files per download on Free, a 1-hour pause after 30 files in an hour, 100,000 pages per crawl, 256 MB per ZIP. Plus what it cannot save.",
+          "desc": "The numbers in one table: 10 files per download on Free, a 1-hour pause after 30 files in total (bulk saves and files linked from saved pages) in an hour, 100,000 pages per crawl, 256 MB per ZIP. Plus what it cannot save.",
           "eyebrow": "Limits and fit",
           "h1": "What Grab All Files can and cannot do, with the numbers.",
           "lead": "Grab All Files is a browser extension for Chrome, Edge, and Firefox that finds files on web pages and saves pages as HTML. Below is a plain breakdown of its limits, how Free and Pro differ, and which pages or files call for a different kind of tool.",
@@ -25345,7 +25345,7 @@
                   "Files saved in one go (file downloader)",
                   "10 on Free, no cap on Pro",
                   "The files you select for one save: download, ZIP, PDF merge or CSV. On Free you select the next 10 and press the button again.",
-                  "This is the difference between the plans for the file downloader. Free also pauses saving for 1 hour after 30 files within an hour."
+                  "This is the difference between the plans for the file downloader. Free also pauses saving for 1 hour after 30 files in total (bulk saves and files linked from saved pages) within an hour."
                 ],
                 [
                   "Pages saved in one run (page collector)",
@@ -25355,9 +25355,9 @@
                 ],
                 [
                   "Linked files saved with the HTML",
-                  "10 per run on Free. All of them on Pro",
+                  "Free: 10 per run. Pro: up to the configured count.",
                   "PDF, Word, Excel and similar files that the saved pages link to. A button on the result screen saves the next batch.",
-                  "Pro has no count limit for linked files."
+                  "Pro removes the 10-file plan limit for files linked from saved pages. Each collection follows your linked-file settings and can collect up to 5,000 files. Enter 0 to use this maximum."
                 ],
                 [
                   "Pages in one crawl",
@@ -25393,10 +25393,10 @@
             },
             {
               "t": "text",
-              "h": "Pro has no file-count limit",
+              "h": "File download and page collection limits",
               "p": [
-                "Pro does not have a limit on how many files you download, and in “Combine pages into HTML” it saves all the linked files next to the HTML in one run: the PDFs and Office files that your saved pages point to. Free saves 10 of those per run. If more are linked, the result screen has a button for the next batch. Free also pauses saving for 1 hour after 30 files within an hour, and after 5 web pages within an hour. Pro has no pause.",
-                "Two other numbers are easy to confuse with it. 100,000 is the page limit of one crawl, and 100 is also the number of “Next” pages a Pro scan follows with the longest “Scroll time” setting. All three are separate settings."
+                "Bulk File Download has no plan-based file-count limit on Pro. Pro removes the 10-file plan limit for files linked from saved pages. Each collection follows your linked-file settings and can collect up to 5,000 files. Enter 0 to use this maximum. Free saves 10 of those per run. If more are linked, the result screen has a button for the next batch. Free also pauses saving for 1 hour after 30 files in total (bulk saves and files linked from saved pages) within an hour, and after 5 web pages within an hour. Pro has no pause.",
+                "Two other numbers are easy to confuse with the 100-page checkpoint in page collection. 100,000 is the page limit of one crawl, and 100 is also the number of “Next” pages a Pro file scan follows with the longest “Scroll time” setting. All three are separate settings."
               ]
             },
             {
@@ -25497,8 +25497,8 @@
                   "Ask the owner for the files, or use the publisher's bulk download or API."
                 ],
                 [
-                  "Thousands of pages, or only the files that changed since last time",
-                  "It works page by page inside the browser, so it is slow at that size and has no update-only mode.",
+                  "Copy thousands of pages or automatically sync changes across a whole site on a schedule",
+                  "Large copies are slow, and site-wide changes cannot be synced on a schedule. With Pro, you can fetch the files you select, compare them with your previous check, then save only new or changed files.",
                   "A desktop website copier."
                 ],
                 [
@@ -25534,7 +25534,7 @@
             },
             {
               "q": "Is Pro limited to 100 downloads?",
-              "a": "No. Pro has no file-count cap in the file downloader, and “Combine pages into HTML” saves all the linked files next to the HTML in one run. Free saves 10 linked files per run, with a button on the result screen for the next batch."
+              "a": "Bulk File Download has no plan-based file-count limit on Pro. Pro removes the 10-file plan limit for files linked from saved pages. Each collection follows your linked-file settings and can collect up to 5,000 files. Enter 0 to use this maximum. Free saves 10 linked files per run, with a button on the result screen for the next batch. On Free, new file saves pause for 1 hour after 30 successful saves in the last hour, counting the scanner and files linked from collected pages together."
             },
             {
               "q": "How many pages can it crawl?",
@@ -25556,7 +25556,7 @@
         },
         "ja": {
           "title": "Grab All Files でできること・できないこと：上限と保存できないもの | Grab All Files",
-          "desc": "上限を1つの表に。無料は1回10件で、1時間に30件で1時間休止。巡回は1回10万ページ、ZIP は256MB。保存できないものも書きます。",
+          "desc": "上限を1つの表に。無料は1回10件で、直近1時間の一括保存とページのリンク先ファイルが合計30件で1時間休止。巡回は1回10万ページ、ZIP は256MB。保存できないものも書きます。",
           "eyebrow": "上限と向き不向き",
           "h1": "Grab All Files でできること・できないこと。数字つきで。",
           "lead": "Grab All Files は、Chrome・Edge・Firefox 向けの拡張機能で、ページ内のファイル一括保存とページの HTML 化を行います。以下では、件数上限、無料プランと Pro の違い、保存できないページやファイル、および別の種類のツールが向く場面を一覧でまとめています。",
@@ -25578,7 +25578,7 @@
                   "1回に保存するファイル（ファイル一括ダウンロード）",
                   "無料は10件、Pro は上限なし",
                   "1回の保存（ダウンロード・ZIP・PDF結合・CSV）で選んだファイルの数。無料は次の10件を選び、もう一度ボタンを押します。",
-                  "ファイル一括ダウンロードでの、プランの違いはここです。無料は1時間に30件保存すると1時間休止します。"
+                  "ファイル一括ダウンロードでの、プランの違いはここです。無料は直近1時間に一括保存とページのリンク先ファイルを合わせて30件保存すると1時間休止します。"
                 ],
                 [
                   "1回に保存するページ（ページ収集）",
@@ -25588,9 +25588,9 @@
                 ],
                 [
                   "HTML と一緒に保存するリンク先ファイル",
-                  "無料は1回10件、Pro はすべて",
+                  "無料は1回10件、Proは設定した件数まで",
                   "保存したページがリンクしている PDF・Word・Excel などの数。結果画面のボタンで次の分を保存します。",
-                  "Pro には、リンク先ファイルの件数の上限はありません。"
+                  "Proでは、保存するページのリンク先ファイルを1回10件ずつに分ける必要はありません。1回の収集で対象になるのは設定した件数までで、最大5,000件です。0を指定すると5,000件まで収集します。"
                 ],
                 [
                   "1回の巡回で読むページ",
@@ -25626,10 +25626,10 @@
             },
             {
               "t": "text",
-              "h": "Pro にファイル数の上限はありません",
+              "h": "ファイル一括ダウンロードとページ収集の件数制限",
               "p": [
-                "Pro には、ダウンロードするファイル数の上限はありません。「ページをHTMLにまとめる」でも、HTML と並べて保存するリンク先ファイル（保存したページがリンクする PDF や Office 文書）を1回ですべて保存します。無料は1回10件で、それより多くリンクされているときは、結果画面のボタンで次の分を保存します。無料は、1時間に30件保存すると1時間、1時間に5ページ保存するとページの保存も1時間休止します。Pro に休止はありません。",
-                "間違えやすい数字がほかに2つあります。100,000は1回の巡回で読むページの上限です。100は、Pro のスキャンが「読み込み時間」を最長にしたとき「次へ」でたどるページ数でもあります。3つは別々の設定です。"
+                "Proのファイル一括ダウンロードには、プランによる件数制限はありません。Proでは、保存するページのリンク先ファイルを1回10件ずつに分ける必要はありません。1回の収集で対象になるのは設定した件数までで、最大5,000件です。0を指定すると5,000件まで収集します。無料は1回10件で、それより多くリンクされているときは、結果画面のボタンで次の分を保存します。無料は、直近1時間に一括保存とページのリンク先ファイルを合わせて30件保存すると1時間、1時間に5ページ保存するとページの保存も1時間休止します。Pro に休止はありません。",
+                "ページ収集の100ページごとの確認と間違えやすい数字がほかに2つあります。100,000は1回の巡回で読むページの上限です。100は、Pro のファイルスキャンが「読み込み時間」を最長にしたとき「次へ」でたどるページ数でもあります。これら3つは別々の設定です。"
               ]
             },
             {
@@ -25730,8 +25730,8 @@
                   "権利者にファイルを依頼するか、提供元の一括ダウンロードや API を使う。"
                 ],
                 [
-                  "何千ページ、または前回から変わったファイルだけの取り直し",
-                  "ブラウザの中で1ページずつ処理するので、その規模では遅く、差分だけを取る機能もありません。",
+                  "数千ページの複製、サイト全体の変更分の定期同期",
+                  "大規模な複製には時間がかかり、サイト全体の差分を定期的に自動同期する機能はありません。Proでは、自分で選んだファイルを取得して前回と比較し、新規・変更があったものだけを選んで保存できます。",
                   "パソコン用のサイト複製ソフト。"
                 ],
                 [
@@ -25767,7 +25767,7 @@
             },
             {
               "q": "Pro は100件までしかダウンロードできないのですか？",
-              "a": "いいえ。Pro のファイル一括ダウンロードに件数の上限はなく、「ページをHTMLにまとめる」でも HTML と並べて保存するリンク先ファイルを1回ですべて保存します。無料はリンク先ファイルを1回10件保存し、結果画面のボタンで次の分を保存できます。"
+              "a": "Proのファイル一括ダウンロードには、プランによる件数制限はありません。Proでは、保存するページのリンク先ファイルを1回10件ずつに分ける必要はありません。1回の収集で対象になるのは設定した件数までで、最大5,000件です。0を指定すると5,000件まで収集します。無料はリンク先ファイルを1回10件保存し、結果画面のボタンで次の分を保存できます。無料プランでは、スキャナーとページ収集のリンク先で保存に成功したファイルが直近1時間で計30件に達すると、新たなファイルの保存を1時間休止します。"
             },
             {
               "q": "何ページまで巡回できますか？",
@@ -25789,7 +25789,7 @@
         },
         "es": {
           "title": "Qué puede y qué no puede hacer Grab All Files: límites y páginas no compatibles | Grab All Files",
-          "desc": "Las cifras en una tabla: 10 archivos por descarga gratis, pausa de 1 hora tras 30 en una hora, 100.000 páginas por rastreo, 256 MB por ZIP. Y qué no guarda.",
+          "desc": "Las cifras en una tabla: 10 archivos por descarga gratis, pausa de 1 hora tras 30 archivos en total (lotes y archivos enlazados desde las páginas guardadas) en una hora, 100.000 páginas por rastreo, 256 MB por ZIP. Y qué no guarda.",
           "eyebrow": "Límites y encaje",
           "h1": "Qué puede y qué no puede hacer Grab All Files, con las cifras.",
           "lead": "Grab All Files es una extensión de navegador para Chrome, Edge y Firefox. Encuentra archivos en páginas web y guarda páginas como HTML. Esta página recoge sus límites, lo que cambian el plan gratuito y Pro, y las páginas y los archivos que no puede guardar, con el tipo de herramienta que conviene usar en esos casos.",
@@ -25811,7 +25811,7 @@
                   "Archivos guardados de una vez (Descargador de archivos)",
                   "10 en el plan gratuito, sin tope con Pro",
                   "Los archivos que seleccionas para un guardado: descarga, ZIP, unión de PDF o CSV. En el plan gratuito seleccionas los 10 siguientes y vuelves a pulsar el botón.",
-                  "Es la diferencia entre los planes en el Descargador de archivos. El plan gratuito también pausa el guardado 1 hora tras 30 archivos en una hora."
+                  "Es la diferencia entre los planes en el Descargador de archivos. El plan gratuito también pausa el guardado 1 hora tras 30 archivos en total (lotes y archivos enlazados desde las páginas guardadas) en una hora."
                 ],
                 [
                   "Páginas guardadas en una ejecución (recopilador de páginas)",
@@ -25821,9 +25821,9 @@
                 ],
                 [
                   "Archivos enlazados guardados junto con el HTML",
-                  "10 por ejecución en el plan gratuito. Todos con Pro",
+                  "Gratis: 10 por ejecución. Pro: hasta la cantidad configurada.",
                   "PDF, Word, Excel y archivos similares que enlazan las páginas guardadas. Un botón de la pantalla de resultados guarda el siguiente lote.",
-                  "Pro no tiene límite de cantidad para los archivos enlazados."
+                  "Pro elimina el límite de 10 archivos enlazados por las páginas guardadas. Cada recopilación respeta la cantidad configurada, hasta un máximo de 5.000 archivos. Introduce 0 para usar ese máximo."
                 ],
                 [
                   "Páginas en un rastreo",
@@ -25859,10 +25859,10 @@
             },
             {
               "t": "text",
-              "h": "Pro no tiene límite de archivos",
+              "h": "Límites de descarga de archivos y recopilación de páginas",
               "p": [
-                "Pro no limita cuántos archivos descargas, y en «Combinar páginas en HTML» guarda todos los archivos enlazados junto al HTML en una sola ejecución: los PDF y los archivos de Office a los que apuntan las páginas guardadas. El plan gratuito guarda 10 de ellos por ejecución. Si hay más enlazados, la pantalla de resultados tiene un botón para el siguiente lote. El plan gratuito también pausa el guardado 1 hora tras 30 archivos en una hora, y tras 5 páginas web en una hora. Pro no tiene pausa.",
-                "Hay otras dos cifras fáciles de confundir con esta. 100.000 es el límite de páginas de un rastreo, y 100 es también el número de páginas «Siguiente» que sigue un escaneo con Pro con el ajuste «Tiempo de desplazamiento» más largo. Las tres son ajustes independientes."
+                "Con Pro, la descarga masiva de archivos no tiene un límite de cantidad por plan. Pro elimina el límite de 10 archivos enlazados por las páginas guardadas. Cada recopilación respeta la cantidad configurada, hasta un máximo de 5.000 archivos. Introduce 0 para usar ese máximo. El plan gratuito guarda 10 de ellos por ejecución. Si hay más enlazados, la pantalla de resultados tiene un botón para el siguiente lote. El plan gratuito también pausa el guardado 1 hora tras 30 archivos en total (lotes y archivos enlazados desde las páginas guardadas) en una hora, y tras 5 páginas web en una hora. Pro no tiene pausa.",
+                "Hay otras dos cifras fáciles de confundir con la pausa de confirmación cada 100 páginas de la recopilación de páginas. 100.000 es el límite de páginas de un rastreo, y 100 es también el número de páginas «Siguiente» que sigue un escaneo con Pro con el ajuste «Tiempo de desplazamiento» más largo. Las tres son ajustes independientes."
               ]
             },
             {
@@ -25963,8 +25963,8 @@
                   "Pide los archivos al propietario, o usa la descarga masiva o la API del editor."
                 ],
                 [
-                  "Miles de páginas, o solo los archivos que han cambiado desde la última vez",
-                  "Trabaja página a página dentro del navegador, así que es lento a esa escala y no tiene un modo de solo actualizar.",
+                  "Copiar miles de páginas o sincronizar automáticamente los cambios de todo un sitio de forma periódica",
+                  "Las copias grandes llevan tiempo y no se pueden programar sincronizaciones de todo el sitio. Con Pro puedes obtener los archivos que elijas, compararlos con la comprobación anterior y guardar solo los nuevos o modificados.",
                   "Un copiador de sitios web de escritorio."
                 ],
                 [
@@ -26000,7 +26000,7 @@
             },
             {
               "q": "¿Pro está limitado a 100 descargas?",
-              "a": "No. El Descargador de archivos no tiene tope de archivos con Pro, y «Combinar páginas en HTML» guarda todos los archivos enlazados junto al HTML en una sola ejecución. El plan gratuito guarda 10 archivos enlazados por ejecución, con un botón en la pantalla de resultados para el siguiente lote."
+              "a": "Con Pro, la descarga masiva de archivos no tiene un límite de cantidad por plan. Pro elimina el límite de 10 archivos enlazados por las páginas guardadas. Cada recopilación respeta la cantidad configurada, hasta un máximo de 5.000 archivos. Introduce 0 para usar ese máximo. El plan gratuito guarda 10 archivos enlazados por ejecución, con un botón en la pantalla de resultados para el siguiente lote. En el plan gratuito, al guardar correctamente 30 archivos en la última hora entre el escáner y los enlaces de las páginas recopiladas, se pausa el guardado de nuevos archivos durante 1 hora."
             },
             {
               "q": "¿Cuántas páginas puede rastrear?",
@@ -26022,7 +26022,7 @@
         },
         "fr": {
           "title": "Ce que Grab All Files peut et ne peut pas faire : limites et pages non prises en charge | Grab All Files",
-          "desc": "Les chiffres en un tableau : 10 fichiers par téléchargement en gratuit, pause d’1 h après 30 en une heure, 100 000 pages par exploration, ZIP de 256 Mo. Et les limites.",
+          "desc": "Les chiffres en un tableau : 10 fichiers par téléchargement en gratuit, pause d’1 h après 30 fichiers au total (lots et fichiers liés depuis les pages enregistrées) en une heure, 100 000 pages par exploration, ZIP de 256 Mo. Et les limites.",
           "eyebrow": "Limites et adéquation",
           "h1": "Ce que Grab All Files peut et ne peut pas faire, chiffres à l’appui.",
           "lead": "Grab All Files est une extension de navigateur pour Chrome, Edge et Firefox. Elle trouve les fichiers présents sur les pages web et enregistre des pages en HTML. Cette page énumère ses limites, ce que changent la version gratuite et Pro, ainsi que les pages et fichiers qu’elle ne peut pas enregistrer, avec le type d’outil à utiliser dans ces cas.",
@@ -26044,7 +26044,7 @@
                   "Fichiers enregistrés en une fois (téléchargeur de fichiers)",
                   "10 en gratuit. Aucun plafond en Pro",
                   "Les fichiers que vous sélectionnez pour un enregistrement : téléchargement, ZIP, fusion de PDF ou CSV. En gratuit, vous sélectionnez les 10 suivants et appuyez de nouveau sur le bouton.",
-                  "C’est la différence entre les offres pour le téléchargeur de fichiers. La version gratuite suspend aussi l’enregistrement pendant 1 heure après 30 fichiers en une heure."
+                  "C’est la différence entre les offres pour le téléchargeur de fichiers. La version gratuite suspend aussi l’enregistrement pendant 1 heure après 30 fichiers au total (lots et fichiers liés depuis les pages enregistrées) en une heure."
                 ],
                 [
                   "Pages enregistrées en un passage (collecteur de pages)",
@@ -26054,9 +26054,9 @@
                 ],
                 [
                   "Fichiers liés enregistrés avec le HTML",
-                  "10 par passage en gratuit. Tous en Pro",
+                  "Gratuit : 10 par collecte. Pro : jusqu’au nombre configuré.",
                   "PDF, Word, Excel et fichiers similaires vers lesquels pointent les pages enregistrées. Un bouton de l’écran de résultat enregistre le lot suivant.",
-                  "Pro n’a pas de limite de nombre pour les fichiers liés."
+                  "Pro lève la limite de 10 fichiers liés depuis les pages enregistrées. Chaque collecte respecte le nombre configuré, dans la limite de 5 000 fichiers. Saisissez 0 pour utiliser ce maximum."
                 ],
                 [
                   "Pages dans une exploration",
@@ -26092,10 +26092,10 @@
             },
             {
               "t": "text",
-              "h": "Pro n’a pas de limite de fichiers",
+              "h": "Limites du téléchargement de fichiers et de la collecte de pages",
               "p": [
-                "Pro n’a pas de limite sur le nombre de fichiers téléchargés, et dans « Regrouper les pages en HTML » il enregistre tous les fichiers liés à côté du HTML en un seul passage : les PDF et fichiers Office vers lesquels pointent vos pages enregistrées. La version gratuite en enregistre 10 par passage. S’il y en a davantage, l’écran de résultat propose un bouton pour le lot suivant. La version gratuite suspend aussi l’enregistrement pendant 1 heure après 30 fichiers en une heure, et après 5 pages web en une heure. Pro n’a pas de pause.",
-                "Deux autres nombres se confondent facilement avec lui. 100 000 est la limite de pages d’une exploration, et 100 est aussi le nombre de pages « Suivant » qu’une analyse Pro suit avec le réglage « Durée de défilement » le plus long. Ces trois valeurs sont des réglages distincts."
+                "Avec Pro, le téléchargement groupé de fichiers n’a pas de limite de nombre liée à l’offre. Pro lève la limite de 10 fichiers liés depuis les pages enregistrées. Chaque collecte respecte le nombre configuré, dans la limite de 5 000 fichiers. Saisissez 0 pour utiliser ce maximum. La version gratuite en enregistre 10 par passage. S’il y en a davantage, l’écran de résultat propose un bouton pour le lot suivant. La version gratuite suspend aussi l’enregistrement pendant 1 heure après 30 fichiers au total (lots et fichiers liés depuis les pages enregistrées) en une heure, et après 5 pages web en une heure. Pro n’a pas de pause.",
+                "Deux autres nombres se confondent facilement avec le palier de confirmation toutes les 100 pages de la collecte de pages. 100 000 est la limite de pages d’une exploration, et 100 est aussi le nombre de pages « Suivant » qu’une analyse Pro suit avec le réglage « Durée de défilement » le plus long. Ces trois valeurs sont des réglages distincts."
               ]
             },
             {
@@ -26196,8 +26196,8 @@
                   "Demander les fichiers au propriétaire, ou utiliser le téléchargement groupé ou l’API de l’éditeur."
                 ],
                 [
-                  "Des milliers de pages, ou seulement les fichiers modifiés depuis la dernière fois",
-                  "Il travaille page par page dans le navigateur. Il est donc lent à cette échelle et n’a pas de mode de mise à jour seule.",
+                  "Copier des milliers de pages ou synchroniser automatiquement les changements de tout un site à intervalles réguliers",
+                  "Les copies volumineuses prennent du temps et la synchronisation périodique de tout le site n’est pas disponible. Avec Pro, vous pouvez récupérer les fichiers de votre choix, les comparer au contrôle précédent et enregistrer uniquement ceux qui sont nouveaux ou modifiés.",
                   "Un copieur de sites web pour ordinateur."
                 ],
                 [
@@ -26233,7 +26233,7 @@
             },
             {
               "q": "Pro est-il limité à 100 téléchargements ?",
-              "a": "Non. Le téléchargeur de fichiers n’a aucun plafond de nombre de fichiers en Pro, et « Regrouper les pages en HTML » enregistre tous les fichiers liés à côté du HTML en un seul passage. La version gratuite enregistre 10 fichiers liés par passage, avec un bouton sur l’écran de résultat pour le lot suivant."
+              "a": "Avec Pro, le téléchargement groupé de fichiers n’a pas de limite de nombre liée à l’offre. Pro lève la limite de 10 fichiers liés depuis les pages enregistrées. Chaque collecte respecte le nombre configuré, dans la limite de 5 000 fichiers. Saisissez 0 pour utiliser ce maximum. La version gratuite enregistre 10 fichiers liés par passage, avec un bouton sur l’écran de résultat pour le lot suivant. Avec la version gratuite, après 30 fichiers enregistrés avec succès en une heure, scanner et liens des pages collectées confondus, l’enregistrement de nouveaux fichiers est suspendu pendant 1 heure."
             },
             {
               "q": "Combien de pages peut-il explorer ?",
@@ -26255,7 +26255,7 @@
         },
         "de": {
           "title": "Was Grab All Files kann und nicht kann: Grenzen und nicht unterstützte Seiten | Grab All Files",
-          "desc": "Die Zahlen in einer Tabelle: 10 Dateien pro Download kostenlos, 1 Stunde Pause nach 30 Dateien in einer Stunde, 100.000 Seiten pro Crawl, 256 MB pro ZIP. Und was nicht geht.",
+          "desc": "Die Zahlen in einer Tabelle: 10 Dateien pro Download kostenlos, 1 Stunde Pause nach insgesamt 30 Dateien (Sammeldownloads und verlinkte Dateien gespeicherter Seiten) in einer Stunde, 100.000 Seiten pro Crawl, 256 MB pro ZIP. Und was nicht geht.",
           "eyebrow": "Grenzen und Eignung",
           "h1": "Was Grab All Files kann und nicht kann, mit den Zahlen.",
           "lead": "Grab All Files ist eine Browser-Erweiterung für Chrome, Edge und Firefox. Sie findet Dateien auf Webseiten und speichert Seiten als HTML. Diese Seite listet ihre Grenzen auf, was die kostenlose Version und Pro ändern und welche Seiten und Dateien sie nicht speichern kann, jeweils mit der Art von Werkzeug, die dafür passt.",
@@ -26277,7 +26277,7 @@
                   "Auf einmal gespeicherte Dateien (Datei-Downloader)",
                   "10 kostenlos, keine Obergrenze mit Pro",
                   "Die Dateien, die Sie für ein Speichern auswählen: Download, ZIP, PDF-Zusammenführung oder CSV. Kostenlos wählen Sie die nächsten 10 aus und drücken die Schaltfläche erneut.",
-                  "Das ist der Unterschied zwischen den Tarifen beim Datei-Downloader. Die kostenlose Version pausiert das Speichern außerdem für 1 Stunde nach 30 Dateien innerhalb einer Stunde."
+                  "Das ist der Unterschied zwischen den Tarifen beim Datei-Downloader. Die kostenlose Version pausiert das Speichern außerdem für 1 Stunde nach insgesamt 30 Dateien (Sammeldownloads und verlinkte Dateien gespeicherter Seiten) innerhalb einer Stunde."
                 ],
                 [
                   "In einem Durchlauf gespeicherte Seiten (Seitensammler)",
@@ -26287,9 +26287,9 @@
                 ],
                 [
                   "Mit dem HTML gespeicherte verlinkte Dateien",
-                  "10 pro Durchlauf kostenlos. Alle mit Pro",
+                  "Kostenlos: 10 pro Durchlauf. Pro: bis zur eingestellten Anzahl.",
                   "PDF-, Word-, Excel- und ähnliche Dateien, auf die die gespeicherten Seiten verlinken. Eine Schaltfläche auf dem Ergebnisbildschirm speichert den nächsten Stapel.",
-                  "Pro hat keine Mengengrenze für verlinkte Dateien."
+                  "Mit Pro entfällt die Tarifgrenze von 10 verlinkten Dateien pro Durchlauf. Für jede Seitensammlung gilt die eingestellte Anzahl, höchstens 5.000 Dateien. Mit 0 wählen Sie diesen Höchstwert."
                 ],
                 [
                   "Seiten in einem Crawl",
@@ -26325,10 +26325,10 @@
             },
             {
               "t": "text",
-              "h": "Pro hat keine Dateigrenze",
+              "h": "Grenzen für Dateidownload und Seitensammlung",
               "p": [
-                "Pro hat keine Begrenzung, wie viele Dateien Sie herunterladen, und speichert in „Seiten als HTML bündeln“ alle verlinkten Dateien in einem Durchlauf neben dem HTML: die PDFs und Office-Dateien, auf die Ihre gespeicherten Seiten zeigen. Die kostenlose Version speichert davon 10 pro Durchlauf. Sind mehr verlinkt, hat der Ergebnisbildschirm eine Schaltfläche für den nächsten Stapel. Die kostenlose Version pausiert das Speichern außerdem für 1 Stunde nach 30 Dateien innerhalb einer Stunde und nach 5 Webseiten innerhalb einer Stunde. Pro hat keine Pause.",
-                "Zwei andere Zahlen lassen sich leicht damit verwechseln. 100.000 ist die Seitengrenze eines Crawls, und 100 ist auch die Zahl der „Weiter“-Seiten, denen ein Pro-Scan mit der längsten Einstellung „Scroll-Zeit“ folgt. Alle drei sind getrennte Einstellungen."
+                "Beim Datei-Downloader gibt es mit Pro keine tarifbedingte Obergrenze für die Dateizahl. Mit Pro entfällt die Tarifgrenze von 10 verlinkten Dateien pro Durchlauf. Für jede Seitensammlung gilt die eingestellte Anzahl, höchstens 5.000 Dateien. Mit 0 wählen Sie diesen Höchstwert. Die kostenlose Version speichert davon 10 pro Durchlauf. Sind mehr verlinkt, hat der Ergebnisbildschirm eine Schaltfläche für den nächsten Stapel. Die kostenlose Version pausiert das Speichern außerdem für 1 Stunde nach insgesamt 30 Dateien (Sammeldownloads und verlinkte Dateien gespeicherter Seiten) innerhalb einer Stunde und nach 5 Webseiten innerhalb einer Stunde. Pro hat keine Pause.",
+                "Zwei andere Zahlen lassen sich leicht mit der Rückfrage alle 100 Seiten bei der Seitensammlung verwechseln. 100.000 ist die Seitengrenze eines Crawls, und 100 ist auch die Zahl der „Weiter“-Seiten, denen ein Pro-Scan mit der längsten Einstellung „Scroll-Zeit“ folgt. Alle drei sind getrennte Einstellungen."
               ]
             },
             {
@@ -26429,8 +26429,8 @@
                   "Den Inhaber um die Dateien bitten oder den Massendownload oder die API des Herausgebers nutzen."
                 ],
                 [
-                  "Tausende Seiten oder nur die seit dem letzten Mal geänderten Dateien",
-                  "Es arbeitet Seite für Seite im Browser, ist bei dieser Größe also langsam und hat keinen Modus nur für Aktualisierungen.",
+                  "Tausende Seiten kopieren oder Änderungen einer ganzen Website nach Zeitplan synchronisieren",
+                  "Große Kopien brauchen Zeit. Die Erweiterung synchronisiert Änderungen einer ganzen Website nicht automatisch nach Zeitplan. Mit Pro können Sie ausgewählte Dateien abrufen, mit dem letzten Stand vergleichen und anschließend nur neue oder geänderte Dateien speichern.",
                   "Ein Website-Kopierer für den Desktop."
                 ],
                 [
@@ -26466,7 +26466,7 @@
             },
             {
               "q": "Ist Pro auf 100 Downloads begrenzt?",
-              "a": "Nein. Der Datei-Downloader hat mit Pro keine Obergrenze für die Dateizahl, und „Seiten als HTML bündeln“ speichert alle verlinkten Dateien in einem Durchlauf neben dem HTML. Die kostenlose Version speichert 10 verlinkte Dateien pro Durchlauf, mit einer Schaltfläche auf dem Ergebnisbildschirm für den nächsten Stapel."
+              "a": "Beim Datei-Downloader gibt es mit Pro keine tarifbedingte Obergrenze für die Dateizahl. Mit Pro entfällt die Tarifgrenze von 10 verlinkten Dateien pro Durchlauf. Für jede Seitensammlung gilt die eingestellte Anzahl, höchstens 5.000 Dateien. Mit 0 wählen Sie diesen Höchstwert. Die kostenlose Version speichert 10 verlinkte Dateien pro Durchlauf, mit einer Schaltfläche auf dem Ergebnisbildschirm für den nächsten Stapel. Im kostenlosen Tarif pausiert das Speichern neuer Dateien für 1 Stunde, sobald in der letzten Stunde insgesamt 30 Dateien über den Scanner und die Links gesammelter Seiten erfolgreich gespeichert wurden."
             },
             {
               "q": "Wie viele Seiten kann es crawlen?",
@@ -26488,7 +26488,7 @@
         },
         "it": {
           "title": "Cosa Grab All Files può e non può fare: limiti e pagine non supportate | Grab All Files",
-          "desc": "I numeri in una tabella: 10 file per download nella versione gratuita, pausa di 1 ora dopo 30 file in un’ora, 100.000 pagine per scansione, 256 MB per ZIP. Cosa non salva.",
+          "desc": "I numeri in una tabella: 10 file per download nella versione gratuita, pausa di 1 ora dopo 30 file in totale (salvataggi in blocco e file collegati dalle pagine salvate) in un’ora, 100.000 pagine per scansione, 256 MB per ZIP. Cosa non salva.",
           "eyebrow": "Limiti e idoneità",
           "h1": "Cosa Grab All Files può e non può fare, con i numeri.",
           "lead": "Grab All Files è un’estensione per Chrome, Edge e Firefox. Trova i file nelle pagine web e salva le pagine come HTML. Questa pagina elenca i suoi limiti, cosa cambiano la versione gratuita e Pro, e le pagine e i file che non può salvare, con il tipo di strumento da usare in quei casi.",
@@ -26510,7 +26510,7 @@
                   "File salvati in una volta (downloader di file)",
                   "10 nella versione gratuita, nessun limite in Pro",
                   "I file selezionati per un salvataggio: download, ZIP, unione PDF o CSV. Nella versione gratuita selezioni i 10 successivi e premi di nuovo il pulsante.",
-                  "È la differenza tra i piani per il downloader di file. La versione gratuita ferma anche il salvataggio per 1 ora dopo 30 file in un’ora."
+                  "È la differenza tra i piani per il downloader di file. La versione gratuita ferma anche il salvataggio per 1 ora dopo 30 file in totale (salvataggi in blocco e file collegati dalle pagine salvate) in un’ora."
                 ],
                 [
                   "Pagine salvate in un’esecuzione (raccolta di pagine)",
@@ -26520,9 +26520,9 @@
                 ],
                 [
                   "File collegati salvati con l’HTML",
-                  "10 per esecuzione nella versione gratuita. Tutti in Pro",
+                  "Gratis: 10 per raccolta. Pro: fino al numero impostato.",
                   "PDF, Word, Excel e file simili a cui rimandano le pagine salvate. Un pulsante nella schermata del risultato salva il gruppo successivo.",
-                  "Pro non ha limiti di numero per i file collegati."
+                  "Pro elimina il limite di 10 file collegati dalle pagine salvate. Ogni raccolta rispetta il numero impostato, fino a un massimo di 5.000 file. Inserisci 0 per usare il massimo."
                 ],
                 [
                   "Pagine in una scansione",
@@ -26558,10 +26558,10 @@
             },
             {
               "t": "text",
-              "h": "Pro non ha limiti di file",
+              "h": "Limiti per il download di file e la raccolta di pagine",
               "p": [
-                "Pro non ha un limite al numero di file che scarichi, e in «Unisci pagine in HTML» salva tutti i file collegati accanto all’HTML in un’unica esecuzione: i PDF e i file Office a cui rimandano le pagine salvate. La versione gratuita ne salva 10 per esecuzione. Se ce ne sono di più, la schermata del risultato ha un pulsante per il gruppo successivo. La versione gratuita ferma anche il salvataggio per 1 ora dopo 30 file in un’ora, e dopo 5 pagine web in un’ora. Pro non ha pause.",
-                "Altri due numeri si confondono facilmente con questo. 100.000 è il limite di pagine di una scansione, e 100 è anche il numero di pagine «Avanti» che una scansione Pro segue con l’impostazione «Tempo di scorrimento» più lunga. Sono tre impostazioni distinte."
+                "Con Pro, il download in blocco non ha un limite di quantità legato al piano. Pro elimina il limite di 10 file collegati dalle pagine salvate. Ogni raccolta rispetta il numero impostato, fino a un massimo di 5.000 file. Inserisci 0 per usare il massimo. La versione gratuita ne salva 10 per esecuzione. Se ce ne sono di più, la schermata del risultato ha un pulsante per il gruppo successivo. La versione gratuita ferma anche il salvataggio per 1 ora dopo 30 file in totale (salvataggi in blocco e file collegati dalle pagine salvate) in un’ora, e dopo 5 pagine web in un’ora. Pro non ha pause.",
+                "Altri due numeri si confondono facilmente con la conferma ogni 100 pagine nella raccolta pagine. 100.000 è il limite di pagine di una scansione, e 100 è anche il numero di pagine «Avanti» che una scansione Pro segue con l’impostazione «Tempo di scorrimento» più lunga. Sono tre impostazioni distinte."
               ]
             },
             {
@@ -26662,8 +26662,8 @@
                   "Chiedi i file al proprietario, oppure usa il download di massa o l’API dell’editore."
                 ],
                 [
-                  "Migliaia di pagine, o solo i file cambiati dall’ultima volta",
-                  "Lavora pagina per pagina dentro il browser, quindi a quelle dimensioni è lento e non ha una modalità di solo aggiornamento.",
+                  "Copiare migliaia di pagine o sincronizzare periodicamente le modifiche di un intero sito",
+                  "Le copie di grandi dimensioni richiedono tempo e non è possibile pianificare la sincronizzazione dell’intero sito. Con Pro puoi recuperare i file che scegli, confrontarli con la verifica precedente e salvare solo quelli nuovi o modificati.",
                   "Un programma desktop per copiare siti web."
                 ],
                 [
@@ -26699,7 +26699,7 @@
             },
             {
               "q": "Pro è limitato a 100 download?",
-              "a": "No. In Pro il downloader di file non ha un limite al numero di file, e «Unisci pagine in HTML» salva tutti i file collegati accanto all’HTML in un’unica esecuzione. La versione gratuita salva 10 file collegati per esecuzione, con un pulsante nella schermata del risultato per il gruppo successivo."
+              "a": "Con Pro, il download in blocco non ha un limite di quantità legato al piano. Pro elimina il limite di 10 file collegati dalle pagine salvate. Ogni raccolta rispetta il numero impostato, fino a un massimo di 5.000 file. Inserisci 0 per usare il massimo. La versione gratuita salva 10 file collegati per esecuzione, con un pulsante nella schermata del risultato per il gruppo successivo. Nel piano gratuito, dopo 30 file salvati correttamente nell’ultima ora tra scanner e collegamenti delle pagine raccolte, il salvataggio di nuovi file si ferma per 1 ora."
             },
             {
               "q": "Quante pagine può scansionare?",
@@ -26721,7 +26721,7 @@
         },
         "ko": {
           "title": "Grab All Files로 할 수 있는 일과 없는 일: 제한과 지원하지 않는 페이지 | Grab All Files",
-          "desc": "숫자를 표 하나로: 무료는 다운로드당 10개, 1시간에 30개 후 1시간 일시 중지, 수집 1회 100,000페이지, ZIP당 256MB. 저장할 수 없는 것도 정리했습니다.",
+          "desc": "숫자를 표 하나로: 무료는 다운로드당 10개, 1시간에 파일 총 30개(일괄 저장 및 페이지 링크 파일 합산) 저장 후 1시간 일시 중지, 수집 1회 100,000페이지, ZIP당 256MB. 저장할 수 없는 것도 정리했습니다.",
           "eyebrow": "제한과 적합성",
           "h1": "Grab All Files로 할 수 있는 일과 할 수 없는 일을 숫자와 함께.",
           "lead": "Grab All Files는 Chrome, Edge, Firefox에서 웹 페이지의 파일을 일괄 저장하고 페이지를 HTML로 묶어 주는 확장 프로그램입니다. 아래에서 주요 한도와 무료·Pro의 차이, 저장할 수 없는 유형, 그리고 그럴 때 대신 쓰기 좋은 도구 종류를 한눈에 확인할 수 있습니다.",
@@ -26743,7 +26743,7 @@
                   "한 번에 저장하는 파일(파일 다운로드)",
                   "무료 10개. Pro는 상한 없음",
                   "1회 저장을 위해 선택한 파일: 다운로드, ZIP, PDF 병합, CSV. 무료는 다음 10개를 선택해 버튼을 다시 누릅니다.",
-                  "파일 다운로드에서 두 플랜이 다른 점입니다. 무료는 1시간 안에 30개를 저장하면 저장이 1시간 동안 일시 중지됩니다."
+                  "파일 다운로드에서 두 플랜이 다른 점입니다. 무료는 1시간 안에 파일 총 30개(일괄 저장 및 페이지 링크 파일 합산)를 저장하면 저장이 1시간 동안 일시 중지됩니다."
                 ],
                 [
                   "1회에 저장하는 페이지(페이지 수집)",
@@ -26753,9 +26753,9 @@
                 ],
                 [
                   "HTML과 함께 저장하는 링크된 파일",
-                  "무료 1회 10개. Pro는 전부",
+                  "무료는 한 번에 10개, Pro는 설정한 개수까지",
                   "저장한 페이지가 링크하는 PDF, Word, Excel 등의 파일. 결과 화면의 버튼으로 다음 묶음을 저장합니다.",
-                  "Pro에는 링크된 파일의 개수 제한이 없습니다."
+                  "Pro에서는 저장할 페이지에 연결된 파일을 10개씩 나누어 저장할 필요가 없습니다. 한 번에 수집할 수 있는 파일은 설정한 개수까지이며 최대 5,000개입니다. 0을 입력하면 최대 5,000개를 수집합니다."
                 ],
                 [
                   "수집 1회의 페이지 수",
@@ -26791,10 +26791,10 @@
             },
             {
               "t": "text",
-              "h": "Pro에는 파일 수 제한이 없습니다",
+              "h": "파일 다운로드와 페이지 수집의 제한",
               "p": [
-                "Pro에는 다운로드하는 파일 수의 제한이 없으며, “페이지를 HTML로 합치기”에서도 HTML 옆에 저장되는 링크된 파일(저장한 페이지가 가리키는 PDF와 Office 파일)을 한 번에 모두 저장합니다. 무료는 1회에 그것을 10개 저장합니다. 더 많이 링크되어 있다면 결과 화면에 다음 묶음을 위한 버튼이 있습니다. 무료는 1시간 안에 30개를 저장하거나 웹페이지 5개를 저장하면 1시간 동안 저장을 일시 중지합니다. Pro에는 일시 중지가 없습니다.",
-                "혼동하기 쉬운 숫자가 두 개 더 있습니다. 100,000은 수집 1회의 페이지 한도이고, 100은 가장 긴 “스크롤 시간” 설정에서 Pro 스캔이 따라가는 “다음” 페이지 수이기도 합니다. 세 가지는 서로 별개의 설정입니다."
+                "Pro의 파일 일괄 다운로드에는 요금제에 따른 파일 수 제한이 없습니다. Pro에서는 저장할 페이지에 연결된 파일을 10개씩 나누어 저장할 필요가 없습니다. 한 번에 수집할 수 있는 파일은 설정한 개수까지이며 최대 5,000개입니다. 0을 입력하면 최대 5,000개를 수집합니다. 무료는 1회에 그것을 10개 저장합니다. 더 많이 링크되어 있다면 결과 화면에 다음 묶음을 위한 버튼이 있습니다. 무료는 1시간 안에 파일 총 30개(일괄 저장 및 페이지 링크 파일 합산)를 저장하거나 웹페이지 5개를 저장하면 1시간 동안 저장을 일시 중지합니다. Pro에는 일시 중지가 없습니다.",
+                "페이지 수집의 100페이지마다 묻는 확인과 혼동하기 쉬운 숫자가 두 개 더 있습니다. 100,000은 탐색 1회의 페이지 한도이고, 100은 가장 긴 “스크롤 시간” 설정에서 Pro 파일 스캔이 따라가는 “다음” 페이지 수이기도 합니다. 이 세 가지는 서로 별개의 설정입니다."
               ]
             },
             {
@@ -26895,8 +26895,8 @@
                   "소유자에게 파일을 요청하거나 제공처의 일괄 다운로드나 API를 쓰세요."
                 ],
                 [
-                  "수천 페이지, 또는 지난번 이후 바뀐 파일만",
-                  "브라우저 안에서 페이지를 하나씩 처리하므로 그 규모에서는 느리고, 업데이트만 받는 모드는 없습니다.",
+                  "수천 페이지 복사 또는 사이트 전체 변경 사항의 정기 자동 동기화",
+                  "대규모 복사에는 시간이 걸리며 사이트 전체의 변경 사항을 정기적으로 자동 동기화할 수 없습니다. Pro에서는 직접 선택한 파일을 가져와 지난번 결과와 비교한 뒤 새 파일이나 변경된 파일만 골라 저장할 수 있습니다.",
                   "PC용 웹사이트 복사 프로그램."
                 ],
                 [
@@ -26932,7 +26932,7 @@
             },
             {
               "q": "Pro는 다운로드가 100개로 제한되나요?",
-              "a": "아니요. Pro의 파일 다운로드에는 파일 수 상한이 없고, “페이지를 HTML로 합치기”도 HTML 옆에 저장되는 링크된 파일을 한 번에 모두 저장합니다. 무료는 링크된 파일을 1회 10개 저장하며, 결과 화면의 버튼으로 다음 묶음을 저장합니다."
+              "a": "Pro의 파일 일괄 다운로드에는 요금제에 따른 파일 수 제한이 없습니다. Pro에서는 저장할 페이지에 연결된 파일을 10개씩 나누어 저장할 필요가 없습니다. 한 번에 수집할 수 있는 파일은 설정한 개수까지이며 최대 5,000개입니다. 0을 입력하면 최대 5,000개를 수집합니다. 무료는 링크된 파일을 1회 10개 저장하며, 결과 화면의 버튼으로 다음 묶음을 저장합니다. 무료 플랜에서는 최근 1시간 동안 스캐너와 수집한 페이지의 링크에서 저장에 성공한 파일이 총 30개에 이르면 새 파일 저장이 1시간 동안 중지됩니다."
             },
             {
               "q": "몇 페이지까지 수집할 수 있나요?",
@@ -26954,7 +26954,7 @@
         },
         "pt_BR": {
           "title": "O que o Grab All Files faz e não faz: limites e páginas não suportadas | Grab All Files",
-          "desc": "Os números em uma tabela: 10 arquivos por download grátis, pausa de 1 hora após 30 em uma hora, 100.000 páginas por varredura, 256 MB por ZIP. E o que não salva.",
+          "desc": "Os números em uma tabela: 10 arquivos por download grátis, pausa de 1 hora após 30 arquivos no total (lotes e arquivos vinculados às páginas salvas) em uma hora, 100.000 páginas por varredura, 256 MB por ZIP. E o que não salva.",
           "eyebrow": "Limites e adequação",
           "h1": "O que o Grab All Files faz e não faz, com os números.",
           "lead": "O Grab All Files é uma extensão de navegador para Chrome, Edge e Firefox. Ele encontra arquivos em páginas da web e salva páginas como HTML. Esta página lista os limites dele, o que muda entre o plano gratuito e o Pro, e as páginas e arquivos que ele não consegue salvar, com o tipo de ferramenta a usar nesses casos.",
@@ -26976,7 +26976,7 @@
                   "Arquivos salvos de uma vez (baixador de arquivos)",
                   "10 no plano gratuito, sem limite no Pro",
                   "Os arquivos que você seleciona para um salvamento: download, ZIP, mesclagem de PDFs ou CSV. No plano gratuito você seleciona os próximos 10 e clica no botão de novo.",
-                  "Esta é a diferença entre os planos para o baixador de arquivos. O plano gratuito também pausa o salvamento por 1 hora depois de 30 arquivos em uma hora."
+                  "Esta é a diferença entre os planos para o baixador de arquivos. O plano gratuito também pausa o salvamento por 1 hora depois de 30 arquivos no total (lotes e arquivos vinculados às páginas salvas) em uma hora."
                 ],
                 [
                   "Páginas salvas em uma execução (coletor de páginas)",
@@ -26986,9 +26986,9 @@
                 ],
                 [
                   "Arquivos vinculados salvos com o HTML",
-                  "10 por execução no plano gratuito. Todos no Pro",
+                  "Grátis: 10 por coleta. Pro: até a quantidade configurada.",
                   "PDFs, arquivos Word, Excel e semelhantes para os quais as páginas salvas têm links. Um botão na tela de resultado salva o próximo lote.",
-                  "O Pro não tem limite de quantidade para arquivos vinculados."
+                  "O Pro remove o limite de 10 arquivos vinculados pelas páginas salvas. Cada coleta respeita a quantidade configurada, até o máximo de 5.000 arquivos. Insira 0 para usar esse máximo."
                 ],
                 [
                   "Páginas em uma varredura",
@@ -27024,10 +27024,10 @@
             },
             {
               "t": "text",
-              "h": "O Pro não tem limite de arquivos",
+              "h": "Limites do download de arquivos e da coleta de páginas",
               "p": [
-                "O Pro não tem limite de quantos arquivos você baixa, e em “Juntar páginas em HTML” salva todos os arquivos vinculados ao lado do HTML em uma única execução: os PDFs e arquivos do Office para os quais as suas páginas salvas apontam. O plano gratuito salva 10 deles por execução. Se houver mais vinculados, a tela de resultado tem um botão para o próximo lote. O plano gratuito também pausa o salvamento por 1 hora depois de 30 arquivos em uma hora, e depois de 5 páginas da web em uma hora. O Pro não tem pausa.",
-                "Outros dois números são fáceis de confundir com ele. 100.000 é o limite de páginas de uma varredura, e 100 também é o número de páginas “Próximo” que uma varredura do Pro segue com a configuração mais longa de “Tempo de rolagem”. Os três são configurações separadas."
+                "No Pro, o download em lote não tem limite de arquivos imposto pelo plano. O Pro remove o limite de 10 arquivos vinculados pelas páginas salvas. Cada coleta respeita a quantidade configurada, até o máximo de 5.000 arquivos. Insira 0 para usar esse máximo. O plano gratuito salva 10 deles por execução. Se houver mais vinculados, a tela de resultado tem um botão para o próximo lote. O plano gratuito também pausa o salvamento por 1 hora depois de 30 arquivos no total (lotes e arquivos vinculados às páginas salvas) em uma hora, e depois de 5 páginas da web em uma hora. O Pro não tem pausa.",
+                "Outros dois números são fáceis de confundir com a confirmação a cada 100 páginas na coleta de páginas. 100.000 é o limite de páginas de uma varredura, e 100 também é o número de páginas “Próximo” que uma varredura do Pro segue com a configuração mais longa de “Tempo de rolagem”. Os três são configurações separadas."
               ]
             },
             {
@@ -27128,8 +27128,8 @@
                   "Peça os arquivos ao dono, ou use o download em massa ou a API do editor."
                 ],
                 [
-                  "Milhares de páginas, ou só os arquivos que mudaram desde a última vez",
-                  "Ele trabalha página por página dentro do navegador, então é lento nesse tamanho e não tem modo só de atualização.",
+                  "Copiar milhares de páginas ou sincronizar automaticamente as mudanças de um site inteiro em intervalos regulares",
+                  "Cópias grandes levam tempo, e não é possível agendar a sincronização do site inteiro. Com o Pro, você pode buscar os arquivos que escolher, compará-los com a verificação anterior e salvar apenas os novos ou alterados.",
                   "Um copiador de sites para computador."
                 ],
                 [
@@ -27165,7 +27165,7 @@
             },
             {
               "q": "O Pro é limitado a 100 downloads?",
-              "a": "Não. O baixador de arquivos não tem limite de quantidade de arquivos no Pro, e o “Juntar páginas em HTML” salva todos os arquivos vinculados ao lado do HTML em uma única execução. O plano gratuito salva 10 arquivos vinculados por execução, com um botão na tela de resultado para o próximo lote."
+              "a": "No Pro, o download em lote não tem limite de arquivos imposto pelo plano. O Pro remove o limite de 10 arquivos vinculados pelas páginas salvas. Cada coleta respeita a quantidade configurada, até o máximo de 5.000 arquivos. Insira 0 para usar esse máximo. O plano gratuito salva 10 arquivos vinculados por execução, com um botão na tela de resultado para o próximo lote. No plano gratuito, ao salvar com sucesso 30 arquivos na última hora, somando a varredura e os links das páginas coletadas, o salvamento de novos arquivos fica pausado por 1 hora."
             },
             {
               "q": "Quantas páginas ele consegue varrer?",
@@ -27187,7 +27187,7 @@
         },
         "zh_CN": {
           "title": "Grab All Files 能做什么、不能做什么：限制与不支持的页面 | Grab All Files",
-          "desc": "用一张表列出各项数字：免费版每次下载10个文件，1小时内保存30个后暂停1小时，每次搜索10万页，每个ZIP 256 MB。并说明无法保存的内容。",
+          "desc": "用一张表列出各项数字：免费版每次下载10个文件，1小时内批量保存与网页链接文件合计成功保存30个后暂停1小时，每次搜索10万页，每个ZIP 256 MB。并说明无法保存的内容。",
           "eyebrow": "限制与适用范围",
           "h1": "Grab All Files 能做什么、不能做什么，附具体数字。",
           "lead": "Grab All Files 是适用于 Chrome、Edge 和 Firefox 的浏览器扩展程序。能找出网页上的文件，并把页面保存为 HTML。本页列出它的限制、免费版和 Pro 的区别，以及它无法保存的页面和文件，并说明这些情况该用哪一类工具。",
@@ -27209,7 +27209,7 @@
                   "一次保存的文件数（文件批量下载）",
                   "免费版 10 个。Pro 无上限",
                   "您为一次保存所选的文件：下载、ZIP、PDF 合并或 CSV。使用免费版时，选择接下来的 10 个并再按一次按钮。",
-                  "这是文件批量下载在两种方案之间的区别。免费版在 1 小时内保存 30 个文件后，会暂停保存 1 小时。"
+                  "这是文件批量下载在两种方案之间的区别。免费版在 1 小时内成功保存 30 个文件（批量保存和页面链接文件合计）后，会暂停保存 1 小时。"
                 ],
                 [
                   "一次运行保存的页面数（页面收集）",
@@ -27219,9 +27219,9 @@
                 ],
                 [
                   "随 HTML 一起保存的链接文件",
-                  "免费版每次 10 个。Pro 全部保存",
-                  "保存的页面所链接的 PDF、Word、Excel 等文件。结果画面上的按钮可以保存下一批。",
-                  "Pro 对链接的文件没有数量上限。"
+                  "免费版每次 10 个，Pro 按设置的数量收集。",
+                  "保存的页面所链接的 PDF、Word、Excel 等文件。结果页面上的按钮可以保存下一批。",
+                  "使用 Pro 时，保存页面链接的文件不受免费版每次 10 个的限制。每次收集按设置的数量执行，最多 5,000 个文件。输入 0 即使用此上限。"
                 ],
                 [
                   "一次搜索的页面数",
@@ -27257,10 +27257,10 @@
             },
             {
               "t": "text",
-              "h": "Pro 没有文件数量上限",
+              "h": "文件下载和页面收集的数量限制",
               "p": [
-                "Pro 对下载的文件数量没有限制，在“将网页合并为 HTML”中也会一次把所有链接文件保存在 HTML 旁边：即您保存的页面所指向的 PDF 和 Office 文件。免费版每次运行保存其中 10 个。如果链接的文件更多，结果画面上有保存下一批的按钮。免费版在 1 小时内保存 30 个文件或 5 个网页后，还会暂停保存 1 小时。Pro 没有暂停。",
-                "另外有两个数字容易与它混淆。100,000 是一次搜索的页面上限，而 100 也是 Pro 扫描在最长的“滚动时间”设置下跟随的“下一个”页面数。这三者是各自独立的设置。"
+                "Pro 的文件批量下载没有套餐规定的文件数量限制。使用 Pro 时，保存页面链接的文件不受免费版每次 10 个的限制。每次收集按设置的数量执行，最多 5,000 个文件。输入 0 即使用此上限。免费版每次运行保存其中 10 个。如果链接的文件更多，结果页面上有保存下一批的按钮。免费版在 1 小时内成功保存 30 个文件（批量保存和页面链接文件合计）或 5 个网页后，还会暂停保存 1 小时。Pro 没有暂停。",
+                "另外有两个数字容易与页面收集中每 100 页的确认混淆。100,000 是一次爬取的页面上限，而 100 也是 Pro 扫描在最长的“滚动时间”设置下跟随的“下一页”数量。这三者是各自独立的设置。"
               ]
             },
             {
@@ -27361,8 +27361,8 @@
                   "向所有者索取文件，或使用发布者的批量下载或 API。"
                 ],
                 [
-                  "数千页，或只获取自上次以来有变化的文件",
-                  "它在浏览器内逐页工作，因此这种规模下速度很慢，也没有仅更新模式。",
+                  "复制数千个页面，或定期自动同步整个网站的更改",
+                  "大规模复制需要时间，扩展也不支持定期自动同步整站的更改。使用 Pro 时，可以获取自己选中的文件，与上次检查的结果比较，再选择只保存新增或有变化的文件。",
                   "桌面版网站复制工具。"
                 ],
                 [
@@ -27398,7 +27398,7 @@
             },
             {
               "q": "Pro 限制 100 次下载吗？",
-              "a": "不。文件批量下载在 Pro 中没有文件数量上限，“将网页合并为 HTML”也会一次把所有链接文件保存在 HTML 旁边。免费版每次运行保存 10 个链接文件，结果画面上的按钮可以保存下一批。"
+              "a": "Pro 的文件批量下载没有套餐规定的文件数量限制。使用 Pro 时，保存页面链接的文件不受免费版每次 10 个的限制。每次收集按设置的数量执行，最多 5,000 个文件。输入 0 即使用此上限。免费版每次运行保存 10 个链接文件，结果页面上的按钮可以保存下一批。免费版在最近 1 小时内通过扫描器和已收集页面的链接合计成功保存 30 个文件后，会暂停保存新文件 1 小时。"
             },
             {
               "q": "它最多能搜索多少页？",
@@ -27420,7 +27420,7 @@
         },
         "zh_TW": {
           "title": "Grab All Files 能做與不能做的事：上限與無法儲存的內容 | Grab All Files",
-          "desc": "用一張表列出上限：免費版每次下載 10 個檔案、1 小時內儲存 30 個後暫停 1 小時、每次爬取 100,000 頁、ZIP 256 MB，並說明無法儲存的內容。",
+          "desc": "用一張表列出上限：免費版每次下載 10 個檔案、最近 1 小時內透過掃描器和已收集頁面的連結合計成功儲存 30 個檔案後暫停儲存新檔案 1 小時、每次爬取 100,000 頁、ZIP 256 MB，並說明無法儲存的內容。",
           "eyebrow": "上限與適用範圍",
           "h1": "Grab All Files 能做與不能做的事，附上實際數字。",
           "lead": "Grab All Files 是適用於 Chrome、Edge 和 Firefox 的瀏覽器擴充功能，可找出網頁中的檔案並儲存，也能將網頁儲存為 HTML。本頁整理了各項上限、免費版與 Pro 的差異，以及無法儲存的網頁和檔案，並說明這些情況適合使用哪一類工具。",
@@ -27442,7 +27442,7 @@
                   "單次儲存的檔案（檔案批次下載）",
                   "免費版 10 個。Pro 無上限",
                   "單次儲存（下載、ZIP、PDF 合併或 CSV）所選的檔案數。免費版請選取接下來的 10 個，再按一次按鈕。",
-                  "檔案批次下載中，兩種方案的差別就在這裡。免費版在 1 小時內儲存 30 個檔案後，會暫停儲存 1 小時。"
+                  "檔案批次下載中，兩種方案的差別就在這裡。免費版在 1 小時內成功儲存 30 個檔案（批次儲存和網頁連結檔案合計）後，會暫停儲存 1 小時。"
                 ],
                 [
                   "單次執行儲存的頁面（網頁收集）",
@@ -27452,9 +27452,9 @@
                 ],
                 [
                   "隨 HTML 一併儲存的連結檔案",
-                  "免費版每次 10 個。Pro 全部儲存",
+                  "免費版每次 10 個，Pro 依設定的數量收集。",
                   "所儲存的頁面連結到的 PDF、Word、Excel 等檔案。結果畫面上的按鈕可儲存下一批。",
-                  "Pro 對連結的檔案沒有數量上限。"
+                  "使用 Pro 時，儲存頁面連結的檔案不受免費版每次 10 個的限制。每次收集依設定的數量執行，最多 5,000 個檔案。輸入 0 即使用此上限。"
                 ],
                 [
                   "單次爬取讀取的頁面",
@@ -27490,10 +27490,10 @@
             },
             {
               "t": "text",
-              "h": "Pro 沒有檔案數上限",
+              "h": "檔案下載與頁面收集的數量限制",
               "p": [
-                "Pro 沒有下載檔案數的上限，在「將網頁合併為 HTML」中也會一次把所有連結檔案與 HTML 一併儲存：也就是您所儲存的頁面所連結的 PDF 和 Office 檔案。免費版每次儲存 10 個。若連結的檔案更多，結果畫面上有按鈕可儲存下一批。免費版在 1 小時內儲存 30 個檔案或 5 個網頁後，還會暫停儲存 1 小時。Pro 沒有暫停。",
-                "另外有兩個數字容易混淆。100,000 是單次爬取的頁數上限。100 也是 Pro 掃描在「捲動時間」設為最長時透過「下一頁」追蹤的頁數。這三項是各自獨立的設定。"
+                "Pro 的檔案批次下載沒有方案規定的檔案數量限制。使用 Pro 時，儲存頁面連結的檔案不受免費版每次 10 個的限制。每次收集依設定的數量執行，最多 5,000 個檔案。輸入 0 即使用此上限。免費版每次儲存 10 個。若連結的檔案更多，結果畫面上有按鈕可儲存下一批。免費版在 1 小時內成功儲存 30 個檔案（批次儲存和網頁連結檔案合計）或 5 個網頁後，還會暫停儲存 1 小時。Pro 沒有暫停。",
+                "另外有兩個數字容易與頁面收集中每 100 頁的確認混淆。100,000 是單次爬取的頁數上限。100 也是 Pro 掃描在「捲動時間」設為最長時透過「下一頁」追蹤的頁數。這三項是各自獨立的設定。"
               ]
             },
             {
@@ -27594,8 +27594,8 @@
                   "向擁有者索取檔案，或使用發行者的批次下載或 API。"
                 ],
                 [
-                  "數千頁，或只取得上次之後有變更的檔案",
-                  "在瀏覽器內逐頁處理，所以這種規模下速度較慢，也沒有僅更新差異的模式。",
+                  "複製數千個頁面，或定期自動同步整個網站的變更",
+                  "大量複製需要時間，擴充功能也不支援定期自動同步整站的變更。使用 Pro 時，可擷取自己選取的檔案，與上次檢查的結果比較，再選擇只儲存新增或有變更的檔案。",
                   "桌面版網站複製工具。"
                 ],
                 [
@@ -27631,7 +27631,7 @@
             },
             {
               "q": "Pro 是否限制只能下載 100 個？",
-              "a": "不是。Pro 的檔案批次下載沒有檔案數上限，「將網頁合併為 HTML」也會一次把所有連結檔案與 HTML 一併儲存。免費版每次執行儲存 10 個連結檔案，結果畫面上的按鈕可儲存下一批。"
+              "a": "Pro 的檔案批次下載沒有方案規定的檔案數量限制。使用 Pro 時，儲存頁面連結的檔案不受免費版每次 10 個的限制。每次收集依設定的數量執行，最多 5,000 個檔案。輸入 0 即使用此上限。免費版每次執行儲存 10 個連結檔案，結果畫面上的按鈕可儲存下一批。免費版在最近 1 小時內透過掃描器和已收集頁面的連結合計成功儲存 30 個檔案後，會暫停儲存新檔案 1 小時。"
             },
             {
               "q": "最多可以爬取多少頁？",
@@ -31087,7 +31087,7 @@
             },
             {
               "q": "What can I do for free?",
-              "a": "Detect and list files, then save 10 files per download, with ZIP, PDF merge and CSV on the same 10 files. In Combine pages into HTML you can find candidate pages and save one page per run in any of the four forms of saved file, add more pages one at a time to the HTML saved last time, and save 10 linked files per run. No credit card is needed."
+              "a": "Detect and list files, then save 10 files per download, with ZIP, PDF merge and CSV on the same 10 files. In Combine pages into HTML you can find candidate pages and save one page per run in any of the four forms of saved file, add more pages one at a time to the HTML saved last time, and save 10 linked files per run. After 30 files in total (bulk saves and files linked from saved pages) or 5 web pages saved within an hour, saving pauses for 1 hour. No credit card is needed."
             },
             {
               "q": "Which browsers are supported?",
@@ -31111,7 +31111,7 @@
             },
             {
               "q": "What is it not good for?",
-              "a": "Streamed video, copying thousands of pages or refreshing a copy with only the changed files, pages you cannot open or sign in to, and files behind DRM. See the limits page for the full list."
+              "a": "Streamed video, copying thousands of pages or automatically syncing changes across a whole site on a schedule, pages you cannot open or sign in to, and files behind DRM. See the limits page for the full list."
             }
           ]
         },
@@ -31189,7 +31189,7 @@
             },
             {
               "q": "無料でできることは何ですか？",
-              "a": "ファイルを検出して一覧にし、1回のダウンロードで10件まで保存できます。同じ10件で、ZIP・PDF結合・CSV も使えます。「ページをHTMLにまとめる」では、候補ページを探し、1回1ページを4つの保存の形のどれでも保存できます。前回保存した HTML に1ページずつ足すこと、1回10件のリンク先ファイルの保存もできます。クレジットカードは要りません。"
+              "a": "ファイルを検出して一覧にし、1回のダウンロードで10件まで保存できます。同じ10件で、ZIP・PDF結合・CSV も使えます。「ページをHTMLにまとめる」では、候補ページを探し、1回1ページを4つの保存の形のどれでも保存できます。前回保存した HTML に1ページずつ足すこと、1回10件のリンク先ファイルの保存もできます。直近1時間にファイル合計30件（一括保存とページのリンク先）またはWebページ5ページを保存すると、1時間休止します。クレジットカードは要りません。"
             },
             {
               "q": "どのブラウザで使えますか？",
@@ -31213,7 +31213,7 @@
             },
             {
               "q": "向かないことは何ですか？",
-              "a": "配信される動画、何千ページものコピーや、変わったファイルだけの更新、開けない・ログインできないページ、DRM のかかったファイルです。全体は「できること・できないこと」のページにあります。"
+              "a": "配信される動画、何千ページものコピーや、サイト全体の変更分の定期的な自動同期、開けない・ログインできないページ、DRM のかかったファイルです。全体は「できること・できないこと」のページにあります。"
             }
           ]
         },
@@ -31291,7 +31291,7 @@
             },
             {
               "q": "¿Qué puedo hacer gratis?",
-              "a": "Detectar y listar archivos, y luego guardar 10 archivos por descarga, con ZIP, unión de PDF y CSV sobre esos mismos 10 archivos. En Combinar páginas en HTML puedes encontrar páginas candidatas y guardar una página por ejecución en cualquiera de las cuatro formas de archivo guardado, añadir más páginas de una en una al HTML guardado la vez anterior y guardar 10 archivos enlazados por ejecución. No hace falta tarjeta de crédito."
+              "a": "Detectar y listar archivos, y luego guardar 10 archivos por descarga, con ZIP, unión de PDF y CSV sobre esos mismos 10 archivos. En Combinar páginas en HTML puedes encontrar páginas candidatas y guardar una página por ejecución en cualquiera de las cuatro formas de archivo guardado, añadir más páginas de una en una al HTML guardado la vez anterior y guardar 10 archivos enlazados por ejecución. Tras guardar 30 archivos en total (lotes y archivos enlazados desde las páginas guardadas) o 5 páginas web en una hora, el guardado se pausa 1 hora. No hace falta tarjeta de crédito."
             },
             {
               "q": "¿Qué navegadores son compatibles?",
@@ -31315,7 +31315,7 @@
             },
             {
               "q": "¿Para qué no sirve?",
-              "a": "Vídeo en streaming, copiar miles de páginas o actualizar una copia solo con los archivos que han cambiado, páginas que no puedes abrir o en las que no puedes iniciar sesión, y archivos con DRM. Consulta la página de límites para ver la lista completa."
+              "a": "Vídeo en streaming, copiar miles de páginas o sincronizar periódicamente los cambios de todo un sitio, páginas que no puedes abrir o en las que no puedes iniciar sesión, y archivos con DRM. Consulta la página de límites para ver la lista completa."
             }
           ]
         },
@@ -31393,7 +31393,7 @@
             },
             {
               "q": "Que puis-je faire gratuitement ?",
-              "a": "Détecter et lister les fichiers, puis en enregistrer 10 par téléchargement, avec ZIP, fusion de PDF et CSV sur ces mêmes 10 fichiers. Dans « Regrouper les pages en HTML », vous pouvez trouver des pages candidates et enregistrer une page par passage dans l’une des quatre formes de fichier enregistré, ajouter d’autres pages une par une au HTML enregistré la fois précédente, et enregistrer 10 fichiers liés par passage. Aucune carte bancaire n’est nécessaire."
+              "a": "Détecter et lister les fichiers, puis en enregistrer 10 par téléchargement, avec ZIP, fusion de PDF et CSV sur ces mêmes 10 fichiers. Dans « Regrouper les pages en HTML », vous pouvez trouver des pages candidates et enregistrer une page par passage dans l’une des quatre formes de fichier enregistré, ajouter d’autres pages une par une au HTML enregistré la fois précédente, et enregistrer 10 fichiers liés par passage. Après 30 fichiers au total (lots et fichiers liés depuis les pages enregistrées) ou 5 pages web enregistrés en une heure, l’enregistrement est suspendu pendant 1 heure. Aucune carte bancaire n’est nécessaire."
             },
             {
               "q": "Quels navigateurs sont pris en charge ?",
@@ -31417,7 +31417,7 @@
             },
             {
               "q": "Pour quoi n’est-il pas adapté ?",
-              "a": "Les vidéos en streaming, la copie de milliers de pages ou l’actualisation d’une copie avec seulement les fichiers modifiés, les pages que vous ne pouvez pas ouvrir ou auxquelles vous ne pouvez pas vous connecter, et les fichiers protégés par DRM. Voir la page des limites pour la liste complète."
+              "a": "Les vidéos en streaming, la copie de milliers de pages ou la synchronisation périodique des changements de tout un site, les pages que vous ne pouvez pas ouvrir ou auxquelles vous ne pouvez pas vous connecter, et les fichiers protégés par DRM. Voir la page des limites pour la liste complète."
             }
           ]
         },
@@ -31495,7 +31495,7 @@
             },
             {
               "q": "Was kann ich kostenlos tun?",
-              "a": "Dateien erkennen und auflisten, dann 10 Dateien pro Download speichern, mit ZIP, PDF-Zusammenführung und CSV für dieselben 10 Dateien. In „Seiten als HTML bündeln“ können Sie Kandidatenseiten finden und pro Durchlauf eine Seite in jeder der vier Formen der gespeicherten Datei speichern, dem zuletzt gespeicherten HTML einzeln weitere Seiten hinzufügen und pro Durchlauf 10 verlinkte Dateien speichern. Eine Kreditkarte ist nicht nötig."
+              "a": "Dateien erkennen und auflisten, dann 10 Dateien pro Download speichern, mit ZIP, PDF-Zusammenführung und CSV für dieselben 10 Dateien. In „Seiten als HTML bündeln“ können Sie Kandidatenseiten finden und pro Durchlauf eine Seite in jeder der vier Formen der gespeicherten Datei speichern, dem zuletzt gespeicherten HTML einzeln weitere Seiten hinzufügen und pro Durchlauf 10 verlinkte Dateien speichern. Nach insgesamt 30 Dateien (Sammeldownloads und verlinkte Dateien gespeicherter Seiten) oder 5 Webseiten innerhalb einer Stunde pausiert das Speichern für 1 Stunde. Eine Kreditkarte ist nicht nötig."
             },
             {
               "q": "Welche Browser werden unterstützt?",
@@ -31519,7 +31519,7 @@
             },
             {
               "q": "Wofür ist es nicht gut geeignet?",
-              "a": "Gestreamtes Video, das Kopieren von Tausenden Seiten oder das Aktualisieren einer Kopie nur mit den geänderten Dateien, Seiten, die Sie nicht öffnen oder bei denen Sie sich nicht anmelden können, und Dateien hinter DRM. Die vollständige Liste steht auf der Seite mit den Grenzen."
+              "a": "Gestreamtes Video, das Kopieren von Tausenden Seiten oder die regelmäßige automatische Synchronisierung der Änderungen einer ganzen Website, Seiten, die Sie nicht öffnen oder bei denen Sie sich nicht anmelden können, und Dateien hinter DRM. Die vollständige Liste steht auf der Seite mit den Grenzen."
             }
           ]
         },
@@ -31597,7 +31597,7 @@
             },
             {
               "q": "Cosa posso fare con la versione gratuita?",
-              "a": "Rilevare ed elencare i file, poi salvarne 10 per download, con ZIP, unione PDF e CSV sugli stessi 10 file. In Unisci pagine in HTML puoi trovare le pagine candidate e salvare una pagina per esecuzione in una qualsiasi delle quattro forme di file salvato, aggiungere altre pagine una alla volta all’HTML salvato l’ultima volta e salvare 10 file collegati per esecuzione. Non serve nessuna carta di credito."
+              "a": "Rilevare ed elencare i file, poi salvarne 10 per download, con ZIP, unione PDF e CSV sugli stessi 10 file. In Unisci pagine in HTML puoi trovare le pagine candidate e salvare una pagina per esecuzione in una qualsiasi delle quattro forme di file salvato, aggiungere altre pagine una alla volta all’HTML salvato l’ultima volta e salvare 10 file collegati per esecuzione. Dopo 30 file in totale (salvataggi in blocco e file collegati dalle pagine salvate) o 5 pagine web salvati in un’ora, il salvataggio si ferma per 1 ora. Non serve nessuna carta di credito."
             },
             {
               "q": "Quali browser sono supportati?",
@@ -31621,7 +31621,7 @@
             },
             {
               "q": "Per cosa non è adatto?",
-              "a": "Video in streaming, copiare migliaia di pagine o aggiornare una copia con i soli file cambiati, pagine che non puoi aprire o a cui non puoi accedere, e file protetti da DRM. Vedi la pagina dei limiti per l’elenco completo."
+              "a": "Video in streaming, copiare migliaia di pagine o sincronizzare periodicamente le modifiche di un intero sito, pagine che non puoi aprire o a cui non puoi accedere, e file protetti da DRM. Vedi la pagina dei limiti per l’elenco completo."
             }
           ]
         },
@@ -31699,7 +31699,7 @@
             },
             {
               "q": "무료로 무엇을 할 수 있나요?",
-              "a": "파일을 찾아 목록으로 보여 주고, 다운로드당 10개를 저장할 수 있으며, 같은 10개에 대해 ZIP, PDF 병합, CSV도 쓸 수 있습니다. 페이지를 HTML로 합치기에서는 후보 페이지를 찾고, 네 가지 저장 형태 중 어느 것으로든 1회에 한 페이지를 저장하고, 지난번에 저장한 HTML에 페이지를 하나씩 추가하고, 1회에 링크된 파일 10개를 저장할 수 있습니다. 신용카드는 필요 없습니다."
+              "a": "파일을 찾아 목록으로 보여 주고, 다운로드당 10개를 저장할 수 있으며, 같은 10개에 대해 ZIP, PDF 병합, CSV도 쓸 수 있습니다. 페이지를 HTML로 합치기에서는 후보 페이지를 찾고, 네 가지 저장 형태 중 어느 것으로든 1회에 한 페이지를 저장하고, 지난번에 저장한 HTML에 페이지를 하나씩 추가하고, 1회에 링크된 파일 10개를 저장할 수 있습니다. 1시간 안에 파일 총 30개(일괄 저장 및 페이지 링크 파일 합산) 또는 웹페이지 5개를 저장하면 1시간 동안 일시 중지됩니다. 신용카드는 필요 없습니다."
             },
             {
               "q": "어느 브라우저를 지원하나요?",
@@ -31723,7 +31723,7 @@
             },
             {
               "q": "어떤 용도에는 맞지 않나요?",
-              "a": "스트리밍 동영상, 수천 페이지의 복사나 바뀐 파일만으로 사본을 새로 고치는 일, 열 수 없거나 로그인할 수 없는 페이지, DRM이 걸린 파일입니다. 전체 목록은 제한 페이지를 참고하세요."
+              "a": "스트리밍 동영상, 수천 페이지의 복사나 사이트 전체 변경 사항의 정기 자동 동기화, 열 수 없거나 로그인할 수 없는 페이지, DRM이 걸린 파일입니다. 전체 목록은 제한 페이지를 참고하세요."
             }
           ]
         },
@@ -31801,7 +31801,7 @@
             },
             {
               "q": "O que posso fazer de graça?",
-              "a": "Detectar e listar arquivos e depois salvar 10 arquivos por download, com ZIP, mesclagem de PDFs e CSV sobre os mesmos 10 arquivos. Em Juntar páginas em HTML você pode achar páginas candidatas e salvar uma página por execução em qualquer uma das quatro formas de arquivo salvo, acrescentar mais páginas, uma de cada vez, ao HTML salvo da última vez, e salvar 10 arquivos vinculados por execução. Não é preciso cartão de crédito."
+              "a": "Detectar e listar arquivos e depois salvar 10 arquivos por download, com ZIP, mesclagem de PDFs e CSV sobre os mesmos 10 arquivos. Em Juntar páginas em HTML você pode achar páginas candidatas e salvar uma página por execução em qualquer uma das quatro formas de arquivo salvo, acrescentar mais páginas, uma de cada vez, ao HTML salvo da última vez, e salvar 10 arquivos vinculados por execução. Depois de 30 arquivos no total (lotes e arquivos vinculados às páginas salvas) ou 5 páginas da web salvos em uma hora, o salvamento fica pausado por 1 hora. Não é preciso cartão de crédito."
             },
             {
               "q": "Quais navegadores são suportados?",
@@ -31825,7 +31825,7 @@
             },
             {
               "q": "Para que ele não serve?",
-              "a": "Vídeo transmitido por streaming, copiar milhares de páginas ou atualizar uma cópia só com os arquivos que mudaram, páginas que você não consegue abrir ou em que não consegue entrar, e arquivos com DRM. Veja a página de limites para a lista completa."
+              "a": "Vídeo transmitido por streaming, copiar milhares de páginas ou sincronizar periodicamente as mudanças de um site inteiro, páginas que você não consegue abrir ou em que não consegue entrar, e arquivos com DRM. Veja a página de limites para a lista completa."
             }
           ]
         },
@@ -31903,7 +31903,7 @@
             },
             {
               "q": "免费版能做什么？",
-              "a": "检测并列出文件，然后每次下载保存 10 个文件，ZIP、PDF 合并和 CSV 针对同样的 10 个文件。在将网页合并为 HTML 中，您可以找出候选页面，并以四种保存文件的形式中的任何一种每次运行保存 1 个页面，一次一个地把更多页面添加到上次保存的 HTML 中，并且每次运行保存 10 个链接文件。无需信用卡。"
+              "a": "检测并列出文件，然后每次下载保存 10 个文件，ZIP、PDF 合并和 CSV 针对同样的 10 个文件。在将网页合并为 HTML 中，您可以找出候选页面，并以四种保存文件的形式中的任何一种每次运行保存 1 个页面，一次一个地把更多页面添加到上次保存的 HTML 中，并且每次运行保存 10 个链接文件。1 小时内成功保存 30 个文件（批量保存和页面链接文件合计）或 5 个网页后，会暂停保存 1 小时。无需信用卡。"
             },
             {
               "q": "支持哪些浏览器？",
@@ -31927,7 +31927,7 @@
             },
             {
               "q": "它不适合做什么？",
-              "a": "流媒体视频、复制数千页或只用有变化的文件来刷新副本、您无法打开或登录的页面，以及受 DRM 保护的文件。完整列表请参阅限制页面。"
+              "a": "流媒体视频、复制数千页或定期自动同步整个网站的更改、您无法打开或登录的页面，以及受 DRM 保护的文件。完整列表请参阅限制页面。"
             }
           ]
         },
@@ -32005,7 +32005,7 @@
             },
             {
               "q": "免費版可以做什麼？",
-              "a": "偵測並列出檔案，然後每次下載儲存 10 個檔案，ZIP、PDF 合併和 CSV 也是針對這同樣的 10 個檔案。在「將網頁合併為 HTML」中，您可以找出候選頁面，並以四種儲存形式中的任一種，每次執行儲存 1 個頁面，也可以一次一頁地將更多頁面加入上次儲存的 HTML，每次執行並儲存 10 個連結檔案。不需要信用卡。"
+              "a": "偵測並列出檔案，然後每次下載儲存 10 個檔案，ZIP、PDF 合併和 CSV 也是針對這同樣的 10 個檔案。在「將網頁合併為 HTML」中，您可以找出候選頁面，並以四種儲存形式中的任一種，每次執行儲存 1 個頁面，也可以一次一頁地將更多頁面加入上次儲存的 HTML，每次執行並儲存 10 個連結檔案。1 小時內成功儲存 30 個檔案（批次儲存和網頁連結檔案合計）或 5 個網頁後，會暫停儲存 1 小時。不需要信用卡。"
             },
             {
               "q": "支援哪些瀏覽器？",
@@ -32029,7 +32029,7 @@
             },
             {
               "q": "它不適合用在哪些情況？",
-              "a": "串流影片、複製數千頁或只用有變更的檔案更新副本、您無法開啟或登入的頁面，以及受 DRM 保護的檔案。完整清單請見上限頁面。"
+              "a": "串流影片、複製數千頁或定期自動同步整個網站的變更、您無法開啟或登入的頁面，以及受 DRM 保護的檔案。完整清單請見上限頁面。"
             }
           ]
         }
@@ -36802,7 +36802,7 @@
             },
             {
               "q": "Can I use this for free?",
-              "a": "Yes. Free saves up to 10 selected files per download, ZIP or file-information CSV. For more, select the next files and press the button again. Nothing is locked. Pro ($19.99 one-time, up to 3 devices) removes the per-action cap."
+              "a": "Yes. Free saves up to 10 selected files per download, ZIP or file-information CSV. For more, select the next files and press the button again. On Free, saving pauses for an hour once you save 30 files in total (bulk saves and files linked from saved pages) within an hour. Pro ($19.99 one-time, up to 3 devices) removes the per-action cap."
             },
             {
               "q": "A datasheet appears only after a form or a download button. Can it get it?",
@@ -36867,7 +36867,7 @@
             },
             {
               "q": "無料で使えますか？",
-              "a": "はい。無料プランは、ダウンロード・ZIP・ファイル情報CSVのどれも1回につき選択した10件までです。続けるには次のファイルを選んで、もう一度実行します。Pro（$19.99・買い切り、3台まで）には1回あたりの上限がありません。"
+              "a": "はい。無料プランは、ダウンロード・ZIP・ファイル情報CSVのどれも1回につき選択した10件までです。続けるには次のファイルを選んで、もう一度実行します。無料プランは直近1時間に一括保存とページのリンク先ファイルの保存が合計30件に達すると、ファイルの保存を1時間休止します。Pro（$19.99・買い切り、3台まで）には1回あたりの上限がありません。"
             },
             {
               "q": "フォームやダウンロードボタンの先にあるデータシートも取れますか？",
@@ -36932,7 +36932,7 @@
             },
             {
               "q": "¿Puedo usarlo gratis?",
-              "a": "Sí. El plan gratuito guarda hasta 10 archivos seleccionados por descarga, ZIP o CSV de información de archivos. Para seguir, selecciona los siguientes archivos y vuelve a pulsar el botón. No se bloquea nada. Pro ($19.99, pago único, hasta 3 dispositivos) elimina el límite por acción."
+              "a": "Sí. El plan gratuito guarda hasta 10 archivos seleccionados por descarga, ZIP o CSV de información de archivos. Para seguir, selecciona los siguientes archivos y vuelve a pulsar el botón. En el plan gratuito, guardar 30 archivos en total (lotes y archivos enlazados desde las páginas guardadas) en una hora pausa el guardado durante una hora. Pro ($19.99, pago único, hasta 3 dispositivos) elimina el límite por acción."
             },
             {
               "q": "Una ficha técnica solo aparece tras un formulario o un botón de descarga. ¿Puede obtenerla?",
@@ -36997,7 +36997,7 @@
             },
             {
               "q": "Puis-je l’utiliser gratuitement ?",
-              "a": "Oui. La version gratuite traite jusqu’à 10 fichiers sélectionnés par téléchargement, ZIP ou CSV d’informations fichiers. Pour la suite, sélectionnez les fichiers restants et relancez l’action. Pro (19,99 $, achat unique, jusqu’à 3 appareils) lève cette limite."
+              "a": "Oui. La version gratuite traite jusqu’à 10 fichiers sélectionnés par téléchargement, ZIP ou CSV d’informations fichiers. Pour la suite, sélectionnez les fichiers restants et relancez l’action. Avec la version gratuite, l’enregistrement de 30 fichiers au total (lots et fichiers liés depuis les pages enregistrées) en une heure déclenche une pause d’une heure. Pro (19,99 $, achat unique, jusqu’à 3 appareils) lève cette limite."
             },
             {
               "q": "Une fiche technique n’apparaît qu’après un formulaire ou un bouton de téléchargement : peut-il la récupérer ?",
@@ -37062,7 +37062,7 @@
             },
             {
               "q": "Kann ich das kostenlos nutzen?",
-              "a": "Ja. Die kostenlose Version speichert bis zu 10 ausgewählte Dateien pro Download, ZIP oder Dateiinfo-CSV. Zum Weitermachen wählen Sie die nächsten Dateien aus und klicken erneut – gesperrt wird nichts. Pro (19,99 $, einmalig, bis zu 3 Geräte) hebt das Limit pro Aktion auf."
+              "a": "Ja. Die kostenlose Version speichert bis zu 10 ausgewählte Dateien pro Download, ZIP oder Dateiinfo-CSV. Zum Weitermachen wählen Sie die nächsten Dateien aus und klicken erneut. In der kostenlosen Version pausiert das Speichern für eine Stunde, sobald Sie innerhalb einer Stunde insgesamt 30 Dateien (Sammeldownloads und verlinkte Dateien gespeicherter Seiten) gespeichert haben. Pro (19,99 $, einmalig, bis zu 3 Geräte) hebt das Limit pro Aktion auf."
             },
             {
               "q": "Ein Datenblatt erscheint erst nach einem Formular oder einer Download-Schaltfläche. Kommt es heran?",
@@ -37127,7 +37127,7 @@
             },
             {
               "q": "Posso usarlo gratis?",
-              "a": "Sì. La versione gratuita salva fino a 10 file selezionati per download, ZIP o CSV con le info dei file. Per continuare, seleziona i file successivi e premi di nuovo il pulsante: non viene bloccato nulla. Pro ($19.99, una tantum, fino a 3 dispositivi) elimina il limite per azione."
+              "a": "Sì. La versione gratuita salva fino a 10 file selezionati per download, ZIP o CSV con le info dei file. Per continuare, seleziona i file successivi e premi di nuovo il pulsante. Con il piano gratuito, dopo aver salvato 30 file in totale (salvataggi in blocco e file collegati dalle pagine salvate) in un’ora il salvataggio si interrompe per un’ora. Pro ($19.99, una tantum, fino a 3 dispositivi) elimina il limite per azione."
             },
             {
               "q": "Una scheda tecnica compare solo dopo un modulo o un pulsante di download. Riesce a prenderla?",
@@ -37192,7 +37192,7 @@
             },
             {
               "q": "무료로 사용할 수 있나요?",
-              "a": "예. 무료 플랜은 다운로드, ZIP, 파일 정보 CSV 모두 작업당 선택한 파일을 최대 10개까지 처리합니다. 계속하려면 다음 파일을 선택하고 버튼을 다시 누르세요. 잠기는 기능은 없습니다. Pro($19.99, 1회 결제, 최대 3대)는 작업당 제한이 없습니다."
+              "a": "예. 무료 플랜은 다운로드, ZIP, 파일 정보 CSV 모두 작업당 선택한 파일을 최대 10개까지 처리합니다. 계속하려면 다음 파일을 선택하고 버튼을 다시 누르세요. 무료 플랜에서는 한 시간 안에 파일 총 30개(일괄 저장 및 페이지 링크 파일 합산)를 저장하면 파일 저장이 한 시간 동안 일시 정지됩니다. Pro($19.99, 1회 결제, 최대 3대)는 작업당 제한이 없습니다."
             },
             {
               "q": "양식이나 다운로드 버튼 뒤에 있는 데이터시트도 가져올 수 있나요?",
@@ -37257,7 +37257,7 @@
             },
             {
               "q": "Posso usar de graça?",
-              "a": "O limite da versão gratuita é de 10 arquivos selecionados por download, ZIP ou CSV de informações de arquivos. Marque os próximos e clique de novo para seguir. O Pro ($19.99, compra única, até 3 dispositivos) remove o limite por ação."
+              "a": "O limite da versão gratuita é de 10 arquivos selecionados por download, ZIP ou CSV de informações de arquivos. Marque os próximos e clique de novo para seguir. Na versão gratuita, salvar 30 arquivos no total (lotes e arquivos vinculados às páginas salvas) em uma hora pausa o salvamento por uma hora. O Pro ($19.99, compra única, até 3 dispositivos) remove o limite por ação."
             },
             {
               "q": "A ficha técnica só aparece depois de um formulário ou botão de download. Ele consegue pegá-la?",
@@ -37322,7 +37322,7 @@
             },
             {
               "q": "可以免费使用吗？",
-              "a": "可以。免费版的下载、ZIP 和文件信息 CSV 每次操作最多处理 10 个选中的文件。要继续，请选择接下来的文件并再次点击按钮即可。Pro（$19.99，一次性购买，最多 3 台设备）没有每次操作的上限。"
+              "a": "可以。免费版的下载、ZIP 和文件信息 CSV 每次操作最多处理 10 个选中的文件。要继续，请选择接下来的文件并再次点击按钮即可。免费版在一小时内成功保存 30 个文件（批量保存和页面链接文件合计）后，会暂停保存文件一小时。Pro（$19.99，一次性购买，最多 3 台设备）没有每次操作的上限。"
             },
             {
               "q": "数据表要填写表单或点击下载按钮后才出现，能获取吗？",
@@ -37387,7 +37387,7 @@
             },
             {
               "q": "可以免費使用嗎？",
-              "a": "可以。免費版的下載、ZIP 和檔案資訊 CSV 每次最多處理 10 個選取的檔案，接下來的檔案再選取一次即可，不會被鎖定。Pro（$19.99，一次購買，最多 3 台裝置）沒有這個上限。"
+              "a": "可以。免費版的下載、ZIP 和檔案資訊 CSV 每次最多處理 10 個選取的檔案，接下來的檔案再選取一次即可。免費版在一小時內成功儲存 30 個檔案（批次儲存和網頁連結檔案合計）後，會暫停儲存檔案一小時。Pro（$19.99，一次購買，最多 3 台裝置）沒有這個上限。"
             },
             {
               "q": "資料表要填寫表單或點擊下載按鈕後才出現，能取得嗎？",
@@ -37462,7 +37462,7 @@
             },
             {
               "q": "Can I use this for free?",
-              "a": "Yes. Free saves up to 10 selected files per download, ZIP or file-information CSV. For more, select the next files and press the button again. Nothing is locked. Pro ($19.99 one-time, up to 3 devices) removes the per-action cap."
+              "a": "Yes. Free saves up to 10 selected files per download, ZIP or file-information CSV. For more, select the next files and press the button again. On Free, saving pauses for an hour once you save 30 files in total (bulk saves and files linked from saved pages) within an hour. Pro ($19.99 one-time, up to 3 devices) removes the per-action cap."
             },
             {
               "q": "Older years sit behind “Show more” or a long list. Can it find them?",
@@ -37527,7 +37527,7 @@
             },
             {
               "q": "無料で使えますか？",
-              "a": "はい。無料プランは、ダウンロード・ZIP・ファイル情報CSVのどれも1回につき選択した10件までです。続けるには次のファイルを選んで、もう一度実行します。Pro（$19.99・買い切り、3台まで）には1回あたりの上限がありません。"
+              "a": "はい。無料プランは、ダウンロード・ZIP・ファイル情報CSVのどれも1回につき選択した10件までです。続けるには次のファイルを選んで、もう一度実行します。無料プランは直近1時間に一括保存とページのリンク先ファイルの保存が合計30件に達すると、ファイルの保存を1時間休止します。Pro（$19.99・買い切り、3台まで）には1回あたりの上限がありません。"
             },
             {
               "q": "過去の年度が「もっと見る」や長い一覧の奥にある場合は？",
@@ -37592,7 +37592,7 @@
             },
             {
               "q": "¿Puedo usarlo gratis?",
-              "a": "Sí. El plan gratuito guarda hasta 10 archivos seleccionados por descarga, ZIP o CSV de información de archivos. Para seguir, selecciona los siguientes archivos y vuelve a pulsar el botón. No se bloquea nada. Pro ($19.99, pago único, hasta 3 dispositivos) elimina el límite por acción."
+              "a": "Sí. El plan gratuito guarda hasta 10 archivos seleccionados por descarga, ZIP o CSV de información de archivos. Para seguir, selecciona los siguientes archivos y vuelve a pulsar el botón. En el plan gratuito, guardar 30 archivos en total (lotes y archivos enlazados desde las páginas guardadas) en una hora pausa el guardado durante una hora. Pro ($19.99, pago único, hasta 3 dispositivos) elimina el límite por acción."
             },
             {
               "q": "Los años anteriores están tras «Mostrar más» o en una lista larga. ¿Los encuentra?",
@@ -37657,7 +37657,7 @@
             },
             {
               "q": "Puis-je l’utiliser gratuitement ?",
-              "a": "Oui. La version gratuite traite jusqu’à 10 fichiers sélectionnés par téléchargement, ZIP ou CSV d’informations fichiers. Pour la suite, sélectionnez les fichiers restants et relancez l’action. Pro (19,99 $, achat unique, jusqu’à 3 appareils) lève cette limite."
+              "a": "Oui. La version gratuite traite jusqu’à 10 fichiers sélectionnés par téléchargement, ZIP ou CSV d’informations fichiers. Pour la suite, sélectionnez les fichiers restants et relancez l’action. Avec la version gratuite, l’enregistrement de 30 fichiers au total (lots et fichiers liés depuis les pages enregistrées) en une heure déclenche une pause d’une heure. Pro (19,99 $, achat unique, jusqu’à 3 appareils) lève cette limite."
             },
             {
               "q": "Les années précédentes sont derrière « Afficher plus » ou une longue liste : les trouve-t-il ?",
@@ -37722,7 +37722,7 @@
             },
             {
               "q": "Kann ich das kostenlos nutzen?",
-              "a": "Ja. Die kostenlose Version speichert bis zu 10 ausgewählte Dateien pro Download, ZIP oder Dateiinfo-CSV. Zum Weitermachen wählen Sie die nächsten Dateien aus und klicken erneut – gesperrt wird nichts. Pro (19,99 $, einmalig, bis zu 3 Geräte) hebt das Limit pro Aktion auf."
+              "a": "Ja. Die kostenlose Version speichert bis zu 10 ausgewählte Dateien pro Download, ZIP oder Dateiinfo-CSV. Zum Weitermachen wählen Sie die nächsten Dateien aus und klicken erneut. In der kostenlosen Version pausiert das Speichern für eine Stunde, sobald Sie innerhalb einer Stunde insgesamt 30 Dateien (Sammeldownloads und verlinkte Dateien gespeicherter Seiten) gespeichert haben. Pro (19,99 $, einmalig, bis zu 3 Geräte) hebt das Limit pro Aktion auf."
             },
             {
               "q": "Ältere Jahre liegen hinter „Mehr anzeigen“ oder in einer langen Liste. Findet es sie?",
@@ -37787,7 +37787,7 @@
             },
             {
               "q": "Posso usarlo gratis?",
-              "a": "Sì. La versione gratuita salva fino a 10 file selezionati per download, ZIP o CSV con le info dei file. Per continuare, seleziona i file successivi e premi di nuovo il pulsante: non viene bloccato nulla. Pro ($19.99, una tantum, fino a 3 dispositivi) elimina il limite per azione."
+              "a": "Sì. La versione gratuita salva fino a 10 file selezionati per download, ZIP o CSV con le info dei file. Per continuare, seleziona i file successivi e premi di nuovo il pulsante. Con il piano gratuito, dopo aver salvato 30 file in totale (salvataggi in blocco e file collegati dalle pagine salvate) in un’ora il salvataggio si interrompe per un’ora. Pro ($19.99, una tantum, fino a 3 dispositivi) elimina il limite per azione."
             },
             {
               "q": "Gli anni precedenti sono dietro «Mostra altro» o in un elenco lungo. Li trova?",
@@ -37852,7 +37852,7 @@
             },
             {
               "q": "무료로 사용할 수 있나요?",
-              "a": "예. 무료 플랜은 다운로드, ZIP, 파일 정보 CSV 모두 작업당 선택한 파일을 최대 10개까지 처리합니다. 계속하려면 다음 파일을 선택하고 버튼을 다시 누르세요. 잠기는 기능은 없습니다. Pro($19.99, 1회 결제, 최대 3대)는 작업당 제한이 없습니다."
+              "a": "예. 무료 플랜은 다운로드, ZIP, 파일 정보 CSV 모두 작업당 선택한 파일을 최대 10개까지 처리합니다. 계속하려면 다음 파일을 선택하고 버튼을 다시 누르세요. 무료 플랜에서는 한 시간 안에 파일 총 30개(일괄 저장 및 페이지 링크 파일 합산)를 저장하면 파일 저장이 한 시간 동안 일시 정지됩니다. Pro($19.99, 1회 결제, 최대 3대)는 작업당 제한이 없습니다."
             },
             {
               "q": "지난 연도가 ‘더 보기’나 긴 목록 안쪽에 있으면요?",
@@ -37917,7 +37917,7 @@
             },
             {
               "q": "Posso usar de graça?",
-              "a": "O limite da versão gratuita é de 10 arquivos selecionados por download, ZIP ou CSV de informações de arquivos. Marque os próximos e clique de novo para seguir. O Pro ($19.99, compra única, até 3 dispositivos) remove o limite por ação."
+              "a": "O limite da versão gratuita é de 10 arquivos selecionados por download, ZIP ou CSV de informações de arquivos. Marque os próximos e clique de novo para seguir. Na versão gratuita, salvar 30 arquivos no total (lotes e arquivos vinculados às páginas salvas) em uma hora pausa o salvamento por uma hora. O Pro ($19.99, compra única, até 3 dispositivos) remove o limite por ação."
             },
             {
               "q": "Os anos anteriores ficam atrás de “Mostrar mais” ou numa lista longa. Ele encontra?",
@@ -37982,7 +37982,7 @@
             },
             {
               "q": "可以免费使用吗？",
-              "a": "可以。免费版的下载、ZIP 和文件信息 CSV 每次操作最多处理 10 个选中的文件。要继续，请选择接下来的文件并再次点击按钮即可。Pro（$19.99，一次性购买，最多 3 台设备）没有每次操作的上限。"
+              "a": "可以。免费版的下载、ZIP 和文件信息 CSV 每次操作最多处理 10 个选中的文件。要继续，请选择接下来的文件并再次点击按钮即可。免费版在一小时内成功保存 30 个文件（批量保存和页面链接文件合计）后，会暂停保存文件一小时。Pro（$19.99，一次性购买，最多 3 台设备）没有每次操作的上限。"
             },
             {
               "q": "往年资料藏在“显示更多”或长列表后面，能找到吗？",
@@ -38047,7 +38047,7 @@
             },
             {
               "q": "可以免費使用嗎？",
-              "a": "可以。免費版的下載、ZIP 和檔案資訊 CSV 每次最多處理 10 個選取的檔案，接下來的檔案再選取一次即可，不會被鎖定。Pro（$19.99，一次購買，最多 3 台裝置）沒有這個上限。"
+              "a": "可以。免費版的下載、ZIP 和檔案資訊 CSV 每次最多處理 10 個選取的檔案，接下來的檔案再選取一次即可。免費版在一小時內成功儲存 30 個檔案（批次儲存和網頁連結檔案合計）後，會暫停儲存檔案一小時。Pro（$19.99，一次購買，最多 3 台裝置）沒有這個上限。"
             },
             {
               "q": "往年資料藏在「顯示更多」或長清單後面，能找到嗎？",
@@ -38122,11 +38122,11 @@
             },
             {
               "q": "Can I use this for free?",
-              "a": "Yes. Free saves up to 10 selected files per download, ZIP or file-information CSV. For more, select the next files and press the button again. Nothing is locked. Pro ($19.99 one-time, up to 3 devices) removes the per-action cap."
+              "a": "Yes. Free saves up to 10 selected files per download, ZIP or file-information CSV. For more, select the next files and press the button again. On Free, saving pauses for an hour once you save 30 files in total (bulk saves and files linked from saved pages) within an hour. Pro ($19.99 one-time, up to 3 devices) removes the per-action cap."
             },
             {
               "q": "The portal needs a sign-in to show the documents. Does it still work?",
-              "a": "Yes, while you are signed in: the scan uses your browser session and does not collect credentials. Rows marked “Login required to access this file” mean the session ended — sign in again and retry. If the portal asks you to accept terms before downloading, do that on the site first."
+              "a": "Yes, while you are signed in: the scan uses your browser session and does not collect credentials. Rows marked “Login required to access this file” mean the session ended. Sign in again and retry. If the portal asks you to accept terms before downloading, do that on the site first."
             }
           ],
           "industry": {
@@ -38187,7 +38187,7 @@
             },
             {
               "q": "無料で使えますか？",
-              "a": "はい。無料プランは、ダウンロード・ZIP・ファイル情報CSVのどれも1回につき選択した10件までです。続けるには次のファイルを選んで、もう一度実行します。Pro（$19.99・買い切り、3台まで）には1回あたりの上限がありません。"
+              "a": "はい。無料プランは、ダウンロード・ZIP・ファイル情報CSVのどれも1回につき選択した10件までです。続けるには次のファイルを選んで、もう一度実行します。無料プランは直近1時間に一括保存とページのリンク先ファイルの保存が合計30件に達すると、ファイルの保存を1時間休止します。Pro（$19.99・買い切り、3台まで）には1回あたりの上限がありません。"
             },
             {
               "q": "資料の表示にログインが必要なポータルでも使えますか？",
@@ -38252,7 +38252,7 @@
             },
             {
               "q": "¿Puedo usarlo gratis?",
-              "a": "Sí. El plan gratuito guarda hasta 10 archivos seleccionados por descarga, ZIP o CSV de información de archivos. Para seguir, selecciona los siguientes archivos y vuelve a pulsar el botón. No se bloquea nada. Pro ($19.99, pago único, hasta 3 dispositivos) elimina el límite por acción."
+              "a": "Sí. El plan gratuito guarda hasta 10 archivos seleccionados por descarga, ZIP o CSV de información de archivos. Para seguir, selecciona los siguientes archivos y vuelve a pulsar el botón. En el plan gratuito, guardar 30 archivos en total (lotes y archivos enlazados desde las páginas guardadas) en una hora pausa el guardado durante una hora. Pro ($19.99, pago único, hasta 3 dispositivos) elimina el límite por acción."
             },
             {
               "q": "El portal exige iniciar sesión para ver los documentos. ¿Funciona igual?",
@@ -38317,7 +38317,7 @@
             },
             {
               "q": "Puis-je l’utiliser gratuitement ?",
-              "a": "Oui. La version gratuite traite jusqu’à 10 fichiers sélectionnés par téléchargement, ZIP ou CSV d’informations fichiers. Pour la suite, sélectionnez les fichiers restants et relancez l’action. Pro (19,99 $, achat unique, jusqu’à 3 appareils) lève cette limite."
+              "a": "Oui. La version gratuite traite jusqu’à 10 fichiers sélectionnés par téléchargement, ZIP ou CSV d’informations fichiers. Pour la suite, sélectionnez les fichiers restants et relancez l’action. Avec la version gratuite, l’enregistrement de 30 fichiers au total (lots et fichiers liés depuis les pages enregistrées) en une heure déclenche une pause d’une heure. Pro (19,99 $, achat unique, jusqu’à 3 appareils) lève cette limite."
             },
             {
               "q": "Le portail exige une connexion pour afficher les pièces : cela fonctionne-t-il ?",
@@ -38382,7 +38382,7 @@
             },
             {
               "q": "Kann ich das kostenlos nutzen?",
-              "a": "Ja. Die kostenlose Version speichert bis zu 10 ausgewählte Dateien pro Download, ZIP oder Dateiinfo-CSV. Zum Weitermachen wählen Sie die nächsten Dateien aus und klicken erneut – gesperrt wird nichts. Pro (19,99 $, einmalig, bis zu 3 Geräte) hebt das Limit pro Aktion auf."
+              "a": "Ja. Die kostenlose Version speichert bis zu 10 ausgewählte Dateien pro Download, ZIP oder Dateiinfo-CSV. Zum Weitermachen wählen Sie die nächsten Dateien aus und klicken erneut. In der kostenlosen Version pausiert das Speichern für eine Stunde, sobald Sie innerhalb einer Stunde insgesamt 30 Dateien (Sammeldownloads und verlinkte Dateien gespeicherter Seiten) gespeichert haben. Pro (19,99 $, einmalig, bis zu 3 Geräte) hebt das Limit pro Aktion auf."
             },
             {
               "q": "Das Portal zeigt die Unterlagen nur nach Anmeldung. Funktioniert es trotzdem?",
@@ -38447,7 +38447,7 @@
             },
             {
               "q": "Posso usarlo gratis?",
-              "a": "Sì. La versione gratuita salva fino a 10 file selezionati per download, ZIP o CSV con le info dei file. Per continuare, seleziona i file successivi e premi di nuovo il pulsante: non viene bloccato nulla. Pro ($19.99, una tantum, fino a 3 dispositivi) elimina il limite per azione."
+              "a": "Sì. La versione gratuita salva fino a 10 file selezionati per download, ZIP o CSV con le info dei file. Per continuare, seleziona i file successivi e premi di nuovo il pulsante. Con il piano gratuito, dopo aver salvato 30 file in totale (salvataggi in blocco e file collegati dalle pagine salvate) in un’ora il salvataggio si interrompe per un’ora. Pro ($19.99, una tantum, fino a 3 dispositivi) elimina il limite per azione."
             },
             {
               "q": "Il portale richiede l’accesso per mostrare i documenti. Funziona lo stesso?",
@@ -38512,7 +38512,7 @@
             },
             {
               "q": "무료로 사용할 수 있나요?",
-              "a": "예. 무료 플랜은 다운로드, ZIP, 파일 정보 CSV 모두 작업당 선택한 파일을 최대 10개까지 처리합니다. 계속하려면 다음 파일을 선택하고 버튼을 다시 누르세요. 잠기는 기능은 없습니다. Pro($19.99, 1회 결제, 최대 3대)는 작업당 제한이 없습니다."
+              "a": "예. 무료 플랜은 다운로드, ZIP, 파일 정보 CSV 모두 작업당 선택한 파일을 최대 10개까지 처리합니다. 계속하려면 다음 파일을 선택하고 버튼을 다시 누르세요. 무료 플랜에서는 한 시간 안에 파일 총 30개(일괄 저장 및 페이지 링크 파일 합산)를 저장하면 파일 저장이 한 시간 동안 일시 정지됩니다. Pro($19.99, 1회 결제, 최대 3대)는 작업당 제한이 없습니다."
             },
             {
               "q": "자료를 보려면 로그인이 필요한 포털에서도 되나요?",
@@ -38577,7 +38577,7 @@
             },
             {
               "q": "Posso usar de graça?",
-              "a": "O limite da versão gratuita é de 10 arquivos selecionados por download, ZIP ou CSV de informações de arquivos. Marque os próximos e clique de novo para seguir. O Pro ($19.99, compra única, até 3 dispositivos) remove o limite por ação."
+              "a": "O limite da versão gratuita é de 10 arquivos selecionados por download, ZIP ou CSV de informações de arquivos. Marque os próximos e clique de novo para seguir. Na versão gratuita, salvar 30 arquivos no total (lotes e arquivos vinculados às páginas salvas) em uma hora pausa o salvamento por uma hora. O Pro ($19.99, compra única, até 3 dispositivos) remove o limite por ação."
             },
             {
               "q": "O portal exige login para mostrar os documentos. Funciona assim mesmo?",
@@ -38642,7 +38642,7 @@
             },
             {
               "q": "可以免费使用吗？",
-              "a": "可以。免费版的下载、ZIP 和文件信息 CSV 每次操作最多处理 10 个选中的文件。要继续，请选择接下来的文件并再次点击按钮即可。Pro（$19.99，一次性购买，最多 3 台设备）没有每次操作的上限。"
+              "a": "可以。免费版的下载、ZIP 和文件信息 CSV 每次操作最多处理 10 个选中的文件。要继续，请选择接下来的文件并再次点击按钮即可。免费版在一小时内成功保存 30 个文件（批量保存和页面链接文件合计）后，会暂停保存文件一小时。Pro（$19.99，一次性购买，最多 3 台设备）没有每次操作的上限。"
             },
             {
               "q": "门户网站需要登录才能看到文件，还能用吗？",
@@ -38707,7 +38707,7 @@
             },
             {
               "q": "可以免費使用嗎？",
-              "a": "可以。免費版的下載、ZIP 和檔案資訊 CSV 每次最多處理 10 個選取的檔案，接下來的檔案再選取一次即可，不會被鎖定。Pro（$19.99，一次購買，最多 3 台裝置）沒有這個上限。"
+              "a": "可以。免費版的下載、ZIP 和檔案資訊 CSV 每次最多處理 10 個選取的檔案，接下來的檔案再選取一次即可。免費版在一小時內成功儲存 30 個檔案（批次儲存和網頁連結檔案合計）後，會暫停儲存檔案一小時。Pro（$19.99，一次購買，最多 3 台裝置）沒有這個上限。"
             },
             {
               "q": "入口網站需要登入才能看到文件，還能用嗎？",
@@ -38778,11 +38778,11 @@
             },
             {
               "q": "Does it include every file on the site?",
-              "a": "No. It exports the detected rows you select — up to 10 per export on Free, no cap on Pro. Check coverage and scan another page or Depth if needed."
+              "a": "No. It exports the detected rows you select, up to 10 per export on Free, no cap on Pro. Check coverage and scan another page or Depth if needed."
             },
             {
               "q": "Can I use this for free?",
-              "a": "Yes. Free exports up to 10 selected rows per CSV and saves up to 10 files per download. For a longer inventory, tick the next rows and press “Export File Info CSV” again. Pro ($19.99 one-time, up to 3 devices) removes the per-action cap."
+              "a": "Yes. Free exports up to 10 selected rows per CSV and saves up to 10 files per download. For a longer inventory, tick the next rows and press “Export File Info CSV” again. On Free, saving pauses for an hour once you save 30 files in total (bulk saves and files linked from saved pages) within an hour. Pro ($19.99 one-time, up to 3 devices) removes the per-action cap."
             },
             {
               "q": "Is the file list uploaded anywhere?",
@@ -38847,7 +38847,7 @@
             },
             {
               "q": "無料で使えますか？",
-              "a": "はい。無料プランはファイル情報CSVを1回10行まで、ダウンロードを1回10件まで行えます。それを超える分は、次の行を選んで「ファイル情報CSV出力」をもう一度押します。Pro（$19.99・買い切り、3台まで）は1回あたりの上限がありません。"
+              "a": "はい。無料プランはファイル情報CSVを1回10行まで、ダウンロードを1回10件まで行えます。それを超える分は、次の行を選んで「ファイル情報CSV出力」をもう一度押します。無料プランは直近1時間に一括保存とページのリンク先ファイルの保存が合計30件に達すると、ファイルの保存を1時間休止します。Pro（$19.99・買い切り、3台まで）は1回あたりの上限がありません。"
             },
             {
               "q": "ファイル一覧はどこかにアップロードされますか？",
@@ -38912,7 +38912,7 @@
             },
             {
               "q": "¿Puedo usarlo gratis?",
-              "a": "Sí. El plan gratuito exporta hasta 10 filas seleccionadas por CSV y guarda hasta 10 archivos por descarga. Para un inventario más largo, marca las filas siguientes y vuelve a pulsar «Exportar info de archivos en CSV». No se bloquea nada. Pro ($19.99, pago único, hasta 3 dispositivos) elimina el límite por acción."
+              "a": "Sí. El plan gratuito exporta hasta 10 filas seleccionadas por CSV y guarda hasta 10 archivos por descarga. Para un inventario más largo, marca las filas siguientes y vuelve a pulsar «Exportar info de archivos en CSV». En el plan gratuito, guardar 30 archivos en total (lotes y archivos enlazados desde las páginas guardadas) en una hora pausa el guardado durante una hora. Pro ($19.99, pago único, hasta 3 dispositivos) elimina el límite por acción."
             },
             {
               "q": "¿Se sube la lista de archivos a algún sitio?",
@@ -38977,7 +38977,7 @@
             },
             {
               "q": "Puis-je l’utiliser gratuitement ?",
-              "a": "Oui. La version gratuite exporte jusqu’à 10 lignes sélectionnées par CSV et enregistre jusqu’à 10 fichiers par téléchargement. Pour un inventaire plus long, cochez les lignes suivantes et cliquez à nouveau sur « Exporter les infos fichiers en CSV ». Pro (19,99 $, achat unique, jusqu’à 3 appareils) supprime la limite par action."
+              "a": "Oui. La version gratuite exporte jusqu’à 10 lignes sélectionnées par CSV et enregistre jusqu’à 10 fichiers par téléchargement. Pour un inventaire plus long, cochez les lignes suivantes et cliquez à nouveau sur « Exporter les infos fichiers en CSV ». Avec la version gratuite, l’enregistrement de 30 fichiers au total (lots et fichiers liés depuis les pages enregistrées) en une heure déclenche une pause d’une heure. Pro (19,99 $, achat unique, jusqu’à 3 appareils) supprime la limite par action."
             },
             {
               "q": "La liste de fichiers est-elle envoyée quelque part ?",
@@ -39042,7 +39042,7 @@
             },
             {
               "q": "Kann ich das kostenlos nutzen?",
-              "a": "Ja. Die kostenlose Version exportiert bis zu 10 ausgewählte Zeilen pro CSV und speichert bis zu 10 Dateien pro Download. Für ein längeres Inventar haken Sie die nächsten Zeilen an und klicken erneut auf „Dateiinfo als CSV exportieren“ – gesperrt wird nichts. Pro (19,99 $, einmalig, bis zu 3 Geräte) hebt das Limit pro Aktion auf."
+              "a": "Ja. Die kostenlose Version exportiert bis zu 10 ausgewählte Zeilen pro CSV und speichert bis zu 10 Dateien pro Download. Für ein längeres Inventar haken Sie die nächsten Zeilen an und klicken erneut auf „Dateiinfo als CSV exportieren“. In der kostenlosen Version pausiert das Speichern für eine Stunde, sobald Sie innerhalb einer Stunde insgesamt 30 Dateien (Sammeldownloads und verlinkte Dateien gespeicherter Seiten) gespeichert haben. Pro (19,99 $, einmalig, bis zu 3 Geräte) hebt das Limit pro Aktion auf."
             },
             {
               "q": "Wird die Dateiliste irgendwohin hochgeladen?",
@@ -39107,7 +39107,7 @@
             },
             {
               "q": "Posso usarlo gratis?",
-              "a": "Sì. La versione gratuita esporta fino a 10 righe selezionate per CSV e salva fino a 10 file per download. Per un inventario più lungo, seleziona le righe successive e premi di nuovo «Esporta info file in CSV»: non viene bloccato nulla. Pro ($19.99, una tantum, fino a 3 dispositivi) elimina il limite per azione."
+              "a": "Sì. La versione gratuita esporta fino a 10 righe selezionate per CSV e salva fino a 10 file per download. Per un inventario più lungo, seleziona le righe successive e premi di nuovo «Esporta info file in CSV». Con il piano gratuito, dopo aver salvato 30 file in totale (salvataggi in blocco e file collegati dalle pagine salvate) in un’ora il salvataggio si interrompe per un’ora. Pro ($19.99, una tantum, fino a 3 dispositivi) elimina il limite per azione."
             },
             {
               "q": "L’elenco dei file viene caricato da qualche parte?",
@@ -39172,7 +39172,7 @@
             },
             {
               "q": "무료로 사용할 수 있나요?",
-              "a": "예. 무료 플랜은 CSV 한 번에 선택한 행을 최대 10개, 다운로드 한 번에 파일을 최대 10개까지 처리합니다. 더 긴 목록은 다음 행을 체크하고 “파일 정보 CSV 내보내기”를 다시 누르면 되며 잠기는 기능은 없습니다. Pro($19.99, 1회 결제, 최대 3대)는 작업당 제한이 없습니다."
+              "a": "예. 무료 플랜은 CSV 한 번에 선택한 행을 최대 10개, 다운로드 한 번에 파일을 최대 10개까지 처리합니다. 더 긴 목록은 다음 행을 체크하고 “파일 정보 CSV 내보내기”를 다시 누르면 됩니다. 무료 플랜에서는 한 시간 안에 파일 총 30개(일괄 저장 및 페이지 링크 파일 합산)를 저장하면 파일 저장이 한 시간 동안 일시 정지됩니다. Pro($19.99, 1회 결제, 최대 3대)는 작업당 제한이 없습니다."
             },
             {
               "q": "파일 목록이 어딘가에 업로드되나요?",
@@ -39237,7 +39237,7 @@
             },
             {
               "q": "Posso usar de graça?",
-              "a": "A versão gratuita exporta até 10 linhas selecionadas por CSV e salva até 10 arquivos por download. Para um inventário maior, marque as próximas linhas e clique de novo em “Exportar info de arquivos em CSV”. O Pro ($19.99, compra única, até 3 dispositivos) remove o limite por ação."
+              "a": "A versão gratuita exporta até 10 linhas selecionadas por CSV e salva até 10 arquivos por download. Para um inventário maior, marque as próximas linhas e clique de novo em “Exportar info de arquivos em CSV”. Na versão gratuita, salvar 30 arquivos no total (lotes e arquivos vinculados às páginas salvas) em uma hora pausa o salvamento por uma hora. O Pro ($19.99, compra única, até 3 dispositivos) remove o limite por ação."
             },
             {
               "q": "A lista de arquivos é enviada para algum lugar?",
@@ -39302,7 +39302,7 @@
             },
             {
               "q": "可以免费使用吗？",
-              "a": "可以。免费版每次 CSV 最多导出 10 个选中行，每次下载最多保存 10 个文件。清单较长时，勾选接下来的行并再次点击“导出文件信息CSV”即可。Pro（$19.99，一次性购买，最多 3 台设备）没有每次操作的上限。"
+              "a": "可以。免费版每次 CSV 最多导出 10 个选中行，每次下载最多保存 10 个文件。清单较长时，勾选接下来的行并再次点击“导出文件信息CSV”即可。免费版在一小时内成功保存 30 个文件（批量保存和页面链接文件合计）后，会暂停保存文件一小时。Pro（$19.99，一次性购买，最多 3 台设备）没有每次操作的上限。"
             },
             {
               "q": "文件清单会被上传到哪里吗？",
@@ -39367,7 +39367,7 @@
             },
             {
               "q": "可以免費使用嗎？",
-              "a": "可以。免費版每次 CSV 最多匯出 10 個選取列，每次下載最多儲存 10 個檔案。清單較長時，勾選接下來的列並再次點擊「匯出檔案資訊CSV」即可，不會被鎖定。Pro（$19.99，一次購買，最多 3 台裝置）沒有每次操作的上限。"
+              "a": "可以。免費版每次 CSV 最多匯出 10 個選取列，每次下載最多儲存 10 個檔案。清單較長時，勾選接下來的列並再次點擊「匯出檔案資訊CSV」即可。免費版在一小時內成功儲存 30 個檔案（批次儲存和網頁連結檔案合計）後，會暫停儲存檔案一小時。Pro（$19.99，一次購買，最多 3 台裝置）沒有每次操作的上限。"
             },
             {
               "q": "檔案清單會被上傳到哪裡嗎？",
@@ -39442,7 +39442,7 @@
             },
             {
               "q": "Can I use this for free?",
-              "a": "Yes. Free saves up to 10 selected files per download, ZIP or file-information CSV. For more, select the next files and press the button again. Nothing is locked. Pro ($19.99 one-time, up to 3 devices) removes the per-action cap."
+              "a": "Yes. Free saves up to 10 selected files per download, ZIP or file-information CSV. For more, select the next files and press the button again. On Free, saving pauses for an hour once you save 30 files in total (bulk saves and files linked from saved pages) within an hour. Pro ($19.99 one-time, up to 3 devices) removes the per-action cap."
             },
             {
               "q": "The supplier’s SDS search shows results only after I search. How do I scan them?",
@@ -39507,7 +39507,7 @@
             },
             {
               "q": "無料で使えますか？",
-              "a": "はい。無料プランは、ダウンロード・ZIP・ファイル情報CSVのどれも1回につき選択した10件までです。続けるには次のファイルを選んで、もう一度実行します。Pro（$19.99・買い切り、3台まで）には1回あたりの上限がありません。"
+              "a": "はい。無料プランは、ダウンロード・ZIP・ファイル情報CSVのどれも1回につき選択した10件までです。続けるには次のファイルを選んで、もう一度実行します。無料プランは直近1時間に一括保存とページのリンク先ファイルの保存が合計30件に達すると、ファイルの保存を1時間休止します。Pro（$19.99・買い切り、3台まで）には1回あたりの上限がありません。"
             },
             {
               "q": "SDS検索は検索しないと結果が出ません。どうスキャンしますか？",
@@ -39572,7 +39572,7 @@
             },
             {
               "q": "¿Puedo usarlo gratis?",
-              "a": "Sí. El plan gratuito guarda hasta 10 archivos seleccionados por descarga, ZIP o CSV de información de archivos. Para seguir, selecciona los siguientes archivos y vuelve a pulsar el botón. No se bloquea nada. Pro ($19.99, pago único, hasta 3 dispositivos) elimina el límite por acción."
+              "a": "Sí. El plan gratuito guarda hasta 10 archivos seleccionados por descarga, ZIP o CSV de información de archivos. Para seguir, selecciona los siguientes archivos y vuelve a pulsar el botón. En el plan gratuito, guardar 30 archivos en total (lotes y archivos enlazados desde las páginas guardadas) en una hora pausa el guardado durante una hora. Pro ($19.99, pago único, hasta 3 dispositivos) elimina el límite por acción."
             },
             {
               "q": "El buscador de SDS solo muestra resultados después de buscar. ¿Cómo los escaneo?",
@@ -39637,7 +39637,7 @@
             },
             {
               "q": "Puis-je l’utiliser gratuitement ?",
-              "a": "Oui. La version gratuite traite jusqu’à 10 fichiers sélectionnés par téléchargement, ZIP ou CSV d’informations fichiers. Pour la suite, sélectionnez les fichiers restants et relancez l’action. Pro (19,99 $, achat unique, jusqu’à 3 appareils) lève cette limite."
+              "a": "Oui. La version gratuite traite jusqu’à 10 fichiers sélectionnés par téléchargement, ZIP ou CSV d’informations fichiers. Pour la suite, sélectionnez les fichiers restants et relancez l’action. Avec la version gratuite, l’enregistrement de 30 fichiers au total (lots et fichiers liés depuis les pages enregistrées) en une heure déclenche une pause d’une heure. Pro (19,99 $, achat unique, jusqu’à 3 appareils) lève cette limite."
             },
             {
               "q": "La recherche FDS du fournisseur n’affiche des résultats qu’après une recherche : comment les analyser ?",
@@ -39702,7 +39702,7 @@
             },
             {
               "q": "Kann ich das kostenlos nutzen?",
-              "a": "Ja. Die kostenlose Version speichert bis zu 10 ausgewählte Dateien pro Download, ZIP oder Dateiinfo-CSV. Zum Weitermachen wählen Sie die nächsten Dateien aus und klicken erneut – gesperrt wird nichts. Pro (19,99 $, einmalig, bis zu 3 Geräte) hebt das Limit pro Aktion auf."
+              "a": "Ja. Die kostenlose Version speichert bis zu 10 ausgewählte Dateien pro Download, ZIP oder Dateiinfo-CSV. Zum Weitermachen wählen Sie die nächsten Dateien aus und klicken erneut. In der kostenlosen Version pausiert das Speichern für eine Stunde, sobald Sie innerhalb einer Stunde insgesamt 30 Dateien (Sammeldownloads und verlinkte Dateien gespeicherter Seiten) gespeichert haben. Pro (19,99 $, einmalig, bis zu 3 Geräte) hebt das Limit pro Aktion auf."
             },
             {
               "q": "Die SDB-Suche des Lieferanten zeigt Ergebnisse erst nach einer Suche. Wie scanne ich sie?",
@@ -39767,7 +39767,7 @@
             },
             {
               "q": "Posso usarlo gratis?",
-              "a": "Sì. La versione gratuita salva fino a 10 file selezionati per download, ZIP o CSV con le info dei file. Per continuare, seleziona i file successivi e premi di nuovo il pulsante: non viene bloccato nulla. Pro ($19.99, una tantum, fino a 3 dispositivi) elimina il limite per azione."
+              "a": "Sì. La versione gratuita salva fino a 10 file selezionati per download, ZIP o CSV con le info dei file. Per continuare, seleziona i file successivi e premi di nuovo il pulsante. Con il piano gratuito, dopo aver salvato 30 file in totale (salvataggi in blocco e file collegati dalle pagine salvate) in un’ora il salvataggio si interrompe per un’ora. Pro ($19.99, una tantum, fino a 3 dispositivi) elimina il limite per azione."
             },
             {
               "q": "La ricerca SDS del fornitore mostra risultati solo dopo una ricerca. Come li scansiono?",
@@ -39832,7 +39832,7 @@
             },
             {
               "q": "무료로 사용할 수 있나요?",
-              "a": "예. 무료 플랜은 다운로드, ZIP, 파일 정보 CSV 모두 작업당 선택한 파일을 최대 10개까지 처리합니다. 계속하려면 다음 파일을 선택하고 버튼을 다시 누르세요. 잠기는 기능은 없습니다. Pro($19.99, 1회 결제, 최대 3대)는 작업당 제한이 없습니다."
+              "a": "예. 무료 플랜은 다운로드, ZIP, 파일 정보 CSV 모두 작업당 선택한 파일을 최대 10개까지 처리합니다. 계속하려면 다음 파일을 선택하고 버튼을 다시 누르세요. 무료 플랜에서는 한 시간 안에 파일 총 30개(일괄 저장 및 페이지 링크 파일 합산)를 저장하면 파일 저장이 한 시간 동안 일시 정지됩니다. Pro($19.99, 1회 결제, 최대 3대)는 작업당 제한이 없습니다."
             },
             {
               "q": "공급사 SDS 검색은 검색해야 결과가 나옵니다. 어떻게 스캔하나요?",
@@ -39897,7 +39897,7 @@
             },
             {
               "q": "Posso usar de graça?",
-              "a": "O limite da versão gratuita é de 10 arquivos selecionados por download, ZIP ou CSV de informações de arquivos. Marque os próximos e clique de novo para seguir. O Pro ($19.99, compra única, até 3 dispositivos) remove o limite por ação."
+              "a": "O limite da versão gratuita é de 10 arquivos selecionados por download, ZIP ou CSV de informações de arquivos. Marque os próximos e clique de novo para seguir. Na versão gratuita, salvar 30 arquivos no total (lotes e arquivos vinculados às páginas salvas) em uma hora pausa o salvamento por uma hora. O Pro ($19.99, compra única, até 3 dispositivos) remove o limite por ação."
             },
             {
               "q": "A busca de SDS do fornecedor só mostra resultados depois de pesquisar. Como escaneio?",
@@ -39962,7 +39962,7 @@
             },
             {
               "q": "可以免费使用吗？",
-              "a": "可以。免费版的下载、ZIP 和文件信息 CSV 每次操作最多处理 10 个选中的文件。要继续，请选择接下来的文件并再次点击按钮即可。Pro（$19.99，一次性购买，最多 3 台设备）没有每次操作的上限。"
+              "a": "可以。免费版的下载、ZIP 和文件信息 CSV 每次操作最多处理 10 个选中的文件。要继续，请选择接下来的文件并再次点击按钮即可。免费版在一小时内成功保存 30 个文件（批量保存和页面链接文件合计）后，会暂停保存文件一小时。Pro（$19.99，一次性购买，最多 3 台设备）没有每次操作的上限。"
             },
             {
               "q": "供应商的 SDS 检索要搜索后才显示结果，该怎么扫描？",
@@ -40027,7 +40027,7 @@
             },
             {
               "q": "可以免費使用嗎？",
-              "a": "可以。免費版的下載、ZIP 和檔案資訊 CSV 每次最多處理 10 個選取的檔案，接下來的檔案再選取一次即可，不會被鎖定。Pro（$19.99，一次購買，最多 3 台裝置）沒有這個上限。"
+              "a": "可以。免費版的下載、ZIP 和檔案資訊 CSV 每次最多處理 10 個選取的檔案，接下來的檔案再選取一次即可。免費版在一小時內成功儲存 30 個檔案（批次儲存和網頁連結檔案合計）後，會暫停儲存檔案一小時。Pro（$19.99，一次購買，最多 3 台裝置）沒有這個上限。"
             },
             {
               "q": "供應商的 SDS 查詢要搜尋後才顯示結果，該怎麼掃描？",
@@ -40103,7 +40103,7 @@
             },
             {
               "q": "Can I save these papers for free?",
-              "a": "Yes. Free saves up to 10 selected files per download. Select the next papers and press “Save selected files” again. Pro ($19.99 one-time, up to 3 devices) removes the per-download cap."
+              "a": "Yes. Free saves up to 10 selected files per download. Select the next papers and press “Save selected files” again. On Free, saving pauses for an hour once you save 30 files in total (bulk saves and files linked from saved pages) within an hour. Pro ($19.99 one-time, up to 3 devices) removes the per-download cap."
             },
             {
               "q": "How do title names, ZIP and CSV help?",
@@ -40173,7 +40173,7 @@
             },
             {
               "q": "無料で論文を保存できますか？",
-              "a": "はい。無料プランは1回のダウンロードで選択した10件まで保存できます。続けるには、次の論文を選んで「選んだファイルを保存」をもう一度押します。Pro（$19.99・買い切り、3台まで）は1回あたりの上限がありません。"
+              "a": "はい。無料プランは1回のダウンロードで選択した10件まで保存できます。続けるには、次の論文を選んで「選んだファイルを保存」をもう一度押します。無料プランは直近1時間に一括保存とページのリンク先ファイルの保存が合計30件に達すると、ファイルの保存を1時間休止します。Pro（$19.99・買い切り、3台まで）は1回あたりの上限がありません。"
             },
             {
               "q": "タイトルでの命名・ZIP・CSVはどう役立ちますか？",
@@ -40243,7 +40243,7 @@
             },
             {
               "q": "¿Puedo guardar estos artículos gratis?",
-              "a": "Sí. El plan gratuito guarda hasta 10 archivos seleccionados por descarga. Para seguir, selecciona los siguientes artículos y vuelve a pulsar «Guardar seleccionados». No se bloquea nada. Pro ($19.99, pago único, hasta 3 dispositivos) elimina el límite por descarga."
+              "a": "Sí. El plan gratuito guarda hasta 10 archivos seleccionados por descarga. Para seguir, selecciona los siguientes artículos y vuelve a pulsar «Guardar seleccionados». En el plan gratuito, guardar 30 archivos en total (lotes y archivos enlazados desde las páginas guardadas) en una hora pausa el guardado durante una hora. Pro ($19.99, pago único, hasta 3 dispositivos) elimina el límite por descarga."
             },
             {
               "q": "¿Para qué sirven los títulos, ZIP y CSV?",
@@ -40313,7 +40313,7 @@
             },
             {
               "q": "Puis-je enregistrer ces articles gratuitement ?",
-              "a": "Oui. La version gratuite enregistre jusqu’à 10 fichiers sélectionnés par téléchargement. Pour continuer, sélectionnez les articles suivants et cliquez à nouveau sur « Enregistrer la sélection ». Pro (19,99 $, achat unique, jusqu’à 3 appareils) lève cette limite."
+              "a": "Oui. La version gratuite enregistre jusqu’à 10 fichiers sélectionnés par téléchargement. Pour continuer, sélectionnez les articles suivants et cliquez à nouveau sur « Enregistrer la sélection ». Avec la version gratuite, l’enregistrement de 30 fichiers au total (lots et fichiers liés depuis les pages enregistrées) en une heure déclenche une pause d’une heure. Pro (19,99 $, achat unique, jusqu’à 3 appareils) lève cette limite."
             },
             {
               "q": "Quel intérêt pour les titres, ZIP et CSV ?",
@@ -40383,7 +40383,7 @@
             },
             {
               "q": "Kann ich diese Artikel kostenlos speichern?",
-              "a": "Ja. Die kostenlose Version speichert bis zu 10 ausgewählte Dateien pro Download. Zum Weitermachen wählen Sie die nächsten Artikel aus und klicken erneut auf „Ausgewählte speichern“. Gesperrt wird nichts. Pro (19,99 $, einmalig, bis zu 3 Geräte) hebt das Limit pro Download auf."
+              "a": "Ja. Die kostenlose Version speichert bis zu 10 ausgewählte Dateien pro Download. Zum Weitermachen wählen Sie die nächsten Artikel aus und klicken erneut auf „Ausgewählte speichern“. In der kostenlosen Version pausiert das Speichern für eine Stunde, sobald Sie innerhalb einer Stunde insgesamt 30 Dateien (Sammeldownloads und verlinkte Dateien gespeicherter Seiten) gespeichert haben. Pro (19,99 $, einmalig, bis zu 3 Geräte) hebt das Limit pro Download auf."
             },
             {
               "q": "Wozu dienen Titel, ZIP und CSV?",
@@ -40453,7 +40453,7 @@
             },
             {
               "q": "Posso salvare questi articoli gratis?",
-              "a": "Sì. La versione gratuita salva fino a 10 file selezionati per download. Per continuare, seleziona gli articoli successivi e fai di nuovo clic su «Salva i selezionati». Non viene bloccato nulla. Pro ($19.99, una tantum, fino a 3 dispositivi) elimina il limite per download."
+              "a": "Sì. La versione gratuita salva fino a 10 file selezionati per download. Per continuare, seleziona gli articoli successivi e fai di nuovo clic su «Salva i selezionati». Con il piano gratuito, dopo aver salvato 30 file in totale (salvataggi in blocco e file collegati dalle pagine salvate) in un’ora il salvataggio si interrompe per un’ora. Pro ($19.99, una tantum, fino a 3 dispositivi) elimina il limite per download."
             },
             {
               "q": "A cosa servono titoli, ZIP e CSV?",
@@ -40523,7 +40523,7 @@
             },
             {
               "q": "이 논문들을 무료로 저장할 수 있나요?",
-              "a": "예. 무료 플랜은 다운로드당 선택한 파일을 최대 10개까지 저장합니다. 계속하려면 다음 논문을 선택하고 “선택한 파일 저장”을 다시 누르세요. 잠기는 기능은 없습니다. Pro($19.99, 1회 결제, 최대 3대)는 다운로드당 제한이 없습니다."
+              "a": "예. 무료 플랜은 다운로드당 선택한 파일을 최대 10개까지 저장합니다. 계속하려면 다음 논문을 선택하고 “선택한 파일 저장”을 다시 누르세요. 무료 플랜에서는 한 시간 안에 파일 총 30개(일괄 저장 및 페이지 링크 파일 합산)를 저장하면 파일 저장이 한 시간 동안 일시 정지됩니다. Pro($19.99, 1회 결제, 최대 3대)는 다운로드당 제한이 없습니다."
             },
             {
               "q": "제목·ZIP·CSV는 어떻게 도움이 되나요?",
@@ -40593,7 +40593,7 @@
             },
             {
               "q": "Posso salvar esses artigos de graça?",
-              "a": "A versão gratuita salva até 10 arquivos selecionados por download. Para continuar, selecione os próximos artigos e clique em “Salvar selecionados” de novo. O Pro ($19.99, compra única, até 3 dispositivos) remove o limite por download."
+              "a": "A versão gratuita salva até 10 arquivos selecionados por download. Para continuar, selecione os próximos artigos e clique em “Salvar selecionados” de novo. Na versão gratuita, salvar 30 arquivos no total (lotes e arquivos vinculados às páginas salvas) em uma hora pausa o salvamento por uma hora. O Pro ($19.99, compra única, até 3 dispositivos) remove o limite por download."
             },
             {
               "q": "Como títulos, ZIP e CSV ajudam?",
@@ -40663,7 +40663,7 @@
             },
             {
               "q": "可以免费保存这些论文吗？",
-              "a": "可以。免费版每次下载最多保存 10 个选中的文件。要继续，请选择接下来的论文并再次点击“保存所选文件”即可。Pro（$19.99，一次性购买，最多 3 台设备）没有每次下载的上限。"
+              "a": "可以。免费版每次下载最多保存 10 个选中的文件。要继续，请选择接下来的论文并再次点击“保存所选文件”即可。免费版在一小时内成功保存 30 个文件（批量保存和页面链接文件合计）后，会暂停保存文件一小时。Pro（$19.99，一次性购买，最多 3 台设备）没有每次下载的上限。"
             },
             {
               "q": "标题、ZIP 与 CSV 有什么帮助？",
@@ -40733,7 +40733,7 @@
             },
             {
               "q": "可以免費儲存這些論文嗎？",
-              "a": "可以。免費版每次下載最多儲存 10 個選取的檔案，若要繼續，請選取接下來的論文並再次點擊「儲存所選檔案」，不會被鎖定。Pro（$19.99，一次購買，最多 3 台裝置）沒有每次下載的上限。"
+              "a": "可以。免費版每次下載最多儲存 10 個選取的檔案，若要繼續，請選取接下來的論文並再次點擊「儲存所選檔案」。免費版在一小時內成功儲存 30 個檔案（批次儲存和網頁連結檔案合計）後，會暫停儲存檔案一小時。Pro（$19.99，一次購買，最多 3 台裝置）沒有每次下載的上限。"
             },
             {
               "q": "標題、ZIP 與 CSV 有什麼幫助？",
@@ -41489,7 +41489,7 @@
             },
             {
               "q": "任何表格都能变成 CSV 吗？",
-              "a": "选择按页面或完整包并启用表格导出后，在支持范围内提取有意义的 HTML 表格。布局表格被排除，不保证图片或 PDF 画面中的表格能转为数据。"
+              "a": "选择按页面或完整包并启用表格导出后，在支持范围内提取有意义的 HTML 表格。布局表格被排除，不保证图片或 PDF 页面中的表格能转为数据。"
             },
             {
               "q": "能直接输出 XLSX 吗？",
@@ -41666,7 +41666,7 @@
           "faq": [
             {
               "q": "What does the built-in change report compare?",
-              "a": "The report uses this extension’s most recent completed collection before the current one on the same site. It summarizes page-URL, title and collected-body changes, not line-by-line or official-revision interpretation. For arbitrary saved PDFs or other before/after files, compare their content in an external tool."
+              "a": "The report uses this extension’s most recent completed collection before the current one on the same site. It summarizes page-URL, title and collected-body changes, not line-by-line or official-revision interpretation. For arbitrary saved PDFs or other before/after files, compare their content in an external tool. Pro · Compare selected files with SHA-256 and spot duplicates. With a supported writable folder, keep earlier versions and export an index with sources and history. Without a folder, the ZIP covers this run only. Up to 500 files, 32 MiB each and 128 MiB total."
             },
             {
               "q": "Does a removed entry prove the site deleted that page?",
@@ -41674,7 +41674,7 @@
             },
             {
               "q": "Does the extension watch for updates or recover old versions?",
-              "a": "You collect again manually. Use previously saved material or versions published by the source. It does not monitor pages automatically or recover an older version you never saved."
+              "a": "Run the file comparison manually. Pro can also check supported sources for new items. It cannot recover an old version you never saved."
             },
             {
               "q": "How do I record the revision, and what does Free cover?",
@@ -41748,7 +41748,7 @@
           "faq": [
             {
               "q": "拡張機能の差分レポートは何を比べますか？",
-              "a": "この拡張機能で同じサイトを収集した直近の完了履歴と、ページURL・タイトル・取得本文を使って変化をまとめます。ページ単位の変化一覧で、行単位比較や公式の改訂判断ではありません。任意の手元PDFや別に保存した旧版ファイルの内容比較は、外部ツールへ資料を渡して行います。"
+              "a": "この拡張機能で同じサイトを収集した直近の完了履歴と、ページURL・タイトル・取得本文を使って変化をまとめます。ページ単位の変化一覧で、行単位比較や公式の改訂判断ではありません。任意の手元PDFや別に保存した旧版ファイルの内容比較は、外部ツールへ資料を渡して行います。 Pro · 選んだファイルをSHA-256で比較し、重複を確認できます。書き込み可能な対応フォルダでは、旧版を残して出典・履歴付きの目次を保存します。フォルダなしのZIPは今回分のみです。最大500件、1件32 MiB、合計128 MiBまで。"
             },
             {
               "q": "削除と出たら元サイトから消えたということですか？",
@@ -41756,7 +41756,7 @@
             },
             {
               "q": "更新の監視や過去版の復元もしますか？",
-              "a": "再収集は手動で行います。保存済みの資料や元サイトが公開している過去版を使って比較する仕組みであり、自動監視や未取得の過去版の復元には対応していません。"
+              "a": "ファイルの内容比較は手動です。Proでは対応する保存元の新着確認もできます。保存していない過去版は復元できません。"
             },
             {
               "q": "資料の版の記録と、無料プランでできる範囲は？",
@@ -41830,7 +41830,7 @@
           "faq": [
             {
               "q": "¿Qué compara el informe integrado?",
-              "a": "Usa la última recopilación completada anterior del mismo sitio realizada por esta extensión. Resume cambios de URL, títulos y textos, sin comparación por líneas ni interpretación oficial. Para PDF guardados u otros archivos anteriores y posteriores, compara el contenido con una herramienta externa."
+              "a": "Usa la última recopilación completada anterior del mismo sitio realizada por esta extensión. Resume cambios de URL, títulos y textos, sin comparación por líneas ni interpretación oficial. Para PDF guardados u otros archivos anteriores y posteriores, compara el contenido con una herramienta externa. Pro · Compara archivos seleccionados con SHA-256 y detecta duplicados. Una carpeta compatible con escritura permite conservar versiones y guardar un índice con fuentes e historial. Sin carpeta, el ZIP solo incluye esta sesión. Máximo de 500 archivos, 32 MiB por archivo y 128 MiB en total."
             },
             {
               "q": "¿Eliminado significa que el sitio borró la página?",
@@ -41838,7 +41838,7 @@
             },
             {
               "q": "¿Vigila actualizaciones o recupera versiones antiguas?",
-              "a": "Tú recopilas de nuevo manualmente. Usa copias guardadas o versiones publicadas. No se presenta vigilancia automática ni recuperación de versiones nunca recopiladas."
+              "a": "La comparación de archivos es manual. Pro también permite buscar novedades en fuentes compatibles. No se recuperan versiones que nunca guardaste."
             },
             {
               "q": "¿Cómo registro la versión y qué cubre el plan gratuito?",
@@ -41912,7 +41912,7 @@
           "faq": [
             {
               "q": "Que compare le rapport intégré ?",
-              "a": "Il utilise la dernière collecte terminée antérieure du même site réalisée dans cette extension. Il résume URL, titres et textes, sans comparaison ligne par ligne ni interprétation officielle. Comparez les PDF enregistrés ou autres fichiers avant/après dans un outil externe."
+              "a": "Il utilise la dernière collecte terminée antérieure du même site réalisée dans cette extension. Il résume URL, titres et textes, sans comparaison ligne par ligne ni interprétation officielle. Comparez les PDF enregistrés ou autres fichiers avant/après dans un outil externe. Pro · Comparez les fichiers sélectionnés avec SHA-256 et repérez les doublons. Un dossier compatible accessible en écriture conserve les versions et un index avec les sources et l’historique. Sans dossier, le ZIP couvre cette opération uniquement. Maximum de 500 fichiers, 32 Mio par fichier et 128 Mio au total."
             },
             {
               "q": "Une suppression prouve-t-elle le retrait sur le site ?",
@@ -41920,7 +41920,7 @@
             },
             {
               "q": "Surveille-t-il les mises à jour ou récupère-t-il des versions ?",
-              "a": "Vous recollectez manuellement. Utilisez les copies conservées ou versions publiées. Aucune surveillance automatique ni récupération d’une version jamais collectée n’est présentée."
+              "a": "La comparaison des fichiers est manuelle. Pro peut aussi rechercher les nouveautés des sources compatibles. Une version jamais enregistrée ne peut pas être restaurée."
             },
             {
               "q": "Comment noter la révision, et que couvre la version gratuite ?",
@@ -41994,7 +41994,7 @@
           "faq": [
             {
               "q": "Was vergleicht der eingebaute Bericht?",
-              "a": "Er nutzt die zuletzt abgeschlossene vorherige Sammlung derselben Site in dieser Erweiterung. Er fasst URLs, Titel und gesammelte Texte zusammen, ohne zeilenweisen Vergleich oder offizielle Revisionsbewertung. Beliebige gespeicherte PDFs oder andere Vorher-/Nachher-Dateien vergleichen Sie in externen Werkzeugen."
+              "a": "Er nutzt die zuletzt abgeschlossene vorherige Sammlung derselben Site in dieser Erweiterung. Er fasst URLs, Titel und gesammelte Texte zusammen, ohne zeilenweisen Vergleich oder offizielle Revisionsbewertung. Beliebige gespeicherte PDFs oder andere Vorher-/Nachher-Dateien vergleichen Sie in externen Werkzeugen. Pro · Ausgewählte Dateien mit SHA-256 vergleichen und Duplikate erkennen. In einem unterstützten beschreibbaren Ordner bleiben frühere Versionen erhalten, mit Verzeichnis, Quellen und Verlauf. Ohne Ordner umfasst das ZIP nur diesen Durchlauf. Bis zu 500 Dateien, je 32 MiB, insgesamt 128 MiB."
             },
             {
               "q": "Beweist entfernt eine Löschung auf der Site?",
@@ -42002,7 +42002,7 @@
             },
             {
               "q": "Überwacht es Änderungen oder stellt alte Versionen wieder her?",
-              "a": "Sie sammeln erneut manuell. Verwenden Sie gesicherte oder veröffentlichte Versionen. Automatische Überwachung und Wiederherstellung nie gesammelter Stände werden nicht beschrieben."
+              "a": "Der Dateivergleich wird manuell gestartet. Pro kann unterstützte Quellen auch auf neue Inhalte prüfen. Nie gespeicherte Versionen lassen sich nicht wiederherstellen."
             },
             {
               "q": "Wie halte ich die Revision fest, und was deckt die kostenlose Version ab?",
@@ -42076,7 +42076,7 @@
           "faq": [
             {
               "q": "Cosa confronta il rapporto integrato?",
-              "a": "Usa l’ultima raccolta completata precedente dello stesso sito effettuata in questa estensione. Riassume URL, titoli e testi senza confronto riga per riga o interpretazione ufficiale. Per PDF salvati o altri file prima/dopo confronta i contenuti con uno strumento esterno."
+              "a": "Usa l’ultima raccolta completata precedente dello stesso sito effettuata in questa estensione. Riassume URL, titoli e testi senza confronto riga per riga o interpretazione ufficiale. Per PDF salvati o altri file prima/dopo confronta i contenuti con uno strumento esterno. Pro · Confronta i file selezionati con SHA-256 e individua i duplicati. Una cartella compatibile e scrivibile conserva le versioni precedenti e un indice con fonti e cronologia. Senza cartella, lo ZIP contiene solo la sessione corrente. Fino a 500 file, 32 MiB ciascuno e 128 MiB totali."
             },
             {
               "q": "Rimosso prova che il sito ha eliminato la pagina?",
@@ -42084,7 +42084,7 @@
             },
             {
               "q": "Monitora aggiornamenti o recupera vecchie versioni?",
-              "a": "Raccogli di nuovo manualmente. Usa copie salvate o versioni pubblicate. Non sono previsti monitoraggio automatico né recupero di versioni mai raccolte."
+              "a": "Il confronto dei file è manuale. Pro può anche verificare le novità delle fonti compatibili. Non si possono recuperare versioni mai salvate."
             },
             {
               "q": "Come registro la revisione e cosa copre la versione gratuita?",
@@ -42158,7 +42158,7 @@
           "faq": [
             {
               "q": "기본 변경 보고서는 무엇을 비교하나요?",
-              "a": "이 확장 프로그램에서 같은 사이트를 수집한 직전 완료 기록과 URL·제목·수집 본문으로 변화를 요약합니다. 줄 단위 비교나 공식 개정 판단은 아닙니다. 임의의 저장 PDF나 다른 전후 파일은 외부 도구에서 내용을 비교합니다."
+              "a": "이 확장 프로그램에서 같은 사이트를 수집한 직전 완료 기록과 URL·제목·수집 본문으로 변화를 요약합니다. 줄 단위 비교나 공식 개정 판단은 아닙니다. 임의의 저장 PDF나 다른 전후 파일은 외부 도구에서 내용을 비교합니다. Pro · 선택한 파일을 SHA-256으로 비교해 중복을 찾습니다. 쓰기가 가능한 지원 폴더에서는 이전 버전을 유지하고 출처와 기록이 있는 색인을 저장합니다. 폴더 없이 ZIP으로 저장하면 이번 결과만 포함됩니다. 최대 500개, 개별 32 MiB, 총 128 MiB입니다."
             },
             {
               "q": "삭제 표시는 원사이트 삭제를 뜻하나요?",
@@ -42166,7 +42166,7 @@
             },
             {
               "q": "업데이트 감시나 과거 버전 복원도 하나요?",
-              "a": "재수집은 직접 실행합니다. 이미 저장했거나 사이트가 공개한 과거 자료를 사용하며 자동 감시나 미수집 과거 버전 복원으로 안내하지 않습니다."
+              "a": "파일 비교는 직접 실행합니다. Pro에서는 지원되는 출처의 새 자료도 확인할 수 있습니다. 저장한 적이 없는 이전 버전은 복원할 수 없습니다."
             },
             {
               "q": "버전 기록은 어떻게 하고, 무료 플랜은 어디까지 되나요?",
@@ -42240,7 +42240,7 @@
           "faq": [
             {
               "q": "O que o relatório integrado compara?",
-              "a": "Usa a coleta concluída anterior mais recente do mesmo site nesta extensão. Resume URLs, títulos e textos, sem comparação linha a linha ou interpretação oficial. Compare PDFs salvos ou outros arquivos antes/depois com ferramentas externas."
+              "a": "Usa a coleta concluída anterior mais recente do mesmo site nesta extensão. Resume URLs, títulos e textos, sem comparação linha a linha ou interpretação oficial. Compare PDFs salvos ou outros arquivos antes/depois com ferramentas externas. Pro · Compare arquivos selecionados com SHA-256 e identifique duplicatas. Uma pasta compatível com permissão de gravação mantém versões antigas e um índice com fontes e histórico. Sem pasta, o ZIP só inclui esta execução. Até 500 arquivos, 32 MiB por arquivo e 128 MiB no total."
             },
             {
               "q": "Removido prova exclusão no site?",
@@ -42248,7 +42248,7 @@
             },
             {
               "q": "Monitora atualizações ou recupera versões antigas?",
-              "a": "Você coleta novamente de forma manual. Use cópias salvas ou versões publicadas. Não se descrevem monitoramento automático ou recuperação de versões nunca coletadas."
+              "a": "A comparação de arquivos é manual. O Pro também pode procurar novidades nas fontes compatíveis. Não é possível recuperar versões que nunca foram salvas."
             },
             {
               "q": "Como registro a revisão e o que a versão gratuita cobre?",
@@ -42322,7 +42322,7 @@
           "faq": [
             {
               "q": "内置变化报告比较什么？",
-              "a": "它使用本扩展在同一网站本次之前最近完成的收集，通过 URL、标题和正文汇总变化，不是逐行比较或官方修订判断。任意已保存 PDF 或其他前后文件的内容，请交给外部工具比较。"
+              "a": "它使用本扩展在同一网站本次之前最近完成的收集，通过 URL、标题和正文汇总变化，不是逐行比较或官方修订判断。任意已保存 PDF 或其他前后文件的内容，请交给外部工具比较。 Pro · 使用 SHA-256 比较选定文件并查找重复内容。在支持写入的兼容文件夹中保留旧版本，生成含来源和历史记录的索引。未选文件夹时 ZIP 仅含本次结果。最多 500 个文件，每个上限 32 MiB，合计上限 128 MiB。"
             },
             {
               "q": "移除表示原网站删除页面吗？",
@@ -42330,7 +42330,7 @@
             },
             {
               "q": "会监控更新或恢复旧版吗？",
-              "a": "由您手动重新收集，使用已保存资料或来源公开的旧版。此处不介绍自动监控或恢复从未收集的旧资料。"
+              "a": "文件内容比较需要手动启动。Pro 还可检查支持的来源有无新增内容。无法恢复从未保存过的旧版本。"
             },
             {
               "q": "如何记录版本？免费版能做到哪些？",
@@ -42404,7 +42404,7 @@
           "faq": [
             {
               "q": "內建變化報告比較什麼？",
-              "a": "它使用本擴充功能在同一網站本次之前最近完成的收集，透過 URL、標題及內文彙整變化，不是逐行比較或官方修訂判斷。任意已儲存 PDF 或其他前後檔案的內容，請交給外部工具比較。"
+              "a": "它使用本擴充功能在同一網站本次之前最近完成的收集，透過 URL、標題及內文彙整變化，不是逐行比較或官方修訂判斷。任意已儲存 PDF 或其他前後檔案的內容，請交給外部工具比較。 Pro · 使用 SHA-256 比對所選檔案並找出重複內容。使用可寫入的相容資料夾時會保留舊版，並產生含來源與歷史紀錄的索引。未選資料夾時 ZIP 只含這次的結果。最多 500 個檔案，每個上限 32 MiB，合計上限 128 MiB。"
             },
             {
               "q": "移除表示原網站刪除頁面嗎？",
@@ -42412,7 +42412,7 @@
             },
             {
               "q": "會監控更新或恢復舊版嗎？",
-              "a": "由您手動重新收集，使用已儲存資料或來源公開的舊版。此處不介紹自動監控或恢復從未收集的舊資料。"
+              "a": "檔案內容比對需手動啟動。Pro 也能檢查支援的來源有無新內容。無法復原從未儲存的舊版。"
             },
             {
               "q": "如何記錄版本？免費版能做到哪些？",
@@ -43181,9 +43181,9 @@
         },
         "zh_TW": {
           "title": "批次重新命名PDF並分資料夾整理 | Grab All Files",
-          "h1": "用易讀的名稱儲存 PDF，方便查找。",
+          "h1": "用易讀的名稱儲存 PDF，方便尋找。",
           "desc": "下載前用PDF的真實標題批次重新命名，再依類型或網站分到不同資料夾。標題可雙擊編輯，也可保留原始檔名。免費版每次可儲存 10 個檔案。",
-          "lead": "清楚的檔名和可預期的資料夾讓資料更容易查找。確認 PDF 標題，選擇命名方式，並依格式或來源整理混合檔案。請檢查儲存結果，不要假定每個標題都適用。",
+          "lead": "清楚的檔名和可預期的資料夾讓資料更容易尋找。確認 PDF 標題，選擇命名方式，並依格式或來源整理混合檔案。請檢查儲存結果，不要假定每個標題都適用。",
           "best": [
             "依名稱識別手冊或公開清單中的 PDF。",
             "將 PDF、試算表與其他檔案依格式區分。"
@@ -43279,10 +43279,10 @@
             "Record sources and dates for research or an internal briefing."
           ],
           "steps": [
-            "A — the guidance page. Open the official page you may save and click “Combine pages into HTML”. Keep “Only the open page”, or choose “Also find the pages it links to” and pick one relevant topic. Free saves one page per run. Pro combines several selected pages into one HTML.",
+            "A. The guidance page. Open the official page you may save and click “Combine pages into HTML”. Keep “Only the open page”, or choose “Also find the pages it links to” and pick one relevant topic. Free saves one page per run. Pro combines several selected pages into one HTML.",
             "Before collecting, turn on “AI analysis data (Markdown with sources)” if you want source-tracked files, choose the image and linked-document settings, then save the page as HTML.",
-            "B — the attachments. Switch to “File downloader”, scan the same page, filter to PDF and Word and tick the forms and guidance you need. Free saves 10 files per download: select the next files and press “Save selected files” again, or save them as a ZIP to keep beside the HTML.",
-            "C — the AI ZIP. After collecting, press “Save AI analysis ZIP”. Check source_url and captured_at, then record the stated revision and the date you checked in your own notes.",
+            "B. The attachments. Switch to “File downloader”, scan the same page, filter to PDF and Word and tick the forms and guidance you need. Free saves 10 files per download: select the next files and press “Save selected files” again, or save them as a ZIP to keep beside the HTML.",
+            "C. The AI ZIP. After collecting, press “Save AI analysis ZIP”. Check source_url and captured_at, then record the stated revision and the date you checked in your own notes.",
             "Name the folder by topic and date, and group overview, guidance and forms. Before using the material later, revisit the official source for revised documents and dates."
           ],
           "faq": [
@@ -44230,7 +44230,7 @@
             },
             {
               "q": "What happens to linked PDFs and Word files?",
-              "a": "Successfully extracted text from selected supported documents can enter AI output. Keep needed originals separately and review unreadable or missing text. Scanned material is not guaranteed to be extracted. Document text is not merged into the readable HTML."
+              "a": "Successfully extracted text from selected supported documents can enter AI output. Keep needed originals separately and review unreadable or missing text. PDFs with a text layer can be read directly. For images and scanned PDFs, Pro offers on-device OCR for Japanese and English. Document text is not merged into the readable HTML."
             },
             {
               "q": "Does exporting send the material to AI?",
@@ -44330,7 +44330,7 @@
             },
             {
               "q": "リンク先のPDFやWordはどうなりますか？",
-              "a": "選んだ対応文書で抽出に成功した本文はAI向け出力に含められます。必要な原本は別に保存し、読めなかった部分や不足も確認してください。スキャン資料の本文抽出は保証されず、文書本文は閲覧用HTMLには統合されません。"
+              "a": "選んだ対応文書で抽出に成功した本文はAI向け出力に含められます。必要な原本は別に保存し、読めなかった部分や不足も確認してください。文字情報のあるPDFはそのまま読み取れます。画像やスキャンPDFでは、Proの端末内OCRで日本語と英語の文字を読み取れます。文書本文は閲覧用HTMLには統合されません。"
             },
             {
               "q": "書き出すとAIへ送信されますか？",
@@ -44338,7 +44338,7 @@
             },
             {
               "q": "無料で使えますか？",
-              "a": "はい。無料プランは1回の収集で選んだ1ページを保存します。そのページの画像にはプラン上の件数制限がなく、直接リンクされたファイルは結果画面の「次のファイル10件を保存」で10件ずつ保存できます。Pro（$19.99・買い切り、3台まで）は選んだ複数ページを1つのHTMLにまとめられます。"
+              "a": "はい。無料プランは1回の収集で選んだ1ページを保存します。そのページの画像にはプラン上の件数制限がなく、直接リンクされたファイルは結果画面の「次の10件を保存」で10件ずつ保存できます。Pro（$19.99・買い切り、3台まで）は選んだ複数ページを1つのHTMLにまとめられます。"
             },
             {
               "q": "ログインが必要なページはどうなりますか？",
@@ -44430,7 +44430,7 @@
             },
             {
               "q": "¿Qué pasa con PDF o Word enlazados?",
-              "a": "El texto extraído correctamente de documentos seleccionados compatibles puede entrar en la salida para IA. Guarda los originales necesarios aparte y revisa texto ilegible o faltante. No se garantiza la extracción de escaneos. El texto de documentos no se integra en el HTML de lectura."
+              "a": "El texto extraído correctamente de documentos seleccionados compatibles puede entrar en la salida para IA. Guarda los originales necesarios aparte y revisa texto ilegible o faltante. Los PDF con una capa de texto se leen directamente. Para imágenes y PDF escaneados, Pro ofrece OCR en el dispositivo en japonés e inglés. El texto de documentos no se integra en el HTML de lectura."
             },
             {
               "q": "¿Exportar envía los datos a IA?",
@@ -44530,7 +44530,7 @@
             },
             {
               "q": "Que deviennent les PDF ou Word liés ?",
-              "a": "Le texte extrait avec succès des documents sélectionnés compatibles peut entrer dans la sortie IA. Gardez les originaux utiles à part et vérifiez le texte manquant ou illisible. L’extraction des scans n’est pas garantie. Le texte des documents n’entre pas dans le HTML de lecture."
+              "a": "Le texte extrait avec succès des documents sélectionnés compatibles peut entrer dans la sortie IA. Gardez les originaux utiles à part et vérifiez le texte manquant ou illisible. Les PDF comportant une couche de texte sont lus directement. Pour les images et les PDF numérisés, Pro propose un OCR sur l’appareil en japonais et en anglais. Le texte des documents n’entre pas dans le HTML de lecture."
             },
             {
               "q": "L’export envoie-t-il les données à une IA ?",
@@ -44630,7 +44630,7 @@
             },
             {
               "q": "Was geschieht mit verlinkten PDF- und Word-Dateien?",
-              "a": "Erfolgreich extrahierter Text ausgewählter unterstützter Dokumente kann in die KI-Ausgabe gelangen. Behalten Sie Originale separat und prüfen Sie fehlenden oder unlesbaren Text. Textextraktion aus Scans ist nicht garantiert. Dokumenttext wird nicht in das Lese-HTML integriert."
+              "a": "Erfolgreich extrahierter Text ausgewählter unterstützter Dokumente kann in die KI-Ausgabe gelangen. Behalten Sie Originale separat und prüfen Sie fehlenden oder unlesbaren Text. PDFs mit Textebene lassen sich direkt auslesen. Bei Bildern und gescannten PDFs bietet Pro lokale OCR für Japanisch und Englisch. Dokumenttext wird nicht in das Lese-HTML integriert."
             },
             {
               "q": "Sendet der Export Material an KI?",
@@ -44730,7 +44730,7 @@
             },
             {
               "q": "Che succede ai PDF o Word collegati?",
-              "a": "Il testo estratto correttamente da documenti selezionati supportati può entrare nell’output IA. Tieni gli originali utili separati e verifica testo mancante o illeggibile. L’estrazione dalle scansioni non è garantita. Il testo non viene integrato nell’HTML di lettura."
+              "a": "Il testo estratto correttamente da documenti selezionati supportati può entrare nell’output IA. Tieni gli originali utili separati e verifica testo mancante o illeggibile. I PDF con un livello di testo si leggono direttamente. Per immagini e PDF scansionati, Pro offre OCR sul dispositivo in giapponese e inglese. Il testo non viene integrato nell’HTML di lettura."
             },
             {
               "q": "L’esportazione invia dati a un’IA?",
@@ -44830,7 +44830,7 @@
             },
             {
               "q": "연결된 PDF·Word는 어떻게 되나요?",
-              "a": "선택한 지원 문서에서 추출에 성공한 본문은 AI 출력에 포함될 수 있습니다. 필요한 원본은 따로 보관하고 읽지 못한 부분·누락을 확인하세요. 스캔 문서 추출은 보장되지 않으며 문서 본문은 읽기용 HTML에 합쳐지지 않습니다."
+              "a": "선택한 지원 문서에서 추출에 성공한 본문은 AI 출력에 포함될 수 있습니다. 필요한 원본은 따로 보관하고 읽지 못한 부분·누락을 확인하세요. 텍스트가 있는 PDF는 바로 읽을 수 있습니다. 이미지와 스캔 PDF는 Pro의 기기 내 OCR로 일본어와 영어 문자를 읽을 수 있습니다. 문서 본문은 읽기용 HTML에 합쳐지지 않습니다."
             },
             {
               "q": "내보내면 AI로 전송되나요?",
@@ -44930,7 +44930,7 @@
             },
             {
               "q": "O que acontece com PDF ou Word vinculados?",
-              "a": "Texto extraído com sucesso de documentos selecionados compatíveis pode entrar na saída para IA. Guarde os originais necessários à parte e confira texto faltante ou ilegível. A extração de digitalizações não é garantida. O texto não se integra ao HTML de leitura."
+              "a": "Texto extraído com sucesso de documentos selecionados compatíveis pode entrar na saída para IA. Guarde os originais necessários à parte e confira texto faltante ou ilegível. Os PDFs com camada de texto podem ser lidos diretamente. Para imagens e PDFs digitalizados, o Pro oferece OCR no dispositivo em japonês e inglês. O texto não se integra ao HTML de leitura."
             },
             {
               "q": "Exportar envia o material para IA?",
@@ -45030,7 +45030,7 @@
             },
             {
               "q": "链接的 PDF、Word 会怎样处理？",
-              "a": "所选支持文档中成功提取的文字可进入 AI 输出。所需原件另存，核对无法读取或缺失的文字。扫描资料的提取不受保证，文档正文不会并入阅读用 HTML。"
+              "a": "所选支持文档中成功提取的文字可进入 AI 输出。所需原件另存，核对无法读取或缺失的文字。含文本层的 PDF 可直接提取文字。对于图片和扫描版 PDF，Pro 提供设备端 OCR，可识别日语和英语。文档正文不会并入阅读用 HTML。"
             },
             {
               "q": "导出会把资料发送给 AI 吗？",
@@ -45038,7 +45038,7 @@
             },
             {
               "q": "可以免费使用吗？",
-              "a": "可以。免费版每次收集保存 1 个选定页面。该页面中的图片没有方案数量限制，直接链接的文件可在结果画面通过“保存接下来的 10 个文件”每次保存 10 个。Pro（$19.99，一次性购买，最多 3 台设备）可将选中的多个页面合并为一个 HTML。"
+              "a": "可以。免费版每次收集保存 1 个选定页面。该页面中的图片没有方案数量限制，直接链接的文件可在结果页面通过“保存接下来的 10 个文件”每次保存 10 个。Pro（$19.99，一次性购买，最多 3 台设备）可将选中的多个页面合并为一个 HTML。"
             },
             {
               "q": "需要登录的页面怎么办？",
@@ -45130,7 +45130,7 @@
             },
             {
               "q": "連結的 PDF、Word 會如何處理？",
-              "a": "選取的支援文件中成功擷取的文字可進入 AI 輸出。所需原件另存，核對無法讀取或缺漏的文字。掃描資料的擷取不受保證，文件內文不會併入閱讀用 HTML。"
+              "a": "選取的支援文件中成功擷取的文字可進入 AI 輸出。所需原件另存，核對無法讀取或缺漏的文字。含文字層的 PDF 可直接擷取文字。對於圖片和掃描版 PDF，Pro 提供裝置端 OCR，可辨識日文和英文。文件內文不會併入閱讀用 HTML。"
             },
             {
               "q": "匯出會把資料傳送給 AI 嗎？",
@@ -46291,7 +46291,7 @@
           "title": "Combine web pages to read & prepare AI inputs | Grab All Files",
           "desc": "Collect web information as readable HTML, or prepare source-tracked files for summarizing, comparing and extracting conditions in an external AI tool.",
           "eyebrow": "Collect, read & analyze with AI",
-          "h1": "Collect web information to read — or prepare it for AI analysis.",
+          "h1": "Collect web information to read or prepare it for AI analysis.",
           "lead": "Save one chosen page with Free, or combine several into one readable HTML with Pro. Prepare source-tracked files for summaries, comparisons and condition extraction. Material preparation happens on your device. Analysis happens in the external AI service you choose.",
           "best": [
             "Compare published insurance-product conditions using the wording you collected.",
@@ -46311,7 +46311,7 @@
             },
             {
               "q": "Which pages and documents can I use?",
-              "a": "Use pages you are allowed to access. Successfully read text from selected linked documents, such as supported PDF, text, CSV, Word or Excel files, can be included in AI output. Not every document or image can be read. Review failures and missing content."
+              "a": "Use pages you are allowed to access. Successfully read text from selected linked documents, such as supported PDF, text, CSV, Word or Excel files, can be included in AI output. Not every document or image can be read. Review failures and missing content. PDFs with a text layer can be read directly. For images and scanned PDFs, Pro offers on-device OCR for Japanese and English."
             },
             {
               "q": "Can I try this with the Free plan?",
@@ -46406,7 +46406,7 @@
             },
             {
               "q": "どのページや文書を資料にできますか？",
-              "a": "閲覧が許可されたページが対象です。選択したリンク先文書のうち、対応するPDF・テキスト・CSV・Word・Excelなどで読取に成功した本文はAI出力へ含められます。すべての文書や画像を読めるわけではないため、失敗や不足を確認してください。"
+              "a": "閲覧が許可されたページが対象です。選択したリンク先文書のうち、対応するPDF・テキスト・CSV・Word・Excelなどで読取に成功した本文はAI出力へ含められます。すべての文書や画像を読めるわけではないため、失敗や不足を確認してください。文字情報のあるPDFはそのまま読み取れます。画像やスキャンPDFでは、Proの端末内OCRで日本語と英語の文字を読み取れます。"
             },
             {
               "q": "無料プランでも試せますか？",
@@ -46501,7 +46501,7 @@
             },
             {
               "q": "¿Qué páginas y documentos puedo usar?",
-              "a": "Páginas a las que tengas acceso. El texto leído correctamente de documentos enlazados compatibles, como PDF, texto, CSV, Word o Excel, puede incluirse en la salida para IA. Revisa errores y contenido faltante. No todos los documentos o imágenes se pueden leer."
+              "a": "Páginas a las que tengas acceso. El texto leído correctamente de documentos enlazados compatibles, como PDF, texto, CSV, Word o Excel, puede incluirse en la salida para IA. Revisa errores y contenido faltante. No todos los documentos o imágenes se pueden leer. Los PDF con una capa de texto se leen directamente. Para imágenes y PDF escaneados, Pro ofrece OCR en el dispositivo en japonés e inglés."
             },
             {
               "q": "¿Puedo probarlo gratis?",
@@ -46596,7 +46596,7 @@
             },
             {
               "q": "Quels documents puis-je utiliser ?",
-              "a": "Les pages auxquelles vous avez accès. Le texte lu avec succès dans des documents liés compatibles, comme PDF, texte, CSV, Word ou Excel, peut rejoindre l’export IA. Vérifiez les erreurs et les manques. Tous les documents ou images ne sont pas lisibles."
+              "a": "Les pages auxquelles vous avez accès. Le texte lu avec succès dans des documents liés compatibles, comme PDF, texte, CSV, Word ou Excel, peut rejoindre l’export IA. Vérifiez les erreurs et les manques. Tous les documents ou images ne sont pas lisibles. Les PDF comportant une couche de texte sont lus directement. Pour les images et les PDF numérisés, Pro propose un OCR sur l’appareil en japonais et en anglais."
             },
             {
               "q": "Puis-je essayer avec la version gratuite ?",
@@ -46691,7 +46691,7 @@
             },
             {
               "q": "Welche Seiten und Dokumente eignen sich?",
-              "a": "Seiten mit erlaubtem Zugriff. Erfolgreich gelesener Text verknüpfter unterstützter PDF-, Text-, CSV-, Word- oder Excel-Dateien kann in die KI-Ausgabe eingehen. Nicht jedes Dokument oder Bild ist lesbar. Prüfen Sie Fehler und Lücken."
+              "a": "Seiten mit erlaubtem Zugriff. Erfolgreich gelesener Text verknüpfter unterstützter PDF-, Text-, CSV-, Word- oder Excel-Dateien kann in die KI-Ausgabe eingehen. Nicht jedes Dokument oder Bild ist lesbar. Prüfen Sie Fehler und Lücken. PDFs mit Textebene lassen sich direkt auslesen. Bei Bildern und gescannten PDFs bietet Pro lokale OCR für Japanisch und Englisch."
             },
             {
               "q": "Kann ich die kostenlose Version verwenden?",
@@ -46786,7 +46786,7 @@
             },
             {
               "q": "Quali pagine e documenti posso usare?",
-              "a": "Pagine a cui hai accesso. Il testo letto correttamente da documenti collegati supportati, come PDF, testo, CSV, Word o Excel, può essere incluso nell’output IA. Non ogni documento o immagine è leggibile. Controlla errori e mancanze."
+              "a": "Pagine a cui hai accesso. Il testo letto correttamente da documenti collegati supportati, come PDF, testo, CSV, Word o Excel, può essere incluso nell’output IA. Non ogni documento o immagine è leggibile. Controlla errori e mancanze. I PDF con un livello di testo si leggono direttamente. Per immagini e PDF scansionati, Pro offre OCR sul dispositivo in giapponese e inglese."
             },
             {
               "q": "Posso provare con la versione gratuita?",
@@ -46881,7 +46881,7 @@
             },
             {
               "q": "어떤 페이지와 문서를 사용할 수 있나요?",
-              "a": "접근이 허용된 페이지입니다. 선택한 링크 문서 중 지원되는 PDF·텍스트·CSV·Word·Excel 등의 읽기에 성공한 본문은 AI 출력에 포함할 수 있습니다. 모든 문서와 이미지를 읽지는 못하므로 실패와 누락을 확인하세요."
+              "a": "접근이 허용된 페이지입니다. 선택한 링크 문서 중 지원되는 PDF·텍스트·CSV·Word·Excel 등의 읽기에 성공한 본문은 AI 출력에 포함할 수 있습니다. 모든 문서와 이미지를 읽지는 못하므로 실패와 누락을 확인하세요. 텍스트가 있는 PDF는 바로 읽을 수 있습니다. 이미지와 스캔 PDF는 Pro의 기기 내 OCR로 일본어와 영어 문자를 읽을 수 있습니다."
             },
             {
               "q": "무료 플랜으로도 시도할 수 있나요?",
@@ -46976,7 +46976,7 @@
             },
             {
               "q": "Quais páginas e documentos posso usar?",
-              "a": "Páginas com acesso permitido. Texto lido com sucesso de documentos vinculados compatíveis, como PDF, texto, CSV, Word ou Excel, pode entrar na saída para IA. Confira erros e lacunas. Nem todo documento ou imagem pode ser lido."
+              "a": "Páginas com acesso permitido. Texto lido com sucesso de documentos vinculados compatíveis, como PDF, texto, CSV, Word ou Excel, pode entrar na saída para IA. Confira erros e lacunas. Nem todo documento ou imagem pode ser lido. Os PDFs com camada de texto podem ser lidos diretamente. Para imagens e PDFs digitalizados, o Pro oferece OCR no dispositivo em japonês e inglês."
             },
             {
               "q": "Posso experimentar na versão gratuita?",
@@ -47071,7 +47071,7 @@
             },
             {
               "q": "可以使用哪些页面和文档？",
-              "a": "仅限您有权访问的页面。选中的链接文档中，支持的 PDF、文本、CSV、Word、Excel 等成功读取的正文可加入 AI 输出。并非所有文档或图片都能读取，请检查失败和遗漏。"
+              "a": "仅限您有权访问的页面。选中的链接文档中，支持的 PDF、文本、CSV、Word、Excel 等成功读取的正文可加入 AI 输出。并非所有文档或图片都能读取，请检查失败和遗漏。含文本层的 PDF 可直接提取文字。对于图片和扫描版 PDF，Pro 提供设备端 OCR，可识别日语和英语。"
             },
             {
               "q": "可以用免费版试用吗？",
@@ -47166,7 +47166,7 @@
             },
             {
               "q": "可使用哪些頁面與文件？",
-              "a": "僅限您有權存取的頁面。選取的連結文件中，支援的 PDF、文字、CSV、Word、Excel 等成功讀取的內文可加入 AI 輸出。並非所有文件或圖片都能讀取，請檢查失敗及遺漏。"
+              "a": "僅限您有權存取的頁面。選取的連結文件中，支援的 PDF、文字、CSV、Word、Excel 等成功讀取的內文可加入 AI 輸出。並非所有文件或圖片都能讀取，請檢查失敗及遺漏。含文字層的 PDF 可直接擷取文字。對於圖片和掃描版 PDF，Pro 提供裝置端 OCR，可辨識日文和英文。"
             },
             {
               "q": "可以先用免費版試用嗎？",
@@ -47248,44 +47248,44 @@
       ],
       "cta": {
         "en": {
-          "title": "Save one related page free — or combine several with Pro.",
-          "text": "Discovery and HTML generation stay on your device. Free lists related candidates and saves exactly the one page you choose. Images on that page have no plan-based count cap. Directly linked files are saved up to 10 per run, and “Save the next 10 files” on the result screen saves the rest. Pro selects multiple candidates and combines their readable page bodies into one HTML. Safety and source-site limits apply."
+          "title": "Save one related page free or combine several with Pro.",
+          "text": "Pages are found and saved on your device. Free saves one chosen page per run, with no plan-based limit on its images. Linked files are saved up to 10 at a time. Click “Save the next 10 files” for each additional batch. Only successful saves in the past hour count. At 5 pages, new HTML saves pause for one hour. At 30 files across bulk downloads and linked files, new file saves pause for one hour. Pro combines multiple pages into one HTML file without these pauses. Safety and source-site limits apply."
         },
         "ja": {
           "title": "無料プランは選んだ1ページ。Proは複数ページを1つに。",
-          "text": "探索とHTML生成は端末内で処理します。無料プランは関連候補を一覧表示し、常に選んだ1ページだけを保存。そのページ内の画像にはプラン上の件数制限がありません。直接リンクされたファイルは1回10件までで、結果画面の「次のファイル10件を保存」で続けて保存できます。Proは複数候補の本文を1つのHTMLに結合します。安全上限・サイト側制限は適用されます。"
+          "text": "ページの探索とHTML作成は端末内で行います。無料プランは1回に選んだ1ページを保存でき、ページ内の画像数にプラン上の制限はありません。リンク先ファイルは1回10件までで、続きはその都度「次の10件を保存」を押します。直近1時間に保存できた件数を別々に数えます。5ページに達すると新しいHTMLの保存を1時間休止し、一括保存とリンク先のファイルが合わせて30件に達すると新しいファイルの保存を1時間休止します。Proはこの休止なしで複数ページを1つのHTMLにまとめられます。安全上限とサイト側の制限は適用されます。"
         },
         "es": {
           "title": "Guarda una página gratis o combina varias con Pro.",
-          "text": "La búsqueda y la generación de HTML permanecen en tu dispositivo. El plan gratuito enumera las candidatas y guarda exactamente la página que elijas. Las imágenes no tienen límite de cantidad por plan y los archivos enlazados directamente se guardan hasta 10 por ejecución y «Guardar los siguientes 10 archivos» en la pantalla de resultados guarda el resto. Pro combina el contenido de varias páginas seleccionadas. Se aplican límites de seguridad y del sitio fuente."
+          "text": "La búsqueda y la creación del HTML se realizan en tu dispositivo. El plan gratuito guarda una página elegida por vez, sin límite de imágenes por plan. Los archivos enlazados se guardan en lotes de hasta 10. Pulsa «Guardar los siguientes 10 archivos» por cada lote adicional. Solo cuentan los guardados correctos de la última hora. Al llegar a 5 páginas, se pausa una hora el guardado de nuevas páginas HTML. Al llegar a 30 archivos entre descargas masivas y archivos enlazados, se pausa una hora el guardado de nuevos archivos. Pro combina varias páginas en un HTML sin estas pausas. Se aplican los límites de seguridad y del sitio."
         },
         "fr": {
           "title": "Enregistrez une page gratuitement ou regroupez-en plusieurs avec Pro.",
-          "text": "La découverte et la génération HTML restent sur votre appareil. La version gratuite liste les pages candidates et enregistre exactement celle que vous choisissez. Les images n’ont pas de plafond lié au forfait et les fichiers directement liés sont enregistrés jusqu’à 10 par opération, et « Enregistrer les 10 fichiers suivants » sur l’écran de résultat enregistre le reste. Pro regroupe le contenu de plusieurs pages sélectionnées. Les limites de sécurité et du site source s’appliquent."
+          "text": "La recherche et la création du HTML se font sur votre appareil. L’offre gratuite enregistre une page choisie à la fois, sans quota sur ses images. Les fichiers liés s’enregistrent par lots de 10 au maximum. Cliquez sur « Enregistrer les 10 fichiers suivants » à chaque nouveau lot. Seuls les enregistrements réussis de la dernière heure comptent. À 5 pages, les nouveaux enregistrements HTML sont suspendus pendant une heure. À 30 fichiers, téléchargements groupés et fichiers liés confondus, l’enregistrement de nouveaux fichiers est suspendu pendant une heure. Pro regroupe plusieurs pages dans un HTML sans ces pauses. Les limites de sécurité et celles du site s’appliquent."
         },
         "de": {
           "title": "Eine Seite kostenlos speichern oder mehrere mit Pro bündeln.",
-          "text": "Suche und HTML-Erstellung bleiben auf Ihrem Gerät. Die kostenlose Version listet Kandidaten und speichert genau die gewählte Seite. Bilder haben kein planbedingtes Mengenlimit. Direkt verlinkte Dateien werden bis zu 10 pro Durchlauf gespeichert, und „Nächste 10 Dateien speichern“ auf dem Ergebnisbildschirm speichert den Rest. Pro bündelt die Inhalte mehrerer gewählter Seiten. Sicherheits- und Quellseitenlimits gelten weiterhin."
+          "text": "Die Seitensuche und die HTML-Erstellung erfolgen auf Ihrem Gerät. Kostenlos speichern Sie pro Durchgang eine gewählte Seite ohne tarifbedingte Begrenzung ihrer Bilder. Verlinkte Dateien werden in Gruppen von bis zu 10 gespeichert. Klicken Sie für jede weitere Gruppe auf „Nächste 10 Dateien speichern“. Nur in der letzten Stunde erfolgreich gespeicherte Seiten und Dateien zählen. Nach 5 Seiten pausiert das Speichern neuer HTML-Seiten für eine Stunde. Nach insgesamt 30 Dateien aus Sammeldownloads und Seitenlinks pausiert das Speichern neuer Dateien für eine Stunde. Pro bündelt mehrere Seiten ohne diese Pausen in einer HTML-Datei. Sicherheitsgrenzen und Einschränkungen der Website gelten weiterhin."
         },
         "it": {
           "title": "Salva gratis una pagina o uniscine più con Pro.",
-          "text": "Ricerca e generazione HTML restano sul dispositivo. La versione gratuita elenca le pagine candidate e salva esattamente quella scelta. Le immagini non hanno un limite numerico del piano e i file collegati direttamente vengono salvati fino a 10 per esecuzione e «Salva i prossimi 10 file» nella schermata dei risultati salva il resto. Pro unisce il contenuto di più pagine selezionate. Restano validi i limiti di sicurezza e del sito sorgente."
+          "text": "La ricerca delle pagine e la creazione dell’HTML avvengono sul dispositivo. Il piano gratuito salva una pagina scelta alla volta, senza limiti di piano per le immagini della pagina. I file collegati si salvano in gruppi di massimo 10. Premi «Salva i prossimi 10 file» per ogni gruppo successivo. Contano solo i salvataggi riusciti nell’ultima ora. Dopo 5 pagine, il salvataggio di nuove pagine HTML si ferma per un’ora. Dopo 30 file tra download in blocco e file collegati, il salvataggio di nuovi file si ferma per un’ora. Pro unisce più pagine in un HTML senza queste pause. Restano i limiti di sicurezza e del sito."
         },
         "ko": {
           "title": "무료 플랜으로 1페이지를 저장하거나 Pro로 여러 페이지를 결합하세요.",
-          "text": "탐색과 HTML 생성은 기기에서 처리됩니다. 무료 플랜은 관련 후보를 나열하고 선택한 정확히 1페이지만 저장합니다. 그 페이지의 이미지에는 플랜상 개수 제한이 없으며, 직접 연결된 파일은 실행당 최대 10개까지 저장되며 결과 화면의 ‘다음 파일 10개 저장’으로 나머지를 저장할 수 있습니다. Pro는 여러 후보의 본문을 하나의 HTML로 결합합니다. 안전 및 원본 사이트 제한은 적용됩니다."
+          "text": "페이지 검색과 HTML 생성은 기기에서 처리합니다. 무료 플랜은 한 번에 선택한 페이지 하나를 저장하며, 페이지 안의 이미지 수에는 플랜 제한이 없습니다. 연결된 파일은 최대 10개씩 저장하고 이어서 저장할 때마다 ‘다음 파일 10개 저장’을 누르세요. 최근 1시간 안에 저장에 성공한 항목만 셉니다. 5페이지에 도달하면 새 HTML 저장이 1시간 동안 멈춥니다. 일괄 다운로드와 연결된 파일의 합계가 30개에 도달하면 새 파일 저장이 1시간 동안 멈춥니다. Pro는 이러한 대기 없이 여러 페이지를 하나의 HTML로 합칩니다. 안전 및 사이트 제한은 적용됩니다."
         },
         "pt_BR": {
           "title": "Salve uma página grátis ou reúna várias com o Pro.",
-          "text": "A descoberta e a geração de HTML ficam no dispositivo. A versão gratuita lista candidatas e salva a página escolhida. As imagens não têm limite de quantidade do plano e os arquivos vinculados diretamente são salvos até 10 por execução, e “Salvar os próximos 10 arquivos” na tela de resultado salva o restante. O Pro reúne o conteúdo de várias páginas selecionadas. Aplicam-se limites de segurança e do site de origem."
+          "text": "A busca de páginas e a criação do HTML acontecem no seu dispositivo. O plano gratuito salva uma página escolhida por vez, sem limite do plano para as imagens dessa página. Os arquivos vinculados são salvos em lotes de até 10. Clique em “Salvar os próximos 10 arquivos” a cada novo lote. Só contam os itens salvos com sucesso na última hora. Ao chegar a 5 páginas, o salvamento de novas páginas HTML pausa por uma hora. Ao chegar a 30 arquivos entre downloads em lote e arquivos vinculados, o salvamento de novos arquivos pausa por uma hora. O Pro reúne várias páginas em um HTML sem essas pausas. Os limites de segurança e do site continuam valendo."
         },
         "zh_CN": {
           "title": "免费保存 1 个页面，或使用Pro合并多个页面。",
-          "text": "候选查找和 HTML 生成均在设备上完成。免费版列出相关候选，并仅保存您选择的 1 个页面。该页面内的图片没有方案数量上限。直接链接的文件每次最多保存 10 个，可在结果画面用“保存接下来的 10 个文件”继续保存。Pro 可选择多个候选并将其正文合并为一个 HTML。仍适用安全和源网站限制。"
+          "text": "查找页面和生成 HTML 均在设备上完成。免费版每次可保存一个选中的页面，页面内的图片数量不受套餐限制。链接文件每批最多保存 10 个，每次要继续时请点“保存接下来的 10 个文件”。只统计最近 1 小时内保存成功的项目。达到 5 页时，暂停保存新 HTML 页面 1 小时。批量下载和链接文件合计达到 30 个时，暂停保存新文件 1 小时。Pro 没有这些暂停，可将多个页面合并为一个 HTML 文件。安全上限和来源网站的限制仍然适用。"
         },
         "zh_TW": {
           "title": "免費儲存 1 個頁面，或使用Pro合併多個頁面。",
-          "text": "候選探索和 HTML 產生均在裝置上完成。免費版會列出相關候選，並只儲存您選擇的 1 個頁面。該頁面內的圖片沒有方案數量上限，直接連結的檔案每次最多儲存 10 個，可在結果畫面用「儲存接下來的 10 個檔案」繼續儲存。Pro 可選擇多個候選並將其內文合併成一個 HTML。仍適用安全和來源網站限制。"
+          "text": "尋找頁面與產生 HTML 都在裝置上完成。免費版每次可儲存一個選取的頁面，頁面內的圖片數量不受方案限制。連結檔案每批最多儲存 10 個，每次要繼續時請按「儲存接下來的 10 個檔案」。只計算最近 1 小時內成功儲存的項目。達到 5 頁時，暫停儲存新 HTML 頁面 1 小時。批次下載與連結檔案合計達到 30 個時，暫停儲存新檔案 1 小時。Pro 沒有這些暫停，可將多個頁面合併成一個 HTML 檔案。安全上限和來源網站的限制仍然適用。"
         }
       },
       "copy": {
@@ -47782,7 +47782,7 @@
             },
             {
               "q": "Can I download PDFs for free?",
-              "a": "Yes. Free saves up to 10 selected PDFs per download, ZIP or merge. Tick the next PDFs and press the button again to carry on. Pro ($19.99 one-time, up to 3 devices) removes the per-action limit."
+              "a": "Yes. Free saves up to 10 selected PDFs per download, ZIP or merge. Tick the next PDFs and press the button again to carry on. On Free, saving pauses for an hour once you save 30 files in total (bulk saves and files linked from saved pages) within an hour. Pro ($19.99 one-time, up to 3 devices) removes the per-action limit."
             },
             {
               "q": "Does it guarantee every PDF will be saved?",
@@ -47790,7 +47790,7 @@
             },
             {
               "q": "What if the PDFs are behind a sign-in?",
-              "a": "Sign in to the site in the same browser before scanning. The scan and the Depth crawl use that session. If a link returns a sign-in page instead of a PDF, the session has probably expired — sign in again and retry. The extension never signs in for you or bypasses access limits."
+              "a": "Sign in to the site in the same browser before scanning. The scan and the Depth crawl use that session. If a link returns a sign-in page instead of a PDF, the session has probably expired. Sign in again and retry. The extension never signs in for you or bypasses access limits."
             }
           ]
         },
@@ -47827,7 +47827,7 @@
             },
             {
               "q": "PDFを無料で一括ダウンロードできますか？",
-              "a": "はい。無料プランはダウンロード・ZIP・PDF結合のいずれも1回の操作で選択した10件までです。続けるときは次のPDFを選んで同じボタンをもう一度押してください。ロックはかかりません。Pro（$19.99・買い切り、3台まで）は1回あたりの件数上限がありません。"
+              "a": "はい。無料プランはダウンロード・ZIP・PDF結合のいずれも1回の操作で選択した10件までです。続けるときは次のPDFを選んで同じボタンをもう一度押してください。無料プランは直近1時間に一括保存とページのリンク先ファイルの保存が合計30件に達すると、ファイルの保存を1時間休止します。Pro（$19.99・買い切り、3台まで）は1回あたりの件数上限がありません。"
             },
             {
               "q": "サイト内のすべてのPDFを必ず保存できますか？",
@@ -47872,7 +47872,7 @@
             },
             {
               "q": "¿Puedo descargar PDFs gratis?",
-              "a": "Sí. El plan gratuito guarda hasta 10 PDF seleccionados por descarga, ZIP o combinación. Marca los siguientes y vuelve a pulsar el botón para continuar. No se bloquea nada. Pro ($19.99, pago único, hasta 3 dispositivos) elimina el límite por acción."
+              "a": "Sí. El plan gratuito guarda hasta 10 PDF seleccionados por descarga, ZIP o combinación. Marca los siguientes y vuelve a pulsar el botón para continuar. En el plan gratuito, guardar 30 archivos en total (lotes y archivos enlazados desde las páginas guardadas) en una hora pausa el guardado durante una hora. Pro ($19.99, pago único, hasta 3 dispositivos) elimina el límite por acción."
             },
             {
               "q": "¿Garantiza que se guardarán todos los PDF?",
@@ -47917,7 +47917,7 @@
             },
             {
               "q": "Puis-je télécharger des PDF gratuitement ?",
-              "a": "Oui. La version gratuite enregistre jusqu’à 10 PDF sélectionnés par téléchargement, ZIP ou fusion. Cochez ensuite les PDF suivants et relancez l’action. Pro (19,99 $, achat unique, jusqu’à 3 appareils) supprime cette limite."
+              "a": "Oui. La version gratuite enregistre jusqu’à 10 PDF sélectionnés par téléchargement, ZIP ou fusion. Cochez ensuite les PDF suivants et relancez l’action. Avec la version gratuite, l’enregistrement de 30 fichiers au total (lots et fichiers liés depuis les pages enregistrées) en une heure déclenche une pause d’une heure. Pro (19,99 $, achat unique, jusqu’à 3 appareils) supprime cette limite."
             },
             {
               "q": "Garantit-il que chaque PDF sera enregistré ?",
@@ -47962,7 +47962,7 @@
             },
             {
               "q": "Kann ich PDFs kostenlos herunterladen?",
-              "a": "Ja. Die kostenlose Version speichert bis zu 10 ausgewählte PDFs pro Download, ZIP oder Zusammenführung. Haken Sie danach die nächsten an und klicken Sie erneut auf die Schaltfläche – gesperrt wird nichts. Pro (19,99 $, einmalig, bis zu 3 Geräte) hebt das Limit pro Aktion auf."
+              "a": "Ja. Die kostenlose Version speichert bis zu 10 ausgewählte PDFs pro Download, ZIP oder Zusammenführung. Haken Sie danach die nächsten an und klicken Sie erneut auf die Schaltfläche. In der kostenlosen Version pausiert das Speichern für eine Stunde, sobald Sie innerhalb einer Stunde insgesamt 30 Dateien (Sammeldownloads und verlinkte Dateien gespeicherter Seiten) gespeichert haben. Pro (19,99 $, einmalig, bis zu 3 Geräte) hebt das Limit pro Aktion auf."
             },
             {
               "q": "Wird garantiert, dass jedes PDF gespeichert wird?",
@@ -48007,7 +48007,7 @@
             },
             {
               "q": "Posso scaricare PDF gratis?",
-              "a": "Sì. La versione gratuita salva fino a 10 PDF selezionati per download, ZIP o unione. Seleziona i successivi e premi di nuovo il pulsante per continuare: non viene bloccato nulla. Pro ($19.99, una tantum, fino a 3 dispositivi) elimina il limite per azione."
+              "a": "Sì. La versione gratuita salva fino a 10 PDF selezionati per download, ZIP o unione. Seleziona i successivi e premi di nuovo il pulsante per continuare. Con il piano gratuito, dopo aver salvato 30 file in totale (salvataggi in blocco e file collegati dalle pagine salvate) in un’ora il salvataggio si interrompe per un’ora. Pro ($19.99, una tantum, fino a 3 dispositivi) elimina il limite per azione."
             },
             {
               "q": "Garantisce che ogni PDF venga salvato?",
@@ -48052,7 +48052,7 @@
             },
             {
               "q": "PDF를 무료로 다운로드할 수 있나요?",
-              "a": "예. 무료 플랜은 다운로드, ZIP, 병합 모두 작업당 선택한 PDF를 최대 10개까지 처리합니다. 다음 PDF를 체크하고 같은 버튼을 다시 누르면 계속할 수 있으며 잠기는 기능은 없습니다. Pro($19.99, 1회 결제, 최대 3대)는 작업당 제한이 없습니다."
+              "a": "예. 무료 플랜은 다운로드, ZIP, 병합 모두 작업당 선택한 PDF를 최대 10개까지 처리합니다. 다음 PDF를 체크하고 같은 버튼을 다시 누르면 계속할 수 있습니다. 무료 플랜에서는 한 시간 안에 파일 총 30개(일괄 저장 및 페이지 링크 파일 합산)를 저장하면 파일 저장이 한 시간 동안 일시 정지됩니다. Pro($19.99, 1회 결제, 최대 3대)는 작업당 제한이 없습니다."
             },
             {
               "q": "모든 PDF가 반드시 저장되나요?",
@@ -48097,7 +48097,7 @@
             },
             {
               "q": "Posso baixar PDFs de graça?",
-              "a": "O limite da versão gratuita é de 10 PDFs selecionados por download, ZIP ou mesclagem. Marque os próximos e clique no botão de novo. O Pro ($19.99, compra única, até 3 dispositivos) remove o limite por ação."
+              "a": "O limite da versão gratuita é de 10 PDFs selecionados por download, ZIP ou mesclagem. Marque os próximos e clique no botão de novo. Na versão gratuita, salvar 30 arquivos no total (lotes e arquivos vinculados às páginas salvas) em uma hora pausa o salvamento por uma hora. O Pro ($19.99, compra única, até 3 dispositivos) remove o limite por ação."
             },
             {
               "q": "Garante que todos os PDFs serão salvos?",
@@ -48142,7 +48142,7 @@
             },
             {
               "q": "可以免费下载 PDF 吗？",
-              "a": "可以。免费版的下载、ZIP 和合并每次操作最多处理 10 个选中的 PDF。勾选接下来的 PDF 并再次点击同一按钮即可继续。Pro（$19.99，一次性购买，最多 3 台设备）没有每次操作的数量限制。"
+              "a": "可以。免费版的下载、ZIP 和合并每次操作最多处理 10 个选中的 PDF。勾选接下来的 PDF 并再次点击同一按钮即可继续。免费版在一小时内成功保存 30 个文件（批量保存和页面链接文件合计）后，会暂停保存文件一小时。Pro（$19.99，一次性购买，最多 3 台设备）没有每次操作的数量限制。"
             },
             {
               "q": "能保证保存所有 PDF 吗？",
@@ -48187,7 +48187,7 @@
             },
             {
               "q": "可以免費下載 PDF 嗎？",
-              "a": "可以。免費版的下載、ZIP 和合併每次操作最多處理 10 個選取的 PDF。勾選接下來的 PDF 並再次點擊同一按鈕即可繼續，不會被鎖定。Pro（$19.99，一次購買，最多 3 台裝置）沒有每次操作的數量限制。"
+              "a": "可以。免費版的下載、ZIP 和合併每次操作最多處理 10 個選取的 PDF。勾選接下來的 PDF 並再次點擊同一按鈕即可繼續。免費版在一小時內成功儲存 30 個檔案（批次儲存和網頁連結檔案合計）後，會暫停儲存檔案一小時。Pro（$19.99，一次購買，最多 3 台裝置）沒有每次操作的數量限制。"
             },
             {
               "q": "能保證儲存所有 PDF 嗎？",
@@ -48246,7 +48246,7 @@
             },
             {
               "q": "Is there a limit on images in the Free plan?",
-              "a": "Free saves up to 10 selected images per download or ZIP. Select the next images and press the button again to continue. Nothing is locked. Pro ($19.99 one-time, up to 3 devices) removes the per-download limit."
+              "a": "Free saves up to 10 selected images per download or ZIP. Select the next images and press the button again to continue. On Free, saving pauses for an hour once you save 30 files in total (bulk saves and files linked from saved pages) within an hour. Pro ($19.99 one-time, up to 3 devices) removes the per-download limit."
             }
           ]
         },
@@ -48287,7 +48287,7 @@
             },
             {
               "q": "無料プランで保存できる画像の数に上限はありますか？",
-              "a": "無料プランは1回のダウンロードまたはZIPで、選択した画像を10件まで保存できます。残りの画像は、次の分を選んで同じボタンを押せば続けて保存できます。Pro（$19.99・買い切り、3台まで）は1回あたりの件数上限がありません。"
+              "a": "無料プランは1回のダウンロードまたはZIPで、選択した画像を10件まで保存できます。残りの画像は、次の分を選んで同じボタンを押せば続けて保存できます。無料プランは直近1時間に一括保存とページのリンク先ファイルの保存が合計30件に達すると、ファイルの保存を1時間休止します。Pro（$19.99・買い切り、3台まで）は1回あたりの件数上限がありません。"
             }
           ]
         },
@@ -48328,7 +48328,7 @@
             },
             {
               "q": "¿Hay un límite de imágenes en el plan gratuito?",
-              "a": "El plan gratuito guarda hasta 10 imágenes seleccionadas por descarga o ZIP. Selecciona las siguientes y vuelve a pulsar el botón para continuar. No se bloquea nada. Pro ($19.99, pago único, hasta 3 dispositivos) elimina el límite por descarga."
+              "a": "El plan gratuito guarda hasta 10 imágenes seleccionadas por descarga o ZIP. Selecciona las siguientes y vuelve a pulsar el botón para continuar. En el plan gratuito, guardar 30 archivos en total (lotes y archivos enlazados desde las páginas guardadas) en una hora pausa el guardado durante una hora. Pro ($19.99, pago único, hasta 3 dispositivos) elimina el límite por descarga."
             }
           ]
         },
@@ -48369,7 +48369,7 @@
             },
             {
               "q": "Le nombre d’images est-il limité en version gratuite ?",
-              "a": "La version gratuite enregistre jusqu’à 10 images sélectionnées par téléchargement ou ZIP. Pour la suite, sélectionnez les images restantes et cliquez de nouveau sur le bouton. Avec Pro (19,99 $, achat unique, jusqu’à 3 appareils), cette limite par téléchargement disparaît."
+              "a": "La version gratuite enregistre jusqu’à 10 images sélectionnées par téléchargement ou ZIP. Pour la suite, sélectionnez les images restantes et cliquez de nouveau sur le bouton. Avec la version gratuite, l’enregistrement de 30 fichiers au total (lots et fichiers liés depuis les pages enregistrées) en une heure déclenche une pause d’une heure. Avec Pro (19,99 $, achat unique, jusqu’à 3 appareils), cette limite par téléchargement disparaît."
             }
           ]
         },
@@ -48410,7 +48410,7 @@
             },
             {
               "q": "Gibt es in der kostenlosen Version ein Bildlimit?",
-              "a": "Die kostenlose Version speichert bis zu 10 ausgewählte Bilder pro Download oder ZIP. Wählen Sie danach die nächsten aus und klicken Sie erneut – gesperrt wird nichts. Pro (19,99 $, einmalig, bis zu 3 Geräte) hebt das Limit pro Download auf."
+              "a": "Die kostenlose Version speichert bis zu 10 ausgewählte Bilder pro Download oder ZIP. Wählen Sie danach die nächsten aus und klicken Sie erneut. In der kostenlosen Version pausiert das Speichern für eine Stunde, sobald Sie innerhalb einer Stunde insgesamt 30 Dateien (Sammeldownloads und verlinkte Dateien gespeicherter Seiten) gespeichert haben. Pro (19,99 $, einmalig, bis zu 3 Geräte) hebt das Limit pro Download auf."
             }
           ]
         },
@@ -48451,7 +48451,7 @@
             },
             {
               "q": "C’è un limite di immagini nella versione gratuita?",
-              "a": "La versione gratuita salva fino a 10 immagini selezionate per download o ZIP. Seleziona le successive e premi di nuovo il pulsante per continuare: non viene bloccato nulla. Pro ($19.99, una tantum, fino a 3 dispositivi) elimina il limite per download."
+              "a": "La versione gratuita salva fino a 10 immagini selezionate per download o ZIP. Seleziona le successive e premi di nuovo il pulsante per continuare. Con il piano gratuito, dopo aver salvato 30 file in totale (salvataggi in blocco e file collegati dalle pagine salvate) in un’ora il salvataggio si interrompe per un’ora. Pro ($19.99, una tantum, fino a 3 dispositivi) elimina il limite per download."
             }
           ]
         },
@@ -48492,7 +48492,7 @@
             },
             {
               "q": "무료 플랜에서 이미지 수 제한이 있나요?",
-              "a": "무료 플랜은 다운로드나 ZIP 한 번에 선택한 이미지를 최대 10개까지 저장합니다. 다음 이미지를 선택하고 같은 버튼을 다시 누르면 계속할 수 있으며 잠기는 기능은 없습니다. Pro($19.99, 1회 결제, 최대 3대)는 다운로드당 제한이 없습니다."
+              "a": "무료 플랜은 다운로드나 ZIP 한 번에 선택한 이미지를 최대 10개까지 저장합니다. 다음 이미지를 선택하고 같은 버튼을 다시 누르면 계속할 수 있습니다. 무료 플랜에서는 한 시간 안에 파일 총 30개(일괄 저장 및 페이지 링크 파일 합산)를 저장하면 파일 저장이 한 시간 동안 일시 정지됩니다. Pro($19.99, 1회 결제, 최대 3대)는 다운로드당 제한이 없습니다."
             }
           ]
         },
@@ -48533,7 +48533,7 @@
             },
             {
               "q": "Há limite de imagens na versão gratuita?",
-              "a": "A versão gratuita salva até 10 imagens selecionadas por download ou ZIP. Selecione as próximas e clique no botão de novo para continuar. O Pro ($19.99, compra única, até 3 dispositivos) remove o limite por download."
+              "a": "A versão gratuita salva até 10 imagens selecionadas por download ou ZIP. Selecione as próximas e clique no botão de novo para continuar. Na versão gratuita, salvar 30 arquivos no total (lotes e arquivos vinculados às páginas salvas) em uma hora pausa o salvamento por uma hora. O Pro ($19.99, compra única, até 3 dispositivos) remove o limite por download."
             }
           ]
         },
@@ -48574,7 +48574,7 @@
             },
             {
               "q": "免费版对图片数量有限制吗？",
-              "a": "免费版每次下载或 ZIP 最多保存 10 张选中的图片。选择接下来的图片并再次点击同一按钮即可继续。Pro（$19.99，一次性购买，最多 3 台设备）没有每次下载的数量限制。"
+              "a": "免费版每次下载或 ZIP 最多保存 10 张选中的图片。选择接下来的图片并再次点击同一按钮即可继续。免费版在一小时内成功保存 30 个文件（批量保存和页面链接文件合计）后，会暂停保存文件一小时。Pro（$19.99，一次性购买，最多 3 台设备）没有每次下载的数量限制。"
             }
           ]
         },
@@ -48615,7 +48615,7 @@
             },
             {
               "q": "免費版對圖片數量有限制嗎？",
-              "a": "免費版每次下載或 ZIP 最多儲存 10 張選取的圖片。選取接下來的圖片並再次點擊同一按鈕即可繼續，不會被鎖定。Pro（$19.99，一次購買，最多 3 台裝置）沒有每次下載的數量限制。"
+              "a": "免費版每次下載或 ZIP 最多儲存 10 張選取的圖片。選取接下來的圖片並再次點擊同一按鈕即可繼續。免費版在一小時內成功儲存 30 個檔案（批次儲存和網頁連結檔案合計）後，會暫停儲存檔案一小時。Pro（$19.99，一次購買，最多 3 台裝置）沒有每次下載的數量限制。"
             }
           ]
         }
@@ -48659,7 +48659,7 @@
             },
             {
               "q": "Is there a limit in the Free plan?",
-              "a": "Free saves up to 10 selected files per download, and the same limit applies to ZIP, “Merge PDFs” and CSV export. Select the next files and press the button again to carry on. Pro ($19.99 one-time, up to 3 devices) has no per-download limit."
+              "a": "Free saves up to 10 selected files per download, and the same limit applies to ZIP, “Merge PDFs” and CSV export. Select the next files and press the button again to carry on (after 30 files in total (bulk saves and files linked from saved pages) within an hour, saving pauses for 1 hour). Pro ($19.99 one-time, up to 3 devices) has no per-download limit and no hourly pause."
             },
             {
               "q": "It found nothing, or fewer files than expected. What can I try?",
@@ -48705,7 +48705,7 @@
             },
             {
               "q": "無料プランに上限はありますか？",
-              "a": "無料プランは1回のダウンロードで選択した10件まで保存でき、ZIP・「PDF結合」・CSV出力にも同じ上限があります。続けて保存する場合は、次のファイルを選んで同じボタンを押します。Pro（$19.99・買い切り、3台まで）は1回あたりの件数上限がありません。"
+              "a": "無料プランは1回のダウンロードで選択した10件まで保存でき、ZIP・「PDF結合」・CSV出力にも同じ上限があります。続けて保存する場合は、次のファイルを選んで同じボタンを押します（直近1時間に一括保存とページのリンク先ファイルを合わせて30件保存すると1時間休止します）。Pro（$19.99・買い切り、3台まで）は1回あたりの件数上限も休止もありません。"
             },
             {
               "q": "ファイルが見つからない・少ないときは？",
@@ -48751,7 +48751,7 @@
             },
             {
               "q": "¿Tiene límite el plan gratuito?",
-              "a": "El plan gratuito guarda hasta 10 archivos seleccionados por descarga, y el mismo límite se aplica a ZIP, «Combinar PDFs» y la exportación CSV. Para seguir, selecciona los siguientes archivos y vuelve a pulsar el botón. No se bloquea nada. Pro ($19.99, pago único, hasta 3 dispositivos) elimina el límite por descarga."
+              "a": "El plan gratuito guarda hasta 10 archivos seleccionados por descarga, y el mismo límite se aplica a ZIP, «Combinar PDFs» y la exportación CSV. Para seguir, selecciona los siguientes archivos y vuelve a pulsar el botón (tras 30 archivos en total (lotes y archivos enlazados desde las páginas guardadas) en una hora, el guardado se pausa 1 hora). Pro ($19.99, pago único, hasta 3 dispositivos) elimina el límite por descarga y la pausa."
             },
             {
               "q": "No encontró nada o menos archivos de lo esperado. ¿Qué puedo probar?",
@@ -48797,7 +48797,7 @@
             },
             {
               "q": "La version gratuite est-elle limitée ?",
-              "a": "La version gratuite enregistre jusqu’à 10 fichiers sélectionnés par téléchargement. La même limite vaut pour le ZIP, « Fusionner les PDF » et l’export CSV. Pour la suite, sélectionnez les fichiers restants et cliquez de nouveau sur le bouton. Pro (19,99 $, achat unique, jusqu’à 3 appareils) supprime la limite par téléchargement."
+              "a": "Le forfait gratuit enregistre jusqu’à 10 fichiers sélectionnés par téléchargement. La même limite vaut pour le ZIP, « Fusionner les PDF » et l’export CSV. Pour la suite, sélectionnez les fichiers restants et cliquez de nouveau sur le bouton (après 30 fichiers au total (lots et fichiers liés depuis les pages enregistrées) en une heure, l’enregistrement est suspendu pendant 1 heure). Pro (19,99 $, achat unique, jusqu’à 3 appareils) supprime la limite par téléchargement et la pause."
             },
             {
               "q": "Rien n’a été trouvé, ou moins de fichiers que prévu. Que faire ?",
@@ -48843,7 +48843,7 @@
             },
             {
               "q": "Gibt es in der kostenlosen Version ein Limit?",
-              "a": "Die kostenlose Version speichert bis zu 10 ausgewählte Dateien pro Download. Dasselbe Limit gilt für ZIP, „PDFs zusammenführen“ und den CSV-Export. Zum Weitermachen wählen Sie die nächsten Dateien aus und klicken erneut auf die Schaltfläche – gesperrt wird nichts. Pro (19,99 $, einmalig, bis zu 3 Geräte) hebt das Limit pro Download auf."
+              "a": "Der kostenlose Tarif speichert bis zu 10 ausgewählte Dateien pro Download. Dasselbe Limit gilt für ZIP, „PDFs zusammenführen“ und den CSV-Export. Zum Weitermachen wählen Sie die nächsten Dateien aus und klicken erneut auf die Schaltfläche (nach insgesamt 30 Dateien (Sammeldownloads und verlinkte Dateien gespeicherter Seiten) innerhalb einer Stunde pausiert das Speichern für 1 Stunde). Pro (19,99 $, einmalig, bis zu 3 Geräte) hebt das Limit pro Download und die Pause auf."
             },
             {
               "q": "Es wurde nichts oder weniger gefunden als erwartet. Was kann ich tun?",
@@ -48889,7 +48889,7 @@
             },
             {
               "q": "La versione gratuita ha un limite?",
-              "a": "La versione gratuita salva fino a 10 file selezionati per download e lo stesso limite vale per ZIP, «Unisci PDF» ed esportazione CSV. Per continuare, seleziona i file successivi e premi di nuovo il pulsante: non viene bloccato nulla. Pro ($19.99, una tantum, fino a 3 dispositivi) elimina il limite per download."
+              "a": "Il piano gratuito salva fino a 10 file selezionati per download e lo stesso limite vale per ZIP, «Unisci PDF» ed esportazione CSV. Per continuare, seleziona i file successivi e premi di nuovo il pulsante (dopo 30 file in totale (salvataggi in blocco e file collegati dalle pagine salvate) in un’ora, il salvataggio si ferma per 1 ora). Pro ($19.99, una tantum, fino a 3 dispositivi) elimina il limite per download e la pausa."
             },
             {
               "q": "Non ha trovato nulla, o meno file del previsto. Cosa posso fare?",
@@ -48935,7 +48935,7 @@
             },
             {
               "q": "무료 플랜에 제한이 있나요?",
-              "a": "무료 플랜은 다운로드당 선택한 파일을 최대 10개까지 저장하며, ZIP, “PDF 병합”, CSV 내보내기에도 같은 제한이 적용됩니다. 계속하려면 다음 파일을 선택하고 같은 버튼을 다시 누르세요. 잠기는 기능은 없습니다. Pro($19.99, 1회 결제, 최대 3대)는 다운로드당 제한이 없습니다."
+              "a": "무료 플랜은 다운로드당 선택한 파일을 최대 10개까지 저장하며, ZIP, “PDF 병합”, CSV 내보내기에도 같은 제한이 적용됩니다. 계속하려면 다음 파일을 선택하고 같은 버튼을 다시 누르세요(1시간 안에 파일 총 30개(일괄 저장 및 페이지 링크 파일 합산)를 저장하면 1시간 동안 일시 중지됩니다). Pro($19.99, 1회 결제, 최대 3대)는 다운로드당 제한도 일시 중지도 없습니다."
             },
             {
               "q": "아무것도 찾지 못했거나 예상보다 적습니다. 어떻게 하나요?",
@@ -48981,7 +48981,7 @@
             },
             {
               "q": "A versão gratuita tem limite?",
-              "a": "A versão gratuita salva até 10 arquivos selecionados por download, e o mesmo limite vale para ZIP, “Mesclar PDFs” e exportação CSV. Para continuar, marque os próximos arquivos e clique no botão de novo. O Pro ($19.99, compra única, até 3 dispositivos) remove o limite por download."
+              "a": "O plano gratuito salva até 10 arquivos selecionados por download, e o mesmo limite vale para ZIP, “Mesclar PDFs” e exportação CSV. Para continuar, marque os próximos arquivos e clique no botão de novo (depois de 30 arquivos no total (lotes e arquivos vinculados às páginas salvas) em uma hora, o salvamento fica pausado por 1 hora). O Pro ($19.99, compra única, até 3 dispositivos) remove o limite por download e a pausa."
             },
             {
               "q": "Não encontrou nada, ou menos arquivos do que o esperado. O que fazer?",
@@ -49027,7 +49027,7 @@
             },
             {
               "q": "免费版有限制吗？",
-              "a": "免费版每次下载最多保存 10 个选中文件，ZIP、“合并PDF”和 CSV 导出也适用同样的上限。要继续，请选择接下来的文件并再次点击同一按钮即可。Pro（$19.99，一次性购买，最多 3 台设备）没有每次下载的数量限制。"
+              "a": "免费版每次下载最多保存 10 个选中文件，ZIP、“合并PDF”和 CSV 导出也适用同样的上限。要继续，请选择接下来的文件并再次点击同一按钮即可（1 小时内成功保存 30 个文件（批量保存和页面链接文件合计）后会暂停 1 小时）。Pro（$19.99，一次性购买，最多 3 台设备）没有每次下载的数量限制，也没有暂停。"
             },
             {
               "q": "什么都没找到，或比预期少怎么办？",
@@ -49073,7 +49073,7 @@
             },
             {
               "q": "免費版有限制嗎？",
-              "a": "免費版每次下載最多儲存 10 個選取的檔案，ZIP、「合併PDF」和 CSV 匯出也適用相同上限。若要繼續，請選取接下來的檔案並再次點擊同一按鈕，不會被鎖定。Pro（$19.99，一次購買，最多 3 台裝置）沒有每次下載的數量限制。"
+              "a": "免費版每次下載最多儲存 10 個選取的檔案，ZIP、「合併PDF」和 CSV 匯出也適用相同上限。若要繼續，請選取接下來的檔案並再次按下同一按鈕即可（1 小時內成功儲存 30 個檔案（批次儲存和網頁連結檔案合計）後會暫停 1 小時）。Pro（$19.99，一次購買，最多 3 台裝置）沒有每次下載的數量限制，也沒有暫停。"
             },
             {
               "q": "什麼都沒找到，或比預期少怎麼辦？",
@@ -49574,7 +49574,7 @@
           "steps": [
             "Scan the page that lists the PDFs. Raise “Depth” to include linked pages inside the starting page’s folder.",
             "Set the order: PDFs are merged in the order shown in the list. Drag rows to rearrange them (this also works while a filter or column sort is active), or click a column header such as “Title” to sort.",
-            "Tick the PDFs to merge — at least 2. Free merges up to 10 per merge. Other selected file types are left out of the merged PDF.",
+            "Tick at least two PDFs to merge. Free merges up to 10 per merge. Other selected file types are left out of the merged PDF.",
             "Open “More actions”, type a name in “Save as” next to “Merge PDFs” if you like (blank = page name and date), then press “Merge PDFs”.",
             "Check the result: password-protected, unreadable or non-PDF responses are skipped and listed with the reason."
           ],
@@ -49585,7 +49585,7 @@
             },
             {
               "q": "Can I control merge order?",
-              "a": "Yes. PDFs are merged in the order they appear in the list. Drag rows to rearrange them — this also works while a filter or column sort is active — or sort by a column."
+              "a": "Yes. PDFs are merged in the order they appear in the list. Drag rows to rearrange them, even when a filter or column sort is active. You can also sort by a column."
             },
             {
               "q": "Can I download the original PDFs too?",
@@ -49593,7 +49593,7 @@
             },
             {
               "q": "Is there a limit on how many PDFs I can merge?",
-              "a": "Free merges up to 10 selected PDFs per merge — the same 10-file limit as downloads. Merge the first group, then tick the next PDFs and merge them separately. Pro ($19.99 one-time, up to 3 devices) has no per-merge cap. Every merge needs at least 2 PDFs."
+              "a": "Free merges up to 10 selected PDFs per merge, the same 10-file limit as downloads. Merge the first group, then tick the next PDFs and merge them separately. Pro ($19.99 one-time, up to 3 devices) has no per-merge cap. Every merge needs at least 2 PDFs."
             },
             {
               "q": "Why were some PDFs left out of the merge?",
@@ -52088,10 +52088,10 @@
   // 2026-10-20: option pictures. Collector guides show the extension's own option cards (exported from
   // collector.html to /assets/illustrations/; names copied verbatim from the extension's _locales);
   // downloader guides show the site's three downloader-flow diagrams. Regenerate with the extension art.
-  var OPTION_ART = {"crawl-current":[96,64,{"en":"Current page only","ja":"現在のページだけ","es":"Solo la página actual","fr":"Page actuelle uniquement","de":"Nur aktuelle Seite","it":"Solo la pagina corrente","ko":"현재 페이지만","pt_BR":"Apenas página atual","zh_CN":"仅当前页面","zh_TW":"僅目前頁面"},{"en":"Combine just the open page","ja":"開いている1ページだけをまとめます","es":"Combinar solo la página abierta","fr":"Regrouper uniquement la page ouverte","de":"Nur die geöffnete Seite übernehmen","it":"Unisci solo la pagina aperta","ko":"열려 있는 페이지만 합칩니다","pt_BR":"Juntar apenas a página aberta","zh_CN":"仅合并当前打开的页面","zh_TW":"僅合併目前開啟的頁面"}],"ai-package":[96,64,{"en":"Full package","ja":"フルパッケージ","es":"Paquete completo","fr":"Paquet complet","de":"Komplettpaket","it":"Pacchetto completo","ko":"전체 패키지","pt_BR":"Pacote completo","zh_CN":"完整包","zh_TW":"完整套件"},{"en":"corpus.md, chunks.jsonl, manifest.json, the AI request text, and the readable HTML in one ZIP.","ja":"corpus.md・chunks.jsonl・manifest.json・依頼文・閲覧用HTMLを1つのZIPに含めます。","es":"corpus.md, chunks.jsonl, manifest.json, el prompt y el HTML legible en un ZIP.","fr":"corpus.md, chunks.jsonl, manifest.json, le prompt et le HTML lisible dans un ZIP.","de":"corpus.md, chunks.jsonl, manifest.json, Anfragetext und lesbares HTML in einer ZIP.","it":"corpus.md, chunks.jsonl, manifest.json, il prompt e l’HTML leggibile in un unico ZIP.","ko":"corpus.md·chunks.jsonl·manifest.json·요청문·열람용 HTML을 하나의 ZIP에 담습니다.","pt_BR":"corpus.md, chunks.jsonl, manifest.json, o prompt e o HTML legível em um ZIP.","zh_CN":"将corpus.md、chunks.jsonl、manifest.json、提示词和阅读用HTML放入一个ZIP。","zh_TW":"將corpus.md、chunks.jsonl、manifest.json、提示詞與閱讀用HTML放入一個ZIP。"}],"ai-single":[96,64,{"en":"One Markdown file","ja":"1つのMarkdown","es":"Un solo Markdown","fr":"Un seul Markdown","de":"Eine Markdown-Datei","it":"Un unico Markdown","ko":"하나의 Markdown","pt_BR":"Um único Markdown","zh_CN":"单个Markdown","zh_TW":"單一Markdown"},{"en":"All pages combined into a single .md with per-page sources.","ja":"全ページを出典付きで1つの.mdにまとめます。","es":"Todas las páginas combinadas en un único .md con fuentes por página.","fr":"Toutes les pages réunies dans un seul .md avec les sources par page.","de":"Alle Seiten mit Quellen in einer einzigen .md-Datei.","it":"Tutte le pagine unite in un solo .md con fonti per pagina.","ko":"전체 페이지를 출처와 함께 하나의 .md로 합칩니다.","pt_BR":"Todas as páginas combinadas em um único .md com fontes por página.","zh_CN":"将所有页面连同出处合并为一个.md。","zh_TW":"將所有頁面連同出處合併為一個.md。"}],"ai-text-article":[96,64,{"en":"Main content (default)","ja":"主要本文（既定）","es":"Contenido principal (predeterminado)","fr":"Contenu principal (par défaut)","de":"Hauptinhalt (Standard)","it":"Contenuto principale (predefinito)","ko":"주요 본문(기본)","pt_BR":"Conteúdo principal (padrão)","zh_CN":"主要內文（默认）","zh_TW":"主要本文（預設）"},{"en":"Converts only the article or manual body to Markdown. Menus and ads are excluded.","ja":"記事・マニュアルの本文だけをMarkdown化します。メニューや広告は除外します。","es":"Convierte a Markdown solo el cuerpo del artículo o manual. Menús y anuncios quedan excluidos.","fr":"Convertit en Markdown uniquement le corps de l’article ou du manuel. Menus et publicités exclus.","de":"Wandelt nur den Artikel- oder Handbuchtext in Markdown um. Menüs und Werbung werden ausgeschlossen.","it":"Converte in Markdown solo il corpo dell’articolo o del manuale. Menu e pubblicità esclusi.","ko":"기사·설명서 본문만 Markdown으로 변환합니다. 메뉴와 광고는 제외합니다.","pt_BR":"Converte para Markdown apenas o corpo do artigo ou manual. Menus e anúncios são excluídos.","zh_CN":"仅将文章、手册內文转换为Markdown。排除菜单和广告。","zh_TW":"僅將文章、手冊本文轉換為Markdown。排除選單與廣告。"}],"ai-text-visible":[96,64,{"en":"Text visible on screen","ja":"画面に表示されるテキスト","es":"Texto visible en pantalla","fr":"Texte visible à l’écran","de":"Auf dem Bildschirm sichtbarer Text","it":"Testo visibile sullo schermo","ko":"화면에 표시되는 텍스트","pt_BR":"Texto visível na tela","zh_CN":"屏幕上显示的文本","zh_TW":"畫面上顯示的文字"},{"en":"Saves on-screen text in DOM order, for analyzing admin screens, price tables and other UI. Most accurate with the “Compatible” fetch method.","ja":"画面上の文字をDOM順で保存します。管理画面・料金表など画面仕様の分析向け。取得方法を「互換性重視」にすると最も正確になります。","es":"Guarda el texto en pantalla en orden DOM, para analizar paneles de administración, tablas de precios y otras UI. Más preciso con el método de obtención «Compatible».","fr":"Enregistre le texte affiché dans l’ordre du DOM ; pratique pour analyser des consoles d’administration, des grilles tarifaires et d’autres interfaces. Le plus précis avec la méthode de récupération « Compatible ».","de":"Speichert Bildschirmtext in DOM-Reihenfolge – für Verwaltungsoberflächen, Preistabellen und andere UI-Analysen. Am genauesten mit der Abrufmethode „Kompatibel“.","it":"Salva il testo a schermo in ordine DOM, utile per analizzare pannelli di amministrazione, listini e altre UI. Più preciso con il metodo di recupero «Compatibile».","ko":"화면의 문자를 DOM 순서로 저장합니다. 관리 화면, 요금표 등 UI 분석용이며 가져오기 방법을 ‘호환 모드’로 하면 가장 정확합니다.","pt_BR":"Salva o texto da tela em ordem DOM, para analisar painéis administrativos, tabelas de preços e outras UIs. Mais preciso com o método de obtenção “Compatível”.","zh_CN":"按DOM顺序保存屏幕文字，适合分析管理界面、价格表等UI。获取方式选“兼容”时最准确。","zh_TW":"依DOM順序儲存畫面文字，適合分析管理介面、價目表等UI。取得方式選「相容」時最準確。"}],"scope-linked-pages":[240,84,{"en":"Also find the pages it links to","ja":"リンク先のページも探す","es":"Buscar también las páginas enlazadas","fr":"Chercher aussi les pages liées","de":"Auch verlinkte Seiten suchen","it":"Cerca anche le pagine collegate","ko":"링크된 페이지도 찾기","pt_BR":"Procurar também as páginas vinculadas","zh_CN":"同时查找链接到的页面","zh_TW":"同時尋找連結到的頁面"},{"en":"Finds the pages this one links to; you choose which to combine.","ja":"リンクしているページを探して、選んだページをまとめます。","es":"Busca las páginas enlazadas desde esta; tú eliges cuáles combinar.","fr":"Cherche les pages liées depuis celle-ci ; vous choisissez lesquelles combiner.","de":"Sucht die hier verlinkten Seiten; Sie wählen, welche zusammengefasst werden.","it":"Cerca le pagine collegate da questa; scegli tu quali unire.","ko":"이 페이지가 링크한 페이지를 찾고, 고른 페이지를 합칩니다.","pt_BR":"Procura as páginas vinculadas a esta; você escolhe quais juntar.","zh_CN":"查找此页链接的页面，由您选择要合并的页面。","zh_TW":"尋找此頁連結的頁面，由您選擇要合併的頁面。"}],"look-reader":[240,84,{"en":"Easy to read","ja":"読みやすく整える","es":"Fácil de leer","fr":"Facile à lire","de":"Gut lesbar","it":"Facile da leggere","ko":"읽기 쉽게 정리","pt_BR":"Fácil de ler","zh_CN":"整理为易读格式","zh_TW":"整理為易讀格式"},{"en":"Only the main content, in one matching style. Fast and light; good for reading, printing and AI.","ja":"本文だけを同じ書式にそろえます。速く軽く、読む・印刷・AIに向きます。","es":"Solo el contenido principal, con un mismo estilo. Rápido y ligero; ideal para leer, imprimir y la IA.","fr":"Seulement le contenu principal, dans un même style. Rapide et léger ; idéal pour la lecture, l’impression et l’IA.","de":"Nur der Hauptinhalt, in einem einheitlichen Stil. Schnell und leicht; gut zum Lesen, Drucken und für KI.","it":"Solo il contenuto principale, in uno stile uniforme. Veloce e leggero; adatto a leggere, stampare e all’IA.","ko":"본문만 같은 서식으로 정리합니다. 빠르고 가벼워 읽기·인쇄·AI에 적합합니다.","pt_BR":"Só o conteúdo principal, em um estilo único. Rápido e leve; bom para ler, imprimir e IA.","zh_CN":"只保留內文，统一成同一种格式。快速轻便，适合阅读、打印和交给 AI。","zh_TW":"只保留內文，統一成同一種格式。快速輕便，適合閱讀、列印和交給 AI。"}],"form-contents-search":[160,64,{"en":"HTML with contents and search","ja":"目次・検索付きHTML","es":"HTML con índice y búsqueda","fr":"HTML avec sommaire et recherche","de":"HTML mit Inhaltsverzeichnis und Suche","it":"HTML con indice e ricerca","ko":"목차·검색 기능이 있는 HTML","pt_BR":"HTML com índice e pesquisa","zh_CN":"带目录和搜索的HTML","zh_TW":"附目錄及搜尋的HTML"},{"en":"Each page in a frame, with a title, contents and a search box. The smallest file of these four forms.","ja":"各ページを枠に入れ、題名・目次・検索欄を付けます。4つの形の中でファイルがいちばん小さくなります。","es":"Cada página en un marco, con título, índice y cuadro de búsqueda. El archivo más pequeño de las cuatro formas.","fr":"Chaque page dans un cadre, avec titre, sommaire et champ de recherche. Le fichier le plus léger des quatre formes.","de":"Jede Seite in einem Rahmen, mit Titel, Inhaltsverzeichnis und Suchfeld. Die kleinste Datei dieser vier Formen.","it":"Ogni pagina in una cornice, con titolo, indice e casella di ricerca. Il file più piccolo fra le quattro forme.","ko":"각 페이지를 틀에 넣고 제목·목차·검색창을 붙입니다. 네 가지 형태 중 파일이 가장 작습니다.","pt_BR":"Cada página em um quadro, com título, sumário e caixa de busca. O menor arquivo entre as quatro formas.","zh_CN":"将每个页面放入框中，附标题、目录和搜索框。在这四种形式中文件最小。","zh_TW":"將每個頁面放入框中，附標題、目錄和搜尋框。在這四種形式中檔案最小。"}],"ai-pages":[96,64,{"en":"Per-page Markdown","ja":"ページ別Markdown","es":"Markdown por página","fr":"Markdown par page","de":"Markdown je Seite","it":"Markdown per pagina","ko":"페이지별 Markdown","pt_BR":"Markdown por página","zh_CN":"按页Markdown","zh_TW":"逐頁Markdown"},{"en":"One .md per page plus manifest.json, bundled as a ZIP.","ja":"ページごとの.mdとmanifest.jsonをZIPにまとめます。","es":"Un .md por página más manifest.json, empaquetados en un ZIP.","fr":"Un .md par page plus manifest.json, regroupés dans un ZIP.","de":"Eine .md pro Seite plus manifest.json als ZIP.","it":"Un .md per pagina più manifest.json, in un unico ZIP.","ko":"페이지별 .md와 manifest.json을 ZIP으로 묶습니다.","pt_BR":"Um .md por página mais manifest.json, empacotados em um ZIP.","zh_CN":"每页一个.md加manifest.json，打包为ZIP。","zh_TW":"每頁一個.md加manifest.json，打包為ZIP。"}],"crawl-menu":[96,64,{"en":"In the selected menu","ja":"選んだメニュー内","es":"En el menú seleccionado","fr":"Dans le menu sélectionné","de":"Im ausgewählten Menü","it":"Nel menu selezionato","ko":"선택한 메뉴 내","pt_BR":"No menu selecionado","zh_CN":"在所选菜单中","zh_TW":"在所選選單中"},{"en":"Navigates through links in the table of contents and side menu","ja":"目次やサイドメニューのリンクをたどります","es":"Navega por los enlaces de la tabla de contenido y el menú lateral","fr":"Suivre les liens de la table des matières et du menu latéral","de":"Navigiert durch die Links im Inhaltsverzeichnis und im Seitenmenü","it":"Naviga tra i collegamenti nel sommario e nel menu laterale","ko":"목차나 사이드 메뉴의 링크를 따라 수집","pt_BR":"Navega pelos links no índice e no menu lateral","zh_CN":"通过目录和侧面菜单中的链接导航","zh_TW":"透過目錄和側面選單中的連結導覽"}],"crawl-path":[96,64,{"en":"Under the same path","ja":"同じパス配下","es":"Bajo la misma ruta","fr":"Sous le même chemin","de":"Unter demselben Pfad","it":"Sotto lo stesso percorso","ko":"같은 경로 아래","pt_BR":"Sob o mesmo caminho","zh_CN":"同一路径下","zh_TW":"同一路徑下"},{"en":"Traverses within the hierarchy of the current URL","ja":"現在URLの階層内をたどります","es":"Atravesar dentro de la jerarquía de la URL actual","fr":"Parcourez la hiérarchie de l’URL actuelle","de":"Durchläuft die Hierarchie der aktuellen URL","it":"Attraversa la gerarchia dell’URL corrente","ko":"현재 URL의 계층 구조를 따릅니다.","pt_BR":"Percorre a hierarquia da URL atual","zh_CN":"在当前 URL 的层次结构内遍历","zh_TW":"只尋找目前 URL 所在階層內的頁面"}],"crawl-links":[96,64,{"en":"Follow the links on this page","ja":"このページのリンクをたどる","es":"Seguir los enlaces de esta página","fr":"Suivre les liens de cette page","de":"Den Links auf dieser Seite folgen","it":"Segui i collegamenti di questa pagina","ko":"이 페이지의 링크를 따라가기","pt_BR":"Seguir os links desta página","zh_CN":"跟随本页的链接","zh_TW":"追蹤本頁的連結"},{"en":"Every link on the page, menus and body alike","ja":"メニューも本文も含め、ページ内のすべてのリンクが対象です","es":"Todos los enlaces de la página, menús y cuerpo por igual","fr":"Tous les liens de la page, menus comme corps de texte","de":"Alle Links der Seite, Menüs wie Fließtext","it":"Tutti i collegamenti della pagina, menu e testo compresi","ko":"메뉴와 본문을 포함한 페이지의 모든 링크가 대상입니다","pt_BR":"Todos os links da página, menus e corpo igualmente","zh_CN":"页面上的所有链接，菜单和內文都包括在内","zh_TW":"頁面上的所有連結，選單與內文都包括在內"}],"form-long-page":[160,64,{"en":"Vertically joined HTML (for printing)","ja":"縦につないだHTML（印刷向け）","es":"HTML vertical (para imprimir)","fr":"HTML vertical (pour l’impression)","de":"Vertikal verbundenes HTML (zum Drucken)","it":"HTML verticale (per la stampa)","ko":"세로로 이은 HTML(인쇄용)","pt_BR":"HTML vertical (para impressão)","zh_CN":"纵向拼接HTML（适合打印）","zh_TW":"直向串接HTML（適合列印）"},{"en":"Saves the pages vertically in one HTML file, with page breaks when printed. To create a PDF afterwards, use your browser’s print function.","ja":"各ページを縦につないだHTMLを保存します。印刷時はページごとに改ページされます。PDFが必要な場合は、保存後にブラウザの印刷機能を使います。","es":"Guarda las páginas una debajo de otra en un HTML, con saltos de página al imprimir. Para crear un PDF después, usa la impresión del navegador.","fr":"Enregistre les pages verticalement dans un HTML, avec des sauts de page à l’impression. Pour créer ensuite un PDF, utilisez la fonction d’impression du navigateur.","de":"Speichert die Seiten untereinander in einer HTML-Datei, beim Drucken mit Seitenumbrüchen. Für eine PDF verwenden Sie danach die Druckfunktion des Browsers.","it":"Salva le pagine una sotto l’altra in un HTML, con interruzioni di pagina in stampa. Per creare un PDF dopo, usa la stampa del browser.","ko":"페이지를 세로로 이은 HTML을 저장하며 인쇄할 때 페이지별로 나눕니다. PDF가 필요하면 저장 후 브라우저의 인쇄 기능을 사용하세요.","pt_BR":"Salva as páginas uma abaixo da outra em um HTML, com quebras de página na impressão. Para criar um PDF depois, use a impressão do navegador.","zh_CN":"将各页纵向拼接为HTML，打印时按页分页。需要PDF时，请在保存后使用浏览器的打印功能。","zh_TW":"將各頁直向串接為HTML，列印時依頁分頁。需要PDF時，請在儲存後使用瀏覽器的列印功能。"}],"crawl-pasted":[96,64,{"en":"Paste URL","ja":"URLを貼り付ける","es":"Pegar URL","fr":"Coller l’URL","de":"URL einfügen","it":"Incolla l’URL","ko":"URL 붙여넣기","pt_BR":"Colar URL","zh_CN":"粘贴网址","zh_TW":"貼上網址"},{"en":"Groups only the specified URLs in the order they were entered.","ja":"指定したURLだけを入力順にまとめます","es":"Agrupa solo las URL indicadas, en el orden en que las introduces.","fr":"Regroupez uniquement les URL spécifiées dans l’ordre dans lequel elles ont été saisies.","de":"Gruppiert nur die angegebenen URLs in der Reihenfolge, in der sie eingegeben wurden.","it":"Raggruppa solo gli URL specificati nell’ordine in cui sono stati immessi.","ko":"지정한 URL만 입력순으로 정리","pt_BR":"Agrupa apenas as URLs especificadas na ordem em que foram inseridas.","zh_CN":"仅按输入顺序把指定的 URL 归为一组。","zh_TW":"只將指定的 URL 依輸入順序歸為一組。"}],"crawl-sitemap":[96,64,{"en":"Sitemap","ja":"サイトマップ","es":"Mapa del sitio","fr":"Plan du site","de":"Sitemap","it":"Mappa del sito","ko":"사이트맵","pt_BR":"Mapa do site","zh_CN":"站点地图","zh_TW":"網站地圖"},{"en":"Loads suggestions from sitemap.xml","ja":"sitemap.xmlから候補を読み込みます","es":"Cargar sugerencias desde sitemap.xml","fr":"Charger des suggestions à partir du sitemap.xml","de":"Lädt Vorschläge aus sitemap.xml","it":"Carica suggerimenti da sitemap.xml","ko":"sitemap.xml에서 후보를 로드합니다.","pt_BR":"Carrega sugestões de sitemap.xml","zh_CN":"从 sitemap.xml 加载建议","zh_TW":"從 sitemap.xml 載入建議"}],"crawl-basket":[96,64,{"en":"Pages in the basket","ja":"かごに集めたページ","es":"Páginas en la cesta","fr":"Pages dans le panier","de":"Seiten im Sammelkorb","it":"Pagine nel carrello","ko":"수집함에 담긴 페이지","pt_BR":"Páginas na cesta","zh_CN":"收集篮中的页面","zh_TW":"收集籃中的頁面"},{"en":"Combines the tabs and links you gathered, in this order","ja":"タブや右クリックで集めた一覧を、この順番のままつなげます","es":"Combina las pestañas y enlaces recopilados, en este orden","fr":"Combine les onglets et liens rassemblés, dans cet ordre","de":"Verknüpft die gesammelten Tabs und Links in dieser Reihenfolge","it":"Unisce le schede e i link raccolti, in questo ordine","ko":"모은 탭과 링크를 이 순서대로 연결합니다","pt_BR":"Combina as abas e links reunidos, nesta ordem","zh_CN":"按此顺序合并收集的标签页和链接","zh_TW":"依此順序合併收集的分頁與連結"}],"form-pages-zip":[160,64,{"en":"Separate HTML pages (ZIP)","ja":"ページ別HTML（ZIP）","es":"Páginas HTML separadas (ZIP)","fr":"Pages HTML séparées (ZIP)","de":"Einzelne HTML-Seiten (ZIP)","it":"Pagine HTML separate (ZIP)","ko":"페이지별 HTML(ZIP)","pt_BR":"Páginas HTML separadas (ZIP)","zh_CN":"分页HTML（ZIP）","zh_TW":"分頁HTML（ZIP）"},{"en":"Each page as its own HTML, just like the page, packed with a contents page (index.html) in one ZIP.","ja":"1ページずつ元のページと同じHTMLにし、目次（index.html）と一緒に1つのZIPにまとめます。","es":"Cada página como su propio HTML, igual que el original, junto con una página de índice (index.html) en un ZIP.","fr":"Chaque page dans son propre HTML, identique à l’original, avec une page de sommaire (index.html) dans un ZIP.","de":"Jede Seite als eigene HTML-Datei wie das Original, zusammen mit einer Inhaltsseite (index.html) in einer ZIP-Datei.","it":"Ogni pagina come HTML a sé, uguale all’originale, con una pagina indice (index.html) in un unico ZIP.","ko":"한 페이지씩 원래 페이지와 같은 HTML로 만들고 목차(index.html)와 함께 ZIP 하나로 묶습니다.","pt_BR":"Cada página como um HTML próprio, igual ao original, junto com uma página de sumário (index.html) em um ZIP.","zh_CN":"将每个页面保存为与原页面相同的 HTML，与目录（index.html）一起打包成一个 ZIP。","zh_TW":"將每個頁面儲存為與原頁面相同的 HTML，與目錄（index.html）一起打包成一個 ZIP。"}],"local-use-archive":[96,64,{"en":"Keep the site","ja":"サイトを保存","es":"Conservar el sitio","fr":"Conserver le site","de":"Website aufbewahren","it":"Conservare il sito","ko":"사이트 보관","pt_BR":"Salvar o site","zh_CN":"保存网站","zh_TW":"儲存網站"},{"en":"Embeds the images and copies linked files (PDF and so on) next to the HTML, so the copy works on its own.","ja":"画像を埋め込み、リンク先のファイル（PDFなど）はHTMLの隣にコピーします。コピーだけで見られる形になります。","es":"Incrusta las imágenes y copia los archivos enlazados (PDF, etc.) junto al HTML, para que la copia funcione por sí sola.","fr":"Intègre les images et copie les fichiers liés (PDF, etc.) à côté du HTML, pour que la copie fonctionne seule.","de":"Bettet die Bilder ein und kopiert verlinkte Dateien (PDF usw.) neben das HTML, sodass die Kopie für sich allein funktioniert.","it":"Incorpora le immagini e copia i file collegati (PDF e così via) accanto all’HTML, così la copia funziona da sola.","ko":"이미지를 포함하고 링크된 파일(PDF 등)을 HTML 옆에 복사해, 복사본만으로 볼 수 있게 합니다.","pt_BR":"Incorpora as imagens e copia os arquivos vinculados (PDF etc.) ao lado do HTML, para que a cópia funcione sozinha.","zh_CN":"嵌入图片，并将链接文件（PDF 等）复制到 HTML 旁边，使副本可以单独使用。","zh_TW":"嵌入圖片，並將連結檔案（PDF 等）複製到 HTML 旁邊，讓副本可單獨使用。"}],"local-use-share":[96,64,{"en":"Share as one file","ja":"1ファイルで配る","es":"Compartir como un archivo","fr":"Partager en un seul fichier","de":"Als eine Datei weitergeben","it":"Condividere come un solo file","ko":"파일 하나로 공유","pt_BR":"Compartilhar como um arquivo","zh_CN":"作为一个文件分享","zh_TW":"以單一檔案分享"},{"en":"Embeds the images and the linked files in the single HTML, so one file is all you send.","ja":"画像もリンク先のファイルも1つのHTMLに埋め込みます。送るのは1ファイルだけです。","es":"Incrusta las imágenes y los archivos enlazados en un único HTML, así solo envías un archivo.","fr":"Intègre les images et les fichiers liés dans un seul HTML : vous n’envoyez qu’un fichier.","de":"Bettet Bilder und verlinkte Dateien in das eine HTML ein, sodass Sie nur eine Datei senden.","it":"Incorpora immagini e file collegati in un unico HTML: invii un solo file.","ko":"이미지와 링크된 파일을 하나의 HTML에 포함해, 파일 하나만 보내면 됩니다.","pt_BR":"Incorpora imagens e arquivos vinculados em um único HTML: você envia só um arquivo.","zh_CN":"将图片和链接文件都嵌入到一个 HTML 中，只需发送一个文件。","zh_TW":"將圖片與連結檔案都嵌入一個 HTML 中，只需傳送一個檔案。"}],"local-use-print":[96,64,{"en":"Print or make a PDF","ja":"印刷・PDF化","es":"Imprimir o crear un PDF","fr":"Imprimer ou créer un PDF","de":"Drucken oder PDF erstellen","it":"Stampare o creare un PDF","ko":"인쇄·PDF 만들기","pt_BR":"Imprimir ou gerar PDF","zh_CN":"打印或生成 PDF","zh_TW":"列印或製作 PDF"},{"en":"Embeds the images and leaves linked files as links: only what appears on the pages.","ja":"画像を埋め込み、リンク先のファイルはリンクのまま残します。ページに見えている内容だけをまとめます。","es":"Incrusta las imágenes y deja los archivos enlazados como enlaces: solo lo que aparece en las páginas.","fr":"Intègre les images et laisse les fichiers liés en liens : uniquement ce qui apparaît sur les pages.","de":"Bettet die Bilder ein und belässt verlinkte Dateien als Links: nur was auf den Seiten zu sehen ist.","it":"Incorpora le immagini e lascia i file collegati come link: solo ciò che appare nelle pagine.","ko":"이미지를 포함하고 링크된 파일은 링크로 둡니다. 페이지에 보이는 내용만 담습니다.","pt_BR":"Incorpora as imagens e deixa os arquivos vinculados como links: só o que aparece nas páginas.","zh_CN":"嵌入图片，链接文件保留为链接：只包含页面上显示的内容。","zh_TW":"嵌入圖片，連結檔案保留為連結：只包含頁面上顯示的內容。"}],"local-use-ai":[96,64,{"en":"Give it to an AI","ja":"AIに読ませる","es":"Dárselo a una IA","fr":"Le donner à une IA","de":"Einer KI geben","it":"Darlo a un’IA","ko":"AI에게 읽히기","pt_BR":"Entregar a uma IA","zh_CN":"交给 AI 阅读","zh_TW":"交給 AI 閱讀"},{"en":"Keeps images as names and also prepares the AI analysis package (Markdown with sources).","ja":"画像は名前だけにし、AI分析用のデータ（出典付きMarkdown）も作ります。","es":"Deja las imágenes como nombres y prepara además el paquete de análisis para IA (Markdown con fuentes).","fr":"Garde les images sous forme de noms et prépare aussi le paquet d’analyse IA (Markdown avec sources).","de":"Belässt Bilder als Namen und erstellt zusätzlich das KI-Analysepaket (Markdown mit Quellen).","it":"Lascia le immagini come nomi e prepara anche il pacchetto di analisi IA (Markdown con fonti).","ko":"이미지는 이름만 남기고, AI 분석용 데이터(출처가 포함된 Markdown)도 만듭니다.","pt_BR":"Mantém as imagens como nomes e também prepara o pacote de análise para IA (Markdown com fontes).","zh_CN":"图片只保留名称，并另外生成 AI 分析数据（带来源的 Markdown）。","zh_TW":"圖片只保留名稱，並另外產生 AI 分析資料（附來源的 Markdown）。"}],"local-order-links":[96,64,{"en":"Follow the links from the top page","ja":"トップページからのリンクの順","es":"Seguir los enlaces desde la página principal","fr":"Suivre les liens depuis la page d’accueil","de":"Den Links ab der Startseite folgen","it":"Seguire i link dalla pagina iniziale","ko":"첫 페이지부터 링크 순서","pt_BR":"Seguir os links a partir da página inicial","zh_CN":"按首页开始的链接顺序","zh_TW":"依首頁開始的連結順序"},{"en":"Starts at index.html (or a similar top page) and follows its links and frames, so the pages appear in the order a reader meets them. Pages nothing links to come last.","ja":"index.html などのトップページから、リンクとフレームをたどった順に並べます。読む人がたどる順になります。どこからもリンクされていないページは最後に並べます。","es":"Empieza en index.html (o una página principal similar) y sigue sus enlaces y marcos, para que las páginas aparezcan en el orden en que las encuentra el lector. Las páginas sin enlaces hacia ellas van al final.","fr":"Part de index.html (ou d’une page d’accueil similaire) et suit ses liens et cadres, pour que les pages apparaissent dans l’ordre où le lecteur les rencontre. Les pages vers lesquelles rien ne pointe viennent en dernier.","de":"Beginnt bei index.html (oder einer ähnlichen Startseite) und folgt deren Links und Frames, sodass die Seiten in der Reihenfolge erscheinen, in der Lesende sie finden. Nicht verlinkte Seiten kommen zuletzt.","it":"Parte da index.html (o una pagina iniziale simile) e ne segue link e frame, così le pagine compaiono nell’ordine in cui il lettore le incontra. Le pagine non collegate vanno in fondo.","ko":"index.html 같은 첫 페이지에서 시작해 링크와 프레임을 따라가며, 읽는 사람이 만나는 순서로 페이지를 놓습니다. 어디에서도 링크되지 않은 페이지는 마지막에 둡니다.","pt_BR":"Começa em index.html (ou uma página inicial parecida) e segue seus links e frames, para que as páginas apareçam na ordem em que o leitor as encontra. Páginas sem links até elas ficam no fim.","zh_CN":"从 index.html 等首页开始，沿着链接和框架排列页面，与读者浏览的顺序一致。没有任何链接指向的页面排在最后。","zh_TW":"從 index.html 等首頁開始，沿著連結與框架排列頁面，與讀者瀏覽的順序一致。沒有任何連結指向的頁面排在最後。"}],"local-order-name":[96,64,{"en":"File name order","ja":"ファイル名の順","es":"Orden por nombre de archivo","fr":"Ordre des noms de fichier","de":"Nach Dateinamen","it":"Ordine per nome file","ko":"파일 이름 순서","pt_BR":"Ordem do nome do arquivo","zh_CN":"按文件名顺序","zh_TW":"依檔名順序"},{"en":"Sorts by folder and file name (2 before 10).","ja":"フォルダ名とファイル名の順に並べます（2 は 10 より前）。","es":"Ordena por carpeta y nombre de archivo (2 antes que 10).","fr":"Trie par dossier et nom de fichier (2 avant 10).","de":"Sortiert nach Ordner- und Dateinamen (2 vor 10).","it":"Ordina per cartella e nome file (2 prima di 10).","ko":"폴더 이름과 파일 이름 순으로 정렬합니다(2가 10보다 앞).","pt_BR":"Ordena por pasta e nome do arquivo (2 antes de 10).","zh_CN":"按文件夹名和文件名排序（2 在 10 之前）。","zh_TW":"依資料夾名稱與檔名排序（2 在 10 之前）。"}],"linked-copy":[96,64,{"en":"Copy next to the HTML","ja":"HTMLの隣にコピーする","es":"Copiar junto al HTML","fr":"Copier à côté du HTML","de":"Neben das HTML kopieren","it":"Copia accanto all’HTML","ko":"HTML 옆에 복사","pt_BR":"Copiar ao lado do HTML","zh_CN":"复制到 HTML 旁边","zh_TW":"複製到 HTML 旁邊"},{"en":"Each linked file is copied into a folder beside the HTML, and the links open those copies. Keep the HTML and the folder together.","ja":"リンク先のファイルをHTMLと同じ場所のフォルダにコピーし、リンクはそのコピーを開きます。HTMLとフォルダは一緒に移動してください。","es":"Cada archivo enlazado se copia en una carpeta junto al HTML y los enlaces abren esas copias. Mantén juntos el HTML y la carpeta.","fr":"Chaque fichier lié est copié dans un dossier à côté du HTML, et les liens ouvrent ces copies. Gardez le HTML et le dossier ensemble.","de":"Jede verlinkte Datei wird in einen Ordner neben dem HTML kopiert, und die Links öffnen diese Kopien. Bewahren Sie HTML und Ordner zusammen auf.","it":"Ogni file collegato viene copiato in una cartella accanto all’HTML e i link aprono quelle copie. Tieni insieme l’HTML e la cartella.","ko":"링크된 각 파일을 HTML 옆의 폴더에 복사하고, 링크는 그 복사본을 엽니다. HTML과 폴더는 함께 보관하세요.","pt_BR":"Cada arquivo vinculado é copiado para uma pasta ao lado do HTML, e os links abrem essas cópias. Mantenha o HTML e a pasta juntos.","zh_CN":"每个链接文件都会复制到 HTML 旁边的文件夹中，链接会打开这些副本。请将 HTML 和文件夹放在一起。","zh_TW":"每個連結檔案都會複製到 HTML 旁邊的資料夾中，連結會開啟這些副本。請將 HTML 與資料夾放在一起。"}],"linked-embed":[96,64,{"en":"Embed in the HTML","ja":"HTMLの中に埋め込む","es":"Incrustar en el HTML","fr":"Intégrer dans le HTML","de":"In das HTML einbetten","it":"Incorpora nell’HTML","ko":"HTML 안에 포함","pt_BR":"Incorporar no HTML","zh_CN":"嵌入到 HTML 中","zh_TW":"嵌入到 HTML 中"},{"en":"The files are stored inside the single HTML file and listed at its end. One file is easy to share, but it grows by the size of the files.","ja":"ファイルを1つのHTMLの中に入れ、末尾に一覧で並べます。1ファイルで渡せますが、その分HTMLが大きくなります。","es":"Los archivos se guardan dentro del único archivo HTML y se enumeran al final. Un solo archivo es fácil de compartir, pero crece según el tamaño de los archivos.","fr":"Les fichiers sont stockés dans l’unique fichier HTML et listés à la fin. Un seul fichier est facile à partager, mais il grossit de la taille des fichiers.","de":"Die Dateien werden in der einen HTML-Datei gespeichert und am Ende aufgelistet. Eine Datei lässt sich leicht weitergeben, wird aber um die Größe der Dateien größer.","it":"I file vengono salvati dentro l’unico file HTML ed elencati alla fine. Un solo file è facile da condividere, ma cresce della dimensione dei file.","ko":"파일을 하나의 HTML 안에 넣고 끝에 목록으로 보여 줍니다. 파일 하나로 공유하기 쉽지만 그만큼 HTML이 커집니다.","pt_BR":"Os arquivos ficam dentro do único arquivo HTML e são listados no final. Um só arquivo é fácil de compartilhar, mas cresce conforme o tamanho dos arquivos.","zh_CN":"文件保存在这一个 HTML 文件中，并在末尾列出。单个文件便于分享，但会随文件大小而变大。","zh_TW":"檔案會存放在這一個 HTML 檔案中，並在末尾列出。單一檔案方便分享，但會隨檔案大小而變大。"}],"linked-none":[96,64,{"en":"Leave them as links","ja":"リンクのまま残す","es":"Dejarlos como enlaces","fr":"Les laisser en liens","de":"Als Links belassen","it":"Lasciali come link","ko":"링크로 그대로 두기","pt_BR":"Deixar como links","zh_CN":"保留为链接","zh_TW":"保留為連結"},{"en":"Linked files are not copied. Their links keep pointing at the original folder.","ja":"リンク先のファイルはコピーしません。リンクは元のフォルダを指したままです。","es":"Los archivos enlazados no se copian. Sus enlaces siguen apuntando a la carpeta original.","fr":"Les fichiers liés ne sont pas copiés. Leurs liens continuent de pointer vers le dossier d’origine.","de":"Verlinkte Dateien werden nicht kopiert. Ihre Links zeigen weiter auf den ursprünglichen Ordner.","it":"I file collegati non vengono copiati. I loro link continuano a puntare alla cartella originale.","ko":"링크된 파일은 복사하지 않습니다. 링크는 원래 폴더를 계속 가리킵니다.","pt_BR":"Os arquivos vinculados não são copiados. Os links continuam apontando para a pasta original.","zh_CN":"不复制链接文件。链接仍指向原文件夹。","zh_TW":"不複製連結檔案。連結仍指向原資料夾。"}],"look-original":[240,84,{"en":"Keep the original look","ja":"元の見た目のまま","es":"Mantener el aspecto original","fr":"Garder l’apparence d’origine","de":"Ursprüngliches Aussehen behalten","it":"Mantieni l’aspetto originale","ko":"원래 모양 그대로","pt_BR":"Manter a aparência original","zh_CN":"保持原样","zh_TW":"保持原樣"},{"en":"Keeps the site’s own design.","ja":"サイトのデザインを残します。","es":"Conserva el diseño propio del sitio.","fr":"Garde le design propre du site.","de":"Behält das eigene Design der Website.","it":"Mantiene il design del sito.","ko":"사이트의 디자인을 그대로 남깁니다.","pt_BR":"Mantém o design do próprio site.","zh_CN":"保留网站自己的设计。","zh_TW":"保留網站自己的設計。"}],"form-single-page":[240,64,{"en":"The page as it is","ja":"そのページのまま","es":"La página tal cual","fr":"La page telle quelle","de":"Seite unverändert","it":"La pagina così com’è","ko":"페이지 그대로","pt_BR":"A página como está","zh_CN":"保持页面原样","zh_TW":"保持頁面原樣"},{"en":"One HTML just like the page: the browser’s find, printing and PDF work as on the page itself. No list of attachments or collection details.","ja":"元のページと同じ1枚のHTMLです。ブラウザの検索・印刷・PDF化がそのページと同じように使えます。添付文書の一覧や取得情報は入りません。","es":"Un HTML igual que la página: la búsqueda del navegador, la impresión y el PDF funcionan como en la propia página. Sin lista de adjuntos ni datos de la recopilación.","fr":"Un HTML identique à la page : la recherche du navigateur, l’impression et le PDF fonctionnent comme sur la page elle-même. Sans liste des pièces jointes ni informations de collecte.","de":"Eine HTML-Datei wie die Seite selbst: Suchen, Drucken und PDF funktionieren wie auf der Seite. Ohne Liste der Anhänge und ohne Sammelangaben.","it":"Un HTML uguale alla pagina: la ricerca del browser, la stampa e il PDF funzionano come sulla pagina stessa. Senza elenco degli allegati né dati della raccolta.","ko":"원래 페이지와 같은 HTML 한 장입니다. 브라우저의 찾기·인쇄·PDF 변환을 그 페이지처럼 쓸 수 있습니다. 첨부 문서 목록과 수집 정보는 들어가지 않습니다.","pt_BR":"Um HTML igual à página: a busca do navegador, a impressão e o PDF funcionam como na própria página. Sem lista de anexos nem dados da coleta.","zh_CN":"与原页面相同的一个 HTML。浏览器的查找、打印和转 PDF 都与该页面一样使用。不含附件列表和收集信息。","zh_TW":"與原頁面相同的一個 HTML。瀏覽器的尋找、列印和轉 PDF 都與該頁面一樣使用。不含附件清單和收集資訊。"}],"form-single-framed":[240,64,{"en":"HTML with contents and search","ja":"目次・検索付きHTML","es":"HTML con índice y búsqueda","fr":"HTML avec sommaire et recherche","de":"HTML mit Inhaltsverzeichnis und Suche","it":"HTML con indice e ricerca","ko":"목차·검색 기능이 있는 HTML","pt_BR":"HTML com índice e pesquisa","zh_CN":"带目录和搜索的HTML","zh_TW":"附目錄及搜尋的HTML"},{"en":"The page sits in a frame under its title, address and date, with contents and a search box. The attachments found and the collection details can be included.","ja":"ページを枠に入れ、上に題名・取得元・取得日時を付け、目次と検索欄も付けます。見つけた添付文書の一覧と取得情報も入れられます。","es":"La página va en un marco bajo su título, dirección y fecha, con índice y cuadro de búsqueda. Se pueden incluir los adjuntos encontrados y los datos de la recopilación.","fr":"La page est placée dans un cadre sous son titre, son adresse et sa date, avec un sommaire et un champ de recherche. Les pièces jointes trouvées et les informations de collecte peuvent être ajoutées.","de":"Die Seite steht in einem Rahmen unter Titel, Adresse und Datum, mit Inhaltsverzeichnis und Suchfeld. Die gefundenen Anhänge und die Sammelangaben können hinzugefügt werden.","it":"La pagina è in una cornice sotto titolo, indirizzo e data, con indice e casella di ricerca. Si possono includere gli allegati trovati e i dati della raccolta.","ko":"페이지를 틀에 넣고 위에 제목·출처·수집 일시를 붙이며 목차와 검색창도 붙입니다. 찾은 첨부 문서 목록과 수집 정보도 넣을 수 있습니다.","pt_BR":"A página fica em um quadro abaixo do título, endereço e data, com sumário e caixa de busca. É possível incluir os anexos encontrados e os dados da coleta.","zh_CN":"将页面放入框中，上方加上标题、来源和获取时间，并附目录和搜索框。可以加入找到的附件列表和收集信息。","zh_TW":"將頁面放入框中，上方加上標題、來源和取得時間，並附目錄和搜尋框。可以加入找到的附件清單和收集資訊。"}],"images-offline":[96,64,{"en":"Offline save (default)","ja":"オフライン保存（既定）","es":"Guardar sin conexión (predeterminado)","fr":"Sauvegarde hors ligne (par défaut)","de":"Offline-Speicherung (Standard)","it":"Salvataggio offline (predefinito)","ko":"오프라인 저장(기본값)","pt_BR":"Salvar off-line (padrão)","zh_CN":"离线保存（默认）","zh_TW":"離線儲存（預設）"},{"en":"Embed the obtained image into HTML. The file size will become larger.","ja":"取得できた画像をHTML内へ埋め込みます。ファイル容量が大きくなります。","es":"Incrusta la imagen obtenida en el HTML. El tamaño del archivo aumentará.","fr":"Intègre l’image obtenue dans le HTML. Le fichier sera plus volumineux.","de":"Bettet das erhaltene Bild in das HTML ein. Die Datei wird größer.","it":"Incorpora l’immagine ottenuta in HTML. La dimensione del file aumenterà.","ko":"가져온 이미지를 HTML에 삽입합니다. 파일 용량이 커집니다.","pt_BR":"Incorpora a imagem baixada ao HTML. O arquivo fica maior.","zh_CN":"把图片嵌入 HTML，文件会变大。","zh_TW":"將取得的圖片嵌入 HTML。檔案會變大。"}],"images-online":[96,64,{"en":"Online references","ja":"オンライン参照","es":"Referencia en línea","fr":"Référence en ligne","de":"Online-Referenz","it":"Riferimento online","ko":"온라인 참조","pt_BR":"Referência on-line","zh_CN":"在线引用","zh_TW":"線上引用"},{"en":"Leave the image URL. When you open the HTML, it communicates with the original site. Inline SVG diagrams are converted to safe PNG images.","ja":"画像URLを残します。HTMLを開くと元サイトへ通信します。ページ内のSVG図は安全なPNGへ変換します。","es":"Conserva la URL de la imagen. Al abrir el HTML, se conecta con el sitio original. Los diagramas SVG integrados se convierten en imágenes PNG seguras.","fr":"Conserve l’URL de l’image. À l’ouverture du HTML, le site d’origine est contacté. Les diagrammes SVG intégrés sont convertis en images PNG sûres.","de":"Belässt die Bild-URL. Beim Öffnen des HTML wird die Original-Website kontaktiert. Eingebettete SVG-Diagramme werden in sichere PNG-Bilder umgewandelt.","it":"Mantiene l’URL dell’immagine. Quando apri l’HTML, contatta il sito originale. I diagrammi SVG incorporati vengono convertiti in immagini PNG sicure.","ko":"이미지 URL을 유지합니다. HTML을 열면 원래 사이트와 통신합니다. 페이지 안의 SVG 도표는 안전한 PNG 이미지로 변환합니다.","pt_BR":"Mantém a URL da imagem. Ao abrir o HTML, o site original é acessado. Diagramas SVG incorporados são convertidos em imagens PNG seguras.","zh_CN":"保留图片网址。打开 HTML 时会连接原始站点。页面内嵌的 SVG 图表会转换为安全的 PNG 图片。","zh_TW":"保留圖片網址。開啟 HTML 時會連線至原始網站。頁面內嵌的 SVG 圖表會轉換為安全的 PNG 圖片。"}],"images-links":[96,64,{"en":"Do not embed images","ja":"画像を埋め込まない","es":"No incrustar imágenes","fr":"Ne pas intégrer d’images","de":"Bilder nicht einbetten","it":"Non incorporare immagini","ko":"이미지를 포함하지 않음","pt_BR":"Não incorporar imagens","zh_CN":"不要嵌入图像","zh_TW":"不嵌入圖片"},{"en":"Replaces each image with its name, linked to the original URL. This is the lightest option.","ja":"画像名と元URLへのリンクに置き換えます。最も軽量です。","es":"Reemplaza cada imagen por su nombre y un enlace a la URL original. Es la opción más ligera.","fr":"Remplace l’image par son nom, avec un lien vers l’URL d’origine. C’est l’option la plus légère.","de":"Ersetzt jedes Bild durch seinen Namen und verlinkt auf die Original-URL. Das ist die schlankste Variante.","it":"Sostituiscilo con il nome dell’immagine e collega all’URL originale. È il più leggero.","ko":"이미지 이름과 원래 URL로 연결되는 링크로 바꿉니다. 가장 가볍습니다.","pt_BR":"Troca cada imagem pelo nome dela, com link para a URL original. É a opção mais leve.","zh_CN":"改用图片名称，并链接到原始 URL。体积最小。","zh_TW":"以圖片名稱取代，並連結到原始 URL。檔案最小。"}],"dl-depth":[240,148,{"en":"Follow links by depth","ja":"深さでリンクをたどる","es":"Seguir enlaces por profundidad","fr":"Suivre les liens par profondeur","de":"Links nach Tiefe folgen","it":"Seguire i link per profondità","ko":"깊이에 따라 링크 따라가기","pt_BR":"Seguir links por profundidade","zh_CN":"按深度跟随链接","zh_TW":"依深度跟隨連結"},{"en":"Depth 0 is the open page. Depth 1 adds the pages it links to, and depth 2 goes one step further. Files are listed from every level.","ja":"深さ0は開いているページだけ。深さ1はそのページのリンク先、深さ2はさらにその先までたどり、各段のファイルを一覧にします。","es":"La profundidad 0 es la página abierta. La 1 añade las páginas que enlaza y la 2 va un paso más allá. Se listan los archivos de cada nivel.","fr":"La profondeur 0 correspond à la page ouverte. La 1 ajoute les pages qu’elle lie, la 2 va un cran plus loin. Les fichiers de chaque niveau sont listés.","de":"Tiefe 0 ist die geöffnete Seite. Tiefe 1 nimmt die verlinkten Seiten hinzu, Tiefe 2 geht noch einen Schritt weiter. Die Dateien jeder Ebene werden aufgelistet.","it":"La profondità 0 è la pagina aperta. La 1 aggiunge le pagine collegate e la 2 va un passo oltre. Vengono elencati i file di ogni livello.","ko":"깊이 0은 열려 있는 페이지만, 깊이 1은 그 페이지가 링크한 페이지, 깊이 2는 한 단계 더 나아갑니다. 각 단계의 파일이 목록에 표시됩니다.","pt_BR":"A profundidade 0 é a página aberta. A 1 inclui as páginas que ela vincula e a 2 vai um passo além. Os arquivos de cada nível são listados.","zh_CN":"深度 0 只看当前页面；深度 1 加入它链接的页面，深度 2 再往前一步。每一层的文件都会列出。","zh_TW":"深度 0 只看目前頁面；深度 1 加入它連結的頁面，深度 2 再往前一步。每一層的檔案都會列出。"}],"dl-filter":[240,148,{"en":"Narrow the list","ja":"一覧を絞り込む","es":"Acota la lista","fr":"Affinez la liste","de":"Liste eingrenzen","it":"Restringi l’elenco","ko":"목록 좁히기","pt_BR":"Refine a lista","zh_CN":"缩小列表","zh_TW":"縮小清單"},{"en":"Filter by file type, name or a regular expression, then tick only the files you need.","ja":"種類・名前・正規表現で絞り込み、必要なファイルだけにチェックを入れます。","es":"Filtra por tipo de archivo, nombre o expresión regular y marca solo los archivos que necesitas.","fr":"Filtrez par type de fichier, nom ou expression régulière, puis cochez seulement les fichiers utiles.","de":"Nach Dateityp, Name oder regulärem Ausdruck filtern und nur die benötigten Dateien anhaken.","it":"Filtra per tipo di file, nome o espressione regolare e spunta solo i file che ti servono.","ko":"파일 형식·이름·정규 표현식으로 걸러 필요한 파일만 체크합니다.","pt_BR":"Filtre por tipo de arquivo, nome ou expressão regular e marque só os arquivos de que precisa.","zh_CN":"按文件类型、名称或正则表达式筛选，只勾选需要的文件。","zh_TW":"依檔案類型、名稱或規則運算式篩選，只勾選需要的檔案。"}],"dl-outputs":[240,148,{"en":"Save the way you need","ja":"目的に合わせて保存","es":"Guarda como lo necesites","fr":"Enregistrez comme il vous faut","de":"So speichern, wie Sie es brauchen","it":"Salva come ti serve","ko":"필요한 방식으로 저장","pt_BR":"Salve do jeito que precisar","zh_CN":"按需要保存","zh_TW":"依需要儲存"},{"en":"Save to a folder, bundle into a ZIP, merge PDFs into one, or export the list as CSV.","ja":"フォルダに保存、ZIPにまとめる、PDFを1つに結合、一覧をCSVで書き出す、から選べます。","es":"Guarda en una carpeta, agrupa en un ZIP, combina los PDF en uno o exporta la lista a CSV.","fr":"Enregistrez dans un dossier, regroupez en ZIP, fusionnez les PDF en un seul ou exportez la liste en CSV.","de":"In einen Ordner speichern, als ZIP bündeln, PDFs zu einer Datei zusammenführen oder die Liste als CSV exportieren.","it":"Salva in una cartella, raccogli in uno ZIP, unisci i PDF in uno solo o esporta l’elenco in CSV.","ko":"폴더에 저장, ZIP으로 묶기, PDF를 하나로 병합, 목록을 CSV로 내보내기 중에서 고릅니다.","pt_BR":"Salve em uma pasta, agrupe em um ZIP, mescle os PDFs em um só ou exporte a lista em CSV.","zh_CN":"可保存到文件夹、打包为 ZIP、将 PDF 合并为一个，或把列表导出为 CSV。","zh_TW":"可儲存到資料夾、打包為 ZIP、將 PDF 合併為一個，或將清單匯出為 CSV。"}]};
+  var OPTION_ART = {"crawl-current":[96,64,{"en":"Current page only","ja":"現在のページだけ","es":"Solo la página actual","fr":"Page actuelle uniquement","de":"Nur aktuelle Seite","it":"Solo la pagina corrente","ko":"현재 페이지만","pt_BR":"Apenas página atual","zh_CN":"仅当前页面","zh_TW":"僅目前頁面"},{"en":"Combine just the open page","ja":"開いている1ページだけをまとめます","es":"Combinar solo la página abierta","fr":"Regrouper uniquement la page ouverte","de":"Nur die geöffnete Seite übernehmen","it":"Unisci solo la pagina aperta","ko":"열려 있는 페이지만 합칩니다","pt_BR":"Juntar apenas a página aberta","zh_CN":"仅合并当前打开的页面","zh_TW":"僅合併目前開啟的頁面"}],"ai-package":[96,64,{"en":"Full package","ja":"フルパッケージ","es":"Paquete completo","fr":"Paquet complet","de":"Komplettpaket","it":"Pacchetto completo","ko":"전체 패키지","pt_BR":"Pacote completo","zh_CN":"完整包","zh_TW":"完整套件"},{"en":"corpus.md, chunks.jsonl, manifest.json, the AI request text, and the readable HTML in one ZIP.","ja":"corpus.md・chunks.jsonl・manifest.json・依頼文・閲覧用HTMLを1つのZIPに含めます。","es":"corpus.md, chunks.jsonl, manifest.json, el prompt y el HTML legible en un ZIP.","fr":"corpus.md, chunks.jsonl, manifest.json, le prompt et le HTML lisible dans un ZIP.","de":"corpus.md, chunks.jsonl, manifest.json, Anfragetext und lesbares HTML in einem ZIP.","it":"corpus.md, chunks.jsonl, manifest.json, il prompt e l’HTML leggibile in un unico ZIP.","ko":"corpus.md·chunks.jsonl·manifest.json·프롬프트·보기용 HTML을 하나의 ZIP에 담습니다.","pt_BR":"corpus.md, chunks.jsonl, manifest.json, o prompt e o HTML legível em um ZIP.","zh_CN":"将 corpus.md、chunks.jsonl、manifest.json、提示词和浏览用 HTML 放入一个 ZIP。","zh_TW":"將 corpus.md、chunks.jsonl、manifest.json、提示詞與瀏覽用 HTML 放入一個 ZIP。"}],"ai-single":[96,64,{"en":"One Markdown file","ja":"1つのMarkdown","es":"Un solo Markdown","fr":"Un seul Markdown","de":"Eine Markdown-Datei","it":"Un unico Markdown","ko":"하나의 Markdown","pt_BR":"Um único Markdown","zh_CN":"单个Markdown","zh_TW":"單一Markdown"},{"en":"All pages combined into a single .md with per-page sources.","ja":"全ページを出典付きで1つの.mdにまとめます。","es":"Todas las páginas combinadas en un único .md con fuentes por página.","fr":"Toutes les pages réunies dans un seul .md avec les sources par page.","de":"Alle Seiten mit Quellen in einer einzigen .md-Datei.","it":"Tutte le pagine unite in un solo .md con fonti per pagina.","ko":"전체 페이지를 출처와 함께 하나의 .md로 합칩니다.","pt_BR":"Todas as páginas combinadas em um único .md com fontes por página.","zh_CN":"将所有页面连同出处合并为一个.md。","zh_TW":"將所有頁面連同出處合併為一個.md。"}],"ai-text-article":[96,64,{"en":"Main content (default)","ja":"主要本文（既定）","es":"Contenido principal (predeterminado)","fr":"Contenu principal (par défaut)","de":"Hauptinhalt (Standard)","it":"Contenuto principale (predefinito)","ko":"주요 본문(기본)","pt_BR":"Conteúdo principal (padrão)","zh_CN":"主要正文（默认）","zh_TW":"主要內文（預設）"},{"en":"Converts only the article or manual body to Markdown. Menus and ads are excluded.","ja":"記事・マニュアルの本文だけをMarkdown化します。メニューや広告は除外します。","es":"Convierte a Markdown solo el cuerpo del artículo o manual. Menús y anuncios quedan excluidos.","fr":"Convertit en Markdown uniquement le corps de l’article ou du manuel. Menus et publicités exclus.","de":"Wandelt nur den Artikel- oder Handbuchtext in Markdown um. Menüs und Werbung werden ausgeschlossen.","it":"Converte in Markdown solo il corpo dell’articolo o del manuale. Menu e pubblicità esclusi.","ko":"기사·설명서 본문만 Markdown으로 변환합니다. 메뉴와 광고는 제외합니다.","pt_BR":"Converte para Markdown apenas o corpo do artigo ou manual. Menus e anúncios são excluídos.","zh_CN":"仅将文章、手册正文转换为Markdown。排除菜单和广告。","zh_TW":"僅將文章、手冊內文轉換為 Markdown。排除選單與廣告。"}],"ai-text-visible":[96,64,{"en":"Text visible on screen","ja":"画面に表示されるテキスト","es":"Texto visible en pantalla","fr":"Texte visible à l’écran","de":"Auf dem Bildschirm sichtbarer Text","it":"Testo visibile sullo schermo","ko":"화면에 표시되는 텍스트","pt_BR":"Texto visível na tela","zh_CN":"屏幕上显示的文本","zh_TW":"畫面上顯示的文字"},{"en":"Saves visible text in page order, useful for admin screens and price tables. For the most accurate results, choose “Compatible: open in a collection tab”.","ja":"画面上の文字をDOM順で保存します。管理画面や料金表など、画面仕様の分析に向いています。取得方法を「互換性重視」にすると最も正確になります。","es":"Guarda el texto en pantalla en orden DOM, para analizar paneles de administración, tablas de precios y otras UI. Más preciso con el método de obtención «Compatible».","fr":"Enregistre le texte affiché dans l’ordre du DOM ; pratique pour analyser des consoles d’administration, des grilles tarifaires et d’autres interfaces. Le plus précis avec la méthode de récupération « Compatible ».","de":"Speichert Bildschirmtext in DOM-Reihenfolge – für Verwaltungsoberflächen, Preistabellen und andere UI-Analysen. Am genauesten mit der Abrufmethode „Kompatibel“.","it":"Salva il testo a schermo in ordine DOM, utile per analizzare pannelli di amministrazione, listini e altre UI. Più preciso con il metodo di recupero «Compatibile».","ko":"화면의 문자를 DOM 순서로 저장합니다. 관리 화면, 요금표 등 UI 분석용이며 가져오기 방법을 ‘호환 모드’로 하면 가장 정확합니다.","pt_BR":"Salva o texto da tela em ordem DOM, para analisar painéis administrativos, tabelas de preços e outras UIs. Mais preciso com o método de obtenção “Compatível”.","zh_CN":"按DOM顺序保存屏幕文字，适合分析管理界面、价格表等UI。获取方式选“兼容”时最准确。","zh_TW":"依DOM順序儲存畫面文字，適合分析管理介面、價目表等UI。取得方式選「相容」時最準確。"}],"scope-linked-pages":[240,84,{"en":"Also find the pages it links to","ja":"リンク先のページも探す","es":"Buscar también las páginas enlazadas","fr":"Chercher aussi les pages liées","de":"Auch verlinkte Seiten suchen","it":"Cerca anche le pagine collegate","ko":"링크된 페이지도 찾기","pt_BR":"Procurar também as páginas vinculadas","zh_CN":"同时查找链接到的页面","zh_TW":"同時尋找連結到的頁面"},{"en":"Finds the pages this one links to; you choose which to combine.","ja":"目次や本文のリンクから関連ページを探し、選んだページをまとめます。","es":"Busca las páginas enlazadas desde esta; tú eliges cuáles combinar.","fr":"Cherche les pages liées depuis celle-ci ; vous choisissez lesquelles combiner.","de":"Sucht die hier verlinkten Seiten; Sie wählen, welche zusammengefasst werden.","it":"Cerca le pagine collegate da questa; scegli tu quali unire.","ko":"이 페이지가 링크한 페이지를 찾고, 고른 페이지를 합칩니다.","pt_BR":"Procura as páginas vinculadas a esta; você escolhe quais juntar.","zh_CN":"查找此页链接的页面，由您选择要合并的页面。","zh_TW":"尋找此頁連結的頁面，由您選擇要合併的頁面。"}],"look-reader":[240,84,{"en":"Easy to read","ja":"読みやすく整える","es":"Fácil de leer","fr":"Facile à lire","de":"Gut lesbar","it":"Facile da leggere","ko":"읽기 쉽게 정리","pt_BR":"Fácil de ler","zh_CN":"整理为易读格式","zh_TW":"整理為易讀格式"},{"en":"Only the main content, in one matching style. Fast and light; good for reading, printing and AI.","ja":"本文だけを同じ書式にそろえます。速く軽く、読む・印刷・AIに向きます。","es":"Solo el contenido principal, con un mismo estilo. Rápido y ligero; ideal para leer, imprimir y la IA.","fr":"Seulement le contenu principal, dans un même style. Rapide et léger ; idéal pour la lecture, l’impression et l’IA.","de":"Nur der Hauptinhalt, in einem einheitlichen Stil. Schnell und leicht; gut zum Lesen, Drucken und für KI.","it":"Solo il contenuto principale, in uno stile uniforme. Veloce e leggero; adatto a leggere, stampare e all’IA.","ko":"본문만 같은 서식으로 정리합니다. 빠르고 가벼워 읽기·인쇄·AI에 적합합니다.","pt_BR":"Só o conteúdo principal, em um estilo único. Rápido e leve; bom para ler, imprimir e IA.","zh_CN":"只保留正文，统一成同一种格式。快速轻便，适合阅读、打印和交给 AI。","zh_TW":"只保留內文，統一成同一種格式。快速輕便，適合閱讀、列印和交給 AI。"}],"form-contents-search":[160,64,{"en":"HTML with table of contents and search","ja":"目次・検索付きHTML","es":"HTML con índice y búsqueda","fr":"HTML avec sommaire et recherche","de":"HTML mit Inhaltsverzeichnis und Suche","it":"HTML con indice e ricerca","ko":"목차·검색 기능이 있는 HTML","pt_BR":"HTML com índice e pesquisa","zh_CN":"带目录和搜索的HTML","zh_TW":"附目錄及搜尋的HTML"},{"en":"Each page appears in a frame, with a title, table of contents and search box. Choose this format for a smaller file.","ja":"各ページを枠に入れ、題名・目次・検索欄を付けます。ファイルサイズを小さくしたいときに適しています。","es":"Cada página aparece en un marco, con título, índice y cuadro de búsqueda. Elige este formato si quieres un archivo más pequeño.","fr":"Chaque page apparaît dans un cadre, avec un titre, un sommaire et un champ de recherche. Choisissez ce format pour obtenir un fichier plus léger.","de":"Jede Seite erscheint in einem Rahmen, mit Titel, Inhaltsverzeichnis und Suchfeld. Wählen Sie dieses Format für eine kleinere Datei.","it":"Ogni pagina appare in un riquadro, con titolo, indice e casella di ricerca. Scegli questo formato per ottenere un file più piccolo.","ko":"각 페이지를 틀에 넣고 제목, 목차, 검색창을 추가합니다. 파일 크기를 줄이고 싶을 때 적합합니다.","pt_BR":"Cada página aparece em um quadro, com título, sumário e campo de busca. Escolha este formato para obter um arquivo menor.","zh_CN":"每个页面单独显示在框内，附有标题、目录和搜索框。需要较小的文件时可选此格式。","zh_TW":"每個頁面分別顯示在框內，附有標題、目錄和搜尋框。需要較小的檔案時可選擇此格式。"}],"ai-pages":[96,64,{"en":"Per-page Markdown","ja":"ページ別Markdown","es":"Markdown por página","fr":"Markdown par page","de":"Markdown je Seite","it":"Markdown per pagina","ko":"페이지별 Markdown","pt_BR":"Markdown por página","zh_CN":"按页Markdown","zh_TW":"逐頁Markdown"},{"en":"One .md per page plus manifest.json, bundled as a ZIP.","ja":"ページごとの.mdとmanifest.jsonをZIPにまとめます。","es":"Un .md por página más manifest.json, empaquetados en un ZIP.","fr":"Un .md par page plus manifest.json, regroupés dans un ZIP.","de":"Eine .md pro Seite plus manifest.json als ZIP.","it":"Un .md per pagina più manifest.json, in un unico ZIP.","ko":"페이지별 .md와 manifest.json을 ZIP으로 묶습니다.","pt_BR":"Um .md por página mais manifest.json, empacotados em um ZIP.","zh_CN":"每页一个.md加manifest.json，打包为ZIP。","zh_TW":"每頁一個.md加manifest.json，打包為ZIP。"}],"crawl-menu":[96,64,{"en":"In the selected menu","ja":"選んだメニュー内","es":"En el menú seleccionado","fr":"Dans le menu sélectionné","de":"Im ausgewählten Menü","it":"Nel menu selezionato","ko":"선택한 메뉴 내","pt_BR":"No menu selecionado","zh_CN":"在所选菜单中","zh_TW":"在所選選單中"},{"en":"Navigates through links in the table of contents and side menu","ja":"目次やサイドメニューのリンクをたどります","es":"Navega por los enlaces de la tabla de contenido y el menú lateral","fr":"Suivre les liens de la table des matières et du menu latéral","de":"Navigiert durch die Links im Inhaltsverzeichnis und im Seitenmenü","it":"Naviga tra i collegamenti nel sommario e nel menu laterale","ko":"목차나 사이드 메뉴의 링크를 따라 수집","pt_BR":"Navega pelos links no índice e no menu lateral","zh_CN":"通过目录和侧面菜单中的链接导航","zh_TW":"透過目錄和側面選單中的連結導覽"}],"crawl-path":[96,64,{"en":"Under the same path","ja":"同じパス配下","es":"Bajo la misma ruta","fr":"Sous le même chemin","de":"Unter demselben Pfad","it":"Sotto lo stesso percorso","ko":"같은 경로 아래","pt_BR":"Sob o mesmo caminho","zh_CN":"同一路径下","zh_TW":"同一路徑下"},{"en":"Traverses within the hierarchy of the current URL","ja":"現在URLの階層内をたどります","es":"Recorrer la jerarquía de la URL actual","fr":"Parcourir la hiérarchie de l’URL actuelle","de":"Durchläuft die Hierarchie der aktuellen URL","it":"Percorre la gerarchia dell’URL corrente","ko":"현재 URL의 계층 구조를 따릅니다.","pt_BR":"Percorre a hierarquia da URL atual","zh_CN":"在当前 URL 的层次结构内遍历","zh_TW":"只尋找目前 URL 所在階層內的頁面"}],"crawl-links":[96,64,{"en":"Follow the links on this page","ja":"このページのリンクをたどる","es":"Seguir los enlaces de esta página","fr":"Suivre les liens de cette page","de":"Den Links auf dieser Seite folgen","it":"Segui i collegamenti di questa pagina","ko":"이 페이지의 링크를 따라가기","pt_BR":"Seguir os links desta página","zh_CN":"跟随本页的链接","zh_TW":"追蹤本頁的連結"},{"en":"Every link on the page, menus and body alike","ja":"メニューも本文も含め、ページ内のすべてのリンクが対象です","es":"Todos los enlaces de la página, menús y cuerpo por igual","fr":"Tous les liens de la page, menus comme corps de texte","de":"Alle Links der Seite, Menüs wie Fließtext","it":"Tutti i collegamenti della pagina, menu e testo compresi","ko":"메뉴와 본문을 포함한 페이지의 모든 링크가 대상입니다","pt_BR":"Todos os links da página, menus e corpo igualmente","zh_CN":"页面上的所有链接，菜单和正文都包括在内","zh_TW":"頁面上的所有連結，選單與內文都包括在內"}],"form-long-page":[160,64,{"en":"Vertically joined HTML (for printing)","ja":"縦につないだHTML（印刷向け）","es":"HTML vertical (para imprimir)","fr":"HTML vertical (pour l’impression)","de":"Vertikal verbundenes HTML (zum Drucken)","it":"HTML verticale (per la stampa)","ko":"세로로 이은 HTML(인쇄용)","pt_BR":"HTML vertical (para impressão)","zh_CN":"纵向拼接HTML（适合打印）","zh_TW":"縱向拼接 HTML（適合列印）"},{"en":"Saves the pages vertically in one HTML file, with page breaks when printed. To create a PDF afterwards, use your browser’s print function.","ja":"各ページを上から順につなぎ、目次や検索欄のないHTMLを保存します。印刷時はページごとに改ページします。PDFにするには、保存後にブラウザの印刷機能を使います。","es":"Guarda las páginas una debajo de otra en un HTML, con saltos de página al imprimir. Para crear un PDF después, usa la impresión del navegador.","fr":"Enregistre les pages verticalement dans un HTML, avec des sauts de page à l’impression. Pour créer ensuite un PDF, utilisez la fonction d’impression du navigateur.","de":"Speichert die Seiten untereinander in einer HTML-Datei, beim Drucken mit Seitenumbrüchen. Für ein PDF verwenden Sie danach die Druckfunktion des Browsers.","it":"Salva le pagine una sotto l’altra in un HTML, con interruzioni di pagina in stampa. Per creare un PDF dopo, usa la stampa del browser.","ko":"페이지를 세로로 이은 HTML을 저장하며 인쇄할 때 페이지별로 나눕니다. PDF가 필요하면 저장 후 브라우저의 인쇄 기능을 사용하세요.","pt_BR":"Salva as páginas uma abaixo da outra em um HTML, com quebras de página na impressão. Para criar um PDF depois, use a impressão do navegador.","zh_CN":"将各页纵向拼接为HTML，打印时按页分页。需要PDF时，请在保存后使用浏览器的打印功能。","zh_TW":"將各頁縱向拼接為 HTML，列印時依頁分頁。需要 PDF 時，請在儲存後使用瀏覽器的列印功能。"}],"crawl-pasted":[96,64,{"en":"Paste URLs","ja":"URLを貼り付ける","es":"Pegar URL","fr":"Coller des URL","de":"URL einfügen","it":"Incolla l’URL","ko":"URL 붙여넣기","pt_BR":"Colar URL","zh_CN":"粘贴网址","zh_TW":"貼上網址"},{"en":"Groups only the specified URLs in the order they were entered.","ja":"指定したURLだけを入力順にまとめます","es":"Agrupa solo las URL indicadas, en el orden en que las introduces.","fr":"Regrouper uniquement les URL indiquées dans l’ordre de saisie.","de":"Gruppiert nur die angegebenen URLs in der Reihenfolge, in der sie eingegeben wurden.","it":"Raggruppa solo gli URL specificati nell’ordine in cui sono stati immessi.","ko":"지정한 URL만 입력순으로 정리","pt_BR":"Agrupa apenas as URLs especificadas na ordem em que foram inseridas.","zh_CN":"仅按输入顺序把指定的 URL 归为一组。","zh_TW":"只將指定的 URL 依輸入順序歸為一組。"}],"crawl-sitemap":[96,64,{"en":"Sitemap","ja":"サイトマップ","es":"Mapa del sitio","fr":"Plan du site","de":"Sitemap","it":"Mappa del sito","ko":"사이트맵","pt_BR":"Mapa do site","zh_CN":"站点地图","zh_TW":"網站地圖"},{"en":"Loads suggestions from sitemap.xml","ja":"sitemap.xmlから候補を読み込みます","es":"Cargar sugerencias desde sitemap.xml","fr":"Charger des suggestions à partir du sitemap.xml","de":"Lädt Vorschläge aus sitemap.xml","it":"Carica suggerimenti da sitemap.xml","ko":"sitemap.xml에서 후보를 로드합니다.","pt_BR":"Carrega sugestões de sitemap.xml","zh_CN":"从 sitemap.xml 加载建议","zh_TW":"從 sitemap.xml 載入建議"}],"crawl-basket":[96,64,{"en":"Pages in the basket","ja":"かごに集めたページ","es":"Páginas en la cesta","fr":"Pages dans le panier","de":"Seiten im Sammelkorb","it":"Pagine nel carrello","ko":"수집함에 담긴 페이지","pt_BR":"Páginas na cesta","zh_CN":"收集篮中的页面","zh_TW":"收集籃中的頁面"},{"en":"Combines the tabs and links you gathered, in this order","ja":"タブや右クリックで集めた一覧を、この順番のままつなげます","es":"Combina las pestañas y enlaces recopilados, en este orden","fr":"Combine les onglets et liens rassemblés, dans cet ordre","de":"Verknüpft die gesammelten Tabs und Links in dieser Reihenfolge","it":"Unisce le schede e i link raccolti, in questo ordine","ko":"모은 탭과 링크를 이 순서대로 연결합니다","pt_BR":"Combina as abas e links reunidos, nesta ordem","zh_CN":"按此顺序合并收集的标签页和链接","zh_TW":"依此順序合併收集的分頁與連結"}],"form-pages-zip":[160,64,{"en":"Separate HTML pages (ZIP)","ja":"ページ別HTML（ZIP）","es":"Páginas HTML separadas (ZIP)","fr":"Pages HTML séparées (ZIP)","de":"Einzelne HTML-Seiten (ZIP)","it":"Pagine HTML separate (ZIP)","ko":"페이지별 HTML(ZIP)","pt_BR":"Páginas HTML separadas (ZIP)","zh_CN":"分页HTML（ZIP）","zh_TW":"分頁HTML（ZIP）"},{"en":"Each page as its own HTML, just like the page, packed with a contents page (index.html) in one ZIP.","ja":"1ページずつ元のページと同じHTMLにし、目次（index.html）と一緒に1つのZIPにまとめます。","es":"Cada página como su propio HTML, igual que el original, junto con una página de índice (index.html) en un ZIP.","fr":"Chaque page dans son propre HTML, identique à l’original, avec une page de sommaire (index.html) dans un ZIP.","de":"Jede Seite als eigene HTML-Datei wie das Original, zusammen mit einer Inhaltsseite (index.html) in einer ZIP-Datei.","it":"Ogni pagina come HTML a sé, uguale all’originale, con una pagina indice (index.html) in un unico ZIP.","ko":"한 페이지씩 원래 페이지와 같은 HTML로 만들고 목차(index.html)와 함께 ZIP 하나로 묶습니다.","pt_BR":"Cada página como um HTML próprio, igual ao original, junto com uma página de sumário (index.html) em um ZIP.","zh_CN":"将每个页面保存为与原页面相同的 HTML，与目录（index.html）一起打包成一个 ZIP。","zh_TW":"將每個頁面儲存為與原頁面相同的 HTML，與目錄（index.html）一起打包成一個 ZIP。"}],"local-use-archive":[96,64,{"en":"Keep the site","ja":"サイトを保存","es":"Conservar el sitio","fr":"Conserver le site","de":"Website aufbewahren","it":"Conservare il sito","ko":"사이트 보관","pt_BR":"Salvar o site","zh_CN":"保存网站","zh_TW":"儲存網站"},{"en":"Embeds the images and copies linked files (PDF and so on) next to the HTML, so the copy works on its own.","ja":"画像を埋め込み、リンク先のファイル（PDFなど）はHTMLの隣にコピーします。コピーだけで見られる形になります。","es":"Incrusta las imágenes y copia los archivos enlazados (PDF, etc.) junto al HTML, para que la copia funcione por sí sola.","fr":"Intègre les images et copie les fichiers liés (PDF, etc.) à côté du HTML, pour que la copie fonctionne seule.","de":"Bettet die Bilder ein und kopiert verlinkte Dateien (PDF usw.) neben das HTML, sodass die Kopie für sich allein funktioniert.","it":"Incorpora le immagini e copia i file collegati (PDF e così via) accanto all’HTML, così la copia funziona da sola.","ko":"이미지를 포함하고 링크된 파일(PDF 등)을 HTML 옆에 복사해, 복사본만으로 볼 수 있게 합니다.","pt_BR":"Incorpora as imagens e copia os arquivos vinculados (PDF etc.) ao lado do HTML, para que a cópia funcione sozinha.","zh_CN":"嵌入图片，并将链接文件（PDF 等）复制到 HTML 旁边，使副本可以单独使用。","zh_TW":"嵌入圖片，並將連結檔案（PDF 等）複製到 HTML 旁邊，讓副本可單獨使用。"}],"local-use-share":[96,64,{"en":"Share as one file","ja":"1ファイルで配る","es":"Compartir como un archivo","fr":"Partager en un seul fichier","de":"Als eine Datei weitergeben","it":"Condividere come un solo file","ko":"파일 하나로 공유","pt_BR":"Compartilhar como um arquivo","zh_CN":"作为一个文件分享","zh_TW":"以單一檔案分享"},{"en":"Embeds the images and the linked files in the single HTML, so one file is all you send.","ja":"画像もリンク先のファイルも1つのHTMLに埋め込みます。送るのは1ファイルだけです。","es":"Incrusta las imágenes y los archivos enlazados en un único HTML, así solo envías un archivo.","fr":"Intègre les images et les fichiers liés dans un seul HTML : vous n’envoyez qu’un fichier.","de":"Bettet Bilder und verlinkte Dateien in eine einzige HTML-Datei ein, sodass Sie nur eine Datei senden.","it":"Incorpora immagini e file collegati in un unico HTML: invii un solo file.","ko":"이미지와 링크된 파일을 하나의 HTML에 포함해, 파일 하나만 보내면 됩니다.","pt_BR":"Incorpora imagens e arquivos vinculados em um único HTML: você envia só um arquivo.","zh_CN":"将图片和链接文件都嵌入到一个 HTML 中，只需发送一个文件。","zh_TW":"將圖片與連結檔案都嵌入一個 HTML 中，只需傳送一個檔案。"}],"local-use-print":[96,64,{"en":"Print or make a PDF","ja":"印刷・PDF化","es":"Imprimir o crear un PDF","fr":"Imprimer ou créer un PDF","de":"Drucken oder PDF erstellen","it":"Stampare o creare un PDF","ko":"인쇄·PDF 만들기","pt_BR":"Imprimir ou gerar PDF","zh_CN":"打印或生成 PDF","zh_TW":"列印或製作 PDF"},{"en":"Embeds the images and leaves linked files as links: only what appears on the pages.","ja":"ページに見えている内容をまとめ、画像を埋め込みます。リンク先ファイルへのリンクは元の場所を指したまま残ります。","es":"Incrusta las imágenes y deja los archivos enlazados como enlaces: solo lo que aparece en las páginas.","fr":"Intègre les images et laisse les fichiers liés en liens : uniquement ce qui apparaît sur les pages.","de":"Bettet die Bilder ein und belässt verlinkte Dateien als Links: nur was auf den Seiten zu sehen ist.","it":"Incorpora le immagini e lascia i file collegati come link: solo ciò che appare nelle pagine.","ko":"이미지를 포함하고 링크된 파일은 링크로 둡니다. 페이지에 보이는 내용만 담습니다.","pt_BR":"Incorpora as imagens e deixa os arquivos vinculados como links: só o que aparece nas páginas.","zh_CN":"嵌入图片，链接文件保留为链接：只包含页面上显示的内容。","zh_TW":"嵌入圖片，連結檔案保留為連結：只包含頁面上顯示的內容。"}],"local-use-ai":[96,64,{"en":"Give it to an AI","ja":"AIに読ませる","es":"Dárselo a una IA","fr":"Le donner à une IA","de":"Einer KI geben","it":"Darlo a un’IA","ko":"AI에게 읽히기","pt_BR":"Entregar a uma IA","zh_CN":"交给 AI 阅读","zh_TW":"交給 AI 閱讀"},{"en":"Keeps images as names and also prepares the AI analysis package (Markdown with sources).","ja":"閲覧用HTMLと、出典付きMarkdownを含むAI分析用データを作ります。画像は名前だけを残します。","es":"Deja las imágenes como nombres y prepara además el paquete de análisis para IA (Markdown con fuentes).","fr":"Garde les images sous forme de noms et prépare aussi le paquet d’analyse IA (Markdown avec sources).","de":"Belässt Bilder als Namen und erstellt zusätzlich das KI-Analysepaket (Markdown mit Quellen).","it":"Lascia le immagini come nomi e prepara anche il pacchetto di analisi IA (Markdown con fonti).","ko":"이미지는 이름만 남기고, AI 분석용 데이터(출처가 포함된 Markdown)도 만듭니다.","pt_BR":"Mantém as imagens como nomes e também prepara o pacote de análise para IA (Markdown com fontes).","zh_CN":"图片只保留名称，并另外生成 AI 分析数据（带来源的 Markdown）。","zh_TW":"圖片只保留名稱，並另外產生 AI 分析資料（附來源的 Markdown）。"}],"local-order-links":[96,64,{"en":"Follow the links from the top page","ja":"トップページからのリンクの順","es":"Seguir los enlaces desde la página principal","fr":"Suivre les liens depuis la page d’accueil","de":"Den Links ab der Startseite folgen","it":"Seguire i link dalla pagina iniziale","ko":"첫 페이지부터 링크 순서","pt_BR":"Seguir os links a partir da página inicial","zh_CN":"按首页开始的链接顺序","zh_TW":"依首頁開始的連結順序"},{"en":"Starts at index.html (or a similar top page) and follows its links and frames, so the pages appear in the order a reader meets them. Pages nothing links to come last.","ja":"index.html などのトップページから、リンクとフレームをたどった順に並べます。読む人がたどる順になります。どこからもリンクされていないページは最後に並べます。","es":"Empieza en index.html (o una página principal similar) y sigue sus enlaces y marcos, para que las páginas aparezcan en el orden en que las encuentra el lector. Las páginas sin enlaces hacia ellas van al final.","fr":"Part de index.html (ou d’une page d’accueil similaire) et suit ses liens et cadres, pour que les pages apparaissent dans l’ordre où le lecteur les rencontre. Les pages vers lesquelles rien ne pointe viennent en dernier.","de":"Beginnt bei index.html (oder einer ähnlichen Startseite) und folgt deren Links und Frames, sodass die Seiten in der Reihenfolge erscheinen, in der Lesende sie finden. Nicht verlinkte Seiten kommen zuletzt.","it":"Parte da index.html (o una pagina iniziale simile) e ne segue link e frame, così le pagine compaiono nell’ordine in cui il lettore le incontra. Le pagine non collegate vanno in fondo.","ko":"index.html 같은 첫 페이지에서 시작해 링크와 프레임을 따라가며, 읽는 사람이 만나는 순서로 페이지를 놓습니다. 어디에서도 링크되지 않은 페이지는 마지막에 둡니다.","pt_BR":"Começa em index.html (ou uma página inicial parecida) e segue seus links e frames, para que as páginas apareçam na ordem em que o leitor as encontra. Páginas sem links até elas ficam no fim.","zh_CN":"从 index.html 等首页开始，沿着链接和框架排列页面，与读者浏览的顺序一致。没有任何链接指向的页面排在最后。","zh_TW":"從 index.html 等首頁開始，沿著連結與框架排列頁面，與讀者瀏覽的順序一致。沒有任何連結指向的頁面排在最後。"}],"local-order-name":[96,64,{"en":"File name order","ja":"ファイル名の順","es":"Orden por nombre de archivo","fr":"Ordre des noms de fichier","de":"Nach Dateinamen","it":"Ordine per nome file","ko":"파일 이름 순서","pt_BR":"Ordem do nome do arquivo","zh_CN":"按文件名顺序","zh_TW":"依檔名順序"},{"en":"Sorts by folder and file name (2 before 10).","ja":"フォルダ名とファイル名の順に並べます（2 は 10 より前）。","es":"Ordena por carpeta y nombre de archivo (2 antes que 10).","fr":"Trie par dossier et nom de fichier (2 avant 10).","de":"Sortiert nach Ordner- und Dateinamen (2 vor 10).","it":"Ordina per cartella e nome file (2 prima di 10).","ko":"폴더 이름과 파일 이름 순으로 정렬합니다(2가 10보다 앞).","pt_BR":"Ordena por pasta e nome do arquivo (2 antes de 10).","zh_CN":"按文件夹名和文件名排序（2 在 10 之前）。","zh_TW":"依資料夾名稱與檔名排序（2 在 10 之前）。"}],"linked-copy":[96,64,{"en":"Copy next to the HTML","ja":"HTMLの隣にコピーする","es":"Copiar junto al HTML","fr":"Copier à côté du HTML","de":"Neben das HTML kopieren","it":"Copia accanto all’HTML","ko":"HTML 옆에 복사","pt_BR":"Copiar ao lado do HTML","zh_CN":"复制到 HTML 旁边","zh_TW":"複製到 HTML 旁邊"},{"en":"Each linked file is copied into a folder beside the HTML, and the links open those copies. Keep the HTML and the folder together.","ja":"リンク先のファイルをHTMLと同じ場所のフォルダにコピーし、リンクはそのコピーを開きます。HTMLとフォルダは一緒に移動してください。","es":"Cada archivo enlazado se copia en una carpeta junto al HTML y los enlaces abren esas copias. Mantén juntos el HTML y la carpeta.","fr":"Chaque fichier lié est copié dans un dossier à côté du HTML, et les liens ouvrent ces copies. Gardez le HTML et le dossier ensemble.","de":"Jede verlinkte Datei wird in einen Ordner neben dem HTML kopiert, und die Links öffnen diese Kopien. Bewahren Sie HTML und Ordner zusammen auf.","it":"Ogni file collegato viene copiato in una cartella accanto all’HTML e i link aprono quelle copie. Tieni insieme l’HTML e la cartella.","ko":"링크된 각 파일을 HTML 옆의 폴더에 복사하고, 링크는 그 복사본을 엽니다. HTML과 폴더는 함께 보관하세요.","pt_BR":"Cada arquivo vinculado é copiado para uma pasta ao lado do HTML, e os links abrem essas cópias. Mantenha o HTML e a pasta juntos.","zh_CN":"每个链接文件都会复制到 HTML 旁边的文件夹中，链接会打开这些副本。请将 HTML 和文件夹放在一起。","zh_TW":"每個連結檔案都會複製到 HTML 旁邊的資料夾中，連結會開啟這些副本。請將 HTML 與資料夾放在一起。"}],"linked-embed":[96,64,{"en":"Embed in the HTML","ja":"HTMLの中に埋め込む","es":"Incrustar en el HTML","fr":"Intégrer dans le HTML","de":"In das HTML einbetten","it":"Incorpora nell’HTML","ko":"HTML 안에 포함","pt_BR":"Incorporar no HTML","zh_CN":"嵌入到 HTML 中","zh_TW":"嵌入到 HTML 中"},{"en":"The files are stored inside the single HTML file and listed at its end. One file is easy to share, but it grows by the size of the files.","ja":"ファイルを1つのHTMLの中に入れ、末尾に一覧で並べます。1ファイルで渡せますが、その分HTMLが大きくなります。","es":"Los archivos se guardan dentro del único archivo HTML y se enumeran al final. Un solo archivo es fácil de compartir, pero crece según el tamaño de los archivos.","fr":"Les fichiers sont stockés dans l’unique fichier HTML et listés à la fin. Un seul fichier est facile à partager, mais il grossit de la taille des fichiers.","de":"Die Dateien werden in der einen HTML-Datei gespeichert und am Ende aufgelistet. Eine Datei lässt sich leicht weitergeben, wird aber um die Größe der Dateien größer.","it":"I file vengono salvati dentro l’unico file HTML ed elencati alla fine. Un solo file è facile da condividere, ma cresce della dimensione dei file.","ko":"파일을 하나의 HTML 안에 넣고 끝에 목록으로 보여 줍니다. 파일 하나로 공유하기 쉽지만 그만큼 HTML이 커집니다.","pt_BR":"Os arquivos ficam dentro do único arquivo HTML e são listados no final. Um só arquivo é fácil de compartilhar, mas cresce conforme o tamanho dos arquivos.","zh_CN":"文件保存在这一个 HTML 文件中，并在末尾列出。单个文件便于分享，但会随文件大小而变大。","zh_TW":"檔案會存放在這一個 HTML 檔案中，並在末尾列出。單一檔案方便分享，但會隨檔案大小而變大。"}],"linked-none":[96,64,{"en":"Leave them as links","ja":"リンクのまま残す","es":"Dejarlos como enlaces","fr":"Les laisser en liens","de":"Als Links belassen","it":"Lasciali come link","ko":"링크로 그대로 두기","pt_BR":"Deixar como links","zh_CN":"保留为链接","zh_TW":"保留為連結"},{"en":"Linked files are not copied. Their links keep pointing at the original folder.","ja":"リンク先のファイルはコピーしません。リンクは元のフォルダを指したままです。","es":"Los archivos enlazados no se copian. Sus enlaces siguen apuntando a la carpeta original.","fr":"Les fichiers liés ne sont pas copiés. Leurs liens continuent de pointer vers le dossier d’origine.","de":"Verlinkte Dateien werden nicht kopiert. Ihre Links zeigen weiter auf den ursprünglichen Ordner.","it":"I file collegati non vengono copiati. I loro link continuano a puntare alla cartella originale.","ko":"링크된 파일은 복사하지 않습니다. 링크는 원래 폴더를 계속 가리킵니다.","pt_BR":"Os arquivos vinculados não são copiados. Os links continuam apontando para a pasta original.","zh_CN":"不复制链接文件。链接仍指向原文件夹。","zh_TW":"不複製連結檔案。連結仍指向原資料夾。"}],"look-original":[240,84,{"en":"Keep the original look","ja":"元の見た目のまま","es":"Mantener el aspecto original","fr":"Garder l’apparence d’origine","de":"Ursprüngliches Aussehen behalten","it":"Mantieni l’aspetto originale","ko":"원래 모양 그대로","pt_BR":"Manter a aparência original","zh_CN":"保持原样","zh_TW":"保持原樣"},{"en":"Keeps the site's own design.","ja":"サイトのデザインを残します。","es":"Conserva el diseño propio del sitio.","fr":"Garde le design propre du site.","de":"Behält das eigene Design der Website.","it":"Mantiene il design del sito.","ko":"사이트의 디자인을 그대로 남깁니다.","pt_BR":"Mantém o design do próprio site.","zh_CN":"保留网站自己的设计。","zh_TW":"保留網站自己的設計。"}],"form-single-page":[240,64,{"en":"The page as it is","ja":"そのページのまま","es":"La página tal cual","fr":"La page telle quelle","de":"Seite unverändert","it":"La pagina così com’è","ko":"페이지 그대로","pt_BR":"A página como está","zh_CN":"保持页面原样","zh_TW":"保持頁面原樣"},{"en":"One HTML just like the page: the browser's find, printing and PDF work as on the page itself. No list of attachments or collection details.","ja":"元のページと同じ1枚のHTMLです。ブラウザの検索・印刷・PDF化がそのページと同じように使えます。リンク先ファイルの一覧や取得情報は入りません。","es":"Un HTML igual que la página: la búsqueda del navegador, la impresión y el PDF funcionan como en la propia página. Sin lista de adjuntos ni datos de la recopilación.","fr":"Un HTML identique à la page : la recherche du navigateur, l’impression et le PDF fonctionnent comme sur la page elle-même. Sans liste des pièces jointes ni informations de collecte.","de":"Eine HTML-Datei wie die Seite selbst: Suchen, Drucken und PDF funktionieren wie auf der Seite. Ohne Liste der Anhänge und ohne Sammelangaben.","it":"Un HTML uguale alla pagina: la ricerca del browser, la stampa e il PDF funzionano come sulla pagina stessa. Senza elenco degli allegati né dati della raccolta.","ko":"원래 페이지와 같은 HTML 한 장입니다. 브라우저의 찾기·인쇄·PDF 변환을 그 페이지처럼 쓸 수 있습니다. 첨부 문서 목록과 수집 정보는 들어가지 않습니다.","pt_BR":"Um HTML igual à página: a busca do navegador, a impressão e o PDF funcionam como na própria página. Sem lista de anexos nem dados da coleta.","zh_CN":"与原页面相同的一个 HTML。浏览器的查找、打印和转 PDF 都与该页面一样使用。不含附件列表和收集信息。","zh_TW":"與原頁面相同的一個 HTML。瀏覽器的尋找、列印和轉 PDF 都與該頁面一樣使用。不含附件清單和收集資訊。"}],"form-single-framed":[240,64,{"en":"HTML with table of contents and search","ja":"目次・検索付きHTML","es":"HTML con índice y búsqueda","fr":"HTML avec sommaire et recherche","de":"HTML mit Inhaltsverzeichnis und Suche","it":"HTML con indice e ricerca","ko":"목차·검색 기능이 있는 HTML","pt_BR":"HTML com índice e pesquisa","zh_CN":"带目录和搜索的HTML","zh_TW":"附目錄及搜尋的HTML"},{"en":"The page sits in a frame under its title, address and date, with a table of contents and a search box. The attachments found and the collection details can be included.","ja":"ページを枠に入れ、上に題名・取得元・取得日時を付け、目次と検索欄も付けます。見つけたリンク先ファイルの一覧と取得情報も入れられます。","es":"La página va en un marco bajo su título, dirección y fecha, con índice y cuadro de búsqueda. Se pueden incluir los adjuntos encontrados y los datos de la recopilación.","fr":"La page est placée dans un cadre sous son titre, son adresse et sa date, avec un sommaire et un champ de recherche. Les pièces jointes trouvées et les informations de collecte peuvent être ajoutées.","de":"Die Seite steht in einem Rahmen unter Titel, Adresse und Datum, mit Inhaltsverzeichnis und Suchfeld. Die gefundenen Anhänge und die Sammelangaben können hinzugefügt werden.","it":"La pagina è in una cornice sotto titolo, indirizzo e data, con indice e casella di ricerca. Si possono includere gli allegati trovati e i dati della raccolta.","ko":"페이지를 틀에 넣고 위에 제목·출처·수집 일시를 붙이며 목차와 검색창도 붙입니다. 찾은 첨부 문서 목록과 수집 정보도 넣을 수 있습니다.","pt_BR":"A página fica em um quadro abaixo do título, endereço e data, com sumário e caixa de busca. É possível incluir os anexos encontrados e os dados da coleta.","zh_CN":"将页面放入框中，上方加上标题、来源和获取时间，并附目录和搜索框。可以加入找到的附件列表和收集信息。","zh_TW":"將頁面放入框中，上方加上標題、來源和取得時間，並附目錄和搜尋框。可以加入找到的附件清單和收集資訊。"}],"images-offline":[96,64,{"en":"Offline save (default)","ja":"オフライン保存（既定）","es":"Guardar sin conexión (predeterminado)","fr":"Enregistrement hors ligne (par défaut)","de":"Offline-Speicherung (Standard)","it":"Salvataggio offline (predefinito)","ko":"오프라인 저장(기본값)","pt_BR":"Salvar off-line (padrão)","zh_CN":"离线保存（默认）","zh_TW":"離線儲存（預設）"},{"en":"Embed the obtained image into HTML. The file size will become larger.","ja":"取得できた画像をHTML内へ埋め込みます。ファイル容量が大きくなります。","es":"Incrusta la imagen obtenida en el HTML. El tamaño del archivo aumentará.","fr":"Intègre l’image obtenue dans le HTML. Le fichier sera plus volumineux.","de":"Bettet das erhaltene Bild in das HTML ein. Die Datei wird größer.","it":"Incorpora l’immagine ottenuta in HTML. La dimensione del file aumenterà.","ko":"가져온 이미지를 HTML에 삽입합니다. 파일 용량이 커집니다.","pt_BR":"Incorpora a imagem baixada ao HTML. O arquivo fica maior.","zh_CN":"把图片嵌入 HTML，文件会变大。","zh_TW":"將取得的圖片嵌入 HTML。檔案會變大。"}],"images-online":[96,64,{"en":"Online references","ja":"オンライン参照","es":"Referencia en línea","fr":"Référence en ligne","de":"Online-Referenz","it":"Riferimento online","ko":"온라인 참조","pt_BR":"Referência on-line","zh_CN":"在线引用","zh_TW":"線上引用"},{"en":"Leave the image URL. When you open the HTML, it communicates with the original site. Inline SVG diagrams are converted to safe PNG images.","ja":"画像URLを残します。HTMLを開くと元サイトへ通信します。ページ内のSVG図は安全なPNGへ変換します。","es":"Conserva la URL de la imagen. Al abrir el HTML, se conecta con el sitio original. Los diagramas SVG integrados se convierten en imágenes PNG seguras.","fr":"Conserve l’URL de l’image. À l’ouverture du HTML, le site d’origine est contacté. Les diagrammes SVG intégrés sont convertis en images PNG sûres.","de":"Belässt die Bild-URL. Beim Öffnen des HTML wird die Original-Website kontaktiert. Eingebettete SVG-Diagramme werden in sichere PNG-Bilder umgewandelt.","it":"Mantiene l’URL dell’immagine. Quando apri l’HTML, contatta il sito originale. I diagrammi SVG incorporati vengono convertiti in immagini PNG sicure.","ko":"이미지 URL을 유지합니다. HTML을 열면 원래 사이트와 통신합니다. 페이지 안의 SVG 도표는 안전한 PNG 이미지로 변환합니다.","pt_BR":"Mantém a URL da imagem. Ao abrir o HTML, o site original é acessado. Diagramas SVG incorporados são convertidos em imagens PNG seguras.","zh_CN":"保留图片网址。打开 HTML 时会连接原始站点。页面内嵌的 SVG 图表会转换为安全的 PNG 图片。","zh_TW":"保留圖片網址。開啟 HTML 時會連線至原始網站。頁面內嵌的 SVG 圖表會轉換為安全的 PNG 圖片。"}],"images-links":[96,64,{"en":"Do not embed images","ja":"画像を埋め込まない","es":"No incrustar imágenes","fr":"Ne pas intégrer d’images","de":"Bilder nicht einbetten","it":"Non incorporare immagini","ko":"이미지를 포함하지 않음","pt_BR":"Não incorporar imagens","zh_CN":"不要嵌入图像","zh_TW":"不嵌入圖片"},{"en":"Replaces each image with its name, linked to the original URL. This is the lightest option.","ja":"画像名と元URLへのリンクに置き換えます。最も軽量です。","es":"Reemplaza cada imagen por su nombre y un enlace a la URL original. Es la opción más ligera.","fr":"Remplace l’image par son nom, avec un lien vers l’URL d’origine. C’est l’option la plus légère.","de":"Ersetzt jedes Bild durch seinen Namen und verlinkt auf die Original-URL. Das ist die schlankste Variante.","it":"Sostituisce ogni immagine con il suo nome e un link all’URL originale. È l’opzione più leggera.","ko":"이미지 이름과 원래 URL로 연결되는 링크로 바꿉니다. 가장 가볍습니다.","pt_BR":"Troca cada imagem pelo nome dela, com link para a URL original. É a opção mais leve.","zh_CN":"改用图片名称，并链接到原始 URL。体积最小。","zh_TW":"以圖片名稱取代，並連結到原始 URL。檔案最小。"}],"dl-depth":[240,148,{"en":"Follow links by depth","ja":"深さでリンクをたどる","es":"Seguir enlaces por profundidad","fr":"Suivre les liens par profondeur","de":"Links nach Tiefe folgen","it":"Seguire i link per profondità","ko":"깊이에 따라 링크 따라가기","pt_BR":"Seguir links por profundidade","zh_CN":"按深度跟随链接","zh_TW":"依深度跟隨連結"},{"en":"Depth 0 is the open page. Depth 1 adds the pages it links to, and depth 2 goes one step further. Files are listed from every level.","ja":"深さ0は開いているページだけ。深さ1はそのページのリンク先、深さ2はさらにその先までたどり、各段のファイルを一覧にします。","es":"La profundidad 0 es la página abierta. La 1 añade las páginas que enlaza y la 2 va un paso más allá. Se listan los archivos de cada nivel.","fr":"La profondeur 0 correspond à la page ouverte. La 1 ajoute les pages qu’elle lie, la 2 va un cran plus loin. Les fichiers de chaque niveau sont listés.","de":"Tiefe 0 ist die geöffnete Seite. Tiefe 1 nimmt die verlinkten Seiten hinzu, Tiefe 2 geht noch einen Schritt weiter. Die Dateien jeder Ebene werden aufgelistet.","it":"La profondità 0 è la pagina aperta. La 1 aggiunge le pagine collegate e la 2 va un passo oltre. Vengono elencati i file di ogni livello.","ko":"깊이 0은 열려 있는 페이지만, 깊이 1은 그 페이지가 링크한 페이지, 깊이 2는 한 단계 더 나아갑니다. 각 단계의 파일이 목록에 표시됩니다.","pt_BR":"A profundidade 0 é a página aberta. A 1 inclui as páginas que ela vincula e a 2 vai um passo além. Os arquivos de cada nível são listados.","zh_CN":"深度 0 只看当前页面；深度 1 加入它链接的页面，深度 2 再往前一步。每一层的文件都会列出。","zh_TW":"深度 0 只看目前頁面；深度 1 加入它連結的頁面，深度 2 再往前一步。每一層的檔案都會列出。"}],"dl-filter":[240,148,{"en":"Narrow the list","ja":"一覧を絞り込む","es":"Acota la lista","fr":"Affinez la liste","de":"Liste eingrenzen","it":"Restringi l’elenco","ko":"목록 좁히기","pt_BR":"Refine a lista","zh_CN":"缩小列表","zh_TW":"縮小清單"},{"en":"Filter by file type, name or a regular expression, then tick only the files you need.","ja":"種類・名前・正規表現で絞り込み、必要なファイルだけにチェックを入れます。","es":"Filtra por tipo de archivo, nombre o expresión regular y marca solo los archivos que necesitas.","fr":"Filtrez par type de fichier, nom ou expression régulière, puis cochez seulement les fichiers utiles.","de":"Nach Dateityp, Name oder regulärem Ausdruck filtern und nur die benötigten Dateien anhaken.","it":"Filtra per tipo di file, nome o espressione regolare e spunta solo i file che ti servono.","ko":"파일 형식·이름·정규 표현식으로 걸러 필요한 파일만 체크합니다.","pt_BR":"Filtre por tipo de arquivo, nome ou expressão regular e marque só os arquivos de que precisa.","zh_CN":"按文件类型、名称或正则表达式筛选，只勾选需要的文件。","zh_TW":"依檔案類型、名稱或規則運算式篩選，只勾選需要的檔案。"}],"dl-outputs":[240,148,{"en":"Save the way you need","ja":"目的に合わせて保存","es":"Guarda como lo necesites","fr":"Enregistrez comme il vous faut","de":"So speichern, wie Sie es brauchen","it":"Salva come ti serve","ko":"필요한 방식으로 저장","pt_BR":"Salve do jeito que precisar","zh_CN":"按需要保存","zh_TW":"依需要儲存"},{"en":"Save to a folder, bundle into a ZIP, merge PDFs into one, or export the list as CSV.","ja":"フォルダに保存、ZIPにまとめる、PDFを1つに結合、一覧をCSVで書き出す、から選べます。","es":"Guarda en una carpeta, agrupa en un ZIP, combina los PDF en uno o exporta la lista a CSV.","fr":"Enregistrez dans un dossier, regroupez en ZIP, fusionnez les PDF en un seul ou exportez la liste en CSV.","de":"In einen Ordner speichern, als ZIP bündeln, PDFs zu einer Datei zusammenführen oder die Liste als CSV exportieren.","it":"Salva in una cartella, raccogli in uno ZIP, unisci i PDF in uno solo o esporta l’elenco in CSV.","ko":"폴더에 저장, ZIP으로 묶기, PDF를 하나로 병합, 목록을 CSV로 내보내기 중에서 고릅니다.","pt_BR":"Salve em uma pasta, agrupe em um ZIP, mescle os PDFs em um só ou exporte a lista em CSV.","zh_CN":"可保存到文件夹、打包为 ZIP、将 PDF 合并为一个，或把列表导出为 CSV。","zh_TW":"可儲存到資料夾、打包為 ZIP、將 PDF 合併為一個，或將清單匯出為 CSV。"}]};
   var OPTION_ART_CASES = {"collect-and-analyze-web-comments":["look-original","look-reader","form-single-page","form-contents-search","ai-single"],"web-tables-to-csv-for-excel-ai":["crawl-current","ai-package","ai-single","ai-text-article","ai-text-visible"],"save-and-compare-document-revisions":["scope-linked-pages","look-reader","form-contents-search","ai-pages"],"save-web-pages-as-markdown":["ai-single","ai-pages","ai-package","ai-text-article","ai-text-visible"],"save-online-manuals-and-knowledge-pages":["crawl-menu","crawl-path","crawl-links","form-contents-search","form-long-page"],"web-pages-for-reading-and-ai-analysis":["look-reader","form-contents-search","ai-single","ai-package"],"combine-web-pages-into-one-html":["crawl-links","crawl-menu","crawl-pasted","crawl-sitemap","crawl-basket","form-contents-search","form-long-page","form-pages-zip"],"combine-local-html-files-into-one":["local-use-archive","local-use-share","local-use-print","local-use-ai","local-order-links","local-order-name","linked-copy","linked-embed","linked-none"],"save-web-pages-with-original-design":["look-original","look-reader","form-single-page","form-single-framed","images-offline","images-online","images-links"]};
   var OPTION_ART_DOWNLOADER = ["dl-depth", "dl-filter", "dl-outputs"];
-  var OPTION_ART_TEXT = {"en":{"h2":"Settings you can choose — pictures from the extension","note":"Pictures and names are the extension’s own cards.","flow":"How the file downloader works"},"ja":{"h2":"選べる設定：拡張機能の絵で見る","note":"絵と名前は、拡張機能の画面にあるカードと同じです。","flow":"ファイル一括ダウンロードの流れ"},"es":{"h2":"Ajustes que puedes elegir: imágenes de la extensión","note":"Las imágenes y los nombres son las tarjetas de la propia extensión.","flow":"Cómo funciona la descarga de archivos"},"fr":{"h2":"Réglages disponibles : les images de l’extension","note":"Les images et les noms sont ceux des cartes de l’extension.","flow":"Fonctionnement du téléchargement de fichiers"},"de":{"h2":"Wählbare Einstellungen – Bilder aus der Erweiterung","note":"Bilder und Namen sind die Karten der Erweiterung selbst.","flow":"So funktioniert der Datei-Download"},"it":{"h2":"Impostazioni disponibili: le immagini dell’estensione","note":"Immagini e nomi sono quelli delle schede dell’estensione.","flow":"Come funziona il download dei file"},"ko":{"h2":"고를 수 있는 설정 — 확장 프로그램의 그림으로 보기","note":"그림과 이름은 확장 프로그램 화면의 카드와 같습니다.","flow":"파일 일괄 다운로드의 흐름"},"pt_BR":{"h2":"Configurações que você pode escolher: imagens da extensão","note":"As imagens e os nomes são os cartões da própria extensão.","flow":"Como funciona o download de arquivos"},"zh_CN":{"h2":"可选的设置：用扩展中的图示查看","note":"图示和名称与扩展界面中的卡片相同。","flow":"文件批量下载的流程"},"zh_TW":{"h2":"可選的設定：用擴充功能中的圖示查看","note":"圖示和名稱與擴充功能畫面中的卡片相同。","flow":"檔案批次下載的流程"}};
+  var OPTION_ART_TEXT = {"en":{"h2":"Choose settings using pictures from the extension","note":"Pictures and names are the extension’s own cards.","flow":"How the file downloader works"},"ja":{"h2":"選べる設定：拡張機能の絵で見る","note":"絵と名前は、拡張機能の画面にあるカードと同じです。","flow":"ファイル一括ダウンロードの流れ"},"es":{"h2":"Ajustes que puedes elegir: imágenes de la extensión","note":"Las imágenes y los nombres son las tarjetas de la propia extensión.","flow":"Cómo funciona la descarga de archivos"},"fr":{"h2":"Réglages disponibles : les images de l’extension","note":"Les images et les noms sont ceux des cartes de l’extension.","flow":"Fonctionnement du téléchargement de fichiers"},"de":{"h2":"Wählbare Einstellungen – Bilder aus der Erweiterung","note":"Bilder und Namen sind die Karten der Erweiterung selbst.","flow":"So funktioniert der Datei-Download"},"it":{"h2":"Impostazioni disponibili: le immagini dell’estensione","note":"Immagini e nomi sono quelli delle schede dell’estensione.","flow":"Come funziona il download dei file"},"ko":{"h2":"고를 수 있는 설정: 확장 프로그램의 그림으로 보기","note":"그림과 이름은 확장 프로그램 화면의 카드와 같습니다.","flow":"파일 일괄 다운로드의 흐름"},"pt_BR":{"h2":"Configurações que você pode escolher: imagens da extensão","note":"As imagens e os nomes são os cartões da própria extensão.","flow":"Como funciona o download de arquivos"},"zh_CN":{"h2":"可选的设置：用扩展中的图示查看","note":"图示和名称与扩展界面中的卡片相同。","flow":"文件批量下载的流程"},"zh_TW":{"h2":"可選的設定：用擴充功能中的圖示查看","note":"圖示和名稱與擴充功能畫面中的卡片相同。","flow":"檔案批次下載的流程"}};
 
   function renderOptionArt(current, lang) {
     var names = OPTION_ART_CASES[current.id], collector = !!names;
@@ -52108,7 +52108,7 @@
   // 2026-10-20 (search brief, five focus guides, JA/EN): hero CTA pair, real output samples and three nearby
   // guides with context. Samples live under /samples/<lang>/<set>/ (real files saved by the released extension
   // from fictional pages under /samples/source/). Guides without an entry here render exactly as before.
-  var GUIDE_SAMPLES = {"download-all-pdfs":{"ja":{"primary":"無料でPDF保存を試す","secondary":"実際に保存したPDFセットを見る","href":"/samples/ja/pdf-set/","note":"無料プラン：1回の保存で10件まで。Pro版（$19.99・買い切り）は件数の上限なしで1回に保存できます。見つかる範囲はページの作りとアクセス権限によって変わります。","items":[{"plan":"free","href":"/samples/ja/pdf-set/","title":"架空の町の資料ページから保存したPDF 8件","text":"スキャンで見つかった10件から、種類の絞り込みでPDFだけを選び、1回で保存しました。保存名・件数・作成条件を確認できます。"},{"plan":"pro","href":"/samples/ja/pdf-archive/","title":"架空の町の議事録保管庫から、PDF 24件を1回で保存","text":"2年分・毎月の議事録（PDF 24件）を全部選び、1回で保存しました。無料プランなら10件ずつ3回に分ける量です。保存名・件数・保存直前の画面を確認できます。"}]},"en":{"primary":"Try saving PDFs for free","secondary":"See a real saved PDF set","href":"/samples/en/pdf-set/","note":"Free: up to 10 files per download. Pro ($19.99 one-time) saves them all in one run. What can be found depends on the page and your access.","items":[{"plan":"free","href":"/samples/en/pdf-set/","title":"8 PDFs saved from a fictional town documents page","text":"Of the 10 files the scan found, the type filter kept only the PDFs, saved in one run. See the file names, count and settings used."},{"plan":"pro","href":"/samples/en/pdf-archive/","title":"24 PDFs saved in one run from a fictional council minutes archive","text":"Two years of monthly minutes (24 PDFs), all selected and saved in one run. On Free this takes three runs of up to 10. See the file names, count and the screen just before saving."}]},"nearby":{"download-files-from-webpage":{"ja":"PDF以外のファイル（Office・画像・ZIPなど）もまとめて保存したいとき","en":"Office files, images, ZIPs and other file types as well","es":"También archivos de Office, imágenes, ZIP y otros tipos","fr":"Aussi des fichiers Office, des images, des ZIP et d’autres types","de":"Auch Office-Dateien, Bilder, ZIPs und andere Dateitypen","it":"Anche file Office, immagini, ZIP e altri tipi di file","ko":"PDF 말고도 Office 파일·이미지·ZIP 등을 함께 저장하고 싶을 때","pt_BR":"Também arquivos do Office, imagens, ZIPs e outros tipos","zh_CN":"除 PDF 外，还想一起保存 Office 文件、图片、ZIP 等","zh_TW":"除了 PDF，也想一起儲存 Office 檔案、圖片、ZIP 等"},"rename-and-organize-bulk-pdf-downloads":{"ja":"保存したPDFの名前やフォルダを整えたい場合","en":"Tidier file names and folders for saved PDFs","es":"Nombres y carpetas más ordenados para los PDF guardados","fr":"Des noms et des dossiers plus clairs pour les PDF enregistrés","de":"Übersichtlichere Dateinamen und Ordner für gespeicherte PDFs","it":"Nomi e cartelle più ordinati per i PDF salvati","ko":"저장한 PDF의 이름과 폴더를 정리하고 싶을 때","pt_BR":"Nomes e pastas mais organizados para os PDFs salvos","zh_CN":"想整理已保存 PDF 的文件名和文件夹","zh_TW":"想整理已儲存 PDF 的檔名與資料夾"},"merge-pdfs-locally":{"ja":"選んだPDFを1つのPDFにまとめたいとき（通常の保存とは別の操作です）","en":"Chosen PDFs combined into one PDF (a separate action from saving)","es":"Unir los PDF elegidos en un solo PDF (una acción aparte del guardado)","fr":"Fusionner les PDF choisis en un seul PDF (une action distincte de l’enregistrement)","de":"Ausgewählte PDFs zu einer PDF zusammenführen (getrennt vom Speichern)","it":"Unire i PDF scelti in un unico PDF (un’azione separata dal salvataggio)","ko":"고른 PDF를 하나의 PDF로 합치고 싶을 때 (일반 저장과는 별도 작업)","pt_BR":"Juntar os PDFs escolhidos em um só PDF (uma ação separada do salvamento)","zh_CN":"想把选中的 PDF 合并为一个 PDF（与普通保存是不同的操作）","zh_TW":"想把選取的 PDF 合併為一個 PDF（與一般儲存是不同的操作）"}},"es":{"primary":"Prueba gratis a guardar PDF","secondary":"Ver un conjunto real de PDF guardados","href":"/samples/es/pdf-set/","note":"Gratis: hasta 10 archivos por descarga. Pro ($19.99, pago único) los guarda todos de una vez. Lo que se encuentra depende de la página y de tus permisos de acceso.","items":[{"plan":"free","href":"/samples/es/pdf-set/","title":"8 PDF guardados de una página ficticia de documentos municipales","text":"De los 10 archivos que encontró el escaneo, el filtro por tipo dejó solo los PDF, guardados de una vez. Puedes ver los nombres, el número de archivos y los ajustes usados."},{"plan":"pro","href":"/samples/es/pdf-archive/","title":"24 PDF guardados de una vez desde un archivo ficticio de actas municipales","text":"Dos años de actas mensuales (24 PDF), todos seleccionados y guardados de una vez. Con el plan gratuito serían tres descargas de 10 como máximo. Puedes ver los nombres, el número de archivos y la pantalla justo antes de guardar."}]},"fr":{"primary":"Essayer gratuitement l’enregistrement de PDF","secondary":"Voir un vrai lot de PDF enregistrés","href":"/samples/fr/pdf-set/","note":"Gratuit : jusqu’à 10 fichiers par téléchargement. Pro (19,99 $, achat unique) les enregistre tous en une fois. Ce qui est trouvé dépend de la page et de vos droits d’accès.","items":[{"plan":"free","href":"/samples/fr/pdf-set/","title":"8 PDF enregistrés depuis une page fictive de documents municipaux","text":"Sur les 10 fichiers trouvés par l’analyse, le filtre par type n’a gardé que les PDF, enregistrés en une fois. Vous pouvez voir les noms, le nombre de fichiers et les réglages utilisés."},{"plan":"pro","href":"/samples/fr/pdf-archive/","title":"24 PDF enregistrés en une fois depuis des archives fictives de procès-verbaux","text":"Deux ans de procès-verbaux mensuels (24 PDF), tous sélectionnés et enregistrés en une fois. En version gratuite, il faudrait trois téléchargements de 10 au plus. Vous pouvez voir les noms, le nombre de fichiers et l’écran juste avant l’enregistrement."}]},"de":{"primary":"PDFs kostenlos speichern","secondary":"Echte gespeicherte PDFs ansehen","href":"/samples/de/pdf-set/","note":"Kostenlos: bis zu 10 Dateien pro Download. Pro (19,99 $, einmalig) speichert alle auf einmal. Was gefunden wird, hängt von der Seite und Ihren Zugriffsrechten ab.","items":[{"plan":"free","href":"/samples/de/pdf-set/","title":"8 PDFs von einer erfundenen Seite mit Gemeindedokumenten","text":"Von den 10 gefundenen Dateien hat der Typfilter nur die PDFs übrig gelassen, die dann auf einmal gespeichert wurden. Dateinamen, Anzahl und Einstellungen sind zu sehen."},{"plan":"pro","href":"/samples/de/pdf-archive/","title":"24 PDFs auf einmal aus einem erfundenen Archiv mit Ratsprotokollen","text":"Zwei Jahre monatliche Protokolle (24 PDFs), alle ausgewählt und auf einmal gespeichert. In der kostenlosen Version wären das drei Downloads mit höchstens 10 Dateien. Dateinamen, Anzahl und der Bildschirm kurz vor dem Speichern sind zu sehen."}]},"it":{"primary":"Prova gratis a salvare i PDF","secondary":"Guarda un vero gruppo di PDF salvati","href":"/samples/it/pdf-set/","note":"Gratis: fino a 10 file per download. Pro ($19.99, una tantum) li salva tutti in una volta. Cosa si trova dipende dalla pagina e dai tuoi permessi di accesso.","items":[{"plan":"free","href":"/samples/it/pdf-set/","title":"8 PDF salvati da una pagina di fantasia con documenti comunali","text":"Dei 10 file trovati dalla scansione, il filtro per tipo ha tenuto solo i PDF, salvati in una volta. Puoi vedere i nomi, il numero di file e le impostazioni usate."},{"plan":"pro","href":"/samples/it/pdf-archive/","title":"24 PDF salvati in una volta da un archivio di fantasia di verbali comunali","text":"Due anni di verbali mensili (24 PDF), tutti selezionati e salvati in una volta. Con la versione gratuita servirebbero tre download da massimo 10. Puoi vedere i nomi, il numero di file e la schermata subito prima del salvataggio."}]},"ko":{"primary":"무료로 PDF 저장해 보기","secondary":"실제로 저장한 PDF 보기","href":"/samples/ko/pdf-set/","note":"무료: 다운로드 1회에 10개까지. Pro($19.99, 1회 결제)는 한 번에 모두 저장합니다. 찾을 수 있는 범위는 페이지 구조와 접근 권한에 따라 달라집니다.","items":[{"plan":"free","href":"/samples/ko/pdf-set/","title":"가상의 마을 자료 페이지에서 저장한 PDF 8개","text":"스캔으로 찾은 10개 파일 중 종류 필터로 PDF만 골라 한 번에 저장했습니다. 파일 이름, 개수, 사용한 설정을 확인할 수 있습니다."},{"plan":"pro","href":"/samples/ko/pdf-archive/","title":"가상의 의회 회의록 보관함에서 PDF 24개를 한 번에 저장","text":"2년 치 월별 회의록(PDF 24개)을 모두 골라 한 번에 저장했습니다. 무료라면 10개씩 세 번 나눠야 하는 양입니다. 파일 이름, 개수, 저장 직전 화면을 확인할 수 있습니다."}]},"pt_BR":{"primary":"Experimente salvar PDFs de graça","secondary":"Ver um conjunto real de PDFs salvos","href":"/samples/pt_BR/pdf-set/","note":"Grátis: até 10 arquivos por download. O Pro ($19.99, compra única) salva todos de uma vez. O que é encontrado depende da página e das suas permissões de acesso.","items":[{"plan":"free","href":"/samples/pt_BR/pdf-set/","title":"8 PDFs salvos de uma página fictícia de documentos da prefeitura","text":"Dos 10 arquivos encontrados na varredura, o filtro por tipo deixou só os PDFs, salvos de uma vez. Dá para ver os nomes, a quantidade e as configurações usadas."},{"plan":"pro","href":"/samples/pt_BR/pdf-archive/","title":"24 PDFs salvos de uma vez de um arquivo fictício de atas da câmara","text":"Dois anos de atas mensais (24 PDFs), todas selecionadas e salvas de uma vez. Na versão gratuita seriam três downloads de até 10. Dá para ver os nomes, a quantidade e a tela logo antes de salvar."}]},"zh_CN":{"primary":"免费试用 PDF 保存","secondary":"查看实际保存的 PDF","href":"/samples/zh_CN/pdf-set/","note":"免费版：每次下载最多 10 个文件。Pro（$19.99，一次性购买）可一次全部保存。能找到哪些文件取决于网页结构和您的访问权限。","items":[{"plan":"free","href":"/samples/zh_CN/pdf-set/","title":"从虚构的镇政府资料页面保存的 8 个 PDF","text":"扫描找到 10 个文件，用类型筛选只保留 PDF，一次保存。可以查看文件名、数量和所用设置。"},{"plan":"pro","href":"/samples/zh_CN/pdf-archive/","title":"从虚构的议会会议记录库一次保存 24 个 PDF","text":"两年的每月会议记录（24 个 PDF）全部选中，一次保存。免费版需要分 3 次、每次最多 10 个。可以查看文件名、数量和保存前的界面。"}]},"zh_TW":{"primary":"免費試用 PDF 儲存","secondary":"查看實際儲存的 PDF","href":"/samples/zh_TW/pdf-set/","note":"免費版：每次下載最多 10 個檔案。Pro（$19.99，一次購買）可一次全部儲存。能找到哪些檔案取決於網頁結構與您的存取權限。","items":[{"plan":"free","href":"/samples/zh_TW/pdf-set/","title":"從虛構的鎮公所資料頁面儲存的 8 個 PDF","text":"掃描找到 10 個檔案，用類型篩選只保留 PDF，一次儲存。可以查看檔名、數量與所用設定。"},{"plan":"pro","href":"/samples/zh_TW/pdf-archive/","title":"從虛構的議會會議紀錄庫一次儲存 24 個 PDF","text":"兩年的每月會議紀錄（24 個 PDF）全部選取，一次儲存。免費版需要分 3 次、每次最多 10 個。可以查看檔名、數量與儲存前的畫面。"}]}},"combine-web-pages-into-one-html":{"ja":{"primary":"無料で1ページ保存を試す","secondary":"複数ページの完成HTMLを開く","href":"/samples/ja/manual-combined/","note":"無料プラン：1回1ページ。複数ページを1つのHTMLにまとめるのはPro版（$19.99・買い切り）です。","items":[{"plan":"free","href":"/samples/ja/manual-page/","title":"架空の手順書の1章を、1ページのHTMLに保存","text":"無料プランで保存した1ページの実物です。表・番号付きの手順・図が保存されています。複数ページを結合したものではありません。"},{"plan":"pro","href":"/samples/ja/manual-combined/","title":"架空の手順書4ページを、目次・検索つきの1つのHTMLに","text":"目次ページと3つの章を1つにまとめた実物です。目次から各章へ移動でき、検索欄で文書全体を探せます。章どうしのリンクはファイルの中で移動します。"}]},"en":{"primary":"Try saving one page for free","secondary":"Open a real multi-page HTML file","href":"/samples/en/manual-combined/","note":"Free: one page per run. Combining several pages into one HTML file is Pro ($19.99 one-time).","items":[{"plan":"free","href":"/samples/en/manual-page/","title":"One chapter of a fictional handbook, saved as one HTML page","text":"A real one-page file saved with Free, with its table, numbered steps and figure. It is not a multi-page combination."},{"plan":"pro","href":"/samples/en/manual-combined/","title":"Four pages of a fictional handbook in one HTML file with contents and search","text":"The real combined file: the contents page and three chapters. The contents jump to each chapter, the search box searches the whole document, and links between chapters move inside the file."}]},"nearby":{"save-online-manuals-and-knowledge-pages":{"ja":"章に分かれたマニュアルを、研修や日常の参照用に保存するとき","en":"A multi-chapter manual kept for training or daily reference","es":"Un manual de varios capítulos para formación o consulta diaria","fr":"Un manuel en plusieurs chapitres pour la formation ou la consultation au quotidien","de":"Ein Handbuch mit mehreren Kapiteln für Schulung oder Nachschlagen","it":"Un manuale in più capitoli per la formazione o la consultazione quotidiana","ko":"교육이나 업무 참고용으로 여러 장짜리 매뉴얼을 보관할 때","pt_BR":"Um manual com vários capítulos para treinamento ou consulta no dia a dia","zh_CN":"想保存多章节手册，用于培训或日常查阅","zh_TW":"想保存多章節手冊，用於訓練或日常查閱"},"save-web-pages-with-original-design":{"ja":"文字より、サイトのレイアウトや配色を残したい場合","en":"Pages where layout and colors matter more than the text","es":"Páginas en las que importan más el diseño y los colores que el texto","fr":"Des pages où la mise en page et les couleurs comptent plus que le texte","de":"Seiten, bei denen Layout und Farben wichtiger sind als der Text","it":"Pagine in cui layout e colori contano più del testo","ko":"글보다 레이아웃과 색이 중요한 페이지","pt_BR":"Páginas em que o layout e as cores importam mais que o texto","zh_CN":"布局和配色比文字更重要的网页","zh_TW":"版面和配色比文字更重要的網頁"},"combine-local-html-files-into-one":{"ja":"パソコンに保存済みのHTMLファイルを1つにまとめたい場合","en":"When the HTML files are already on your computer","es":"Cuando los archivos HTML ya están en tu equipo","fr":"Quand les fichiers HTML sont déjà sur votre ordinateur","de":"Wenn die HTML-Dateien schon auf Ihrem Computer liegen","it":"Quando i file HTML sono già sul tuo computer","ko":"HTML 파일이 이미 내 컴퓨터에 있을 때","pt_BR":"Quando os arquivos HTML já estão no seu computador","zh_CN":"HTML 文件已经在您的电脑上时","zh_TW":"HTML 檔案已經在您的電腦上時"}},"es":{"primary":"Prueba gratis a guardar una página","secondary":"Abrir un HTML real con varias páginas","href":"/samples/es/manual-combined/","note":"Gratis: una página por vez. Combinar varias páginas en un solo HTML es una función Pro ($19.99, pago único).","items":[{"plan":"free","href":"/samples/es/manual-page/","title":"Un capítulo de un manual ficticio, guardado como una página HTML","text":"Un archivo real de una página guardado con el plan gratuito, con su tabla, sus pasos numerados y su figura. No es una combinación de varias páginas."},{"plan":"pro","href":"/samples/es/manual-combined/","title":"Cuatro páginas de un manual ficticio en un solo HTML con índice y búsqueda","text":"El archivo combinado real: la página de índice y tres capítulos. El índice lleva a cada capítulo, el cuadro de búsqueda busca en todo el documento y los enlaces entre capítulos se mueven dentro del archivo."}]},"fr":{"primary":"Essayer gratuitement avec une page","secondary":"Ouvrir un vrai HTML de plusieurs pages","href":"/samples/fr/manual-combined/","note":"Gratuit : une page par passage. Fusionner plusieurs pages en un seul HTML est une fonction Pro (19,99 $, achat unique).","items":[{"plan":"free","href":"/samples/fr/manual-page/","title":"Un chapitre d’un manuel fictif, enregistré en une page HTML","text":"Un vrai fichier d’une page enregistré avec la version gratuite, avec son tableau, ses étapes numérotées et sa figure. Ce n’est pas une fusion de plusieurs pages."},{"plan":"pro","href":"/samples/fr/manual-combined/","title":"Quatre pages d’un manuel fictif dans un seul HTML avec sommaire et recherche","text":"Le vrai fichier fusionné : la page de sommaire et trois chapitres. Le sommaire mène à chaque chapitre, le champ de recherche cherche dans tout le document et les liens entre chapitres restent dans le fichier."}]},"de":{"primary":"Eine Seite kostenlos speichern","secondary":"Eine echte HTML-Datei mit mehreren Seiten öffnen","href":"/samples/de/manual-combined/","note":"Kostenlos: eine Seite pro Durchgang. Mehrere Seiten zu einer HTML-Datei zusammenführen ist eine Pro-Funktion (19,99 $, einmalig).","items":[{"plan":"free","href":"/samples/de/manual-page/","title":"Ein Kapitel eines erfundenen Handbuchs als eine HTML-Seite","text":"Eine echte einseitige Datei aus der kostenlosen Version, mit Tabelle, nummerierten Schritten und Abbildung. Keine Zusammenführung mehrerer Seiten."},{"plan":"pro","href":"/samples/de/manual-combined/","title":"Vier Seiten eines erfundenen Handbuchs in einer HTML-Datei mit Inhaltsverzeichnis und Suche","text":"Die echte zusammengeführte Datei: die Inhaltsseite und drei Kapitel. Das Inhaltsverzeichnis springt zu jedem Kapitel, das Suchfeld durchsucht das ganze Dokument, und Links zwischen Kapiteln bleiben in der Datei."}]},"it":{"primary":"Prova gratis a salvare una pagina","secondary":"Apri un vero HTML con più pagine","href":"/samples/it/manual-combined/","note":"Gratis: una pagina per volta. Unire più pagine in un solo HTML è una funzione Pro ($19.99, una tantum).","items":[{"plan":"free","href":"/samples/it/manual-page/","title":"Un capitolo di un manuale di fantasia, salvato come una pagina HTML","text":"Un vero file di una pagina salvato con la versione gratuita, con tabella, passaggi numerati e figura. Non è un’unione di più pagine."},{"plan":"pro","href":"/samples/it/manual-combined/","title":"Quattro pagine di un manuale di fantasia in un solo HTML con indice e ricerca","text":"Il vero file unito: la pagina indice e tre capitoli. L’indice porta a ogni capitolo, la casella di ricerca cerca in tutto il documento e i link tra capitoli restano all’interno del file."}]},"ko":{"primary":"무료로 한 페이지 저장해 보기","secondary":"여러 페이지를 합친 실제 HTML 열기","href":"/samples/ko/manual-combined/","note":"무료: 1회에 한 페이지. 여러 페이지를 HTML 하나로 합치는 것은 Pro($19.99, 1회 결제) 기능입니다.","items":[{"plan":"free","href":"/samples/ko/manual-page/","title":"가상 매뉴얼의 한 장을 HTML 한 페이지로 저장","text":"무료로 저장한 실제 한 페이지 파일입니다. 표, 번호 매긴 절차, 그림이 들어 있습니다. 여러 페이지를 합친 파일은 아닙니다."},{"plan":"pro","href":"/samples/ko/manual-combined/","title":"가상 매뉴얼 4페이지를 목차·검색이 있는 HTML 하나로","text":"실제로 합친 파일입니다. 목차 페이지와 3개 장이 들어 있습니다. 목차에서 각 장으로 이동하고, 검색창으로 문서 전체를 찾을 수 있으며, 장 사이의 링크는 파일 안에서 이동합니다."}]},"pt_BR":{"primary":"Experimente salvar uma página de graça","secondary":"Abrir um HTML real com várias páginas","href":"/samples/pt_BR/manual-combined/","note":"Grátis: uma página por vez. Juntar várias páginas em um só HTML é um recurso do Pro ($19.99, compra única).","items":[{"plan":"free","href":"/samples/pt_BR/manual-page/","title":"Um capítulo de um manual fictício, salvo como uma página HTML","text":"Um arquivo real de uma página salvo com a versão gratuita, com tabela, passos numerados e figura. Não é uma junção de várias páginas."},{"plan":"pro","href":"/samples/pt_BR/manual-combined/","title":"Quatro páginas de um manual fictício em um só HTML com sumário e busca","text":"O arquivo combinado real: a página de sumário e três capítulos. O sumário leva a cada capítulo, a caixa de busca procura no documento inteiro e os links entre capítulos navegam dentro do arquivo."}]},"zh_CN":{"primary":"免费试试保存一个网页","secondary":"打开实际合并的多页 HTML","href":"/samples/zh_CN/manual-combined/","note":"免费版：每次一个网页。把多个网页合并为一个 HTML 是 Pro（$19.99，一次性购买）的功能。","items":[{"plan":"free","href":"/samples/zh_CN/manual-page/","title":"把虚构手册的一章保存为一个 HTML 网页","text":"用免费版实际保存的单页文件，包含表格、编号步骤和插图。这不是多页合并的结果。"},{"plan":"pro","href":"/samples/zh_CN/manual-combined/","title":"把虚构手册的 4 个网页合并为一个带目录和搜索的 HTML","text":"实际合并后的文件：目录页和 3 个章节。可从目录跳到各章节，用搜索框搜索整个文档，章节之间的链接在文件内跳转。"}]},"zh_TW":{"primary":"免費試試儲存一個網頁","secondary":"開啟實際合併的多頁 HTML","href":"/samples/zh_TW/manual-combined/","note":"免費版：每次一個網頁。把多個網頁合併為一個 HTML 是 Pro（$19.99，一次購買）的功能。","items":[{"plan":"free","href":"/samples/zh_TW/manual-page/","title":"把虛構手冊的一章儲存為一個 HTML 網頁","text":"用免費版實際儲存的單頁檔案，包含表格、編號步驟和插圖。這不是多頁合併的結果。"},{"plan":"pro","href":"/samples/zh_TW/manual-combined/","title":"把虛構手冊的 4 個網頁合併為一個附目錄和搜尋的 HTML","text":"實際合併後的檔案：目錄頁和 3 個章節。可從目錄跳到各章節，用搜尋框搜尋整份文件，章節之間的連結在檔案內跳轉。"}]}},"save-online-manuals-and-knowledge-pages":{"ja":{"primary":"無料で1章の保存を試す","secondary":"完成したマニュアル資料集を見る","href":"/samples/ja/manual-combined/","note":"無料プラン：1回1ページ。複数の章を1つにまとめるのはPro版です。PDFの資料はファイルの一括保存で別に保存します。","items":[{"plan":"free","href":"/samples/ja/manual-page/","title":"架空の手順書の第1章を保存したHTML","text":"見出し・表・番号付きの手順・図・次の章へのリンクが、読みやすい形で保存されています。サイトのメニューは「読みやすく整える」で省かれます。"},{"plan":"pro","href":"/samples/ja/manual-combined/","title":"架空の手順書4ページを、目次・検索つきの1つのHTMLに","text":"目次ページと3つの章を1つにまとめた実物です。目次から各章へ移動でき、検索欄で文書全体を探せます。章どうしのリンクはファイルの中で移動します。"}]},"en":{"primary":"Try saving one chapter for free","secondary":"See a finished manual collection","href":"/samples/en/manual-combined/","note":"Free: one page per run. Combining several chapters into one file is Pro. PDF documents are saved separately with the file download.","items":[{"plan":"free","href":"/samples/en/manual-page/","title":"Chapter 1 of a fictional handbook, saved as HTML","text":"Headings, the table, numbered steps, the figure and the link to the next chapter are saved in an easy-to-read layout. “Easy to read” leaves out the site menu."},{"plan":"pro","href":"/samples/en/manual-combined/","title":"Four pages of a fictional handbook in one HTML file with contents and search","text":"The real combined file: the contents page and three chapters. The contents jump to each chapter, the search box searches the whole document, and links between chapters move inside the file."}]},"nearby":{"combine-web-pages-into-one-html":{"ja":"マニュアル以外の関連ページも1つのHTMLにまとめるとき","en":"Related pages combined when they are not a manual","es":"Páginas relacionadas que no son un manual, reunidas en una","fr":"Des pages liées qui ne forment pas un manuel, réunies en une","de":"Zusammengehörige Seiten, die kein Handbuch sind","it":"Pagine collegate che non sono un manuale, riunite in una","ko":"매뉴얼이 아닌 관련 페이지를 하나로 합칠 때","pt_BR":"Páginas relacionadas que não são um manual, reunidas em uma","zh_CN":"想合并的相关网页不是手册时","zh_TW":"想合併的相關網頁不是手冊時"},"internal-portal-downloads":{"ja":"ポータルに置かれたPDFやOffice資料を、ファイルのまま保存したい場合","en":"A portal that holds PDFs and Office files you want kept as files","es":"Un portal con PDF y archivos de Office que quieres guardar como archivos","fr":"Un portail avec des PDF et des fichiers Office à garder en tant que fichiers","de":"Ein Portal mit PDFs und Office-Dateien, die als Dateien bleiben sollen","it":"Un portale con PDF e file Office da tenere come file","ko":"PDF와 Office 파일을 파일 그대로 보관하고 싶은 포털","pt_BR":"Um portal com PDFs e arquivos do Office que você quer guardar como arquivos","zh_CN":"门户网站里的 PDF 和 Office 文件想按文件保存","zh_TW":"入口網站裡的 PDF 和 Office 檔案想按檔案儲存"},"save-web-pages-as-markdown":{"ja":"章の本文をMarkdownのノートとして使いたいとき","en":"Chapter text saved as Markdown notes","es":"El texto de los capítulos guardado como notas en Markdown","fr":"Le texte des chapitres enregistré en notes Markdown","de":"Kapiteltext als Markdown-Notizen speichern","it":"Il testo dei capitoli salvato come note in Markdown","ko":"각 장의 본문을 Markdown 메모로 저장할 때","pt_BR":"O texto dos capítulos salvo como notas em Markdown","zh_CN":"把章节內文保存为 Markdown 笔记","zh_TW":"把章節內文儲存為 Markdown 筆記"}},"es":{"primary":"Prueba gratis a guardar un capítulo","secondary":"Ver un manual ya reunido","href":"/samples/es/manual-combined/","note":"Gratis: una página por vez. Reunir varios capítulos en un solo archivo es una función Pro. Los documentos PDF se guardan aparte con la descarga de archivos.","items":[{"plan":"free","href":"/samples/es/manual-page/","title":"El capítulo 1 de un manual ficticio, guardado como HTML","text":"Los títulos, la tabla, los pasos numerados, la figura y el enlace al capítulo siguiente se guardan con un diseño fácil de leer. «Fácil de leer» deja fuera el menú del sitio."},{"plan":"pro","href":"/samples/es/manual-combined/","title":"Cuatro páginas de un manual ficticio en un solo HTML con índice y búsqueda","text":"El archivo combinado real: la página de índice y tres capítulos. El índice lleva a cada capítulo, el cuadro de búsqueda busca en todo el documento y los enlaces entre capítulos se mueven dentro del archivo."}]},"fr":{"primary":"Essayer gratuitement avec un chapitre","secondary":"Voir un manuel déjà réuni","href":"/samples/fr/manual-combined/","note":"Gratuit : une page par passage. Réunir plusieurs chapitres dans un seul fichier est une fonction Pro. Les documents PDF s’enregistrent à part avec le téléchargement de fichiers.","items":[{"plan":"free","href":"/samples/fr/manual-page/","title":"Le chapitre 1 d’un manuel fictif, enregistré en HTML","text":"Les titres, le tableau, les étapes numérotées, la figure et le lien vers le chapitre suivant sont enregistrés dans une mise en page facile à lire. « Facile à lire » laisse de côté le menu du site."},{"plan":"pro","href":"/samples/fr/manual-combined/","title":"Quatre pages d’un manuel fictif dans un seul HTML avec sommaire et recherche","text":"Le vrai fichier fusionné : la page de sommaire et trois chapitres. Le sommaire mène à chaque chapitre, le champ de recherche cherche dans tout le document et les liens entre chapitres restent dans le fichier."}]},"de":{"primary":"Ein Kapitel kostenlos speichern","secondary":"Ein fertig gesammeltes Handbuch ansehen","href":"/samples/de/manual-combined/","note":"Kostenlos: eine Seite pro Durchgang. Mehrere Kapitel in einer Datei zusammenzuführen ist eine Pro-Funktion. PDF-Dokumente werden getrennt mit dem Datei-Download gespeichert.","items":[{"plan":"free","href":"/samples/de/manual-page/","title":"Kapitel 1 eines erfundenen Handbuchs als HTML","text":"Überschriften, Tabelle, nummerierte Schritte, Abbildung und der Link zum nächsten Kapitel werden in einem gut lesbaren Layout gespeichert. „Gut lesbar“ lässt das Menü der Website weg."},{"plan":"pro","href":"/samples/de/manual-combined/","title":"Vier Seiten eines erfundenen Handbuchs in einer HTML-Datei mit Inhaltsverzeichnis und Suche","text":"Die echte zusammengeführte Datei: die Inhaltsseite und drei Kapitel. Das Inhaltsverzeichnis springt zu jedem Kapitel, das Suchfeld durchsucht das ganze Dokument, und Links zwischen Kapiteln bleiben in der Datei."}]},"it":{"primary":"Prova gratis a salvare un capitolo","secondary":"Guarda un manuale già raccolto","href":"/samples/it/manual-combined/","note":"Gratis: una pagina per volta. Riunire più capitoli in un solo file è una funzione Pro. I documenti PDF si salvano a parte con il download dei file.","items":[{"plan":"free","href":"/samples/it/manual-page/","title":"Il capitolo 1 di un manuale di fantasia, salvato in HTML","text":"Titoli, tabella, passaggi numerati, figura e link al capitolo successivo vengono salvati in un layout facile da leggere. «Facile da leggere» lascia fuori il menu del sito."},{"plan":"pro","href":"/samples/it/manual-combined/","title":"Quattro pagine di un manuale di fantasia in un solo HTML con indice e ricerca","text":"Il vero file unito: la pagina indice e tre capitoli. L’indice porta a ogni capitolo, la casella di ricerca cerca in tutto il documento e i link tra capitoli restano all’interno del file."}]},"ko":{"primary":"무료로 한 장 저장해 보기","secondary":"완성된 매뉴얼 모음 보기","href":"/samples/ko/manual-combined/","note":"무료: 1회에 한 페이지. 여러 장을 파일 하나로 합치는 것은 Pro 기능입니다. PDF 문서는 파일 다운로드로 따로 저장합니다.","items":[{"plan":"free","href":"/samples/ko/manual-page/","title":"가상 매뉴얼 1장을 HTML로 저장","text":"제목, 표, 번호 매긴 절차, 그림, 다음 장으로 가는 링크가 읽기 쉬운 형태로 저장됩니다. “읽기 쉽게 정리”는 사이트 메뉴를 빼고 저장합니다."},{"plan":"pro","href":"/samples/ko/manual-combined/","title":"가상 매뉴얼 4페이지를 목차·검색이 있는 HTML 하나로","text":"실제로 합친 파일입니다. 목차 페이지와 3개 장이 들어 있습니다. 목차에서 각 장으로 이동하고, 검색창으로 문서 전체를 찾을 수 있으며, 장 사이의 링크는 파일 안에서 이동합니다."}]},"pt_BR":{"primary":"Experimente salvar um capítulo de graça","secondary":"Ver um manual já reunido","href":"/samples/pt_BR/manual-combined/","note":"Grátis: uma página por vez. Reunir vários capítulos em um só arquivo é um recurso do Pro. Documentos PDF são salvos à parte com o download de arquivos.","items":[{"plan":"free","href":"/samples/pt_BR/manual-page/","title":"O capítulo 1 de um manual fictício, salvo em HTML","text":"Títulos, tabela, passos numerados, figura e o link para o próximo capítulo são salvos em um layout fácil de ler. “Fácil de ler” deixa de fora o menu do site."},{"plan":"pro","href":"/samples/pt_BR/manual-combined/","title":"Quatro páginas de um manual fictício em um só HTML com sumário e busca","text":"O arquivo combinado real: a página de sumário e três capítulos. O sumário leva a cada capítulo, a caixa de busca procura no documento inteiro e os links entre capítulos navegam dentro do arquivo."}]},"zh_CN":{"primary":"免费试试保存一章","secondary":"查看已整理好的手册","href":"/samples/zh_CN/manual-combined/","note":"免费版：每次一个网页。把多个章节合并为一个文件是 Pro 的功能。PDF 文档用文件下载另行保存。","items":[{"plan":"free","href":"/samples/zh_CN/manual-page/","title":"把虚构手册的第 1 章保存为 HTML","text":"标题、表格、编号步骤、插图和指向下一章的链接都以易读的版式保存。“整理为易读格式”会去掉网站的菜单。"},{"plan":"pro","href":"/samples/zh_CN/manual-combined/","title":"把虚构手册的 4 个网页合并为一个带目录和搜索的 HTML","text":"实际合并后的文件：目录页和 3 个章节。可从目录跳到各章节，用搜索框搜索整个文档，章节之间的链接在文件内跳转。"}]},"zh_TW":{"primary":"免費試試儲存一章","secondary":"查看已整理好的手冊","href":"/samples/zh_TW/manual-combined/","note":"免費版：每次一個網頁。把多個章節合併為一個檔案是 Pro 的功能。PDF 文件用檔案下載另行儲存。","items":[{"plan":"free","href":"/samples/zh_TW/manual-page/","title":"把虛構手冊的第 1 章儲存為 HTML","text":"標題、表格、編號步驟、插圖和前往下一章的連結都以易讀的版面儲存。「整理為易讀格式」會去掉網站的選單。"},{"plan":"pro","href":"/samples/zh_TW/manual-combined/","title":"把虛構手冊的 4 個網頁合併為一個附目錄和搜尋的 HTML","text":"實際合併後的檔案：目錄頁和 3 個章節。可從目錄跳到各章節，用搜尋框搜尋整份文件，章節之間的連結在檔案內跳轉。"}]}},"save-web-pages-with-original-design":{"ja":{"primary":"無料で1ページの見た目を保存する","secondary":"元ページと保存後HTMLを見比べる","href":"/samples/ja/original-look/","note":"無料プラン：1回1ページ。複数ページを1つのHTMLにまとめるのはPro版（$19.99・買い切り）です。動画・地図・ログインが必要な画面など、動きのある部分は保存後に動かないことがあります。","items":[{"plan":"free","href":"/samples/ja/original-look/","title":"架空のイベントページを「元の見た目のまま」保存","text":"同じ画面幅で撮った元ページと保存後のHTMLを並べています。「そのページのまま」で保存した単体のHTMLなので、目次や検索の画面は付きません（取得元のアドレスと日時はHTML冒頭のコメントに入っています）。画像はファイルの中に取り込み、オフラインでも表示できます。"},{"plan":"pro","href":"/samples/ja/original-combined/","title":"架空のイベントサイト3ページを、元の見た目のまま目次・検索付きの1つのHTMLに","text":"「目次・検索付きHTML」でまとめた実物です。各ページは元のデザインのまま枠に入り、枠の上に取得元のアドレスと取得日時が出ます。目次から各ページへ移動でき、検索欄で3ページ全体を探せます。"}],"limits":{"h":"残るものと、残らないことがあるもの","keep":["レイアウト・配色・文字の大きさ","画像（「オフライン保存」を選んだ場合）","取得できたフォント"],"lose":["元サイトのスクリプトの動き（保存時に取り除かれます）","動画・地図・ログインが必要な画面","フォームの送信や検索など、サーバーとやり取りする機能"]}},"en":{"primary":"Save one page’s look for free","secondary":"Compare the source page and the saved HTML","href":"/samples/en/original-look/","note":"Free: one page per run. Combining several pages into one HTML file is Pro ($19.99 one-time). Videos, maps, sign-in screens and other interactive parts may not work in the saved file.","items":[{"plan":"free","href":"/samples/en/original-look/","title":"A fictional event page saved with “Keep the original look”","text":"The source page and the saved HTML, shot at the same window width, side by side. It was saved with “The page as it is”, so it is a single HTML file with no contents or search panel (the source address and time are in a comment at the top of the HTML). The images are stored in the file, so it displays offline."},{"plan":"pro","href":"/samples/en/original-combined/","title":"Three pages of a fictional event site in one HTML file, original look, with contents and search","text":"The real file saved with “HTML with contents and search”. Each page keeps its original design inside a frame, with the source address and capture time above it. The contents jump to each page, and the search box searches all three."}],"limits":{"h":"What is kept, and what may not be","keep":["Layout, colors and text sizes","Images (when stored in the file)","Fonts that could be fetched"],"lose":["The site’s own scripts (removed when saving)","Videos, maps and screens that need sign-in","Form submission, site search and anything that talks to the server"]}},"nearby":{"combine-web-pages-into-one-html":{"ja":"複数のページを目次・検索つきの1つのHTMLにまとめるとき","en":"Several pages in one file with contents and search","es":"Varias páginas en un solo archivo con índice y búsqueda","fr":"Plusieurs pages dans un seul fichier avec sommaire et recherche","de":"Mehrere Seiten in einer Datei mit Inhaltsverzeichnis und Suche","it":"Più pagine in un solo file con indice e ricerca","ko":"여러 페이지를 목차·검색이 있는 파일 하나로","pt_BR":"Várias páginas em um só arquivo com sumário e busca","zh_CN":"把多个网页合并为一个带目录和搜索的文件","zh_TW":"把多個網頁合併為一個附目錄和搜尋的檔案"},"combine-local-html-files-into-one":{"ja":"パソコンに保存済みのHTMLファイルを1つにまとめたい場合","en":"When the HTML files are already on your computer","es":"Cuando los archivos HTML ya están en tu equipo","fr":"Quand les fichiers HTML sont déjà sur votre ordinateur","de":"Wenn die HTML-Dateien schon auf Ihrem Computer liegen","it":"Quando i file HTML sono già sul tuo computer","ko":"HTML 파일이 이미 내 컴퓨터에 있을 때","pt_BR":"Quando os arquivos HTML já estão no seu computador","zh_CN":"HTML 文件已经在您的电脑上时","zh_TW":"HTML 檔案已經在您的電腦上時"},"save-online-manuals-and-knowledge-pages":{"ja":"見た目より、マニュアルを探しやすく読むことが大事なとき","en":"Easy reading and search ahead of the original look","es":"Cuando importan más la lectura fácil y la búsqueda que el aspecto original","fr":"Quand la lecture et la recherche comptent plus que l’apparence d’origine","de":"Wenn gute Lesbarkeit und Suche wichtiger sind als das Originalaussehen","it":"Quando lettura facile e ricerca contano più dell’aspetto originale","ko":"원래 모양보다 읽기 쉬움과 검색이 중요할 때","pt_BR":"Quando leitura fácil e busca importam mais que a aparência original","zh_CN":"比起原有外观，更看重易读和搜索时","zh_TW":"比起原有外觀，更重視易讀與搜尋時"}},"es":{"primary":"Guarda gratis el aspecto de una página","secondary":"Comparar la página original y el HTML guardado","href":"/samples/es/original-look/","note":"Gratis: una página por vez. Combinar varias páginas en un solo HTML es una función Pro ($19.99, pago único). Los vídeos, mapas, pantallas con inicio de sesión y otras partes interactivas pueden no funcionar en el archivo guardado.","items":[{"plan":"free","href":"/samples/es/original-look/","title":"Una página ficticia de un evento guardada con «Mantener el aspecto original»","text":"La página original y el HTML guardado, capturados con el mismo ancho de ventana, uno al lado del otro. Se guardó con «La página tal cual», así que es un solo archivo HTML sin índice ni panel de búsqueda (la dirección de origen y la hora están en un comentario al principio del HTML). Las imágenes van dentro del archivo, así que se ve sin conexión."},{"plan":"pro","href":"/samples/es/original-combined/","title":"Tres páginas de un sitio ficticio de un evento en un solo HTML, con su aspecto original, índice y búsqueda","text":"El archivo real guardado con «HTML con índice y búsqueda». Cada página conserva su diseño original dentro de un marco, con la dirección de origen y la hora de captura encima. El índice lleva a cada página y el cuadro de búsqueda busca en las tres."}],"limits":{"h":"Lo que se conserva y lo que puede no conservarse","keep":["El diseño, los colores y el tamaño del texto","Las imágenes (si se guardan dentro del archivo)","Las fuentes que se pudieron obtener"],"lose":["Los scripts del propio sitio (se quitan al guardar)","Vídeos, mapas y pantallas que piden iniciar sesión","El envío de formularios, la búsqueda del sitio y todo lo que se comunica con el servidor"]}},"fr":{"primary":"Enregistrer gratuitement l’apparence d’une page","secondary":"Comparer la page d’origine et le HTML enregistré","href":"/samples/fr/original-look/","note":"Gratuit : une page par passage. Fusionner plusieurs pages en un seul HTML est une fonction Pro (19,99 $, achat unique). Les vidéos, les cartes, les écrans avec connexion et les autres parties interactives peuvent ne pas fonctionner dans le fichier enregistré.","items":[{"plan":"free","href":"/samples/fr/original-look/","title":"Une page fictive d’événement enregistrée avec « Garder l’apparence d’origine »","text":"La page d’origine et le HTML enregistré, capturés à la même largeur de fenêtre, côte à côte. L’enregistrement a été fait avec « La page telle quelle » : c’est un seul fichier HTML, sans sommaire ni panneau de recherche (l’adresse d’origine et l’heure sont dans un commentaire en tête du HTML). Les images sont dans le fichier, qui s’affiche donc hors ligne."},{"plan":"pro","href":"/samples/fr/original-combined/","title":"Trois pages d’un site fictif d’événement dans un seul HTML, avec leur apparence d’origine, un sommaire et une recherche","text":"Le vrai fichier enregistré avec « HTML avec sommaire et recherche ». Chaque page garde son design d’origine dans un cadre, avec l’adresse d’origine et l’heure de capture au-dessus. Le sommaire mène à chaque page et le champ de recherche cherche dans les trois."}],"limits":{"h":"Ce qui est conservé, et ce qui peut ne pas l’être","keep":["La mise en page, les couleurs et la taille du texte","Les images (si elles sont enregistrées dans le fichier)","Les polices qui ont pu être récupérées"],"lose":["Les scripts du site (retirés à l’enregistrement)","Les vidéos, les cartes et les écrans qui demandent une connexion","L’envoi de formulaires, la recherche du site et tout ce qui échange avec le serveur"]}},"de":{"primary":"Das Aussehen einer Seite kostenlos speichern","secondary":"Originalseite und gespeichertes HTML vergleichen","href":"/samples/de/original-look/","note":"Kostenlos: eine Seite pro Durchgang. Mehrere Seiten zu einer HTML-Datei zusammenführen ist eine Pro-Funktion (19,99 $, einmalig). Videos, Karten, Anmeldebildschirme und andere interaktive Teile funktionieren in der gespeicherten Datei eventuell nicht.","items":[{"plan":"free","href":"/samples/de/original-look/","title":"Eine erfundene Veranstaltungsseite, gespeichert mit „Ursprüngliches Aussehen behalten“","text":"Originalseite und gespeichertes HTML, bei gleicher Fensterbreite aufgenommen, nebeneinander. Gespeichert wurde mit „Seite unverändert“, also eine einzelne HTML-Datei ohne Inhaltsverzeichnis oder Suchfeld (Herkunftsadresse und Zeit stehen in einem Kommentar am Anfang der HTML-Datei). Die Bilder sind in der Datei enthalten, sie wird also auch offline angezeigt."},{"plan":"pro","href":"/samples/de/original-combined/","title":"Drei Seiten einer erfundenen Veranstaltungswebsite in einer HTML-Datei, im Originalaussehen, mit Inhaltsverzeichnis und Suche","text":"Die echte Datei, gespeichert mit „HTML mit Inhaltsverzeichnis und Suche“. Jede Seite behält ihr ursprüngliches Design in einem Rahmen, darüber stehen Herkunftsadresse und Erfassungszeit. Das Inhaltsverzeichnis springt zu jeder Seite, das Suchfeld durchsucht alle drei."}],"limits":{"h":"Was erhalten bleibt und was eventuell nicht","keep":["Layout, Farben und Schriftgrößen","Bilder (wenn sie in der Datei gespeichert werden)","Schriften, die abgerufen werden konnten"],"lose":["Die Skripte der Website (beim Speichern entfernt)","Videos, Karten und Bildschirme mit Anmeldung","Formulare absenden, die Suche der Website und alles, was mit dem Server kommuniziert"]}},"it":{"primary":"Salva gratis l’aspetto di una pagina","secondary":"Confronta la pagina originale e l’HTML salvato","href":"/samples/it/original-look/","note":"Gratis: una pagina per volta. Unire più pagine in un solo HTML è una funzione Pro ($19.99, una tantum). Video, mappe, schermate con accesso e altre parti interattive potrebbero non funzionare nel file salvato.","items":[{"plan":"free","href":"/samples/it/original-look/","title":"Una pagina di fantasia di un evento salvata con «Mantieni l’aspetto originale»","text":"La pagina originale e l’HTML salvato, catturati con la stessa larghezza di finestra, uno accanto all’altro. È stata salvata con «La pagina così com’è», quindi è un solo file HTML senza indice né pannello di ricerca (indirizzo di provenienza e ora sono in un commento all’inizio dell’HTML). Le immagini sono dentro il file, che quindi si vede anche offline."},{"plan":"pro","href":"/samples/it/original-combined/","title":"Tre pagine di un sito di fantasia di un evento in un solo HTML, con l’aspetto originale, indice e ricerca","text":"Il vero file salvato con «HTML con indice e ricerca». Ogni pagina mantiene il design originale in una cornice, con l’indirizzo di provenienza e l’ora di acquisizione sopra. L’indice porta a ogni pagina e la casella di ricerca cerca in tutte e tre."}],"limits":{"h":"Cosa si conserva e cosa potrebbe non conservarsi","keep":["Layout, colori e dimensioni del testo","Immagini (se salvate nel file)","I font che è stato possibile scaricare"],"lose":["Gli script del sito (rimossi al salvataggio)","Video, mappe e schermate che richiedono l’accesso","Invio di moduli, ricerca del sito e tutto ciò che comunica con il server"]}},"ko":{"primary":"무료로 한 페이지의 모양 저장하기","secondary":"원래 페이지와 저장한 HTML 비교하기","href":"/samples/ko/original-look/","note":"무료: 1회에 한 페이지. 여러 페이지를 HTML 하나로 합치는 것은 Pro($19.99, 1회 결제) 기능입니다. 동영상, 지도, 로그인이 필요한 화면 등 움직이는 부분은 저장한 뒤에 작동하지 않을 수 있습니다.","items":[{"plan":"free","href":"/samples/ko/original-look/","title":"가상 이벤트 페이지를 “원래 모양 그대로”로 저장","text":"같은 창 너비로 찍은 원래 페이지와 저장한 HTML을 나란히 놓았습니다. “페이지 그대로”로 저장한 HTML 파일 하나이므로 목차나 검색 화면은 없습니다(가져온 주소와 시각은 HTML 맨 앞의 주석에 들어 있습니다). 이미지는 파일 안에 넣었기 때문에 오프라인에서도 보입니다."},{"plan":"pro","href":"/samples/ko/original-combined/","title":"가상 이벤트 사이트 3페이지를 원래 모양 그대로 목차·검색이 있는 HTML 하나로","text":"“목차·검색 기능이 있는 HTML”로 저장한 실제 파일입니다. 각 페이지는 원래 디자인 그대로 틀 안에 들어가고, 틀 위에 가져온 주소와 저장한 시각이 표시됩니다. 목차에서 각 페이지로 이동하고, 검색창으로 3페이지 전체를 찾을 수 있습니다."}],"limits":{"h":"남는 것과 남지 않을 수 있는 것","keep":["레이아웃·색·글자 크기","이미지 (파일 안에 넣었을 때)","가져올 수 있었던 글꼴"],"lose":["원래 사이트의 스크립트 동작 (저장할 때 제거됩니다)","동영상·지도·로그인이 필요한 화면","양식 보내기, 사이트 검색 등 서버와 주고받는 기능"]}},"pt_BR":{"primary":"Salve de graça a aparência de uma página","secondary":"Comparar a página original e o HTML salvo","href":"/samples/pt_BR/original-look/","note":"Grátis: uma página por vez. Juntar várias páginas em um só HTML é um recurso do Pro ($19.99, compra única). Vídeos, mapas, telas com login e outras partes interativas podem não funcionar no arquivo salvo.","items":[{"plan":"free","href":"/samples/pt_BR/original-look/","title":"Uma página fictícia de evento salva com “Manter a aparência original”","text":"A página original e o HTML salvo, capturados com a mesma largura de janela, lado a lado. Foi salva com “A página como está”, então é um só arquivo HTML sem sumário nem painel de busca (o endereço de origem e o horário ficam em um comentário no início do HTML). As imagens ficam dentro do arquivo, que por isso abre sem internet."},{"plan":"pro","href":"/samples/pt_BR/original-combined/","title":"Três páginas de um site fictício de evento em um só HTML, com a aparência original, sumário e busca","text":"O arquivo real salvo com “HTML com índice e pesquisa”. Cada página mantém o design original dentro de um quadro, com o endereço de origem e o horário da captura acima. O sumário leva a cada página e a caixa de busca procura nas três."}],"limits":{"h":"O que é mantido e o que pode não ser","keep":["Layout, cores e tamanho do texto","Imagens (quando salvas dentro do arquivo)","As fontes que puderam ser obtidas"],"lose":["Os scripts do próprio site (removidos ao salvar)","Vídeos, mapas e telas que pedem login","Envio de formulários, busca do site e tudo o que conversa com o servidor"]}},"zh_CN":{"primary":"免费保存一个网页的外观","secondary":"对比原网页和保存后的 HTML","href":"/samples/zh_CN/original-look/","note":"免费版：每次一个网页。把多个网页合并为一个 HTML 是 Pro（$19.99，一次性购买）的功能。视频、地图、需要登录的界面等交互部分，保存后可能无法使用。","items":[{"plan":"free","href":"/samples/zh_CN/original-look/","title":"用“保持原样”保存的虚构活动网页","text":"把同一窗口宽度下截取的原网页和保存后的 HTML 并排展示。用“保持页面原样”保存，是一个单独的 HTML 文件，没有目录和搜索界面（来源网址和时间记录在 HTML 开头的注释中）。图片已存入文件，离线也能显示。"},{"plan":"pro","href":"/samples/zh_CN/original-combined/","title":"把虚构活动网站的 3 个网页按原样合并为一个带目录和搜索的 HTML","text":"用“带目录和搜索的HTML”实际保存的文件。每个网页以原有设计放在框中，框的上方显示来源网址和抓取时间。可从目录跳到各网页，用搜索框搜索全部 3 个网页。"}],"limits":{"h":"会保留的内容和可能无法保留的内容","keep":["布局、配色和文字大小","图片（选择存入文件时）","能够获取到的字体"],"lose":["原网站脚本的动作（保存时会被移除）","视频、地图和需要登录的界面","提交表单、站内搜索等与服务器通信的功能"]}},"zh_TW":{"primary":"免費儲存一個網頁的外觀","secondary":"對照原網頁與儲存後的 HTML","href":"/samples/zh_TW/original-look/","note":"免費版：每次一個網頁。把多個網頁合併為一個 HTML 是 Pro（$19.99，一次購買）的功能。影片、地圖、需要登入的畫面等互動部分，儲存後可能無法使用。","items":[{"plan":"free","href":"/samples/zh_TW/original-look/","title":"用「保持原樣」儲存的虛構活動網頁","text":"把同一視窗寬度下擷取的原網頁與儲存後的 HTML 並排呈現。用「保持頁面原樣」儲存，是一個單獨的 HTML 檔案，沒有目錄與搜尋介面（來源網址與時間記錄在 HTML 開頭的註解中）。圖片已存入檔案，離線也能顯示。"},{"plan":"pro","href":"/samples/zh_TW/original-combined/","title":"把虛構活動網站的 3 個網頁按原樣合併為一個附目錄和搜尋的 HTML","text":"用「附目錄及搜尋的HTML」實際儲存的檔案。每個網頁以原有設計放在框中，框的上方顯示來源網址與擷取時間。可從目錄跳到各網頁，用搜尋框搜尋全部 3 個網頁。"}],"limits":{"h":"會保留的內容與可能無法保留的內容","keep":["版面、配色與文字大小","圖片（選擇存入檔案時）","能夠取得的字型"],"lose":["原網站指令碼的動作（儲存時會被移除）","影片、地圖與需要登入的畫面","送出表單、站內搜尋等與伺服器通訊的功能"]}}},"save-web-pages-as-markdown":{"ja":{"primary":"無料で1ページをMarkdownにする","secondary":"実際のMarkdown出力を見る","href":"/samples/ja/markdown-page/","note":"無料プラン：1回1ページ。AIへ自動で送る機能はありません。どこに貼り付けるかは自分で決めます。","items":[{"plan":"free","href":"/samples/ja/markdown-page/","title":"架空の手順書の第2章を、1つのMarkdownに","text":"保存後の.mdファイルそのものです。先頭に出典URLと取得日時があり、見出し・番号付きの手順・表・前後の章へのリンクがMarkdownになっています。"},{"plan":"pro","href":"/samples/ja/markdown-pages/","title":"4ページを、ページ別Markdown（ZIP）に","text":"ページごとの.md、表のCSV、出典と件数を書いた manifest.json などが入ったZIPの実物です。"}]},"en":{"primary":"Turn one page into Markdown for free","secondary":"See real Markdown output","href":"/samples/en/markdown-page/","note":"Free: one page per run. Nothing is sent to an AI automatically; you decide where to paste it.","items":[{"plan":"free","href":"/samples/en/markdown-page/","title":"Chapter 2 of a fictional handbook as one Markdown file","text":"The saved .md file itself: the source URL and retrieval time at the top, then headings, numbered steps, the table and links to the other chapters in Markdown."},{"plan":"pro","href":"/samples/en/markdown-pages/","title":"Four pages as per-page Markdown (ZIP)","text":"The real ZIP: one .md per page, the tables as CSV, a manifest.json with sources and counts, and more."}]},"nearby":{"web-pages-for-reading-and-ai-analysis":{"ja":"AIに渡す資料を、読む用のHTMLと一緒に準備するとき","en":"AI material prepared alongside a readable HTML copy","es":"Material para IA preparado junto con una copia HTML fácil de leer","fr":"Des données pour l’IA préparées avec une copie HTML facile à lire","de":"KI-Material zusammen mit einer gut lesbaren HTML-Kopie","it":"Materiale per l’IA preparato insieme a una copia HTML facile da leggere","ko":"읽기 쉬운 HTML 사본과 함께 AI용 자료를 만들 때","pt_BR":"Material para IA preparado junto com uma cópia HTML fácil de ler","zh_CN":"在易读的 HTML 副本之外，同时准备给 AI 的资料","zh_TW":"在易讀的 HTML 副本之外，同時準備給 AI 的資料"},"web-tables-to-csv-for-excel-ai":{"ja":"ページの表をCSVにして、Excelなどで使いたい場合","en":"A page’s tables as CSV for Excel and similar tools","es":"Las tablas de una página en CSV para Excel y herramientas parecidas","fr":"Les tableaux d’une page en CSV pour Excel et des outils semblables","de":"Tabellen einer Seite als CSV für Excel und ähnliche Programme","it":"Le tabelle di una pagina in CSV per Excel e strumenti simili","ko":"페이지의 표를 Excel 등에서 쓸 CSV로","pt_BR":"As tabelas de uma página em CSV para o Excel e ferramentas parecidas","zh_CN":"把网页里的表格保存为 CSV，用于 Excel 等工具","zh_TW":"把網頁裡的表格儲存為 CSV，用於 Excel 等工具"},"save-online-manuals-and-knowledge-pages":{"ja":"章立てのマニュアルを、目次・検索つきで保存するとき","en":"A multi-chapter manual with contents and search","es":"Un manual de varios capítulos con índice y búsqueda","fr":"Un manuel en plusieurs chapitres avec sommaire et recherche","de":"Ein Handbuch mit mehreren Kapiteln, mit Inhaltsverzeichnis und Suche","it":"Un manuale in più capitoli con indice e ricerca","ko":"목차·검색이 있는 여러 장짜리 매뉴얼","pt_BR":"Um manual com vários capítulos, com sumário e busca","zh_CN":"带目录和搜索的多章节手册","zh_TW":"附目錄和搜尋的多章節手冊"}},"es":{"primary":"Convierte gratis una página en Markdown","secondary":"Ver una salida real en Markdown","href":"/samples/es/markdown-page/","note":"Gratis: una página por vez. No se envía nada a ninguna IA automáticamente; tú decides dónde pegarlo.","items":[{"plan":"free","href":"/samples/es/markdown-page/","title":"El capítulo 2 de un manual ficticio en un archivo Markdown","text":"El propio archivo .md guardado: la URL de origen y la hora de obtención arriba, y después los títulos, los pasos numerados, la tabla y los enlaces a los otros capítulos en Markdown."},{"plan":"pro","href":"/samples/es/markdown-pages/","title":"Cuatro páginas en Markdown, un archivo por página (ZIP)","text":"El ZIP real: un .md por página, las tablas en CSV, un manifest.json con las fuentes y los recuentos, y más."}]},"fr":{"primary":"Convertir gratuitement une page en Markdown","secondary":"Voir un vrai résultat en Markdown","href":"/samples/fr/markdown-page/","note":"Gratuit : une page par passage. Rien n’est envoyé automatiquement à une IA ; c’est vous qui choisissez où le coller.","items":[{"plan":"free","href":"/samples/fr/markdown-page/","title":"Le chapitre 2 d’un manuel fictif dans un fichier Markdown","text":"Le fichier .md enregistré lui-même : l’URL d’origine et l’heure de récupération en tête, puis les titres, les étapes numérotées, le tableau et les liens vers les autres chapitres en Markdown."},{"plan":"pro","href":"/samples/fr/markdown-pages/","title":"Quatre pages en Markdown, un fichier par page (ZIP)","text":"Le vrai ZIP : un .md par page, les tableaux en CSV, un manifest.json avec les sources et les décomptes, et d’autres fichiers."}]},"de":{"primary":"Eine Seite kostenlos in Markdown umwandeln","secondary":"Echte Markdown-Ausgabe ansehen","href":"/samples/de/markdown-page/","note":"Kostenlos: eine Seite pro Durchgang. Nichts wird automatisch an eine KI gesendet; Sie entscheiden selbst, wo Sie es einfügen.","items":[{"plan":"free","href":"/samples/de/markdown-page/","title":"Kapitel 2 eines erfundenen Handbuchs als eine Markdown-Datei","text":"Die gespeicherte .md-Datei selbst: oben die Quell-URL und der Abrufzeitpunkt, darunter Überschriften, nummerierte Schritte, die Tabelle und Links zu den anderen Kapiteln in Markdown."},{"plan":"pro","href":"/samples/de/markdown-pages/","title":"Vier Seiten als Markdown, eine Datei pro Seite (ZIP)","text":"Die echte ZIP-Datei: eine .md pro Seite, die Tabellen als CSV, eine manifest.json mit Quellen und Zahlen und weitere Dateien."}]},"it":{"primary":"Trasforma gratis una pagina in Markdown","secondary":"Guarda un vero risultato in Markdown","href":"/samples/it/markdown-page/","note":"Gratis: una pagina per volta. Niente viene inviato automaticamente a un’IA; decidi tu dove incollarlo.","items":[{"plan":"free","href":"/samples/it/markdown-page/","title":"Il capitolo 2 di un manuale di fantasia in un file Markdown","text":"Il file .md salvato: in cima l’URL di provenienza e l’ora di recupero, poi titoli, passaggi numerati, la tabella e i link agli altri capitoli in Markdown."},{"plan":"pro","href":"/samples/it/markdown-pages/","title":"Quattro pagine in Markdown, un file per pagina (ZIP)","text":"Il vero ZIP: un .md per pagina, le tabelle in CSV, un manifest.json con fonti e conteggi, e altro."}]},"ko":{"primary":"무료로 한 페이지를 Markdown으로 바꾸기","secondary":"실제 Markdown 출력 보기","href":"/samples/ko/markdown-page/","note":"무료: 1회에 한 페이지. AI로 자동으로 보내지 않습니다. 어디에 붙여 넣을지는 직접 정합니다.","items":[{"plan":"free","href":"/samples/ko/markdown-page/","title":"가상 매뉴얼 2장을 Markdown 파일 하나로","text":"저장한 .md 파일 그대로입니다. 맨 앞에 원래 URL과 가져온 시각이 있고, 이어서 제목, 번호 매긴 절차, 표, 다른 장으로 가는 링크가 Markdown으로 들어 있습니다."},{"plan":"pro","href":"/samples/ko/markdown-pages/","title":"4페이지를 페이지별 Markdown으로 (ZIP)","text":"실제 ZIP입니다. 페이지마다 .md 하나, 표는 CSV, 출처와 개수를 적은 manifest.json 등이 들어 있습니다."}]},"pt_BR":{"primary":"Transforme uma página em Markdown de graça","secondary":"Ver um resultado real em Markdown","href":"/samples/pt_BR/markdown-page/","note":"Grátis: uma página por vez. Nada é enviado automaticamente para uma IA; você decide onde colar.","items":[{"plan":"free","href":"/samples/pt_BR/markdown-page/","title":"O capítulo 2 de um manual fictício em um arquivo Markdown","text":"O próprio arquivo .md salvo: no topo, a URL de origem e o horário da coleta; depois, títulos, passos numerados, a tabela e os links para os outros capítulos em Markdown."},{"plan":"pro","href":"/samples/pt_BR/markdown-pages/","title":"Quatro páginas em Markdown, um arquivo por página (ZIP)","text":"O ZIP real: um .md por página, as tabelas em CSV, um manifest.json com as fontes e as contagens, e mais."}]},"zh_CN":{"primary":"免费把一个网页转成 Markdown","secondary":"查看实际的 Markdown 输出","href":"/samples/zh_CN/markdown-page/","note":"免费版：每次一个网页。不会自动发送给任何 AI，粘贴到哪里由您决定。","items":[{"plan":"free","href":"/samples/zh_CN/markdown-page/","title":"把虚构手册的第 2 章保存为一个 Markdown 文件","text":"保存的 .md 文件本身：开头是来源网址和获取时间，后面是用 Markdown 写的标题、编号步骤、表格和指向其他章节的链接。"},{"plan":"pro","href":"/samples/zh_CN/markdown-pages/","title":"把 4 个网页按页保存为 Markdown（ZIP）","text":"实际的 ZIP：每页一个 .md、表格的 CSV、记录来源和数量的 manifest.json 等。"}]},"zh_TW":{"primary":"免費把一個網頁轉成 Markdown","secondary":"查看實際的 Markdown 輸出","href":"/samples/zh_TW/markdown-page/","note":"免費版：每次一個網頁。不會自動傳送給任何 AI，貼到哪裡由您決定。","items":[{"plan":"free","href":"/samples/zh_TW/markdown-page/","title":"把虛構手冊的第 2 章儲存為一個 Markdown 檔案","text":"儲存的 .md 檔案本身：開頭是來源網址與取得時間，後面是用 Markdown 寫的標題、編號步驟、表格與前往其他章節的連結。"},{"plan":"pro","href":"/samples/zh_TW/markdown-pages/","title":"把 4 個網頁按頁儲存為 Markdown（ZIP）","text":"實際的 ZIP：每頁一個 .md、表格的 CSV、記錄來源與數量的 manifest.json 等。"}]}},"collect-and-analyze-web-comments":{"ja":{"primary":"無料でコメント欄を保存してみる","secondary":"実際に保存したコメントのHTMLを見る","href":"/samples/ja/comment-thread/","note":"無料プラン：1回1ページ。コメントの件数に上限はなく、1,000件ごとに続けるか確認します。複数のページのコメントを1つのHTMLにまとめるのはPro版（$19.99・買い切り）です。","items":[{"plan":"free","href":"/samples/ja/comment-thread/","title":"架空のお知らせ記事のコメント欄（120件）を1つのHTMLに保存","text":"最初は20件しか表示されず、スクロールすると続きが出てくるコメント欄を、「現在のページのみ」で保存しました。保存したHTMLに120件すべてと返信が入っていることを、元のページとの比較画像で確かめられます。"}],"limits":{"h":"入るものと、入らないことがあるもの","keep":["スクロールで読み込まれるコメントと返信","投稿者の名前・日時・いいねの数"],"lose":["ログインしないと見えないコメント","動画ファイルそのもの","サイトの作りによっては、閉じたままの返信"]},"intro":"このサイトに置いた架空のページを、Grab All Files で実際に保存したファイルです。ストアで公開中の 5.8.68 を、無料プランの設定で Firefox に読み込んで作りました。作成条件と各ファイルのハッシュ値も載せています。"},"en":{"primary":"Save a comment section for free","secondary":"See a real saved comments file","href":"/samples/en/comment-thread/","note":"Free: one page per run. There is no limit on the number of comments; it asks whether to keep reading every 1,000 posts. Combining comments from several pages into one HTML file is Pro ($19.99 one-time).","items":[{"plan":"free","href":"/samples/en/comment-thread/","title":"A fictional news post’s comment section (120 comments) saved as one HTML file","text":"The comments start with only 20 shown and load more as you scroll. It was saved with “Current page only”. Comparison images of the source page and the saved HTML show that all 120 comments and their replies are in the file."}],"limits":{"h":"What is included, and what may not be","keep":["Comments and replies that load as you scroll","Author names, dates and like counts"],"lose":["Comments that need a sign-in to see","The video file itself","On some sites, replies that stay collapsed"]},"intro":"A file actually saved by Grab All Files from a fictional page hosted on this site, using version 5.8.68 as released in the stores, loaded in Firefox with Free plan settings. The settings used and the file’s hash are listed."},"nearby":{"web-pages-for-reading-and-ai-analysis":{"ja":"AIに渡す資料を、読む用のHTMLと一緒に準備するとき","en":"AI material prepared alongside a readable HTML copy","es":"Material para IA preparado junto con una copia HTML fácil de leer","fr":"Des données pour l’IA préparées avec une copie HTML facile à lire","de":"KI-Material zusammen mit einer gut lesbaren HTML-Kopie","it":"Materiale per l’IA preparato insieme a una copia HTML facile da leggere","ko":"읽기 쉬운 HTML 사본과 함께 AI용 자료를 만들 때","pt_BR":"Material para IA preparado junto com uma cópia HTML fácil de ler","zh_CN":"在易读的 HTML 副本之外，同时准备给 AI 的资料","zh_TW":"在易讀的 HTML 副本之外，同時準備給 AI 的資料"},"combine-web-pages-into-one-html":{"ja":"複数のページを目次・検索つきの1つのHTMLにまとめるとき","en":"Several pages in one file with contents and search","es":"Varias páginas en un solo archivo con índice y búsqueda","fr":"Plusieurs pages dans un seul fichier avec sommaire et recherche","de":"Mehrere Seiten in einer Datei mit Inhaltsverzeichnis und Suche","it":"Più pagine in un solo file con indice e ricerca","ko":"여러 페이지를 목차·검색이 있는 파일 하나로","pt_BR":"Várias páginas em um só arquivo com sumário e busca","zh_CN":"把多个网页合并为一个带目录和搜索的文件","zh_TW":"把多個網頁合併為一個附目錄和搜尋的檔案"},"save-web-pages-with-original-design":{"ja":"文字より、サイトのレイアウトや配色を残したい場合","en":"Pages where layout and colors matter more than the text","es":"Páginas en las que importan más el diseño y los colores que el texto","fr":"Des pages où la mise en page et les couleurs comptent plus que le texte","de":"Seiten, bei denen Layout und Farben wichtiger sind als der Text","it":"Pagine in cui layout e colori contano più del testo","ko":"글보다 레이아웃과 색이 중요한 페이지","pt_BR":"Páginas em que o layout e as cores importam mais que o texto","zh_CN":"布局和配色比文字更重要的网页","zh_TW":"版面和配色比文字更重要的網頁"}},"es":{"primary":"Prueba gratis a guardar una sección de comentarios","secondary":"Ver un archivo real de comentarios guardados","href":"/samples/es/comment-thread/","note":"Gratis: una página por vez. No hay límite en el número de comentarios; cada 1.000 publicaciones te pregunta si quieres seguir leyendo. Combinar los comentarios de varias páginas en un solo HTML es una función Pro ($19.99, pago único).","items":[{"plan":"free","href":"/samples/es/comment-thread/","title":"La sección de comentarios de una noticia ficticia (120 comentarios) guardada en un solo HTML","text":"Al principio solo se ven 20 comentarios y el resto se carga al desplazarte. Se guardó con «Solo la página actual». Las imágenes que comparan la página original con el HTML guardado muestran que los 120 comentarios y sus respuestas están en el archivo."}],"limits":{"h":"Lo que se incluye y lo que puede no incluirse","keep":["Los comentarios y respuestas que se cargan al desplazarte","Nombres de los autores, fechas y número de «me gusta»"],"lose":["Comentarios que solo se ven con la sesión iniciada","El archivo de vídeo en sí","En algunos sitios, las respuestas que quedan sin desplegar"]},"intro":"Un archivo guardado de verdad con Grab All Files a partir de una página ficticia alojada en este sitio. Se usó una versión de desarrollo que incluye la corrección del error por el que se perdía el texto del artículo, cargada en Firefox con la configuración del plan gratuito. Se indican los ajustes usados y el hash del archivo."},"fr":{"primary":"Essayer gratuitement avec un espace commentaires","secondary":"Voir un vrai fichier de commentaires enregistré","href":"/samples/fr/comment-thread/","note":"Gratuit : une page par passage. Le nombre de commentaires n’est pas limité ; toutes les 1 000 publications, l’extension demande s’il faut continuer la lecture. Fusionner les commentaires de plusieurs pages en un seul HTML est une fonction Pro (19,99 $, achat unique).","items":[{"plan":"free","href":"/samples/fr/comment-thread/","title":"L’espace commentaires d’un article fictif (120 commentaires) enregistré dans un seul HTML","text":"Au départ, seuls 20 commentaires s’affichent ; les suivants se chargent au défilement. L’enregistrement a été fait avec « Page actuelle uniquement ». Les images comparant la page d’origine et le HTML enregistré montrent que les 120 commentaires et leurs réponses sont dans le fichier."}],"limits":{"h":"Ce qui est inclus, et ce qui peut ne pas l’être","keep":["Les commentaires et réponses chargés au défilement","Noms des auteurs, dates et nombre de « J’aime »"],"lose":["Les commentaires visibles seulement une fois connecté","Le fichier vidéo lui-même","Sur certains sites, les réponses qui restent repliées"]},"intro":"Un fichier réellement enregistré par Grab All Files à partir d’une page fictive hébergée sur ce site, avec une version de développement qui inclut la correction du bug faisant disparaître le texte de l’article, chargée dans Firefox avec les réglages de la version gratuite. Les réglages utilisés et l’empreinte du fichier sont indiqués."},"de":{"primary":"Einen Kommentarbereich kostenlos speichern","secondary":"Eine echte gespeicherte Kommentardatei ansehen","href":"/samples/de/comment-thread/","note":"Kostenlos: eine Seite pro Durchgang. Die Zahl der Kommentare ist nicht begrenzt; alle 1.000 Beiträge fragt die Erweiterung, ob sie weiterlesen soll. Die Kommentare mehrerer Seiten in einer HTML-Datei zusammenführen ist eine Pro-Funktion (19,99 $, einmalig).","items":[{"plan":"free","href":"/samples/de/comment-thread/","title":"Der Kommentarbereich einer erfundenen Meldung (120 Kommentare) als eine HTML-Datei gespeichert","text":"Anfangs sind nur 20 Kommentare zu sehen, der Rest lädt beim Scrollen nach. Gespeichert wurde mit „Nur die aktuelle Seite“. Die Vergleichsbilder von Originalseite und gespeicherter HTML-Datei zeigen, dass alle 120 Kommentare samt Antworten in der Datei sind."}],"limits":{"h":"Was enthalten ist und was eventuell nicht","keep":["Kommentare und Antworten, die beim Scrollen nachladen","Namen der Verfasser, Datum und Anzahl der Likes"],"lose":["Kommentare, die nur nach dem Anmelden sichtbar sind","Die Videodatei selbst","Auf manchen Websites Antworten, die zugeklappt bleiben"]},"intro":"Eine Datei, die Grab All Files tatsächlich von einer erfundenen Seite auf dieser Website gespeichert hat. Verwendet wurde ein Entwicklungs-Build, der die Korrektur für den Fehler enthält, bei dem der Artikeltext verloren ging, in Firefox mit den Einstellungen der kostenlosen Version geladen. Die verwendeten Einstellungen und der Hash der Datei sind angegeben."},"it":{"primary":"Prova gratis a salvare una sezione commenti","secondary":"Guarda un vero file di commenti salvati","href":"/samples/it/comment-thread/","note":"Gratis: una pagina per volta. Non c’è un limite al numero di commenti; ogni 1.000 post l’estensione chiede se continuare a leggere. Unire i commenti di più pagine in un solo HTML è una funzione Pro ($19.99, una tantum).","items":[{"plan":"free","href":"/samples/it/comment-thread/","title":"La sezione commenti di una notizia di fantasia (120 commenti) salvata in un solo HTML","text":"All’inizio si vedono solo 20 commenti e gli altri si caricano scorrendo. È stata salvata con «Solo la pagina attuale». Le immagini che confrontano la pagina originale e l’HTML salvato mostrano che nel file ci sono tutti i 120 commenti con le risposte."}],"limits":{"h":"Cosa è incluso e cosa potrebbe non esserlo","keep":["I commenti e le risposte che si caricano scorrendo","Nomi degli autori, date e numero di «Mi piace»"],"lose":["I commenti visibili solo dopo l’accesso","Il file video in sé","Su alcuni siti, le risposte che restano chiuse"]},"intro":"Un file salvato davvero con Grab All Files da una pagina di fantasia ospitata su questo sito, usando una build di sviluppo che include la correzione dell’errore per cui il testo dell’articolo andava perso, caricata in Firefox con le impostazioni della versione gratuita. Si indicano le impostazioni usate e l’hash del file."},"ko":{"primary":"무료로 댓글란 저장해 보기","secondary":"실제로 저장한 댓글 HTML 보기","href":"/samples/ko/comment-thread/","note":"무료: 1회에 한 페이지. 댓글 개수에 제한은 없으며, 1,000개를 읽을 때마다 계속 읽을지 묻습니다. 여러 페이지의 댓글을 HTML 하나로 합치는 것은 Pro($19.99, 1회 결제) 기능입니다.","items":[{"plan":"free","href":"/samples/ko/comment-thread/","title":"가상의 뉴스 기사 댓글란(120개)을 HTML 하나로 저장","text":"처음에는 댓글이 20개만 보이고, 스크롤하면 나머지가 이어서 나옵니다. “현재 페이지만”으로 저장했습니다. 원래 페이지와 저장한 HTML을 비교한 이미지로 120개 댓글과 답글이 모두 들어 있음을 확인할 수 있습니다."}],"limits":{"h":"들어가는 것과 들어가지 않을 수 있는 것","keep":["스크롤하면 불러오는 댓글과 답글","작성자 이름·날짜·좋아요 수"],"lose":["로그인해야 보이는 댓글","동영상 파일 자체","사이트에 따라 접힌 채로 남는 답글"]},"intro":"이 사이트에 올린 가상의 페이지를 Grab All Files로 실제로 저장한 파일입니다. 기사 본문이 빠지는 문제를 고친 내용이 들어 있는 개발 빌드를 무료 플랜 설정으로 Firefox에 불러와 만들었습니다. 사용한 설정과 파일의 해시값도 실었습니다."},"pt_BR":{"primary":"Experimente salvar uma seção de comentários de graça","secondary":"Ver um arquivo real de comentários salvos","href":"/samples/pt_BR/comment-thread/","note":"Grátis: uma página por vez. Não há limite no número de comentários; a cada 1.000 publicações, a extensão pergunta se deve continuar lendo. Juntar os comentários de várias páginas em um só HTML é um recurso do Pro ($19.99, compra única).","items":[{"plan":"free","href":"/samples/pt_BR/comment-thread/","title":"A seção de comentários de uma notícia fictícia (120 comentários) salva em um só HTML","text":"No começo aparecem só 20 comentários, e o restante carrega conforme a rolagem. O salvamento foi feito com “Somente a página atual”. As imagens que comparam a página original e o HTML salvo mostram que os 120 comentários e as respostas estão no arquivo."}],"limits":{"h":"O que entra e o que pode não entrar","keep":["Comentários e respostas que carregam ao rolar","Nomes dos autores, datas e número de curtidas"],"lose":["Comentários que só aparecem com login","O arquivo de vídeo em si","Em alguns sites, respostas que continuam recolhidas"]},"intro":"Um arquivo salvo de verdade pelo Grab All Files a partir de uma página fictícia hospedada neste site, usando uma compilação de desenvolvimento que inclui a correção do erro em que o texto do artigo se perdia, carregada no Firefox com as configurações da versão gratuita. As configurações usadas e o hash do arquivo estão listados."},"zh_CN":{"primary":"免费试试保存评论区","secondary":"查看实际保存的评论 HTML","href":"/samples/zh_CN/comment-thread/","note":"免费版：每次一个网页。评论条数没有上限，每读取 1,000 条会询问是否继续。把多个网页的评论合并为一个 HTML 是 Pro（$19.99，一次性购买）的功能。","items":[{"plan":"free","href":"/samples/zh_CN/comment-thread/","title":"把一篇虚构新闻报道的评论区（120 条）保存为一个 HTML","text":"一开始只显示 20 条评论，向下滚动才会继续加载。使用“仅当前页面”保存。通过原网页与保存后 HTML 的对比图，可以确认 120 条评论和回复都在文件里。"}],"limits":{"h":"会保存的内容和可能无法保存的内容","keep":["滚动时加载的评论和回复","作者名、日期和点赞数"],"lose":["需要登录才能看到的评论","视频文件本身","部分网站上一直折叠的回复"]},"intro":"这是用 Grab All Files 实际保存本站上一个虚构网页得到的文件。所用构建为包含“文章內文丢失”问题修复的开发版，在 Firefox 中加载后，按免费版的设置保存。同时列出了所用设置和文件的哈希值。"},"zh_TW":{"primary":"免費試試儲存留言區","secondary":"查看實際儲存的留言 HTML","href":"/samples/zh_TW/comment-thread/","note":"免費版：每次一個網頁。留言則數沒有上限，每讀取 1,000 則會詢問是否繼續。把多個網頁的留言合併為一個 HTML 是 Pro（$19.99，一次購買）的功能。","items":[{"plan":"free","href":"/samples/zh_TW/comment-thread/","title":"把一篇虛構新聞報導的留言區（120 則）儲存為一個 HTML","text":"一開始只顯示 20 則留言，往下捲動才會繼續載入。使用「僅目前頁面」儲存。透過原網頁與儲存後 HTML 的比較圖，可以確認 120 則留言和回覆都在檔案裡。"}],"limits":{"h":"會儲存的內容與可能無法儲存的內容","keep":["捲動時載入的留言和回覆","作者名稱、日期和按讚數"],"lose":["需要登入才看得到的留言","影片檔案本身","部分網站上一直收合的回覆"]},"intro":"這是用 Grab All Files 實際儲存本站上一個虛構網頁得到的檔案。所用建置為包含「文章內文遺失」問題修正的開發版，在 Firefox 中載入後，依免費版的設定儲存。同時列出了所用設定和檔案的雜湊值。"}}};
+  var GUIDE_SAMPLES = {"download-all-pdfs":{"ja":{"primary":"無料でPDF保存を試す","secondary":"実際に保存したPDFセットを見る","href":"/samples/ja/pdf-set/","note":"無料プラン：1回の保存で10件まで。Pro版（$19.99・買い切り）は件数の上限なしで1回に保存できます。見つかる範囲はページの作りとアクセス権限によって変わります。","items":[{"plan":"free","href":"/samples/ja/pdf-set/","title":"架空の町の資料ページから保存したPDF 8件","text":"スキャンで見つかった10件から、種類の絞り込みでPDFだけを選び、1回で保存しました。保存名・件数・作成条件を確認できます。"},{"plan":"pro","href":"/samples/ja/pdf-archive/","title":"架空の町の議事録保管庫から、PDF 24件を1回で保存","text":"2年分・毎月の議事録（PDF 24件）を全部選び、1回で保存しました。無料プランなら10件ずつ3回に分ける量です。保存名・件数・保存直前の画面を確認できます。"}]},"en":{"primary":"Try saving PDFs for free","secondary":"See a real saved PDF set","href":"/samples/en/pdf-set/","note":"Free: up to 10 files per download. Pro ($19.99 one-time) saves them all in one run. What can be found depends on the page and your access.","items":[{"plan":"free","href":"/samples/en/pdf-set/","title":"8 PDFs saved from a fictional town documents page","text":"Of the 10 files the scan found, the type filter kept only the PDFs, saved in one run. See the file names, count and settings used."},{"plan":"pro","href":"/samples/en/pdf-archive/","title":"24 PDFs saved in one run from a fictional council minutes archive","text":"Two years of monthly minutes (24 PDFs), all selected and saved in one run. On Free this takes three runs of up to 10. See the file names, count and the screen just before saving."}]},"nearby":{"download-files-from-webpage":{"ja":"PDF以外のファイル（Office・画像・ZIPなど）もまとめて保存したいとき","en":"Office files, images, ZIPs and other file types as well","es":"También archivos de Office, imágenes, ZIP y otros tipos","fr":"Aussi des fichiers Office, des images, des ZIP et d’autres types","de":"Auch Office-Dateien, Bilder, ZIPs und andere Dateitypen","it":"Anche file Office, immagini, ZIP e altri tipi di file","ko":"PDF 말고도 Office 파일·이미지·ZIP 등을 함께 저장하고 싶을 때","pt_BR":"Também arquivos do Office, imagens, ZIPs e outros tipos","zh_CN":"除 PDF 外，还想一起保存 Office 文件、图片、ZIP 等","zh_TW":"除了 PDF，也想一起儲存 Office 檔案、圖片、ZIP 等"},"rename-and-organize-bulk-pdf-downloads":{"ja":"保存したPDFの名前やフォルダを整えたい場合","en":"Tidier file names and folders for saved PDFs","es":"Nombres y carpetas más ordenados para los PDF guardados","fr":"Des noms et des dossiers plus clairs pour les PDF enregistrés","de":"Übersichtlichere Dateinamen und Ordner für gespeicherte PDFs","it":"Nomi e cartelle più ordinati per i PDF salvati","ko":"저장한 PDF의 이름과 폴더를 정리하고 싶을 때","pt_BR":"Nomes e pastas mais organizados para os PDFs salvos","zh_CN":"想整理已保存 PDF 的文件名和文件夹","zh_TW":"想整理已儲存 PDF 的檔名與資料夾"},"merge-pdfs-locally":{"ja":"選んだPDFを1つのPDFにまとめたいとき（通常の保存とは別の操作です）","en":"Chosen PDFs combined into one PDF (a separate action from saving)","es":"Unir los PDF elegidos en un solo PDF (una acción aparte del guardado)","fr":"Fusionner les PDF choisis en un seul PDF (une action distincte de l’enregistrement)","de":"Ausgewählte PDFs zu einer PDF zusammenführen (getrennt vom Speichern)","it":"Unire i PDF scelti in un unico PDF (un’azione separata dal salvataggio)","ko":"고른 PDF를 하나의 PDF로 합치고 싶을 때 (일반 저장과는 별도 작업)","pt_BR":"Juntar os PDFs escolhidos em um só PDF (uma ação separada do salvamento)","zh_CN":"想把选中的 PDF 合并为一个 PDF（与普通保存是不同的操作）","zh_TW":"想把選取的 PDF 合併為一個 PDF（與一般儲存是不同的操作）"}},"es":{"primary":"Prueba gratis a guardar PDF","secondary":"Ver un conjunto real de PDF guardados","href":"/samples/es/pdf-set/","note":"Gratis: hasta 10 archivos por descarga. Pro ($19.99, pago único) los guarda todos de una vez. Lo que se encuentra depende de la página y de tus permisos de acceso.","items":[{"plan":"free","href":"/samples/es/pdf-set/","title":"8 PDF guardados de una página ficticia de documentos municipales","text":"De los 10 archivos que encontró el escaneo, el filtro por tipo dejó solo los PDF, guardados de una vez. Puedes ver los nombres, el número de archivos y los ajustes usados."},{"plan":"pro","href":"/samples/es/pdf-archive/","title":"24 PDF guardados de una vez desde un archivo ficticio de actas municipales","text":"Dos años de actas mensuales (24 PDF), todos seleccionados y guardados de una vez. Con el plan gratuito serían tres descargas de 10 como máximo. Puedes ver los nombres, el número de archivos y la pantalla justo antes de guardar."}]},"fr":{"primary":"Essayer gratuitement l’enregistrement de PDF","secondary":"Voir un vrai lot de PDF enregistrés","href":"/samples/fr/pdf-set/","note":"Gratuit : jusqu’à 10 fichiers par téléchargement. Pro (19,99 $, achat unique) les enregistre tous en une fois. Ce qui est trouvé dépend de la page et de vos droits d’accès.","items":[{"plan":"free","href":"/samples/fr/pdf-set/","title":"8 PDF enregistrés depuis une page fictive de documents municipaux","text":"Sur les 10 fichiers trouvés par l’analyse, le filtre par type n’a gardé que les PDF, enregistrés en une fois. Vous pouvez voir les noms, le nombre de fichiers et les réglages utilisés."},{"plan":"pro","href":"/samples/fr/pdf-archive/","title":"24 PDF enregistrés en une fois depuis des archives fictives de procès-verbaux","text":"Deux ans de procès-verbaux mensuels (24 PDF), tous sélectionnés et enregistrés en une fois. En version gratuite, il faudrait trois téléchargements de 10 au plus. Vous pouvez voir les noms, le nombre de fichiers et l’écran juste avant l’enregistrement."}]},"de":{"primary":"PDFs kostenlos speichern","secondary":"Echte gespeicherte PDFs ansehen","href":"/samples/de/pdf-set/","note":"Kostenlos: bis zu 10 Dateien pro Download. Pro (19,99 $, einmalig) speichert alle auf einmal. Was gefunden wird, hängt von der Seite und Ihren Zugriffsrechten ab.","items":[{"plan":"free","href":"/samples/de/pdf-set/","title":"8 PDFs von einer erfundenen Seite mit Gemeindedokumenten","text":"Von den 10 gefundenen Dateien hat der Typfilter nur die PDFs übrig gelassen, die dann auf einmal gespeichert wurden. Dateinamen, Anzahl und Einstellungen sind zu sehen."},{"plan":"pro","href":"/samples/de/pdf-archive/","title":"24 PDFs auf einmal aus einem erfundenen Archiv mit Ratsprotokollen","text":"Zwei Jahre monatliche Protokolle (24 PDFs), alle ausgewählt und auf einmal gespeichert. In der kostenlosen Version wären das drei Downloads mit höchstens 10 Dateien. Dateinamen, Anzahl und der Bildschirm kurz vor dem Speichern sind zu sehen."}]},"it":{"primary":"Prova gratis a salvare i PDF","secondary":"Guarda un vero gruppo di PDF salvati","href":"/samples/it/pdf-set/","note":"Gratis: fino a 10 file per download. Pro ($19.99, una tantum) li salva tutti in una volta. Cosa si trova dipende dalla pagina e dai tuoi permessi di accesso.","items":[{"plan":"free","href":"/samples/it/pdf-set/","title":"8 PDF salvati da una pagina di fantasia con documenti comunali","text":"Dei 10 file trovati dalla scansione, il filtro per tipo ha tenuto solo i PDF, salvati in una volta. Puoi vedere i nomi, il numero di file e le impostazioni usate."},{"plan":"pro","href":"/samples/it/pdf-archive/","title":"24 PDF salvati in una volta da un archivio di fantasia di verbali comunali","text":"Due anni di verbali mensili (24 PDF), tutti selezionati e salvati in una volta. Con la versione gratuita servirebbero tre download da massimo 10. Puoi vedere i nomi, il numero di file e la schermata subito prima del salvataggio."}]},"ko":{"primary":"무료로 PDF 저장해 보기","secondary":"실제로 저장한 PDF 보기","href":"/samples/ko/pdf-set/","note":"무료: 다운로드 1회에 10개까지. Pro($19.99, 1회 결제)는 한 번에 모두 저장합니다. 찾을 수 있는 범위는 페이지 구조와 접근 권한에 따라 달라집니다.","items":[{"plan":"free","href":"/samples/ko/pdf-set/","title":"가상의 마을 자료 페이지에서 저장한 PDF 8개","text":"스캔으로 찾은 10개 파일 중 종류 필터로 PDF만 골라 한 번에 저장했습니다. 파일 이름, 개수, 사용한 설정을 확인할 수 있습니다."},{"plan":"pro","href":"/samples/ko/pdf-archive/","title":"가상의 의회 회의록 보관함에서 PDF 24개를 한 번에 저장","text":"2년 치 월별 회의록(PDF 24개)을 모두 골라 한 번에 저장했습니다. 무료라면 10개씩 세 번 나눠야 하는 양입니다. 파일 이름, 개수, 저장 직전 화면을 확인할 수 있습니다."}]},"pt_BR":{"primary":"Experimente salvar PDFs de graça","secondary":"Ver um conjunto real de PDFs salvos","href":"/samples/pt_BR/pdf-set/","note":"Grátis: até 10 arquivos por download. O Pro ($19.99, compra única) salva todos de uma vez. O que é encontrado depende da página e das suas permissões de acesso.","items":[{"plan":"free","href":"/samples/pt_BR/pdf-set/","title":"8 PDFs salvos de uma página fictícia de documentos da prefeitura","text":"Dos 10 arquivos encontrados na varredura, o filtro por tipo deixou só os PDFs, salvos de uma vez. Dá para ver os nomes, a quantidade e as configurações usadas."},{"plan":"pro","href":"/samples/pt_BR/pdf-archive/","title":"24 PDFs salvos de uma vez de um arquivo fictício de atas da câmara","text":"Dois anos de atas mensais (24 PDFs), todas selecionadas e salvas de uma vez. Na versão gratuita seriam três downloads de até 10. Dá para ver os nomes, a quantidade e a tela logo antes de salvar."}]},"zh_CN":{"primary":"免费试用 PDF 保存","secondary":"查看实际保存的 PDF","href":"/samples/zh_CN/pdf-set/","note":"免费版：每次下载最多 10 个文件。Pro（$19.99，一次性购买）可一次全部保存。能找到哪些文件取决于网页结构和您的访问权限。","items":[{"plan":"free","href":"/samples/zh_CN/pdf-set/","title":"从虚构的镇政府资料页面保存的 8 个 PDF","text":"扫描找到 10 个文件，用类型筛选只保留 PDF，一次保存。可以查看文件名、数量和所用设置。"},{"plan":"pro","href":"/samples/zh_CN/pdf-archive/","title":"从虚构的议会会议记录库一次保存 24 个 PDF","text":"两年的每月会议记录（24 个 PDF）全部选中，一次保存。免费版需要分 3 次、每次最多 10 个。可以查看文件名、数量和保存前的界面。"}]},"zh_TW":{"primary":"免費試用 PDF 儲存","secondary":"查看實際儲存的 PDF","href":"/samples/zh_TW/pdf-set/","note":"免費版：每次下載最多 10 個檔案。Pro（$19.99，一次購買）可一次全部儲存。能找到哪些檔案取決於網頁結構與您的存取權限。","items":[{"plan":"free","href":"/samples/zh_TW/pdf-set/","title":"從虛構的鎮公所資料頁面儲存的 8 個 PDF","text":"掃描找到 10 個檔案，用類型篩選只保留 PDF，一次儲存。可以查看檔名、數量與所用設定。"},{"plan":"pro","href":"/samples/zh_TW/pdf-archive/","title":"從虛構的議會會議紀錄庫一次儲存 24 個 PDF","text":"兩年的每月會議紀錄（24 個 PDF）全部選取，一次儲存。免費版需要分 3 次、每次最多 10 個。可以查看檔名、數量與儲存前的畫面。"}]}},"combine-web-pages-into-one-html":{"ja":{"primary":"無料で1ページ保存を試す","secondary":"複数ページの完成HTMLを開く","href":"/samples/ja/manual-combined/","note":"無料プラン：1回1ページ。複数ページを1つのHTMLにまとめるのはPro版（$19.99・買い切り）です。","items":[{"plan":"free","href":"/samples/ja/manual-page/","title":"架空の手順書の1章を、1ページのHTMLに保存","text":"無料プランで保存した1ページの実物です。表・番号付きの手順・図が保存されています。複数ページを結合したものではありません。"},{"plan":"pro","href":"/samples/ja/manual-combined/","title":"架空の手順書4ページを、目次・検索つきの1つのHTMLに","text":"目次ページと3つの章を1つにまとめた実物です。目次から各章へ移動でき、検索欄で文書全体を探せます。章どうしのリンクはファイルの中で移動します。"}]},"en":{"primary":"Try saving one page for free","secondary":"Open a real multi-page HTML file","href":"/samples/en/manual-combined/","note":"Free: one page per run. Combining several pages into one HTML file is Pro ($19.99 one-time).","items":[{"plan":"free","href":"/samples/en/manual-page/","title":"One chapter of a fictional handbook, saved as one HTML page","text":"A real one-page file saved with Free, with its table, numbered steps and figure. It is not a multi-page combination."},{"plan":"pro","href":"/samples/en/manual-combined/","title":"Four pages of a fictional handbook in one HTML file with contents and search","text":"The real combined file: the contents page and three chapters. The contents jump to each chapter, the search box searches the whole document, and links between chapters move inside the file."}]},"nearby":{"save-online-manuals-and-knowledge-pages":{"ja":"章に分かれたマニュアルを、研修や日常の参照用に保存するとき","en":"A multi-chapter manual kept for training or daily reference","es":"Un manual de varios capítulos para formación o consulta diaria","fr":"Un manuel en plusieurs chapitres pour la formation ou la consultation au quotidien","de":"Ein Handbuch mit mehreren Kapiteln für Schulung oder Nachschlagen","it":"Un manuale in più capitoli per la formazione o la consultazione quotidiana","ko":"교육이나 업무 참고용으로 여러 장짜리 매뉴얼을 보관할 때","pt_BR":"Um manual com vários capítulos para treinamento ou consulta no dia a dia","zh_CN":"想保存多章节手册，用于培训或日常查阅","zh_TW":"想保存多章節手冊，用於訓練或日常查閱"},"save-web-pages-with-original-design":{"ja":"文字より、サイトのレイアウトや配色を残したい場合","en":"Pages where layout and colors matter more than the text","es":"Páginas en las que importan más el diseño y los colores que el texto","fr":"Des pages où la mise en page et les couleurs comptent plus que le texte","de":"Seiten, bei denen Layout und Farben wichtiger sind als der Text","it":"Pagine in cui layout e colori contano più del testo","ko":"글보다 레이아웃과 색이 중요한 페이지","pt_BR":"Páginas em que o layout e as cores importam mais que o texto","zh_CN":"布局和配色比文字更重要的网页","zh_TW":"版面和配色比文字更重要的網頁"},"combine-local-html-files-into-one":{"ja":"パソコンに保存済みのHTMLファイルを1つにまとめたい場合","en":"When the HTML files are already on your computer","es":"Cuando los archivos HTML ya están en tu equipo","fr":"Quand les fichiers HTML sont déjà sur votre ordinateur","de":"Wenn die HTML-Dateien schon auf Ihrem Computer liegen","it":"Quando i file HTML sono già sul tuo computer","ko":"HTML 파일이 이미 내 컴퓨터에 있을 때","pt_BR":"Quando os arquivos HTML já estão no seu computador","zh_CN":"HTML 文件已经在您的电脑上时","zh_TW":"HTML 檔案已經在您的電腦上時"}},"es":{"primary":"Prueba gratis a guardar una página","secondary":"Abrir un HTML real con varias páginas","href":"/samples/es/manual-combined/","note":"Gratis: una página por vez. Combinar varias páginas en un solo HTML es una función Pro ($19.99, pago único).","items":[{"plan":"free","href":"/samples/es/manual-page/","title":"Un capítulo de un manual ficticio, guardado como una página HTML","text":"Un archivo real de una página guardado con el plan gratuito, con su tabla, sus pasos numerados y su figura. No es una combinación de varias páginas."},{"plan":"pro","href":"/samples/es/manual-combined/","title":"Cuatro páginas de un manual ficticio en un solo HTML con índice y búsqueda","text":"El archivo combinado real: la página de índice y tres capítulos. El índice lleva a cada capítulo, el cuadro de búsqueda busca en todo el documento y los enlaces entre capítulos se mueven dentro del archivo."}]},"fr":{"primary":"Essayer gratuitement avec une page","secondary":"Ouvrir un vrai HTML de plusieurs pages","href":"/samples/fr/manual-combined/","note":"Gratuit : une page par passage. Fusionner plusieurs pages en un seul HTML est une fonction Pro (19,99 $, achat unique).","items":[{"plan":"free","href":"/samples/fr/manual-page/","title":"Un chapitre d’un manuel fictif, enregistré en une page HTML","text":"Un vrai fichier d’une page enregistré avec la version gratuite, avec son tableau, ses étapes numérotées et sa figure. Ce n’est pas une fusion de plusieurs pages."},{"plan":"pro","href":"/samples/fr/manual-combined/","title":"Quatre pages d’un manuel fictif dans un seul HTML avec sommaire et recherche","text":"Le vrai fichier fusionné : la page de sommaire et trois chapitres. Le sommaire mène à chaque chapitre, le champ de recherche cherche dans tout le document et les liens entre chapitres restent dans le fichier."}]},"de":{"primary":"Eine Seite kostenlos speichern","secondary":"Eine echte HTML-Datei mit mehreren Seiten öffnen","href":"/samples/de/manual-combined/","note":"Kostenlos: eine Seite pro Durchgang. Mehrere Seiten zu einer HTML-Datei zusammenführen ist eine Pro-Funktion (19,99 $, einmalig).","items":[{"plan":"free","href":"/samples/de/manual-page/","title":"Ein Kapitel eines erfundenen Handbuchs als eine HTML-Seite","text":"Eine echte einseitige Datei aus der kostenlosen Version, mit Tabelle, nummerierten Schritten und Abbildung. Keine Zusammenführung mehrerer Seiten."},{"plan":"pro","href":"/samples/de/manual-combined/","title":"Vier Seiten eines erfundenen Handbuchs in einer HTML-Datei mit Inhaltsverzeichnis und Suche","text":"Die echte zusammengeführte Datei: die Inhaltsseite und drei Kapitel. Das Inhaltsverzeichnis springt zu jedem Kapitel, das Suchfeld durchsucht das ganze Dokument, und Links zwischen Kapiteln bleiben in der Datei."}]},"it":{"primary":"Prova gratis a salvare una pagina","secondary":"Apri un vero HTML con più pagine","href":"/samples/it/manual-combined/","note":"Gratis: una pagina per volta. Unire più pagine in un solo HTML è una funzione Pro ($19.99, una tantum).","items":[{"plan":"free","href":"/samples/it/manual-page/","title":"Un capitolo di un manuale di fantasia, salvato come una pagina HTML","text":"Un vero file di una pagina salvato con la versione gratuita, con tabella, passaggi numerati e figura. Non è un’unione di più pagine."},{"plan":"pro","href":"/samples/it/manual-combined/","title":"Quattro pagine di un manuale di fantasia in un solo HTML con indice e ricerca","text":"Il vero file unito: la pagina indice e tre capitoli. L’indice porta a ogni capitolo, la casella di ricerca cerca in tutto il documento e i link tra capitoli restano all’interno del file."}]},"ko":{"primary":"무료로 한 페이지 저장해 보기","secondary":"여러 페이지를 합친 실제 HTML 열기","href":"/samples/ko/manual-combined/","note":"무료: 1회에 한 페이지. 여러 페이지를 HTML 하나로 합치는 것은 Pro($19.99, 1회 결제) 기능입니다.","items":[{"plan":"free","href":"/samples/ko/manual-page/","title":"가상 매뉴얼의 한 장을 HTML 한 페이지로 저장","text":"무료로 저장한 실제 한 페이지 파일입니다. 표, 번호 매긴 절차, 그림이 들어 있습니다. 여러 페이지를 합친 파일은 아닙니다."},{"plan":"pro","href":"/samples/ko/manual-combined/","title":"가상 매뉴얼 4페이지를 목차·검색이 있는 HTML 하나로","text":"실제로 합친 파일입니다. 목차 페이지와 3개 장이 들어 있습니다. 목차에서 각 장으로 이동하고, 검색창으로 문서 전체를 찾을 수 있으며, 장 사이의 링크는 파일 안에서 이동합니다."}]},"pt_BR":{"primary":"Experimente salvar uma página de graça","secondary":"Abrir um HTML real com várias páginas","href":"/samples/pt_BR/manual-combined/","note":"Grátis: uma página por vez. Juntar várias páginas em um só HTML é um recurso do Pro ($19.99, compra única).","items":[{"plan":"free","href":"/samples/pt_BR/manual-page/","title":"Um capítulo de um manual fictício, salvo como uma página HTML","text":"Um arquivo real de uma página salvo com a versão gratuita, com tabela, passos numerados e figura. Não é uma junção de várias páginas."},{"plan":"pro","href":"/samples/pt_BR/manual-combined/","title":"Quatro páginas de um manual fictício em um só HTML com sumário e busca","text":"O arquivo combinado real: a página de sumário e três capítulos. O sumário leva a cada capítulo, a caixa de busca procura no documento inteiro e os links entre capítulos navegam dentro do arquivo."}]},"zh_CN":{"primary":"免费试试保存一个网页","secondary":"打开实际合并的多页 HTML","href":"/samples/zh_CN/manual-combined/","note":"免费版：每次一个网页。把多个网页合并为一个 HTML 是 Pro（$19.99，一次性购买）的功能。","items":[{"plan":"free","href":"/samples/zh_CN/manual-page/","title":"把虚构手册的一章保存为一个 HTML 网页","text":"用免费版实际保存的单页文件，包含表格、编号步骤和插图。这不是多页合并的结果。"},{"plan":"pro","href":"/samples/zh_CN/manual-combined/","title":"把虚构手册的 4 个网页合并为一个带目录和搜索的 HTML","text":"实际合并后的文件：目录页和 3 个章节。可从目录跳到各章节，用搜索框搜索整个文档，章节之间的链接在文件内跳转。"}]},"zh_TW":{"primary":"免費試試儲存一個網頁","secondary":"開啟實際合併的多頁 HTML","href":"/samples/zh_TW/manual-combined/","note":"免費版：每次一個網頁。把多個網頁合併為一個 HTML 是 Pro（$19.99，一次購買）的功能。","items":[{"plan":"free","href":"/samples/zh_TW/manual-page/","title":"把虛構手冊的一章儲存為一個 HTML 網頁","text":"用免費版實際儲存的單頁檔案，包含表格、編號步驟和插圖。這不是多頁合併的結果。"},{"plan":"pro","href":"/samples/zh_TW/manual-combined/","title":"把虛構手冊的 4 個網頁合併為一個附目錄和搜尋的 HTML","text":"實際合併後的檔案：目錄頁和 3 個章節。可從目錄跳到各章節，用搜尋框搜尋整份文件，章節之間的連結在檔案內跳轉。"}]}},"save-online-manuals-and-knowledge-pages":{"ja":{"primary":"無料で1章の保存を試す","secondary":"完成したマニュアル資料集を見る","href":"/samples/ja/manual-combined/","note":"無料プラン：1回1ページ。複数の章を1つにまとめるのはPro版です。PDFの資料はファイルの一括保存で別に保存します。","items":[{"plan":"free","href":"/samples/ja/manual-page/","title":"架空の手順書の第1章を保存したHTML","text":"見出し・表・番号付きの手順・図・次の章へのリンクが、読みやすい形で保存されています。サイトのメニューは「読みやすく整える」で省かれます。"},{"plan":"pro","href":"/samples/ja/manual-combined/","title":"架空の手順書4ページを、目次・検索つきの1つのHTMLに","text":"目次ページと3つの章を1つにまとめた実物です。目次から各章へ移動でき、検索欄で文書全体を探せます。章どうしのリンクはファイルの中で移動します。"}]},"en":{"primary":"Try saving one chapter for free","secondary":"See a finished manual collection","href":"/samples/en/manual-combined/","note":"Free: one page per run. Combining several chapters into one file is Pro. PDF documents are saved separately with the file download.","items":[{"plan":"free","href":"/samples/en/manual-page/","title":"Chapter 1 of a fictional handbook, saved as HTML","text":"Headings, the table, numbered steps, the figure and the link to the next chapter are saved in an easy-to-read layout. “Easy to read” leaves out the site menu."},{"plan":"pro","href":"/samples/en/manual-combined/","title":"Four pages of a fictional handbook in one HTML file with contents and search","text":"The real combined file: the contents page and three chapters. The contents jump to each chapter, the search box searches the whole document, and links between chapters move inside the file."}]},"nearby":{"combine-web-pages-into-one-html":{"ja":"マニュアル以外の関連ページも1つのHTMLにまとめるとき","en":"Related pages combined when they are not a manual","es":"Páginas relacionadas que no son un manual, reunidas en una","fr":"Des pages liées qui ne forment pas un manuel, réunies en une","de":"Zusammengehörige Seiten, die kein Handbuch sind","it":"Pagine collegate che non sono un manuale, riunite in una","ko":"매뉴얼이 아닌 관련 페이지를 하나로 합칠 때","pt_BR":"Páginas relacionadas que não são um manual, reunidas em uma","zh_CN":"想合并的相关网页不是手册时","zh_TW":"想合併的相關網頁不是手冊時"},"internal-portal-downloads":{"ja":"ポータルに置かれたPDFやOffice資料を、ファイルのまま保存したい場合","en":"A portal that holds PDFs and Office files you want kept as files","es":"Un portal con PDF y archivos de Office que quieres guardar como archivos","fr":"Un portail avec des PDF et des fichiers Office à garder en tant que fichiers","de":"Ein Portal mit PDFs und Office-Dateien, die als Dateien bleiben sollen","it":"Un portale con PDF e file Office da tenere come file","ko":"PDF와 Office 파일을 파일 그대로 보관하고 싶은 포털","pt_BR":"Um portal com PDFs e arquivos do Office que você quer guardar como arquivos","zh_CN":"门户网站里的 PDF 和 Office 文件想按文件保存","zh_TW":"入口網站裡的 PDF 和 Office 檔案想按檔案儲存"},"save-web-pages-as-markdown":{"ja":"章の本文をMarkdownのノートとして使いたいとき","en":"Chapter text saved as Markdown notes","es":"El texto de los capítulos guardado como notas en Markdown","fr":"Le texte des chapitres enregistré en notes Markdown","de":"Kapiteltext als Markdown-Notizen speichern","it":"Il testo dei capitoli salvato come note in Markdown","ko":"각 장의 본문을 Markdown 메모로 저장할 때","pt_BR":"O texto dos capítulos salvo como notas em Markdown","zh_CN":"把章节內文保存为 Markdown 笔记","zh_TW":"把章節內文儲存為 Markdown 筆記"}},"es":{"primary":"Prueba gratis a guardar un capítulo","secondary":"Ver un manual ya reunido","href":"/samples/es/manual-combined/","note":"Gratis: una página por vez. Reunir varios capítulos en un solo archivo es una función Pro. Los documentos PDF se guardan aparte con la descarga de archivos.","items":[{"plan":"free","href":"/samples/es/manual-page/","title":"El capítulo 1 de un manual ficticio, guardado como HTML","text":"Los títulos, la tabla, los pasos numerados, la figura y el enlace al capítulo siguiente se guardan con un diseño fácil de leer. «Fácil de leer» deja fuera el menú del sitio."},{"plan":"pro","href":"/samples/es/manual-combined/","title":"Cuatro páginas de un manual ficticio en un solo HTML con índice y búsqueda","text":"El archivo combinado real: la página de índice y tres capítulos. El índice lleva a cada capítulo, el cuadro de búsqueda busca en todo el documento y los enlaces entre capítulos se mueven dentro del archivo."}]},"fr":{"primary":"Essayer gratuitement avec un chapitre","secondary":"Voir un manuel déjà réuni","href":"/samples/fr/manual-combined/","note":"Gratuit : une page par passage. Réunir plusieurs chapitres dans un seul fichier est une fonction Pro. Les documents PDF s’enregistrent à part avec le téléchargement de fichiers.","items":[{"plan":"free","href":"/samples/fr/manual-page/","title":"Le chapitre 1 d’un manuel fictif, enregistré en HTML","text":"Les titres, le tableau, les étapes numérotées, la figure et le lien vers le chapitre suivant sont enregistrés dans une mise en page facile à lire. « Facile à lire » laisse de côté le menu du site."},{"plan":"pro","href":"/samples/fr/manual-combined/","title":"Quatre pages d’un manuel fictif dans un seul HTML avec sommaire et recherche","text":"Le vrai fichier fusionné : la page de sommaire et trois chapitres. Le sommaire mène à chaque chapitre, le champ de recherche cherche dans tout le document et les liens entre chapitres restent dans le fichier."}]},"de":{"primary":"Ein Kapitel kostenlos speichern","secondary":"Ein fertig gesammeltes Handbuch ansehen","href":"/samples/de/manual-combined/","note":"Kostenlos: eine Seite pro Durchgang. Mehrere Kapitel in einer Datei zusammenzuführen ist eine Pro-Funktion. PDF-Dokumente werden getrennt mit dem Datei-Download gespeichert.","items":[{"plan":"free","href":"/samples/de/manual-page/","title":"Kapitel 1 eines erfundenen Handbuchs als HTML","text":"Überschriften, Tabelle, nummerierte Schritte, Abbildung und der Link zum nächsten Kapitel werden in einem gut lesbaren Layout gespeichert. „Gut lesbar“ lässt das Menü der Website weg."},{"plan":"pro","href":"/samples/de/manual-combined/","title":"Vier Seiten eines erfundenen Handbuchs in einer HTML-Datei mit Inhaltsverzeichnis und Suche","text":"Die echte zusammengeführte Datei: die Inhaltsseite und drei Kapitel. Das Inhaltsverzeichnis springt zu jedem Kapitel, das Suchfeld durchsucht das ganze Dokument, und Links zwischen Kapiteln bleiben in der Datei."}]},"it":{"primary":"Prova gratis a salvare un capitolo","secondary":"Guarda un manuale già raccolto","href":"/samples/it/manual-combined/","note":"Gratis: una pagina per volta. Riunire più capitoli in un solo file è una funzione Pro. I documenti PDF si salvano a parte con il download dei file.","items":[{"plan":"free","href":"/samples/it/manual-page/","title":"Il capitolo 1 di un manuale di fantasia, salvato in HTML","text":"Titoli, tabella, passaggi numerati, figura e link al capitolo successivo vengono salvati in un layout facile da leggere. «Facile da leggere» lascia fuori il menu del sito."},{"plan":"pro","href":"/samples/it/manual-combined/","title":"Quattro pagine di un manuale di fantasia in un solo HTML con indice e ricerca","text":"Il vero file unito: la pagina indice e tre capitoli. L’indice porta a ogni capitolo, la casella di ricerca cerca in tutto il documento e i link tra capitoli restano all’interno del file."}]},"ko":{"primary":"무료로 한 장 저장해 보기","secondary":"완성된 매뉴얼 모음 보기","href":"/samples/ko/manual-combined/","note":"무료: 1회에 한 페이지. 여러 장을 파일 하나로 합치는 것은 Pro 기능입니다. PDF 문서는 파일 다운로드로 따로 저장합니다.","items":[{"plan":"free","href":"/samples/ko/manual-page/","title":"가상 매뉴얼 1장을 HTML로 저장","text":"제목, 표, 번호 매긴 절차, 그림, 다음 장으로 가는 링크가 읽기 쉬운 형태로 저장됩니다. “읽기 쉽게 정리”는 사이트 메뉴를 빼고 저장합니다."},{"plan":"pro","href":"/samples/ko/manual-combined/","title":"가상 매뉴얼 4페이지를 목차·검색이 있는 HTML 하나로","text":"실제로 합친 파일입니다. 목차 페이지와 3개 장이 들어 있습니다. 목차에서 각 장으로 이동하고, 검색창으로 문서 전체를 찾을 수 있으며, 장 사이의 링크는 파일 안에서 이동합니다."}]},"pt_BR":{"primary":"Experimente salvar um capítulo de graça","secondary":"Ver um manual já reunido","href":"/samples/pt_BR/manual-combined/","note":"Grátis: uma página por vez. Reunir vários capítulos em um só arquivo é um recurso do Pro. Documentos PDF são salvos à parte com o download de arquivos.","items":[{"plan":"free","href":"/samples/pt_BR/manual-page/","title":"O capítulo 1 de um manual fictício, salvo em HTML","text":"Títulos, tabela, passos numerados, figura e o link para o próximo capítulo são salvos em um layout fácil de ler. “Fácil de ler” deixa de fora o menu do site."},{"plan":"pro","href":"/samples/pt_BR/manual-combined/","title":"Quatro páginas de um manual fictício em um só HTML com sumário e busca","text":"O arquivo combinado real: a página de sumário e três capítulos. O sumário leva a cada capítulo, a caixa de busca procura no documento inteiro e os links entre capítulos navegam dentro do arquivo."}]},"zh_CN":{"primary":"免费试试保存一章","secondary":"查看已整理好的手册","href":"/samples/zh_CN/manual-combined/","note":"免费版：每次一个网页。把多个章节合并为一个文件是 Pro 的功能。PDF 文档用文件下载另行保存。","items":[{"plan":"free","href":"/samples/zh_CN/manual-page/","title":"把虚构手册的第 1 章保存为 HTML","text":"标题、表格、编号步骤、插图和指向下一章的链接都以易读的版式保存。“整理为易读格式”会去掉网站的菜单。"},{"plan":"pro","href":"/samples/zh_CN/manual-combined/","title":"把虚构手册的 4 个网页合并为一个带目录和搜索的 HTML","text":"实际合并后的文件：目录页和 3 个章节。可从目录跳到各章节，用搜索框搜索整个文档，章节之间的链接在文件内跳转。"}]},"zh_TW":{"primary":"免費試試儲存一章","secondary":"查看已整理好的手冊","href":"/samples/zh_TW/manual-combined/","note":"免費版：每次一個網頁。把多個章節合併為一個檔案是 Pro 的功能。PDF 文件用檔案下載另行儲存。","items":[{"plan":"free","href":"/samples/zh_TW/manual-page/","title":"把虛構手冊的第 1 章儲存為 HTML","text":"標題、表格、編號步驟、插圖和前往下一章的連結都以易讀的版面儲存。「整理為易讀格式」會去掉網站的選單。"},{"plan":"pro","href":"/samples/zh_TW/manual-combined/","title":"把虛構手冊的 4 個網頁合併為一個附目錄和搜尋的 HTML","text":"實際合併後的檔案：目錄頁和 3 個章節。可從目錄跳到各章節，用搜尋框搜尋整份文件，章節之間的連結在檔案內跳轉。"}]}},"save-web-pages-with-original-design":{"ja":{"primary":"無料で1ページの見た目を保存する","secondary":"元ページと保存後HTMLを見比べる","href":"/samples/ja/original-look/","note":"無料プラン：1回1ページ。複数ページを1つのHTMLにまとめるのはPro版（$19.99・買い切り）です。動画・地図・ログインが必要な画面など、動きのある部分は保存後に動かないことがあります。","items":[{"plan":"free","href":"/samples/ja/original-look/","title":"架空のイベントページを「元の見た目のまま」保存","text":"同じ画面幅で撮った元ページと保存後のHTMLを並べています。「そのページのまま」で保存した単体のHTMLなので、目次や検索の画面は付きません（取得元のアドレスと日時はHTML冒頭のコメントに入っています）。画像はファイルの中に取り込み、オフラインでも表示できます。"},{"plan":"pro","href":"/samples/ja/original-combined/","title":"架空のイベントサイト3ページを、元の見た目のまま目次・検索付きの1つのHTMLに","text":"「目次・検索付きHTML」でまとめた実物です。各ページは元のデザインのまま枠に入り、枠の上に取得元のアドレスと取得日時が出ます。目次から各ページへ移動でき、検索欄で3ページ全体を探せます。"}],"limits":{"h":"残るものと、残らないことがあるもの","keep":["レイアウト・配色・文字の大きさ","画像（「オフライン保存」を選んだ場合）","取得できたフォント"],"lose":["元サイトのスクリプトの動き（保存時に取り除かれます）","動画・地図・ログインが必要な画面","フォームの送信や検索など、サーバーとやり取りする機能"]}},"en":{"primary":"Save one page’s look for free","secondary":"Compare the source page and the saved HTML","href":"/samples/en/original-look/","note":"Free: one page per run. Combining several pages into one HTML file is Pro ($19.99 one-time). Videos, maps, sign-in screens and other interactive parts may not work in the saved file.","items":[{"plan":"free","href":"/samples/en/original-look/","title":"A fictional event page saved with “Keep the original look”","text":"The source page and the saved HTML, shot at the same window width, side by side. It was saved with “The page as it is”, so it is a single HTML file with no contents or search panel (the source address and time are in a comment at the top of the HTML). The images are stored in the file, so it displays offline."},{"plan":"pro","href":"/samples/en/original-combined/","title":"Three pages of a fictional event site in one HTML file, original look, with contents and search","text":"The real file saved with “HTML with contents and search”. Each page keeps its original design inside a frame, with the source address and capture time above it. The contents jump to each page, and the search box searches all three."}],"limits":{"h":"What is kept, and what may not be","keep":["Layout, colors and text sizes","Images (when stored in the file)","Fonts that could be fetched"],"lose":["The site’s own scripts (removed when saving)","Videos, maps and screens that need sign-in","Form submission, site search and anything that talks to the server"]}},"nearby":{"combine-web-pages-into-one-html":{"ja":"複数のページを目次・検索つきの1つのHTMLにまとめるとき","en":"Several pages in one file with contents and search","es":"Varias páginas en un solo archivo con índice y búsqueda","fr":"Plusieurs pages dans un seul fichier avec sommaire et recherche","de":"Mehrere Seiten in einer Datei mit Inhaltsverzeichnis und Suche","it":"Più pagine in un solo file con indice e ricerca","ko":"여러 페이지를 목차·검색이 있는 파일 하나로","pt_BR":"Várias páginas em um só arquivo com sumário e busca","zh_CN":"把多个网页合并为一个带目录和搜索的文件","zh_TW":"把多個網頁合併為一個附目錄和搜尋的檔案"},"combine-local-html-files-into-one":{"ja":"パソコンに保存済みのHTMLファイルを1つにまとめたい場合","en":"When the HTML files are already on your computer","es":"Cuando los archivos HTML ya están en tu equipo","fr":"Quand les fichiers HTML sont déjà sur votre ordinateur","de":"Wenn die HTML-Dateien schon auf Ihrem Computer liegen","it":"Quando i file HTML sono già sul tuo computer","ko":"HTML 파일이 이미 내 컴퓨터에 있을 때","pt_BR":"Quando os arquivos HTML já estão no seu computador","zh_CN":"HTML 文件已经在您的电脑上时","zh_TW":"HTML 檔案已經在您的電腦上時"},"save-online-manuals-and-knowledge-pages":{"ja":"見た目より、マニュアルを探しやすく読むことが大事なとき","en":"Easy reading and search ahead of the original look","es":"Cuando importan más la lectura fácil y la búsqueda que el aspecto original","fr":"Quand la lecture et la recherche comptent plus que l’apparence d’origine","de":"Wenn gute Lesbarkeit und Suche wichtiger sind als das Originalaussehen","it":"Quando lettura facile e ricerca contano più dell’aspetto originale","ko":"원래 모양보다 읽기 쉬움과 검색이 중요할 때","pt_BR":"Quando leitura fácil e busca importam mais que a aparência original","zh_CN":"比起原有外观，更看重易读和搜索时","zh_TW":"比起原有外觀，更重視易讀與搜尋時"}},"es":{"primary":"Guarda gratis el aspecto de una página","secondary":"Comparar la página original y el HTML guardado","href":"/samples/es/original-look/","note":"Gratis: una página por vez. Combinar varias páginas en un solo HTML es una función Pro ($19.99, pago único). Los vídeos, mapas, pantallas con inicio de sesión y otras partes interactivas pueden no funcionar en el archivo guardado.","items":[{"plan":"free","href":"/samples/es/original-look/","title":"Una página ficticia de un evento guardada con «Mantener el aspecto original»","text":"La página original y el HTML guardado, capturados con el mismo ancho de ventana, uno al lado del otro. Se guardó con «La página tal cual», así que es un solo archivo HTML sin índice ni panel de búsqueda (la dirección de origen y la hora están en un comentario al principio del HTML). Las imágenes van dentro del archivo, así que se ve sin conexión."},{"plan":"pro","href":"/samples/es/original-combined/","title":"Tres páginas de un sitio ficticio de un evento en un solo HTML, con su aspecto original, índice y búsqueda","text":"El archivo real guardado con «HTML con índice y búsqueda». Cada página conserva su diseño original dentro de un marco, con la dirección de origen y la hora de captura encima. El índice lleva a cada página y el cuadro de búsqueda busca en las tres."}],"limits":{"h":"Lo que se conserva y lo que puede no conservarse","keep":["El diseño, los colores y el tamaño del texto","Las imágenes (si se guardan dentro del archivo)","Las fuentes que se pudieron obtener"],"lose":["Los scripts del propio sitio (se quitan al guardar)","Vídeos, mapas y pantallas que piden iniciar sesión","El envío de formularios, la búsqueda del sitio y todo lo que se comunica con el servidor"]}},"fr":{"primary":"Enregistrer gratuitement l’apparence d’une page","secondary":"Comparer la page d’origine et le HTML enregistré","href":"/samples/fr/original-look/","note":"Gratuit : une page par passage. Fusionner plusieurs pages en un seul HTML est une fonction Pro (19,99 $, achat unique). Les vidéos, les cartes, les écrans avec connexion et les autres parties interactives peuvent ne pas fonctionner dans le fichier enregistré.","items":[{"plan":"free","href":"/samples/fr/original-look/","title":"Une page fictive d’événement enregistrée avec « Garder l’apparence d’origine »","text":"La page d’origine et le HTML enregistré, capturés à la même largeur de fenêtre, côte à côte. L’enregistrement a été fait avec « La page telle quelle » : c’est un seul fichier HTML, sans sommaire ni panneau de recherche (l’adresse d’origine et l’heure sont dans un commentaire en tête du HTML). Les images sont dans le fichier, qui s’affiche donc hors ligne."},{"plan":"pro","href":"/samples/fr/original-combined/","title":"Trois pages d’un site fictif d’événement dans un seul HTML, avec leur apparence d’origine, un sommaire et une recherche","text":"Le vrai fichier enregistré avec « HTML avec sommaire et recherche ». Chaque page garde son design d’origine dans un cadre, avec l’adresse d’origine et l’heure de capture au-dessus. Le sommaire mène à chaque page et le champ de recherche cherche dans les trois."}],"limits":{"h":"Ce qui est conservé, et ce qui peut ne pas l’être","keep":["La mise en page, les couleurs et la taille du texte","Les images (si elles sont enregistrées dans le fichier)","Les polices qui ont pu être récupérées"],"lose":["Les scripts du site (retirés à l’enregistrement)","Les vidéos, les cartes et les écrans qui demandent une connexion","L’envoi de formulaires, la recherche du site et tout ce qui échange avec le serveur"]}},"de":{"primary":"Das Aussehen einer Seite kostenlos speichern","secondary":"Originalseite und gespeichertes HTML vergleichen","href":"/samples/de/original-look/","note":"Kostenlos: eine Seite pro Durchgang. Mehrere Seiten zu einer HTML-Datei zusammenführen ist eine Pro-Funktion (19,99 $, einmalig). Videos, Karten, Anmeldebildschirme und andere interaktive Teile funktionieren in der gespeicherten Datei eventuell nicht.","items":[{"plan":"free","href":"/samples/de/original-look/","title":"Eine erfundene Veranstaltungsseite, gespeichert mit „Ursprüngliches Aussehen behalten“","text":"Originalseite und gespeichertes HTML, bei gleicher Fensterbreite aufgenommen, nebeneinander. Gespeichert wurde mit „Seite unverändert“, also eine einzelne HTML-Datei ohne Inhaltsverzeichnis oder Suchfeld (Herkunftsadresse und Zeit stehen in einem Kommentar am Anfang der HTML-Datei). Die Bilder sind in der Datei enthalten, sie wird also auch offline angezeigt."},{"plan":"pro","href":"/samples/de/original-combined/","title":"Drei Seiten einer erfundenen Veranstaltungswebsite in einer HTML-Datei, im Originalaussehen, mit Inhaltsverzeichnis und Suche","text":"Die echte Datei, gespeichert mit „HTML mit Inhaltsverzeichnis und Suche“. Jede Seite behält ihr ursprüngliches Design in einem Rahmen, darüber stehen Herkunftsadresse und Erfassungszeit. Das Inhaltsverzeichnis springt zu jeder Seite, das Suchfeld durchsucht alle drei."}],"limits":{"h":"Was erhalten bleibt und was eventuell nicht","keep":["Layout, Farben und Schriftgrößen","Bilder (wenn sie in der Datei gespeichert werden)","Schriften, die abgerufen werden konnten"],"lose":["Die Skripte der Website (beim Speichern entfernt)","Videos, Karten und Bildschirme mit Anmeldung","Formulare absenden, die Suche der Website und alles, was mit dem Server kommuniziert"]}},"it":{"primary":"Salva gratis l’aspetto di una pagina","secondary":"Confronta la pagina originale e l’HTML salvato","href":"/samples/it/original-look/","note":"Gratis: una pagina per volta. Unire più pagine in un solo HTML è una funzione Pro ($19.99, una tantum). Video, mappe, schermate con accesso e altre parti interattive potrebbero non funzionare nel file salvato.","items":[{"plan":"free","href":"/samples/it/original-look/","title":"Una pagina di fantasia di un evento salvata con «Mantieni l’aspetto originale»","text":"La pagina originale e l’HTML salvato, catturati con la stessa larghezza di finestra, uno accanto all’altro. È stata salvata con «La pagina così com’è», quindi è un solo file HTML senza indice né pannello di ricerca (indirizzo di provenienza e ora sono in un commento all’inizio dell’HTML). Le immagini sono dentro il file, che quindi si vede anche offline."},{"plan":"pro","href":"/samples/it/original-combined/","title":"Tre pagine di un sito di fantasia di un evento in un solo HTML, con l’aspetto originale, indice e ricerca","text":"Il vero file salvato con «HTML con indice e ricerca». Ogni pagina mantiene il design originale in una cornice, con l’indirizzo di provenienza e l’ora di acquisizione sopra. L’indice porta a ogni pagina e la casella di ricerca cerca in tutte e tre."}],"limits":{"h":"Cosa si conserva e cosa potrebbe non conservarsi","keep":["Layout, colori e dimensioni del testo","Immagini (se salvate nel file)","I font che è stato possibile scaricare"],"lose":["Gli script del sito (rimossi al salvataggio)","Video, mappe e schermate che richiedono l’accesso","Invio di moduli, ricerca del sito e tutto ciò che comunica con il server"]}},"ko":{"primary":"무료로 한 페이지의 모양 저장하기","secondary":"원래 페이지와 저장한 HTML 비교하기","href":"/samples/ko/original-look/","note":"무료: 1회에 한 페이지. 여러 페이지를 HTML 하나로 합치는 것은 Pro($19.99, 1회 결제) 기능입니다. 동영상, 지도, 로그인이 필요한 화면 등 움직이는 부분은 저장한 뒤에 작동하지 않을 수 있습니다.","items":[{"plan":"free","href":"/samples/ko/original-look/","title":"가상 이벤트 페이지를 “원래 모양 그대로”로 저장","text":"같은 창 너비로 찍은 원래 페이지와 저장한 HTML을 나란히 놓았습니다. “페이지 그대로”로 저장한 HTML 파일 하나이므로 목차나 검색 화면은 없습니다(가져온 주소와 시각은 HTML 맨 앞의 주석에 들어 있습니다). 이미지는 파일 안에 넣었기 때문에 오프라인에서도 보입니다."},{"plan":"pro","href":"/samples/ko/original-combined/","title":"가상 이벤트 사이트 3페이지를 원래 모양 그대로 목차·검색이 있는 HTML 하나로","text":"“목차·검색 기능이 있는 HTML”로 저장한 실제 파일입니다. 각 페이지는 원래 디자인 그대로 틀 안에 들어가고, 틀 위에 가져온 주소와 저장한 시각이 표시됩니다. 목차에서 각 페이지로 이동하고, 검색창으로 3페이지 전체를 찾을 수 있습니다."}],"limits":{"h":"남는 것과 남지 않을 수 있는 것","keep":["레이아웃·색·글자 크기","이미지 (파일 안에 넣었을 때)","가져올 수 있었던 글꼴"],"lose":["원래 사이트의 스크립트 동작 (저장할 때 제거됩니다)","동영상·지도·로그인이 필요한 화면","양식 보내기, 사이트 검색 등 서버와 주고받는 기능"]}},"pt_BR":{"primary":"Salve de graça a aparência de uma página","secondary":"Comparar a página original e o HTML salvo","href":"/samples/pt_BR/original-look/","note":"Grátis: uma página por vez. Juntar várias páginas em um só HTML é um recurso do Pro ($19.99, compra única). Vídeos, mapas, telas com login e outras partes interativas podem não funcionar no arquivo salvo.","items":[{"plan":"free","href":"/samples/pt_BR/original-look/","title":"Uma página fictícia de evento salva com “Manter a aparência original”","text":"A página original e o HTML salvo, capturados com a mesma largura de janela, lado a lado. Foi salva com “A página como está”, então é um só arquivo HTML sem sumário nem painel de busca (o endereço de origem e o horário ficam em um comentário no início do HTML). As imagens ficam dentro do arquivo, que por isso abre sem internet."},{"plan":"pro","href":"/samples/pt_BR/original-combined/","title":"Três páginas de um site fictício de evento em um só HTML, com a aparência original, sumário e busca","text":"O arquivo real salvo com “HTML com índice e pesquisa”. Cada página mantém o design original dentro de um quadro, com o endereço de origem e o horário da captura acima. O sumário leva a cada página e a caixa de busca procura nas três."}],"limits":{"h":"O que é mantido e o que pode não ser","keep":["Layout, cores e tamanho do texto","Imagens (quando salvas dentro do arquivo)","As fontes que puderam ser obtidas"],"lose":["Os scripts do próprio site (removidos ao salvar)","Vídeos, mapas e telas que pedem login","Envio de formulários, busca do site e tudo o que conversa com o servidor"]}},"zh_CN":{"primary":"免费保存一个网页的外观","secondary":"对比原网页和保存后的 HTML","href":"/samples/zh_CN/original-look/","note":"免费版：每次一个网页。把多个网页合并为一个 HTML 是 Pro（$19.99，一次性购买）的功能。视频、地图、需要登录的界面等交互部分，保存后可能无法使用。","items":[{"plan":"free","href":"/samples/zh_CN/original-look/","title":"用“保持原样”保存的虚构活动网页","text":"把同一窗口宽度下截取的原网页和保存后的 HTML 并排展示。用“保持页面原样”保存，是一个单独的 HTML 文件，没有目录和搜索界面（来源网址和时间记录在 HTML 开头的注释中）。图片已存入文件，离线也能显示。"},{"plan":"pro","href":"/samples/zh_CN/original-combined/","title":"把虚构活动网站的 3 个网页按原样合并为一个带目录和搜索的 HTML","text":"用“带目录和搜索的HTML”实际保存的文件。每个网页以原有设计放在框中，框的上方显示来源网址和抓取时间。可从目录跳到各网页，用搜索框搜索全部 3 个网页。"}],"limits":{"h":"会保留的内容和可能无法保留的内容","keep":["布局、配色和文字大小","图片（选择存入文件时）","能够获取到的字体"],"lose":["原网站脚本的动作（保存时会被移除）","视频、地图和需要登录的界面","提交表单、站内搜索等与服务器通信的功能"]}},"zh_TW":{"primary":"免費儲存一個網頁的外觀","secondary":"對照原網頁與儲存後的 HTML","href":"/samples/zh_TW/original-look/","note":"免費版：每次一個網頁。把多個網頁合併為一個 HTML 是 Pro（$19.99，一次購買）的功能。影片、地圖、需要登入的畫面等互動部分，儲存後可能無法使用。","items":[{"plan":"free","href":"/samples/zh_TW/original-look/","title":"用「保持原樣」儲存的虛構活動網頁","text":"把同一視窗寬度下擷取的原網頁與儲存後的 HTML 並排呈現。用「保持頁面原樣」儲存，是一個單獨的 HTML 檔案，沒有目錄與搜尋介面（來源網址與時間記錄在 HTML 開頭的註解中）。圖片已存入檔案，離線也能顯示。"},{"plan":"pro","href":"/samples/zh_TW/original-combined/","title":"把虛構活動網站的 3 個網頁按原樣合併為一個附目錄和搜尋的 HTML","text":"用「附目錄及搜尋的HTML」實際儲存的檔案。每個網頁以原有設計放在框中，框的上方顯示來源網址與擷取時間。可從目錄跳到各網頁，用搜尋框搜尋全部 3 個網頁。"}],"limits":{"h":"會保留的內容與可能無法保留的內容","keep":["版面、配色與文字大小","圖片（選擇存入檔案時）","能夠取得的字型"],"lose":["原網站指令碼的動作（儲存時會被移除）","影片、地圖與需要登入的畫面","送出表單、站內搜尋等與伺服器通訊的功能"]}}},"save-web-pages-as-markdown":{"ja":{"primary":"無料で1ページをMarkdownにする","secondary":"実際のMarkdown出力を見る","href":"/samples/ja/markdown-page/","note":"無料プラン：1回1ページ。AIへ自動で送る機能はありません。どこに貼り付けるかは自分で決めます。","items":[{"plan":"free","href":"/samples/ja/markdown-page/","title":"架空の手順書の第2章を、1つのMarkdownに","text":"保存後の.mdファイルそのものです。先頭に出典URLと取得日時があり、見出し・番号付きの手順・表・前後の章へのリンクがMarkdownになっています。"},{"plan":"pro","href":"/samples/ja/markdown-pages/","title":"4ページを、ページ別Markdown（ZIP）に","text":"ページごとの.md、表のCSV、出典と件数を書いた manifest.json などが入ったZIPの実物です。"}]},"en":{"primary":"Turn one page into Markdown for free","secondary":"See real Markdown output","href":"/samples/en/markdown-page/","note":"Free: one page per run. Nothing is sent to an AI automatically; you decide where to paste it.","items":[{"plan":"free","href":"/samples/en/markdown-page/","title":"Chapter 2 of a fictional handbook as one Markdown file","text":"The saved .md file itself: the source URL and retrieval time at the top, then headings, numbered steps, the table and links to the other chapters in Markdown."},{"plan":"pro","href":"/samples/en/markdown-pages/","title":"Four pages as per-page Markdown (ZIP)","text":"The real ZIP: one .md per page, the tables as CSV, a manifest.json with sources and counts, and more."}]},"nearby":{"web-pages-for-reading-and-ai-analysis":{"ja":"AIに渡す資料を、読む用のHTMLと一緒に準備するとき","en":"AI material prepared alongside a readable HTML copy","es":"Material para IA preparado junto con una copia HTML fácil de leer","fr":"Des données pour l’IA préparées avec une copie HTML facile à lire","de":"KI-Material zusammen mit einer gut lesbaren HTML-Kopie","it":"Materiale per l’IA preparato insieme a una copia HTML facile da leggere","ko":"읽기 쉬운 HTML 사본과 함께 AI용 자료를 만들 때","pt_BR":"Material para IA preparado junto com uma cópia HTML fácil de ler","zh_CN":"在易读的 HTML 副本之外，同时准备给 AI 的资料","zh_TW":"在易讀的 HTML 副本之外，同時準備給 AI 的資料"},"web-tables-to-csv-for-excel-ai":{"ja":"ページの表をCSVにして、Excelなどで使いたい場合","en":"A page’s tables as CSV for Excel and similar tools","es":"Las tablas de una página en CSV para Excel y herramientas parecidas","fr":"Les tableaux d’une page en CSV pour Excel et des outils semblables","de":"Tabellen einer Seite als CSV für Excel und ähnliche Programme","it":"Le tabelle di una pagina in CSV per Excel e strumenti simili","ko":"페이지의 표를 Excel 등에서 쓸 CSV로","pt_BR":"As tabelas de uma página em CSV para o Excel e ferramentas parecidas","zh_CN":"把网页里的表格保存为 CSV，用于 Excel 等工具","zh_TW":"把網頁裡的表格儲存為 CSV，用於 Excel 等工具"},"save-online-manuals-and-knowledge-pages":{"ja":"章立てのマニュアルを、目次・検索つきで保存するとき","en":"A multi-chapter manual with contents and search","es":"Un manual de varios capítulos con índice y búsqueda","fr":"Un manuel en plusieurs chapitres avec sommaire et recherche","de":"Ein Handbuch mit mehreren Kapiteln, mit Inhaltsverzeichnis und Suche","it":"Un manuale in più capitoli con indice e ricerca","ko":"목차·검색이 있는 여러 장짜리 매뉴얼","pt_BR":"Um manual com vários capítulos, com sumário e busca","zh_CN":"带目录和搜索的多章节手册","zh_TW":"附目錄和搜尋的多章節手冊"}},"es":{"primary":"Convierte gratis una página en Markdown","secondary":"Ver una salida real en Markdown","href":"/samples/es/markdown-page/","note":"Gratis: una página por vez. No se envía nada a ninguna IA automáticamente; tú decides dónde pegarlo.","items":[{"plan":"free","href":"/samples/es/markdown-page/","title":"El capítulo 2 de un manual ficticio en un archivo Markdown","text":"El propio archivo .md guardado: la URL de origen y la hora de obtención arriba, y después los títulos, los pasos numerados, la tabla y los enlaces a los otros capítulos en Markdown."},{"plan":"pro","href":"/samples/es/markdown-pages/","title":"Cuatro páginas en Markdown, un archivo por página (ZIP)","text":"El ZIP real: un .md por página, las tablas en CSV, un manifest.json con las fuentes y los recuentos, y más."}]},"fr":{"primary":"Convertir gratuitement une page en Markdown","secondary":"Voir un vrai résultat en Markdown","href":"/samples/fr/markdown-page/","note":"Gratuit : une page par passage. Rien n’est envoyé automatiquement à une IA ; c’est vous qui choisissez où le coller.","items":[{"plan":"free","href":"/samples/fr/markdown-page/","title":"Le chapitre 2 d’un manuel fictif dans un fichier Markdown","text":"Le fichier .md enregistré lui-même : l’URL d’origine et l’heure de récupération en tête, puis les titres, les étapes numérotées, le tableau et les liens vers les autres chapitres en Markdown."},{"plan":"pro","href":"/samples/fr/markdown-pages/","title":"Quatre pages en Markdown, un fichier par page (ZIP)","text":"Le vrai ZIP : un .md par page, les tableaux en CSV, un manifest.json avec les sources et les décomptes, et d’autres fichiers."}]},"de":{"primary":"Eine Seite kostenlos in Markdown umwandeln","secondary":"Echte Markdown-Ausgabe ansehen","href":"/samples/de/markdown-page/","note":"Kostenlos: eine Seite pro Durchgang. Nichts wird automatisch an eine KI gesendet; Sie entscheiden selbst, wo Sie es einfügen.","items":[{"plan":"free","href":"/samples/de/markdown-page/","title":"Kapitel 2 eines erfundenen Handbuchs als eine Markdown-Datei","text":"Die gespeicherte .md-Datei selbst: oben die Quell-URL und der Abrufzeitpunkt, darunter Überschriften, nummerierte Schritte, die Tabelle und Links zu den anderen Kapiteln in Markdown."},{"plan":"pro","href":"/samples/de/markdown-pages/","title":"Vier Seiten als Markdown, eine Datei pro Seite (ZIP)","text":"Die echte ZIP-Datei: eine .md pro Seite, die Tabellen als CSV, eine manifest.json mit Quellen und Zahlen und weitere Dateien."}]},"it":{"primary":"Trasforma gratis una pagina in Markdown","secondary":"Guarda un vero risultato in Markdown","href":"/samples/it/markdown-page/","note":"Gratis: una pagina per volta. Niente viene inviato automaticamente a un’IA; decidi tu dove incollarlo.","items":[{"plan":"free","href":"/samples/it/markdown-page/","title":"Il capitolo 2 di un manuale di fantasia in un file Markdown","text":"Il file .md salvato: in cima l’URL di provenienza e l’ora di recupero, poi titoli, passaggi numerati, la tabella e i link agli altri capitoli in Markdown."},{"plan":"pro","href":"/samples/it/markdown-pages/","title":"Quattro pagine in Markdown, un file per pagina (ZIP)","text":"Il vero ZIP: un .md per pagina, le tabelle in CSV, un manifest.json con fonti e conteggi, e altro."}]},"ko":{"primary":"무료로 한 페이지를 Markdown으로 바꾸기","secondary":"실제 Markdown 출력 보기","href":"/samples/ko/markdown-page/","note":"무료: 1회에 한 페이지. AI로 자동으로 보내지 않습니다. 어디에 붙여 넣을지는 직접 정합니다.","items":[{"plan":"free","href":"/samples/ko/markdown-page/","title":"가상 매뉴얼 2장을 Markdown 파일 하나로","text":"저장한 .md 파일 그대로입니다. 맨 앞에 원래 URL과 가져온 시각이 있고, 이어서 제목, 번호 매긴 절차, 표, 다른 장으로 가는 링크가 Markdown으로 들어 있습니다."},{"plan":"pro","href":"/samples/ko/markdown-pages/","title":"4페이지를 페이지별 Markdown으로 (ZIP)","text":"실제 ZIP입니다. 페이지마다 .md 하나, 표는 CSV, 출처와 개수를 적은 manifest.json 등이 들어 있습니다."}]},"pt_BR":{"primary":"Transforme uma página em Markdown de graça","secondary":"Ver um resultado real em Markdown","href":"/samples/pt_BR/markdown-page/","note":"Grátis: uma página por vez. Nada é enviado automaticamente para uma IA; você decide onde colar.","items":[{"plan":"free","href":"/samples/pt_BR/markdown-page/","title":"O capítulo 2 de um manual fictício em um arquivo Markdown","text":"O próprio arquivo .md salvo: no topo, a URL de origem e o horário da coleta; depois, títulos, passos numerados, a tabela e os links para os outros capítulos em Markdown."},{"plan":"pro","href":"/samples/pt_BR/markdown-pages/","title":"Quatro páginas em Markdown, um arquivo por página (ZIP)","text":"O ZIP real: um .md por página, as tabelas em CSV, um manifest.json com as fontes e as contagens, e mais."}]},"zh_CN":{"primary":"免费把一个网页转成 Markdown","secondary":"查看实际的 Markdown 输出","href":"/samples/zh_CN/markdown-page/","note":"免费版：每次一个网页。不会自动发送给任何 AI，粘贴到哪里由您决定。","items":[{"plan":"free","href":"/samples/zh_CN/markdown-page/","title":"把虚构手册的第 2 章保存为一个 Markdown 文件","text":"保存的 .md 文件本身：开头是来源网址和获取时间，后面是用 Markdown 写的标题、编号步骤、表格和指向其他章节的链接。"},{"plan":"pro","href":"/samples/zh_CN/markdown-pages/","title":"把 4 个网页按页保存为 Markdown（ZIP）","text":"实际的 ZIP：每页一个 .md、表格的 CSV、记录来源和数量的 manifest.json 等。"}]},"zh_TW":{"primary":"免費把一個網頁轉成 Markdown","secondary":"查看實際的 Markdown 輸出","href":"/samples/zh_TW/markdown-page/","note":"免費版：每次一個網頁。不會自動傳送給任何 AI，貼到哪裡由您決定。","items":[{"plan":"free","href":"/samples/zh_TW/markdown-page/","title":"把虛構手冊的第 2 章儲存為一個 Markdown 檔案","text":"儲存的 .md 檔案本身：開頭是來源網址與取得時間，後面是用 Markdown 寫的標題、編號步驟、表格與前往其他章節的連結。"},{"plan":"pro","href":"/samples/zh_TW/markdown-pages/","title":"把 4 個網頁按頁儲存為 Markdown（ZIP）","text":"實際的 ZIP：每頁一個 .md、表格的 CSV、記錄來源與數量的 manifest.json 等。"}]}},"collect-and-analyze-web-comments":{"ja":{"primary":"無料でコメント欄を保存してみる","secondary":"実際に保存したコメントのHTMLを見る","href":"/samples/ja/comment-thread/","note":"無料プラン：1回1ページ。コメントの件数に上限はなく、1,000件ごとに続けるか確認します。複数のページのコメントを1つのHTMLにまとめるのはPro版（$19.99・買い切り）です。","items":[{"plan":"free","href":"/samples/ja/comment-thread/","title":"架空のお知らせ記事のコメント欄（120件）を1つのHTMLに保存","text":"最初は20件しか表示されず、スクロールすると続きが出てくるコメント欄を、「現在のページのみ」で保存しました。保存したHTMLに120件すべてと返信が入っていることを、元のページとの比較画像で確かめられます。"}],"limits":{"h":"入るものと、入らないことがあるもの","keep":["スクロールで読み込まれるコメントと返信","投稿者の名前・日時・いいねの数"],"lose":["ログインしないと見えないコメント","動画ファイルそのもの","サイトの作りによっては、閉じたままの返信"]},"intro":"このサイトに置いた架空のページを、Grab All Files で実際に保存したファイルです。ストアで公開中の 5.8.68 を、無料プランの設定で Firefox に読み込んで作りました。作成条件と各ファイルのハッシュ値も載せています。"},"en":{"primary":"Save a comment section for free","secondary":"See a real saved comments file","href":"/samples/en/comment-thread/","note":"Free: one page per run. There is no limit on the number of comments; it asks whether to keep reading every 1,000 posts. Combining comments from several pages into one HTML file is Pro ($19.99 one-time).","items":[{"plan":"free","href":"/samples/en/comment-thread/","title":"A fictional news post’s comment section (120 comments) saved as one HTML file","text":"The comments start with only 20 shown and load more as you scroll. It was saved with “Current page only”. Comparison images of the source page and the saved HTML show that all 120 comments and their replies are in the file."}],"limits":{"h":"What is included, and what may not be","keep":["Comments and replies that load as you scroll","Author names, dates and like counts"],"lose":["Comments that need a sign-in to see","The video file itself","On some sites, replies that stay collapsed"]},"intro":"A file actually saved by Grab All Files from a fictional page hosted on this site, using version 5.8.68 as released in the stores, loaded in Firefox with Free plan settings. The settings used and the file’s hash are listed."},"nearby":{"web-pages-for-reading-and-ai-analysis":{"ja":"AIに渡す資料を、読む用のHTMLと一緒に準備するとき","en":"AI material prepared alongside a readable HTML copy","es":"Material para IA preparado junto con una copia HTML fácil de leer","fr":"Des données pour l’IA préparées avec une copie HTML facile à lire","de":"KI-Material zusammen mit einer gut lesbaren HTML-Kopie","it":"Materiale per l’IA preparato insieme a una copia HTML facile da leggere","ko":"읽기 쉬운 HTML 사본과 함께 AI용 자료를 만들 때","pt_BR":"Material para IA preparado junto com uma cópia HTML fácil de ler","zh_CN":"在易读的 HTML 副本之外，同时准备给 AI 的资料","zh_TW":"在易讀的 HTML 副本之外，同時準備給 AI 的資料"},"combine-web-pages-into-one-html":{"ja":"複数のページを目次・検索つきの1つのHTMLにまとめるとき","en":"Several pages in one file with contents and search","es":"Varias páginas en un solo archivo con índice y búsqueda","fr":"Plusieurs pages dans un seul fichier avec sommaire et recherche","de":"Mehrere Seiten in einer Datei mit Inhaltsverzeichnis und Suche","it":"Più pagine in un solo file con indice e ricerca","ko":"여러 페이지를 목차·검색이 있는 파일 하나로","pt_BR":"Várias páginas em um só arquivo com sumário e busca","zh_CN":"把多个网页合并为一个带目录和搜索的文件","zh_TW":"把多個網頁合併為一個附目錄和搜尋的檔案"},"save-web-pages-with-original-design":{"ja":"文字より、サイトのレイアウトや配色を残したい場合","en":"Pages where layout and colors matter more than the text","es":"Páginas en las que importan más el diseño y los colores que el texto","fr":"Des pages où la mise en page et les couleurs comptent plus que le texte","de":"Seiten, bei denen Layout und Farben wichtiger sind als der Text","it":"Pagine in cui layout e colori contano più del testo","ko":"글보다 레이아웃과 색이 중요한 페이지","pt_BR":"Páginas em que o layout e as cores importam mais que o texto","zh_CN":"布局和配色比文字更重要的网页","zh_TW":"版面和配色比文字更重要的網頁"}},"es":{"primary":"Prueba gratis a guardar una sección de comentarios","secondary":"Ver un archivo real de comentarios guardados","href":"/samples/es/comment-thread/","note":"Gratis: una página por vez. No hay límite en el número de comentarios; cada 1.000 publicaciones te pregunta si quieres seguir leyendo. Combinar los comentarios de varias páginas en un solo HTML es una función Pro ($19.99, pago único).","items":[{"plan":"free","href":"/samples/es/comment-thread/","title":"La sección de comentarios de una noticia ficticia (120 comentarios) guardada en un solo HTML","text":"Al principio solo se ven 20 comentarios y el resto se carga al desplazarte. Se guardó con «Solo la página actual». Las imágenes que comparan la página original con el HTML guardado muestran que los 120 comentarios y sus respuestas están en el archivo."}],"limits":{"h":"Lo que se incluye y lo que puede no incluirse","keep":["Los comentarios y respuestas que se cargan al desplazarte","Nombres de los autores, fechas y número de «me gusta»"],"lose":["Comentarios que solo se ven con la sesión iniciada","El archivo de vídeo en sí","En algunos sitios, las respuestas que quedan sin desplegar"]},"intro":"Un archivo guardado de verdad con Grab All Files a partir de una página ficticia alojada en este sitio, usando la versión 5.8.68 publicada en las tiendas, cargada en Firefox con la configuración del plan gratuito. Se indican los ajustes usados y el hash del archivo."},"fr":{"primary":"Essayer gratuitement avec un espace commentaires","secondary":"Voir un vrai fichier de commentaires enregistré","href":"/samples/fr/comment-thread/","note":"Gratuit : une page par passage. Le nombre de commentaires n’est pas limité ; toutes les 1 000 publications, l’extension demande s’il faut continuer la lecture. Fusionner les commentaires de plusieurs pages en un seul HTML est une fonction Pro (19,99 $, achat unique).","items":[{"plan":"free","href":"/samples/fr/comment-thread/","title":"L’espace commentaires d’un article fictif (120 commentaires) enregistré dans un seul HTML","text":"Au départ, seuls 20 commentaires s’affichent ; les suivants se chargent au défilement. L’enregistrement a été fait avec « Page actuelle uniquement ». Les images comparant la page d’origine et le HTML enregistré montrent que les 120 commentaires et leurs réponses sont dans le fichier."}],"limits":{"h":"Ce qui est inclus, et ce qui peut ne pas l’être","keep":["Les commentaires et réponses chargés au défilement","Noms des auteurs, dates et nombre de « J’aime »"],"lose":["Les commentaires visibles seulement une fois connecté","Le fichier vidéo lui-même","Sur certains sites, les réponses qui restent repliées"]},"intro":"Un fichier réellement enregistré par Grab All Files à partir d’une page fictive hébergée sur ce site, avec la version 5.8.68 publiée dans les boutiques, chargée dans Firefox avec les réglages du forfait gratuit. Les réglages utilisés et l’empreinte du fichier sont indiqués."},"de":{"primary":"Einen Kommentarbereich kostenlos speichern","secondary":"Eine echte gespeicherte Kommentardatei ansehen","href":"/samples/de/comment-thread/","note":"Kostenlos: eine Seite pro Durchgang. Die Zahl der Kommentare ist nicht begrenzt; alle 1.000 Beiträge fragt die Erweiterung, ob sie weiterlesen soll. Die Kommentare mehrerer Seiten in einer HTML-Datei zusammenführen ist eine Pro-Funktion (19,99 $, einmalig).","items":[{"plan":"free","href":"/samples/de/comment-thread/","title":"Der Kommentarbereich einer erfundenen Meldung (120 Kommentare) als eine HTML-Datei gespeichert","text":"Anfangs sind nur 20 Kommentare zu sehen, der Rest lädt beim Scrollen nach. Gespeichert wurde mit „Nur die aktuelle Seite“. Die Vergleichsbilder von Originalseite und gespeicherter HTML-Datei zeigen, dass alle 120 Kommentare samt Antworten in der Datei sind."}],"limits":{"h":"Was enthalten ist und was eventuell nicht","keep":["Kommentare und Antworten, die beim Scrollen nachladen","Namen der Verfasser, Datum und Anzahl der Likes"],"lose":["Kommentare, die nur nach dem Anmelden sichtbar sind","Die Videodatei selbst","Auf manchen Websites Antworten, die zugeklappt bleiben"]},"intro":"Eine Datei, die Grab All Files tatsächlich von einer erfundenen Seite auf dieser Website gespeichert hat, erstellt mit der in den Stores veröffentlichten Version 5.8.68 in Firefox mit den Einstellungen des kostenlosen Tarifs. Die verwendeten Einstellungen und der Hash der Datei sind angegeben."},"it":{"primary":"Prova gratis a salvare una sezione commenti","secondary":"Guarda un vero file di commenti salvati","href":"/samples/it/comment-thread/","note":"Gratis: una pagina per volta. Non c’è un limite al numero di commenti; ogni 1.000 post l’estensione chiede se continuare a leggere. Unire i commenti di più pagine in un solo HTML è una funzione Pro ($19.99, una tantum).","items":[{"plan":"free","href":"/samples/it/comment-thread/","title":"La sezione commenti di una notizia di fantasia (120 commenti) salvata in un solo HTML","text":"All’inizio si vedono solo 20 commenti e gli altri si caricano scorrendo. È stata salvata con «Solo la pagina attuale». Le immagini che confrontano la pagina originale e l’HTML salvato mostrano che nel file ci sono tutti i 120 commenti con le risposte."}],"limits":{"h":"Cosa è incluso e cosa potrebbe non esserlo","keep":["I commenti e le risposte che si caricano scorrendo","Nomi degli autori, date e numero di «Mi piace»"],"lose":["I commenti visibili solo dopo l’accesso","Il file video in sé","Su alcuni siti, le risposte che restano chiuse"]},"intro":"Un file salvato davvero con Grab All Files da una pagina di fantasia ospitata su questo sito, usando la versione 5.8.68 pubblicata negli store, caricata in Firefox con le impostazioni del piano gratuito. Sono indicati le impostazioni usate e l’hash del file."},"ko":{"primary":"무료로 댓글란 저장해 보기","secondary":"실제로 저장한 댓글 HTML 보기","href":"/samples/ko/comment-thread/","note":"무료: 1회에 한 페이지. 댓글 개수에 제한은 없으며, 1,000개를 읽을 때마다 계속 읽을지 묻습니다. 여러 페이지의 댓글을 HTML 하나로 합치는 것은 Pro($19.99, 1회 결제) 기능입니다.","items":[{"plan":"free","href":"/samples/ko/comment-thread/","title":"가상의 뉴스 기사 댓글란(120개)을 HTML 하나로 저장","text":"처음에는 댓글이 20개만 보이고, 스크롤하면 나머지가 이어서 나옵니다. “현재 페이지만”으로 저장했습니다. 원래 페이지와 저장한 HTML을 비교한 이미지로 120개 댓글과 답글이 모두 들어 있음을 확인할 수 있습니다."}],"limits":{"h":"들어가는 것과 들어가지 않을 수 있는 것","keep":["스크롤하면 불러오는 댓글과 답글","작성자 이름·날짜·좋아요 수"],"lose":["로그인해야 보이는 댓글","동영상 파일 자체","사이트에 따라 접힌 채로 남는 답글"]},"intro":"이 사이트에 올린 가상의 페이지를 Grab All Files로 실제로 저장한 파일입니다. 스토어에 공개된 5.8.68 버전을 무료 플랜 설정으로 Firefox에 불러와 만들었습니다. 사용한 설정과 파일의 해시값도 함께 실었습니다."},"pt_BR":{"primary":"Experimente salvar uma seção de comentários de graça","secondary":"Ver um arquivo real de comentários salvos","href":"/samples/pt_BR/comment-thread/","note":"Grátis: uma página por vez. Não há limite no número de comentários; a cada 1.000 publicações, a extensão pergunta se deve continuar lendo. Juntar os comentários de várias páginas em um só HTML é um recurso do Pro ($19.99, compra única).","items":[{"plan":"free","href":"/samples/pt_BR/comment-thread/","title":"A seção de comentários de uma notícia fictícia (120 comentários) salva em um só HTML","text":"No começo aparecem só 20 comentários, e o restante carrega conforme a rolagem. O salvamento foi feito com “Somente a página atual”. As imagens que comparam a página original e o HTML salvo mostram que os 120 comentários e as respostas estão no arquivo."}],"limits":{"h":"O que entra e o que pode não entrar","keep":["Comentários e respostas que carregam ao rolar","Nomes dos autores, datas e número de curtidas"],"lose":["Comentários que só aparecem com login","O arquivo de vídeo em si","Em alguns sites, respostas que continuam recolhidas"]},"intro":"Um arquivo salvo de verdade pelo Grab All Files a partir de uma página fictícia hospedada neste site, usando a versão 5.8.68 publicada nas lojas, carregada no Firefox com as configurações do plano gratuito. As configurações usadas e o hash do arquivo estão listados."},"zh_CN":{"primary":"免费试试保存评论区","secondary":"查看实际保存的评论 HTML","href":"/samples/zh_CN/comment-thread/","note":"免费版：每次一个网页。评论条数没有上限，每读取 1,000 条会询问是否继续。把多个网页的评论合并为一个 HTML 是 Pro（$19.99，一次性购买）的功能。","items":[{"plan":"free","href":"/samples/zh_CN/comment-thread/","title":"把一篇虚构新闻报道的评论区（120 条）保存为一个 HTML","text":"一开始只显示 20 条评论，向下滚动才会继续加载。使用“仅当前页面”保存。通过原网页与保存后 HTML 的对比图，可以确认 120 条评论和回复都在文件里。"}],"limits":{"h":"会保存的内容和可能无法保存的内容","keep":["滚动时加载的评论和回复","作者名、日期和点赞数"],"lose":["需要登录才能看到的评论","视频文件本身","部分网站上一直折叠的回复"]},"intro":"这是用 Grab All Files 实际保存本站上一个虚构网页得到的文件，使用应用商店已发布的 5.8.68 版在 Firefox 中按免费版设置生成。同时列出了所用设置和文件的哈希值。"},"zh_TW":{"primary":"免費試試儲存留言區","secondary":"查看實際儲存的留言 HTML","href":"/samples/zh_TW/comment-thread/","note":"免費版：每次一個網頁。留言則數沒有上限，每讀取 1,000 則會詢問是否繼續。把多個網頁的留言合併為一個 HTML 是 Pro（$19.99，一次購買）的功能。","items":[{"plan":"free","href":"/samples/zh_TW/comment-thread/","title":"把一篇虛構新聞報導的留言區（120 則）儲存為一個 HTML","text":"一開始只顯示 20 則留言，往下捲動才會繼續載入。使用「僅目前頁面」儲存。透過原網頁與儲存後 HTML 的比較圖，可以確認 120 則留言和回覆都在檔案裡。"}],"limits":{"h":"會儲存的內容與可能無法儲存的內容","keep":["捲動時載入的留言和回覆","作者名稱、日期和按讚數"],"lose":["需要登入才看得到的留言","影片檔案本身","部分網站上一直收合的回覆"]},"intro":"這是用 Grab All Files 實際儲存本站上一個虛構網頁得到的檔案，使用線上商店已發布的 5.8.68 版在 Firefox 中依免費版設定產生。同時列出了所用設定和檔案的雜湊值。"}}};
   var GUIDE_SAMPLE_TEXT = {"ja":{"h2":"実際の出力サンプル","intro":"このサイトに置いた架空のページを、Grab All Files 5.8.48 で実際に保存したファイルです。作成条件と各ファイルのハッシュ値も載せています。無料プランはリリース版で、Pro版は同じソースから作った開発用ビルドで作りました。","free":"無料プラン","pro":"Pro版","open":"サンプルを開く","keep":"残るもの","lose":"残らないことがあるもの","nearby":"このガイドと近い用途"},"en":{"h2":"Real output samples","intro":"Files actually saved by Grab All Files 5.8.48 from fictional pages hosted on this site, with the settings used and each file’s hash. Free samples come from the released build; Pro samples from a developer build of the same source.","free":"Free","pro":"Pro","open":"Open the sample","keep":"Kept","lose":"May not be kept","nearby":"Guides for nearby tasks"},"es":{"h2":"Muestras reales de salida","intro":"Archivos guardados de verdad con Grab All Files 5.8.48 a partir de páginas ficticias alojadas en este sitio, con los ajustes usados y el hash de cada archivo. Las muestras gratuitas salen de la versión publicada y las Pro, de una versión de desarrollo hecha con el mismo código.","free":"Gratis","pro":"Pro","open":"Abrir la muestra","keep":"Se conserva","lose":"Puede no conservarse","nearby":"Guías para tareas parecidas"},"fr":{"h2":"Exemples réels de résultat","intro":"Des fichiers réellement enregistrés avec Grab All Files 5.8.48 à partir de pages fictives hébergées sur ce site, avec les réglages utilisés et l’empreinte de chaque fichier. Les exemples gratuits viennent de la version publiée, les exemples Pro d’une version de développement construite à partir du même code.","free":"Gratuit","pro":"Pro","open":"Ouvrir l’exemple","keep":"Conservé","lose":"Peut ne pas être conservé","nearby":"Guides pour des usages proches"},"de":{"h2":"Echte Beispielergebnisse","intro":"Dateien, die Grab All Files 5.8.48 tatsächlich aus erfundenen Seiten auf dieser Website gespeichert hat, mit den verwendeten Einstellungen und dem Hashwert jeder Datei. Die kostenlosen Beispiele stammen aus der veröffentlichten Version, die Pro-Beispiele aus einer Entwicklerversion aus demselben Quellcode.","free":"Kostenlos","pro":"Pro","open":"Beispiel öffnen","keep":"Bleibt erhalten","lose":"Bleibt eventuell nicht erhalten","nearby":"Anleitungen für ähnliche Aufgaben"},"it":{"h2":"Esempi reali di risultato","intro":"File salvati davvero con Grab All Files 5.8.48 da pagine di fantasia ospitate su questo sito, con le impostazioni usate e l’hash di ogni file. Gli esempi gratuiti vengono dalla versione pubblicata, quelli Pro da una versione di sviluppo creata dallo stesso codice.","free":"Gratis","pro":"Pro","open":"Apri l’esempio","keep":"Si conserva","lose":"Potrebbe non conservarsi","nearby":"Guide per usi simili"},"ko":{"h2":"실제 출력 샘플","intro":"이 사이트에 올려 둔 가상의 페이지를 Grab All Files 5.8.48으로 실제로 저장한 파일입니다. 사용한 설정과 각 파일의 해시값도 함께 실었습니다. 무료 샘플은 공개 버전으로, Pro 샘플은 같은 소스로 만든 개발용 빌드로 만들었습니다.","free":"무료","pro":"Pro","open":"샘플 열기","keep":"남는 것","lose":"남지 않을 수 있는 것","nearby":"이 가이드와 가까운 용도"},"pt_BR":{"h2":"Amostras reais de resultado","intro":"Arquivos salvos de verdade com o Grab All Files 5.8.48 a partir de páginas fictícias hospedadas neste site, com as configurações usadas e o hash de cada arquivo. As amostras grátis vêm da versão publicada, e as Pro, de uma versão de desenvolvimento feita com o mesmo código.","free":"Grátis","pro":"Pro","open":"Abrir a amostra","keep":"É mantido","lose":"Pode não ser mantido","nearby":"Guias para usos parecidos"},"zh_CN":{"h2":"实际输出示例","intro":"这些是用 Grab All Files 5.8.48 从本站上的虚构网页实际保存的文件，并附有所用设置和每个文件的哈希值。免费版示例用正式发布的版本制作，Pro 示例用同一份源代码构建的开发版制作。","free":"免费版","pro":"Pro","open":"打开示例","keep":"会保留的内容","lose":"可能无法保留的内容","nearby":"与本指南相近的用途"},"zh_TW":{"h2":"實際輸出範例","intro":"這些是用 Grab All Files 5.8.48 從本站上的虛構網頁實際儲存的檔案，並附上所用設定與每個檔案的雜湊值。免費版範例用正式發布的版本製作，Pro 範例用同一份原始碼建置的開發版製作。","free":"免費版","pro":"Pro","open":"開啟範例","keep":"會保留的內容","lose":"可能無法保留的內容","nearby":"與本指南相近的用途"}};
 
   function guideSample(current, lang) {

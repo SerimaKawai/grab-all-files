@@ -108,9 +108,9 @@
         "caption": "Web Page Collector (Combine pages into HTML): Free saves one chosen page per run, optionally with its original look; Pro combines several selected pages into one HTML"
       }
     ],
-    "softwareVersion": "5.8.80",
+    "softwareVersion": "5.8.86",
     "datePublished": "2025-05-05",
-    "dateModified": "2026-12-10",
+    "dateModified": "2026-12-16",
     "browserRequirements": "Requires Google Chrome or Microsoft Edge (Chromium 111 or later), or Mozilla Firefox 128 or later.",
     "permissions": "Files are downloaded directly from the source site to the user's device; only license verification, device management (viewing or removing your activated devices), and optional pseudonymous usage statistics (off by default, sent only after explicit opt-in) reach our servers.",
     "inLanguage": "ja",
@@ -128,7 +128,7 @@
         "price": "0",
         "priceCurrency": "USD",
         "availability": "https://schema.org/InStock",
-        "description": "期限のない無料プラン：1回のダウンロードにつき10件まで一括保存でき（続きは次のファイルを選んで再度ダウンロード）、ZIP・PDF結合・リネーム・フォルダ整理・リンクのCSV/JSON出力も使えます。ページは1回に選んだ1ページをHTML保存できます。1時間に30件保存すると1時間、1時間に5ページ保存するとページの保存も1時間休止します。",
+        "description": "期限のない無料プラン：1回のダウンロードにつき10件まで一括保存でき（続きは次のファイルを選んで再度ダウンロード）、ZIP・PDF結合・リネーム・フォルダ整理・リンクのCSV/JSON出力も使えます。ページは1回に選んだ1ページをHTML保存できます。直近1時間に一括保存とページのリンク先ファイルを合わせて30件保存すると1時間、1時間に5ページ保存するとページの保存も1時間休止します。",
         "url": "https://grab-all-files.app/#pricing"
       },
       {
@@ -211,7 +211,7 @@
         "name": "無料で使えますか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "はい。無料プランはファイルを1回のダウンロードで10件まで一括保存でき、関連ページを探して候補から常に1ページだけ選んでHTML保存できます。選んだページ内の画像にはプラン上の件数制限がなく、直接リンクされたファイルは10件ずつ保存します（結果画面の「次のファイル10件を保存」で続きを保存）。安全上限・サイト側制限は適用されます。1時間に30件保存すると、1時間休止します。Webページの保存も、1時間に5ページ保存すると1時間休止します。Proは$19.99の買い切りで、ファイル上限を解除し、選んだ複数ページを、元の見た目のまま、または読みやすく整えて1つのHTMLに結合します。"
+          "text": "はい。無料プランはファイルを1回のダウンロードで10件まで一括保存でき、関連ページを探して候補から常に1ページだけ選んでHTML保存できます。選んだページ内の画像にはプラン上の件数制限がなく、直接リンクされたファイルは10件ずつ保存します（結果画面の「次の10件を保存」で続きを保存）。安全上限・サイト側制限は適用されます。直近1時間に一括保存とページのリンク先ファイルを合わせて30件保存すると、1時間休止します。Webページの保存も、1時間に5ページ保存すると1時間休止します。Proは$19.99の買い切りで、ファイル上限を解除し、選んだ複数ページを、元の見た目のまま、または読みやすく整えて1つのHTMLに結合します。"
         }
       },
       {
@@ -219,7 +219,23 @@
         "name": "10件の上限に達するとどうなりますか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "何もロックされません。無料プランは1回のダウンロードで10件まで保存します。保存が終わったら、一覧で次のファイルを選んで、もう一度「選んだファイルを保存」を押してください。1時間に30件保存すると1時間休止し、再開できる時刻を表示します。Proには1回あたりの上限も休止もありません。"
+          "text": "無料プランは1回のダウンロードで10件まで保存します。保存が終わったら、一覧で次のファイルを選んで、もう一度「選んだファイルを保存」を押してください。直近1時間に一括保存とページのリンク先ファイルを合わせて30件保存すると1時間休止し、再開できる時刻を表示します。Proには1回あたりの上限も休止もありません。ファイルとページは別々に集計します。30件に数えるのは保存に成功したファイルだけです。保存の失敗、CSV出力、URLリストの出力、URLのコピーは対象外です。実行中の保存は最後まで続き、休止は次の保存から適用します。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "選んだファイルを保存前に確認できますか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "結果一覧の「選んだ○件を見る」で、保存予定の名前、リンク元、判明した容量を確認できます。画面が狭いときは「詳細設定」を開いてください。無料ではリンク元を1ページずつ、Proでは複数ページをまとめて指定して絞り込めます。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "PDFの1ページ目を確認できますか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "無料では、拡張機能が読み取れるフォルダに保存済みのPDF原本から1ページ目を表示できます。Proでは、アクセス許可済みのサイトにある通常のPDFなら、保存前にも確認できます。「PDFを取得して1ページ目を見る」を押すと、そのPDFを取得します。プレビューは1件16 MiBまでです。"
         }
       },
       {
@@ -228,6 +244,14 @@
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "はい、Proで利用できます。無料プランでも関連候補を探索・一覧表示できますが、HTML保存するのは選んだ1ページです。Proでは複数候補を選び、共通目次付きで検索・印刷できる1つのHTMLにまとめます。各ページは元の見た目のまま残すことも、読みやすく整えることもできます。無料プランでも、前回保存したHTMLに1ページずつ追加できます。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "保存したWebページの旧版も残せますか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Chrome・EdgeのProでは、「保存したフォルダを更新」から、以前書き出した対応フォルダを選び、書き込みを許可します。比較したい保存済みページを選んで確認すると、そのページを再取得して本文を比較します。変更があったページだけ別名で保存し、旧版も残します。"
         }
       },
       {
@@ -243,7 +267,7 @@
         "name": "Proの料金は？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "$19.99 USDの買い切りで、永続ライセンス（サブスクなし）です。最大3台で利用できます（1台＝1台のパソコン上のブラウザプロファイル1つ）。拡張機能のライセンス画面から端末を解除すれば、その枠を別の端末で使えます。"
+          "text": "$19.99 USDの買い切りで、永続ライセンス（サブスクなし）です。最大3台で利用できます（1台＝1台のパソコン上のブラウザプロファイル1つ）。拡張機能のライセンス画面から端末を解除すれば、その枠を別の端末で使えます。Proが有効な端末を1台も使えない場合は、購入時のメールアドレスから support@grab-all-files.app にご連絡ください。"
         }
       },
       {
@@ -251,7 +275,7 @@
         "name": "購入後、Proはどう有効化しますか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "ライセンスキーは決済直後の購入完了ページに表示され、メールでも届きます。拡張機能を開き、右上の「無料」（または「⋯」メニュー →「Pro・ライセンスキー」）から入力欄を開いてキーを貼り付け、「有効化」を押してください。右上の表示が「Pro」に変われば完了です。"
+          "text": "ライセンスキーは決済直後の購入完了ページに表示され、メールでも届きます。拡張機能を開き、右上の「無料」（または「⋯」メニュー →「Pro・ライセンスキー」）から入力欄を開いてキーを貼り付け、「有効化」を押してください。右上の表示が「Pro」に変われば完了です。メールが届かないときは迷惑メールフォルダを確認し、決済完了画面から再送できます。画面を閉じた場合は、購入時のメールアドレスから support@grab-all-files.app にご連絡ください。"
         }
       },
       {
@@ -299,7 +323,7 @@
         "name": "サイト上のPDFをすべてダウンロードするには？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "iframe埋め込みPDFやPDFビューアのURLも含めてページ上のPDFを検出し、同一サイト内を1回の実行で最大10万ページまでクロールできます。PDFで絞り込んで全選択し、一括ダウンロード、またはブラウザ内で1つのPDFに結合できます。"
+          "text": "iframe埋め込みPDFやPDFビューアのURLも含めてページ上のPDFを検出し、同一サイト内を1回の実行で最大10万ページまでクロールできます。PDFで絞り込んで全選択し、一括ダウンロード、またはブラウザ内で1つのPDFに結合できます。ファイルを探す巡回は1回最大10万ページ、Proで同じ一覧の「次へ」を自動でたどるのは1回最大100ページです。投稿がスクロールで増えるページの保存では、どちらのプランも1,000件ごとに読み続けるか確認します。"
         }
       },
       {
@@ -320,6 +344,14 @@
       },
       {
         "@type": "Question",
+        "name": "ZIPにどのファイルが入ったか確認できますか？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Proでは通常のZIPを作るときに、HTMLの目次を追加できます。解凍後に目次を開くと、ファイルごとの結果と、判明した出典サイトが分かります。対応する形式のファイルにはリンクが付き、収録できなかった項目も一覧に残ります。"
+        }
+      },
+      {
+        "@type": "Question",
         "name": "PDFをサーバーにアップロードせずに結合できますか？",
         "acceptedAnswer": {
           "@type": "Answer",
@@ -331,15 +363,15 @@
         "name": "大容量・長時間のダウンロードに対応し、一時停止・再開できますか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "はい。Grab All Files はビルトインのダウンロードマネージャを備え、並列数の調整・一時停止/再開・自動再試行・失敗分のみのワンクリック再試行に対応します。回線が切れても大量のバッチを継続できます。数GBの単一ファイルや長時間の無人ジョブは、URLリストを書き出して専用のダウンロードマネージャに渡すこともできます。"
+          "text": "はい。Grab All Files はビルトインのダウンロードマネージャーを備え、並列数の調整・一時停止/再開・自動再試行・失敗分のみのワンクリック再試行に対応します。回線が切れても大量のバッチを継続できます。数GBの単一ファイルや長時間の無人ジョブは、URLリストを書き出して専用のダウンロードマネージャーに渡すこともできます。"
         }
       },
       {
         "@type": "Question",
-        "name": "JDownloaderやaria2などのダウンロードマネージャと併用できますか？",
+        "name": "JDownloaderやaria2などのダウンロードマネージャーと併用できますか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "はい。互いに補完します。Grab All Files は、iframe・ビューア・JavaScript・CMSルートの奥にあるファイルなど、複雑なページやログイン必須ページでの「発見」が得意です。結果を CSVやURLリストとして書き出し、専用のダウンロードマネージャに渡せば大量の一括ダウンロードを任せられます。発見は Grab All Files、重いダウンロードは専用のダウンロードマネージャ、という役割分担です。"
+          "text": "はい。互いに補完します。Grab All Files は、iframe・ビューア・JavaScript・CMSルートの奥にあるファイルなど、複雑なページやログイン必須ページでの「発見」が得意です。結果を CSVやURLリストとして書き出し、専用のダウンロードマネージャーに渡せば大量の一括ダウンロードを任せられます。発見は Grab All Files、重いダウンロードは専用のダウンロードマネージャー、という役割分担です。"
         }
       },
       {
@@ -512,7 +544,7 @@
     .hero { padding: 4.5rem 0 4rem; position: relative; overflow: hidden; }
     .hero::before { content: ""; position: absolute; inset: 0; background: radial-gradient(900px 460px at 80% -12%, color-mix(in srgb, var(--primary) 14%, transparent), transparent 60%), linear-gradient(to right, color-mix(in srgb, var(--border) 60%, transparent) 1px, transparent 1px), linear-gradient(to bottom, color-mix(in srgb, var(--border) 60%, transparent) 1px, transparent 1px); background-size: 100% 100%, 54px 54px, 54px 54px; -webkit-mask-image: radial-gradient(125% 92% at 50% 0%, #000 52%, transparent 100%); mask-image: radial-gradient(125% 92% at 50% 0%, #000 52%, transparent 100%); pointer-events: none; }
     .hero-grid { display: grid; gap: 3rem; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); align-items: center; position: relative; }
-    @media (max-width: 940px) { .hero-grid { grid-template-columns: 1fr; gap: 2.5rem; } }
+    @media (max-width: 940px) { .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 2.5rem; } }
     .hero-eyebrow { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 0.3rem 0.5rem; background: var(--surface); border: 1px solid var(--border); color: var(--text-strong); padding: 0.3rem 0.75rem 0.3rem 0.4rem; border-radius: 999px; font-size: 0.78rem; font-weight: 500; box-shadow: var(--shadow-soft); }
     .hero-eyebrow .dot { width: 18px; height: 18px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-soft-text); display: inline-flex; align-items: center; justify-content: center; font-size: 0.7rem; }
     .hero-eyebrow .sep { color: var(--text-faint); }
@@ -811,13 +843,19 @@
       .lang-sel { max-width: 96px; }
     }
 
-    /* Phones/tablets: keep section links reachable as a swipeable second header row */
-    @media (max-width: 820px) {
+    /* Keep room for longer translations on tablets and narrow desktops. */
+    @media (min-width: 960px) and (max-width: 1100px) {
+      .nav-inner { gap: 0.6rem; }
+      .nav-links { gap: 0.8rem; margin-left: 0; }
+    }
+    @media (max-width: 959px) {
       .nav-inner { flex-wrap: wrap; row-gap: 0.4rem; padding-bottom: 0.55rem; }
       .nav-links { display: flex; order: 99; flex: 1 1 100%; margin-left: 0; gap: 0.4rem; overflow-x: auto; white-space: nowrap; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
       .nav-links::-webkit-scrollbar { display: none; }
       .nav-links a { flex: 0 0 auto; display: inline-flex; align-items: center; min-height: 36px; padding: 0 0.8rem; border: 1px solid var(--border); border-radius: 999px; background: var(--surface); }
       main section[id], .install-anchor, #latest-version { scroll-margin-top: 7.5rem; }
+    }
+    @media (max-width: 820px) {
       footer ul { gap: 0; }
       footer li a { display: inline-block; padding: 0.6rem 0; }
       .product-shot .shot-zoom::after { opacity: 1; }
@@ -992,7 +1030,7 @@
     .plan-card ul { margin: 0; padding-left: 1.2rem; }
     .plan-card li { margin: .55rem 0; }
     .plan-note { margin: .75rem 0 0; color: var(--text-muted); font-size: .88rem; line-height: 1.65; }
-    @media (max-width: 720px) { .plan-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 720px) { .plan-grid { grid-template-columns: minmax(0, 1fr); } }
     .tool-points { list-style: none; margin: 0 0 1.15rem; padding: 0; display: grid; gap: 0.55rem; }
     .tool-points li { position: relative; padding-left: 1.45rem; font-size: 0.92rem; line-height: 1.6; color: var(--text); }
     .tool-points li::before { content: "\2713"; position: absolute; left: 0; top: 0; color: var(--check); font-weight: 800; }
@@ -1037,14 +1075,15 @@
     .latest-panel { grid-template-columns: 1fr; gap: 0.9rem; }
     .latest-badge { flex-direction: row; align-items: baseline; justify-content: flex-start; gap: 0.6rem; width: fit-content; padding: 0.45rem 0.95rem; border-radius: 999px; }
     .latest-badge strong { font-size: 1.5rem; }
+    .latest-copy small { margin-top: 0.75rem; color: var(--text-muted); font-size: 0.875rem; }
     .latest-copy p { columns: 2 22rem; column-gap: 2.2rem; }
     /* Pricing: plans get the full width; the three facts sit below them in a row */
-    .pricing-split { grid-template-columns: 1fr; gap: 1.5rem; }
+    .pricing-split { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
     .pricing-aside { grid-template-columns: repeat(3, minmax(0, 1fr)); align-content: start; }
     .pricing-card .pricing-stores { margin-top: 1.1rem; }
     .pricing-card .pricing-stores .store-btn { flex: 1 1 0; min-width: 0; }
     @media (max-width: 880px) {
-      .pricing-aside { grid-template-columns: 1fr; }
+      .pricing-aside { grid-template-columns: minmax(0, 1fr); }
       .pricing-card .pricing-stores .store-btn { flex: 1 1 100%; }
     }
     @media (max-width: 640px) {
@@ -1052,6 +1091,24 @@
       .pricing-card::before { display: none; }
       .plan-card { padding: 1.1rem 1rem; }
       .plan-card ul { padding-left: 1.1rem; }
+    }
+    /* A long store label must not set the minimum width of the whole hero. */
+    @media (max-width: 560px) {
+      .hero-grid > * { min-width: 0; overflow-wrap: anywhere; }
+      .hero-grid :is(h1, .hero-eyebrow, .btn-release, .hero-stores > *) { min-width: 0; max-width: 100%; }
+      .hero-grid .hero-eyebrow .eb-seg, .hero-grid .hero-stores .store-btn { white-space: normal; }
+      .hero-grid .mock-summary { flex-wrap: wrap; gap: 0.25rem 0.5rem; }
+      .hero-grid .mock-btn { min-width: 0; white-space: normal; overflow-wrap: anywhere; }
+    }
+    @media (max-width: 400px) {
+      .hero-grid .hero-stores:has(.mobile-note) .store-btn { flex-basis: 100%; }
+      .hero-grid .hero-trust .ti:nth-child(n) { grid-column: span 3; }
+      .hero-grid .hero-trust .ti:last-child { grid-column: 1 / -1; }
+      .hero-grid .mock-footer-actions { grid-template-columns: minmax(0, 1fr); }
+      .hero-grid .mock-row { grid-template-columns: 16px 30px minmax(0, 1fr); }
+      .hero-grid .mock-size { grid-column: 3; }
+      .hero-grid .mock-name, .hero-grid .mock-search > span:not([aria-hidden]) { white-space: normal; overflow-wrap: anywhere; }
+      .hero-grid :is(.hero-eyebrow, .mock-search) { border-radius: 14px !important; }
     }
     /* Phones: buttons right after the intro; full-width CTA buttons; even mock buttons */
     @media (max-width: 560px) {
@@ -1069,7 +1126,7 @@
     .art-frame img { display: block; width: 100%; height: 100%; object-fit: contain; }
     .tool-panel .tool-art { aspect-ratio: 2 / 1; margin-bottom: 1rem; }
     .step .step-art { height: 120px; padding: .6rem; margin-bottom: .9rem; }
-    .plan-card .plan-art { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; padding: .5rem; margin: .8rem 0 .4rem; }
+    .plan-card .plan-art { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; padding: .5rem; margin: .8rem 0 .4rem; }
     .plan-card .plan-art img { height: 88px; }
     #choices .choice-group { color: var(--text-strong); font-size: 1.1rem; margin: 1.6rem 0 .8rem; }
     .choice-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: .9rem; }
@@ -1079,6 +1136,12 @@
     .choice-card figcaption strong { color: var(--text-strong); font-size: .95rem; }
     .choice-note { margin-top: 1.2rem; color: var(--text-muted); font-size: .92rem; }
     @media (max-width: 560px) { .choice-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; } .choice-card .art-frame { height: 76px; } .plan-card .plan-art img { height: 70px; } }
+    @media (max-width: 400px) {
+      .pricing-split { overflow-wrap: anywhere; }
+      .pricing-cta > * { min-width: 0; max-width: 100%; }
+      .plan-card .plan-art { grid-template-columns: minmax(0, 1fr); }
+      .plan-card .plan-art img { height: auto; aspect-ratio: auto; }
+    }
     .plan-note .plan-local-art { float: left; width: 132px; height: 82px; padding: .25rem; margin: 0 .9rem .4rem 0; }
     .plan-note::after { content: ""; display: block; clear: both; }
   </style>
@@ -1119,9 +1182,9 @@
           <span class="theme-icon-dark" aria-hidden="true">🌙</span>
           <span class="theme-icon-light" aria-hidden="true">☀️</span>
         </button>
-        <select id="lang-sel" class="lang-sel" aria-label="Language / 言語">
+        <select id="lang-sel" class="lang-sel" aria-label="言語">
           <option value="en">English</option>
-          <option value="ja">日本語</option>
+          <option value="ja" selected>日本語</option>
           <option value="es">Español</option>
           <option value="fr">Français</option>
           <option value="de">Deutsch</option>
@@ -1144,7 +1207,7 @@
         <div>
           
           <div data-lang="ja" class="active">
-            <span class="hero-eyebrow"><span class="dot">✓</span><span class="eb-seg">無料 — 候補から1ページ</span><span class="sep">·</span><span class="price-tag">Pro $19.99</span> <span class="eb-seg">買い切り・最大3台</span></span>
+            <span class="hero-eyebrow"><span class="dot">✓</span><span class="eb-seg">無料：候補から1ページ</span><span class="sep">·</span><span class="price-tag">Pro $19.99</span> <span class="eb-seg">買い切り・最大3台</span></span>
             <h1>ファイルを一括保存。複数ページを<span class="em">1つのHTML</span>に。</h1>
             <p class="hero-lead">Grab All Files は、2つのツールを備えたブラウザ拡張機能です。<strong>ファイル一括ダウンロード</strong>はページ上のPDF・画像・Office文書・ZIPなどを見つけ、チェックしたものをまとめて保存します。<strong>ページをHTMLにまとめる</strong>はWebページを検索できる1つのHTMLに保存します。元の見た目のまま残すことも、読みやすく整えることもできます（Proなら関連する複数ページを1つに）。無料プラン：ファイルは1回のダウンロードで10件まで、ページは1回1ページ。Pro（$19.99・買い切り）：ファイル上限なし・複数ページ結合。処理はすべて端末内で行います。</p>
             <div class="hero-cta">
@@ -1217,7 +1280,7 @@
               <div class="mock-row"><span class="mock-check"></span><span class="ext-tag ext-docx">DOC</span><span class="mock-name">working-paper-draft.docx<span class="src">CMS · /download/v2</span></span><span class="mock-size">214 KB</span></div>
               <div class="mock-row sel"><span class="mock-check"><svg viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="ext-tag ext-zip">ZIP</span><span class="mock-name">appendix-1-8.zip<span class="src">data-href · lazy</span></span><span class="mock-size">21.4 MB</span></div>
               <div class="mock-row"><span class="mock-check"></span><span class="ext-tag ext-csv">CSV</span><span class="mock-name">attendance-2024.csv<span class="src">XHR · /export</span></span><span class="mock-size">38 KB</span></div>
-              <div class="mock-row scanning"><span class="mock-check"></span><span class="ext-tag ext-png">PNG</span><span class="mock-name">map-overlay-tile-04.png<span class="src">data-bgimg · <span data-lang="ja" class="active">スキャン中…</span></span></span><span class="mock-size">—</span></div>
+              <div class="mock-row scanning"><span class="mock-check"></span><span class="ext-tag ext-png">PNG</span><span class="mock-name">map-overlay-tile-04.png<span class="src">data-bgimg · <span data-lang="ja" class="active">スキャン中…</span></span></span><span class="mock-size">…</span></div>
             </div>
             <div class="mock-footer">
               <div class="mock-footer-actions">
@@ -1254,7 +1317,7 @@
         </div>
         
         <div data-lang="ja" class="active">
-          <div class="tools-grid"><article class="tool-panel"><span class="art-frame tool-art"><img src="/assets/illustrations/bulk-download-animated.svg" width="640" height="320" alt="" loading="lazy" decoding="async"></span><span class="tool-kicker">ツール 1</span><h3>ファイル一括ダウンロード</h3><p>ページ上のダウンロード可能なファイル（708種類）を検出し、選んだものを1クリックでまとめて保存します。</p><ul class="tool-points"><li>iframe・PDFビューア・遅延読み込み・fetch/XHR・blob URL の奥にあるファイルも検出</li><li>PDF結合、ZIP作成、CSV出力まで、すべてブラウザ内で完結</li><li>無料プランは1回のダウンロードで10件まで。次のファイルを選んで、もう一度「選んだファイルを保存」を押せば続きも保存できます</li></ul><a class="tool-link" href="/ja/use-cases/download-files-from-webpage.html">ダウンロード機能を見る <span class="arrow" aria-hidden="true">&rarr;</span></a></article><article class="tool-panel"><span class="art-frame tool-art"><img src="/assets/illustrations/combine-pages-animated.svg" width="640" height="320" alt="" loading="lazy" decoding="async"></span><span class="tool-kicker">ツール 2</span><h3>ページをHTMLにまとめる</h3><p>開いているページを起点に関連ページを探し、選んだページを目次つきの検索できるHTML 1ファイルにまとめます。</p><ul class="tool-points"><li>自動探索のほか、メニュー・パス・サイトマップ・貼り付けたURL一覧からも指定できます</li><li>収集を始める前に一覧で確認し、並べ替えや除外ができます</li><li>無料プランは候補から選んだ1ページを保存。Proは複数ページを選んで1つに結合（元の見た目のままも、読みやすく整えるのも可）</li></ul><a class="tool-link" href="/ja/use-cases/combine-web-pages-into-one-html.html">ページ収集の使い方を見る <span class="arrow" aria-hidden="true">&rarr;</span></a></article></div>
+          <div class="tools-grid"><article class="tool-panel"><span class="art-frame tool-art"><img src="/assets/illustrations/bulk-download-animated.svg" width="640" height="320" alt="" loading="lazy" decoding="async"></span><span class="tool-kicker">ツール 1</span><h3>ファイル一括ダウンロード</h3><p>拡張機能の「このページ」タブを開きます。ページ上のダウンロード可能なファイル（708種類）を検出し、選んだものを1クリックでまとめて保存します。</p><ul class="tool-points"><li>iframe・PDFビューア・遅延読み込み・fetch/XHR・blob URL の奥にあるファイルも検出</li><li>PDF結合、ZIP作成、CSV出力まで、すべてブラウザ内で完結</li><li>無料プランは1回のダウンロードで10件まで。次のファイルを選んで、もう一度「選んだファイルを保存」を押せば続きも保存できます</li></ul><a class="tool-link" href="/ja/use-cases/download-files-from-webpage.html">ダウンロード機能を見る <span class="arrow" aria-hidden="true">&rarr;</span></a></article><article class="tool-panel"><span class="art-frame tool-art"><img src="/assets/illustrations/combine-pages-animated.svg" width="640" height="320" alt="" loading="lazy" decoding="async"></span><span class="tool-kicker">ツール 2</span><h3>ページをHTMLにまとめる</h3><p>開いているページを起点に関連ページを探し、選んだページを目次つきの検索できるHTML 1ファイルにまとめます。</p><ul class="tool-points"><li>自動探索のほか、メニュー・パス・サイトマップ・貼り付けたURL一覧からも指定できます</li><li>収集を始める前に一覧で確認し、並べ替えや除外ができます</li><li>無料プランは候補から選んだ1ページを保存。Proは複数ページを選んで1つに結合（元の見た目のままも、読みやすく整えるのも可）</li></ul><a class="tool-link" href="/ja/use-cases/combine-web-pages-into-one-html.html">ページ収集の使い方を見る <span class="arrow" aria-hidden="true">&rarr;</span></a></article></div>
         </div>
         
         
@@ -1271,8 +1334,8 @@
         
         <div data-lang="ja" class="active">
           <div class="latest-panel">
-            <div class="latest-badge"><span>最新バージョン</span><strong>5.8.80</strong></div>
-            <div class="latest-copy"><h3>YouTube と Bluesky のコメントも、X と同じく最後まで保存できるようになりました。投稿数の上限はありません。</h3><p>ページ収集で、YouTube の動画のコメントと、Bluesky のプロフィール・投稿の返信を、X と同じく最後まで保存するようにしました。投稿数に上限はなく、1,000件ごとに、ファイルの大きさの見込みを添えて「続けて読む」か「ここまでを保存」かを尋ねます。X では画像の許可を読み取りの前に尋ね、ページに表示されている返信の数と保存できた投稿の数を、保存ファイルと結果画面に書きます。読み取りに時間のかかる長いフィードは失敗にせず続きから読み、Reddit でページを開いてしばらくしてから保存すると失敗する件も直しました。「AIに渡す」では、全部を1つのMarkdownやテキストで保存したり、本文をコピーしたりできます。ファイルの一括ダウンロードでは、「Windows 64-bit ZIP」のように形式名で書かれたソフトの配布リンクを一覧に出し、広告・計測の部品をさらに外します。</p></div>
+            <div class="latest-badge"><span>最新バージョン</span><strong>5.8.86</strong></div>
+            <div class="latest-copy"><h3>保存する前に、ファイル名・容量・リンク元を確認できます</h3><p>一覧から不要なファイルを外せます。Proでは、保存済みの資料と内容を比べ、更新分を選べます。無料プランでは、一括ダウンロードとページ収集のリンク先ファイルを合わせて、直近1時間に30件の保存に成功すると、新しいファイルの保存を1時間休止します。進行中の保存は続きます。休止後は収集結果の「次の10件を保存」で続きを保存できます。HTMLの5ページは別に数えます。</p><small>ChromeとFirefoxで公開中です。Edgeでは配信が遅れる場合があります。</small></div>
           </div>
         </div>
         
@@ -1348,21 +1411,21 @@
                 <div class="spotlight-item"><strong>AI向けデータも任意で出力</strong><p>出典付きMarkdown、JSONL、manifest、表データを生成可能。ページ収集とHTML生成は端末内で処理し、ページ内容を当方サーバーへアップロードしません。</p></div>
                 <div class="spotlight-item"><strong>タイムラインやコメント欄も最後まで</strong><p>スクロールすると続きが読み込まれるページ（タイムライン、フィード、コメント欄など）は、最後まで自動でスクロールし、読み込まれた投稿やコメントを1つのHTMLにまとめて保存します（件数に上限はなく、1,000件読むごとに続けるかを確認します）。スクロール中に画面から消える投稿も残します。X・YouTube・Reddit・Bluesky・Yahoo!ニュースで確認しています。無料プラン・Proのどちらでも使えます。</p></div>
               </div>
-              <p class="spotlight-plan">無料プランは関連候補を探索・一覧表示し、選んだ1ページを保存します。そのページ内の画像にはプラン上の件数制限がありません。直接リンクされたファイルは1回10件までで、結果画面の「次のファイル10件を保存」で続けて保存できます。Proは複数候補を、元の見た目のまま、または読みやすく整えて1つのHTMLに結合します。どちらも安全上限・サイト側制限が適用されます。</p>
+              <p class="spotlight-plan">無料プランは関連候補を探索・一覧表示し、選んだ1ページを保存します。そのページ内の画像にはプラン上の件数制限がありません。直接リンクされたファイルは1回10件までで、結果画面の「次の10件を保存」で続けて保存できます。Proは複数候補を、元の見た目のまま、または読みやすく整えて1つのHTMLに結合します。どちらも安全上限・サイト側制限が適用されます。</p>
               <a class="spotlight-link" href="/ja/use-cases/combine-web-pages-into-one-html.html">複数ページを1つのHTMLにまとめる手順を見る →</a>
               <br><a class="spotlight-link" href="/ja/use-cases/web-pages-for-reading-and-ai-analysis.html">集めて読む・AIで分析する →</a>
               <br><a class="spotlight-link" href="/ja/use-cases/collect-and-analyze-web-comments.html">コメントを一括保存・分析 →</a>
               <br><a class="spotlight-link" href="/ja/use-cases/save-online-manuals-and-knowledge-pages.html">業務マニュアル・ナレッジを保存 →</a>
             </div>
             <div class="feature-card"><span class="tile">🔎</span><h3>見落としがちなファイルも検出</h3><p><strong>708種類（拡張子）</strong>のファイルに対応。iframe内のPDF、遅延読み込み画像、fetch/XHRで取得されるファイル、blob URL、CMSダウンロードルート、hidden inputの値、39種類のdata-*属性まで網羅。通常のリンクスクレイパーでは拾えないファイルも検出します。さらにShadow DOM／Web Components内、SPAのハイドレーションデータ（Next.js・JSON-LD）、Cache Storage／OPFS／IndexedDB、署名付きクラウドストレージURL（Cloudflare R2・Firebase・Supabase・Vercel Blob）にも対応します。</p></div>
-            <div class="feature-card"><span class="tile">⚙️</span><h3>スマートフィルタ</h3><p>拡張子・ファイルサイズ・更新日、ファイル名やタイトルに含まれる語で絞り込み、指定した語を含むファイルは除外できます。複数の語は「どれか1つ」か「すべて」で組み合わせ、細かい条件は正規表現でも指定できます。並べ替え・手動の並べ替え・URLのテキストコピーにも対応。</p></div>
+            <div class="feature-card"><span class="tile">⚙️</span><h3>スマートフィルター</h3><p>拡張子・ファイルサイズ・更新日、ファイル名やタイトルに含まれる語で絞り込み、指定した語を含むファイルは除外できます。複数の語は「どれか1つ」か「すべて」で組み合わせ、細かい条件は正規表現でも指定できます。並べ替え・手動の並べ替え・URLのテキストコピーにも対応。</p></div>
             <div class="feature-card"><span class="tile">🕸️</span><h3>同一サイトクロール</h3><p>深度0〜5または無制限を選んで、起点ページのフォルダ配下のリンク先を巡回（サイト全体を対象にするにはサイトのルートから開始）。サブページに散らばったPDF、ビューアURL、CMS文書ルートまで一気に収集。1回の実行で最大10万ページまで。さらに sitemap.xml／robots.txt を解析し、JavaScriptメニュー（javascript:／onclick）・フレームセット・イメージマップ・GET検索/ページャのリンクも辿るので、通常の&lt;a&gt;リンクが無いページにも到達します。</p></div>
             <div class="feature-card"><span class="tile">📚</span><h3>PDF結合（ローカル）</h3><p>選択したPDFを1つにまとめます。アップロード不要・サーバー送信なし。ファイルは端末から外に出ません。</p></div>
             <div class="feature-card"><span class="tile">🗜️</span><h3>ZIP化</h3><p>選択したファイルを1つのZIPにまとめて配布・アーカイブ・共有しやすく。ブラウザ内ですべて完結します。</p></div>
             <div class="feature-card"><span class="tile">📊</span><h3>CSV出力</h3><p>URL、ファイル名、サイズ、種類、タイトルをCSV出力。資料台帳、棚卸し、報告書、後続の自動処理にそのまま使えます。</p></div>
             <div class="feature-card"><span class="tile">🔐</span><h3>アクセス権のあるページをスキャン</h3><p>お使いのブラウザのセッションを利用し、すでに正当に開ける社内ポータル、LMS、会員ページ内の資料を確認できます。認証情報を収集したり、アクセス制御を回避したりするものではありません。</p></div>
             <div class="feature-card"><span class="tile">🛡️</span><h3>複雑なページにも対応</h3><p>正当にアクセスできるページ内であれば、JavaScript描画のSPA（React・Next・Nuxt・Vue）、ビューア経由のURL、CSRF保護フォームなど、通常のダウンローダーが取りこぼす経路も確認します。種別は拡張子だけでなくバイト署名でも判定し、HTTP（非HTTPS）の旧サイトもスキャンできます。</p></div>
-            <div class="feature-card"><span class="tile">⚙️</span><h3>大量処理に対応</h3><p>複数URLを一度にスキャン、またはサイト全体をクロール。並列数の調整、一時停止/再開、失敗の自動再試行、種類別・ドメイン別のフォルダ仕分けに対応。ファイル名は <code style="white-space:nowrap">*num* - *title*.*ext*</code> のような形で、リンクの文字・元の名前・サイト名・連番を組み合わせて付けられ、PDFタイトルからの変更もできます。</p></div>
+            <div class="feature-card"><span class="tile">⚙️</span><h3>大量処理に対応</h3><p>起点ページからリンクをたどってファイルを探せます。「結果をためる」をオンにすると、別のページをスキャンした結果も同じ一覧に追加できます。ダウンロードは並列数の調整、一時停止・再開、失敗したファイルの再試行に対応。種類別・ドメイン別にフォルダを分け、PDFのタイトルやページの見出しをファイル名に使えます。</p></div>
           </div>
         </div>
         
@@ -1382,7 +1445,7 @@
         <div class="section-head">
           <span class="section-eyebrow"><span data-lang="ja" class="active">使いどころ</span></span>
           
-          <div data-lang="ja" class="active"><h2>他のツールとの使い分け</h2><p>Grab All Files は、複雑・ログイン必須ページからファイルを見つけることと、選んだ複数ページを1つのHTMLにまとめること（元の見た目のまま、または読みやすく整えて）に特化しています。ダウンロードマネージャやサイト複製ツールとは役割が異なります。</p></div>
+          <div data-lang="ja" class="active"><h2>他のツールとの使い分け</h2><p>Grab All Files は、複雑・ログイン必須ページからファイルを見つけることと、選んだ複数ページを1つのHTMLにまとめること（元の見た目のまま、または読みやすく整えて）に特化しています。ダウンロードマネージャーやサイト複製ツールとは役割が異なります。</p></div>
           
           
           
@@ -1397,7 +1460,7 @@
         <div data-lang="ja" class="active">
           <div class="features-grid">
             <div class="feature-card"><span class="tile">🔎</span><h3>複雑・ログイン必須ページからファイルを発見</h3><p>iframe・ビューア・JavaScript・ログイン・CMSルートの奥に隠れたPDF・画像・文書。Grab All Files が検出し、絞り込み・選択のうえ、一括ダウンロード・PDF結合・ZIP化・CSV出力までローカルで完結します。</p></div>
-            <div class="feature-card"><span class="tile">🚚</span><h3>既知のURLを大量に／巨大ファイルをダウンロード</h3><p>数GBのファイルや、キュー管理・再開が必要な長時間の無人バッチには、専用のダウンロードマネージャ（JDownloader、aria2）が最適です。Grab All Files でファイルを発見してURLリストを書き出し、重いダウンロードはそちらに任せましょう。</p></div>
+            <div class="feature-card"><span class="tile">🚚</span><h3>既知のURLを大量に／巨大ファイルをダウンロード</h3><p>数GBのファイルや、キュー管理・再開が必要な長時間の無人バッチには、専用のダウンロードマネージャー（JDownloader、aria2）が最適です。Grab All Files でファイルを発見してURLリストを書き出し、重いダウンロードはそちらに任せましょう。</p></div>
             <div class="feature-card"><span class="tile">🗺️</span><h3>多くのページを元の見た目で保存したい場合</h3><p>多くのページを1回で保存するのはProの機能です（無料プランは同じ選択肢で1ページずつ保存）。「元の見た目のまま」を選ぶと、選んだページをスタイル・画像・フォントごと保存できます。「ページ別HTML（ZIP）」を選ぶと、1ページずつのHTMLと目次のページをZIPにまとめ、保存したページ同士のリンクはオフラインでも保存したファイルを開きます。ブラウザに表示された内容を保存するので、ログインが必要なページや JavaScript で作られたページにも使えます。「サイトの形でフォルダに保存」（Chrome・Edge）を選ぶと、元のサイトと同じフォルダの形で書き出すので、リンクをクリックしながらオフラインで見て回れます。数千ページを複製したい場合や、変わったファイルだけを取り直して複製を更新したい場合は、パソコン用のサイト複製ソフトが適しています。</p></div>
           </div>
         </div>
@@ -1560,7 +1623,7 @@
           
         </div>
         
-        <div data-lang="ja" class="active"><h3 class="choice-group">集めるページ</h3><div class="choice-grid choice-grid-pages"><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/crawl-current.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>現在のページだけ</strong><span>開いている1ページだけをまとめます</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/crawl-links.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>このページのリンクをたどる</strong><span>メニューも本文も含め、ページ内のすべてのリンクが対象です</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/crawl-menu.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>選んだメニュー内</strong><span>目次やサイドメニューのリンクをたどります</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/crawl-path.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>同じパス配下</strong><span>現在URLの階層内をたどります</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/crawl-pasted.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>URLを貼り付ける</strong><span>指定したURLだけを入力順にまとめます</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/crawl-sitemap.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>サイトマップ</strong><span>sitemap.xmlから候補を読み込みます</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/crawl-basket.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>かごに集めたページ</strong><span>タブや右クリックで集めた一覧を、この順番のままつなげます</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/crawl-local-folder.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>パソコンのフォルダから</strong><span>フォルダの中のHTMLファイルを、1つのHTMLにまとめます。</span></figcaption></figure></div><h3 class="choice-group">保存したページの見た目</h3><div class="choice-grid choice-grid-look"><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/look-reader.svg" width="240" height="84" alt="" loading="lazy" decoding="async"></span><figcaption><strong>読みやすく整える</strong><span>本文だけを同じ書式にそろえます。速く軽く、読む・印刷・AIに向きます。</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/look-original.svg" width="240" height="84" alt="" loading="lazy" decoding="async"></span><figcaption><strong>元の見た目のまま</strong><span>サイトのデザインを残します。</span></figcaption></figure></div><h3 class="choice-group">保存するファイルの形（Proで1ページのとき）</h3><div class="choice-grid choice-grid-form1"><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/form-single-page.svg" width="240" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>そのページのまま</strong><span>元のページと同じ1枚のHTMLです。ブラウザの検索・印刷・PDF化がそのページと同じように使えます。添付文書の一覧や取得情報は入りません。</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/form-single-framed.svg" width="240" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>目次・検索付きHTML</strong><span>ページを枠に入れ、上に題名・取得元・取得日時を付け、目次と検索欄も付けます。見つけた添付文書の一覧と取得情報も入れられます。</span></figcaption></figure></div><h3 class="choice-group">保存するファイルの形（Proで2ページ以上／無料プランの1ページ）</h3><div class="choice-grid choice-grid-form2"><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/form-contents-search.svg" width="160" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>目次・検索付きHTML</strong><span>各ページを枠に入れ、題名・目次・検索欄を付けます。4つの形の中でファイルがいちばん小さくなります。</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/form-long-page.svg" width="160" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>縦につないだHTML（印刷向け）</strong><span>各ページを縦につないだHTMLを保存します。印刷時はページごとに改ページされます。PDFが必要な場合は、保存後にブラウザの印刷機能を使います。</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/form-pages-zip.svg" width="160" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>ページ別HTML（ZIP）</strong><span>1ページずつ元のページと同じHTMLにし、目次（index.html）と一緒に1つのZIPにまとめます。</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/form-site-folder.svg" width="160" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>サイトの形でフォルダに保存</strong><span>1ページずつ元のページと同じHTMLにし、元のサイトと同じフォルダの形で、目次（index.html）と一緒に選んだフォルダへ書き出します。ページ同士のリンクと、一緒に保存したファイルへのリンクは、保存したファイルを開きます。</span></figcaption></figure></div><h3 class="choice-group">AIに渡すデータ（任意）</h3><div class="choice-grid choice-grid-ai"><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/ai-single.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>1つのMarkdown</strong><span>全ページを出典付きで1つの.mdにまとめます。</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/ai-pages.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>ページ別Markdown</strong><span>ページごとの.mdとmanifest.jsonをZIPにまとめます。</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/ai-package.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>フルパッケージ</strong><span>corpus.md・chunks.jsonl・manifest.json・依頼文・閲覧用HTMLを1つのZIPに含めます。</span></figcaption></figure></div><p class="choice-note">無料プランは1ページずつ保存します。複数のページをまとめて保存するのはProの機能です。</p></div>
+        <div data-lang="ja" class="active"><h3 class="choice-group">集めるページ</h3><div class="choice-grid choice-grid-pages"><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/crawl-current.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>現在のページだけ</strong><span>開いている1ページだけをまとめます</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/crawl-links.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>このページのリンクをたどる</strong><span>メニューも本文も含め、ページ内のすべてのリンクが対象です</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/crawl-menu.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>選んだメニュー内</strong><span>目次やサイドメニューのリンクをたどります</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/crawl-path.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>同じパス配下</strong><span>現在URLの階層内をたどります</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/crawl-pasted.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>URLを貼り付ける</strong><span>指定したURLだけを入力順にまとめます</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/crawl-sitemap.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>サイトマップ</strong><span>sitemap.xmlから候補を読み込みます</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/crawl-basket.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>かごに集めたページ</strong><span>タブや右クリックで集めた一覧を、この順番のままつなげます</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/crawl-local-folder.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>パソコンのフォルダから</strong><span>フォルダの中のHTMLファイルを、1つのHTMLにまとめます。</span></figcaption></figure></div><h3 class="choice-group">保存したページの見た目</h3><div class="choice-grid choice-grid-look"><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/look-reader.svg" width="240" height="84" alt="" loading="lazy" decoding="async"></span><figcaption><strong>読みやすく整える</strong><span>本文だけを同じ書式にそろえます。速く軽く、読む・印刷・AIに向きます。</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/look-original.svg" width="240" height="84" alt="" loading="lazy" decoding="async"></span><figcaption><strong>元の見た目のまま</strong><span>サイトのデザインを残します。</span></figcaption></figure></div><h3 class="choice-group">保存するファイルの形（Proで1ページのとき）</h3><div class="choice-grid choice-grid-form1"><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/form-single-page.svg" width="240" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>そのページのまま</strong><span>元のページと同じ1枚のHTMLです。ブラウザの検索・印刷・PDF化がそのページと同じように使えます。リンク先ファイルの一覧や取得情報は入りません。</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/form-single-framed.svg" width="240" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>目次・検索付きHTML</strong><span>ページを枠に入れ、上に題名・取得元・取得日時を付け、目次と検索欄も付けます。見つけたリンク先ファイルの一覧と取得情報も入れられます。</span></figcaption></figure></div><h3 class="choice-group">保存するファイルの形（Proで2ページ以上／無料プランの1ページ）</h3><div class="choice-grid choice-grid-form2"><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/form-contents-search.svg" width="160" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>目次・検索付きHTML</strong><span>各ページを枠に入れ、題名・目次・検索欄を付けます。ファイルサイズを小さくしたいときに適しています。</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/form-long-page.svg" width="160" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>縦につないだHTML（印刷向け）</strong><span>各ページを上から順につなぎ、目次や検索欄のないHTMLを保存します。印刷時はページごとに改ページします。PDFにするには、保存後にブラウザの印刷機能を使います。</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/form-pages-zip.svg" width="160" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>ページ別HTML（ZIP）</strong><span>1ページずつ元のページと同じHTMLにし、目次（index.html）と一緒に1つのZIPにまとめます。</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/form-site-folder.svg" width="160" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>サイトの形でフォルダに保存</strong><span>1ページずつ元のページと同じHTMLにし、元のサイトと同じフォルダの形で、目次（index.html）と一緒に選んだフォルダへ書き出します。ページ同士のリンクと、一緒に保存したファイルへのリンクは、保存したファイルを開きます。</span></figcaption></figure></div><h3 class="choice-group">AIに渡すデータ（任意）</h3><div class="choice-grid choice-grid-ai"><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/ai-single.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>1つのMarkdown</strong><span>全ページを出典付きで1つの.mdにまとめます。</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/ai-pages.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>ページ別Markdown</strong><span>ページごとの.mdとmanifest.jsonをZIPにまとめます。</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/ai-package.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>フルパッケージ</strong><span>corpus.md・chunks.jsonl・manifest.json・依頼文・閲覧用HTMLを1つのZIPに含めます。</span></figcaption></figure></div><p class="choice-note">無料プランは1ページずつ保存します。複数のページをまとめて保存するのはProの機能です。</p></div>
         
         
         
@@ -1590,7 +1653,7 @@
           <div class="pricing-card">
             <span class="ribbon"><span data-lang="ja" class="active">無料プランとProを比較</span></span>
             
-            <div data-lang="ja" class="active"><div class="plan-grid"><article class="plan-card plan-free"><p class="plan-name">無料プラン</p><div class="plan-price">$0</div><div class="art-frame plan-art"><img src="/assets/illustrations/plan-free-batches.svg" width="240" height="148" alt="無料プラン：1回のダウンロードで10件まで。続きは次の10件を選んでもう一度保存" loading="lazy" decoding="async"><img src="/assets/illustrations/scope-open-page.svg" width="240" height="84" alt="無料プラン：選んだ1ページをHTMLに保存" loading="lazy" decoding="async"></div><ul><li>ファイル一括保存は1回のダウンロードにつき10件まで。続きは次のファイルを選んで、もう一度「選んだファイルを保存」</li><li>1時間に30件保存すると、1時間休止します。Webページの保存も、1時間に5ページ保存すると1時間休止します。</li><li>スキャンは画面に表示されている内容を読みます。長い一覧は、先に自分で最後までスクロールするか次のページを開いてからスキャン</li><li>ZIP・PDF結合・リネーム・フォルダ整理・リンクのCSV/JSON出力も無料プランに含まれます</li><li>関連ページ候補を探索して一覧表示</li><li>候補から常に1ページだけ選び、4つの保存の形（目次・検索付きHTML、縦につないだHTML、ページ別HTML（ZIP）、サイトの形でフォルダに保存）のどれでも保存。保存前にページを最後まで自動でスクロールするので、スクロールで続きが出る投稿やコメントも入ります</li><li>選んだページ内の画像はプラン上の件数制限なし。そのページから直接リンクされたファイルは10件ずつ（「次のファイル10件を保存」で続きを保存）</li><li>通常のリンクはそのままクリックでき、リンク先の本文は収集しません</li></ul></article><article class="plan-card plan-pro"><p class="plan-name">Pro</p><div class="plan-price">$19.99 <small>USD・買い切り</small></div><div class="art-frame plan-art"><img src="/assets/illustrations/plan-pro-all.svg" width="240" height="148" alt="Pro：選んだファイルを一度にすべて保存" loading="lazy" decoding="async"><img src="/assets/illustrations/scope-linked-pages.svg" width="240" height="84" alt="Pro：関連する複数のページを選んで1つにまとめる" loading="lazy" decoding="async"></div><ul><li>無料プランでできることすべて＋1回のダウンロードあたりのファイル数上限なし・1時間ごとの休止なし</li><li>ファイル一括保存：スキャン時にページを最後まで自動でスクロールし、同じ一覧の続きのページもたどって読み込み（1回のスキャンで100ページまで）</li><li>ページ収集：自動スクロールと「次へ」で続きのページを全部たどり、1回でまとめて保存（無料プランは1ページずつ保存）</li><li>選んだページからリンクされたファイル：件数の上限なく、同じ収集ですべて保存</li><li>Obsidian・NotebookLM への書き出し、画像と PDF の端末内の文字読み取り（OCR）、保存した元ページの新着（ページ・PDF・X の投稿）の確認</li><li>複数の関連候補ページを選択</li><li>複数ページを共通目次付き・検索可能な1つのHTMLに結合（元の見た目のまま、または読みやすく整えて）</li><li>「サイトの形でフォルダに保存」（Chrome・Edgeでフォルダを選んだとき）：各ページを元のサイトのフォルダの形でHTMLにし、目次を付けます（無料プランでも1ページずつ同じフォルダに足していけます）</li><li>永続ライセンス・サブスクなし・1つのキーで最大3台</li><li>アップデート込み・Stripe決済・ライセンスキーは画面表示とメールでお届け</li></ul></article></div><p class="plan-note"><span class="art-frame plan-local-art"><img src="/assets/illustrations/local-processing.svg" width="240" height="148" alt="ページの内容はブラウザの中で処理され、パソコンに保存されます。サーバーへはアップロードしません" loading="lazy" decoding="async"></span>両プランともページ内容は端末内で処理します。安全上限・認証・権限・サイト側・端末保護上の制限は適用されます。</p></div>
+            <div data-lang="ja" class="active"><div class="plan-grid"><article class="plan-card plan-free"><p class="plan-name">無料プラン</p><div class="plan-price">$0</div><div class="art-frame plan-art"><img src="/assets/illustrations/plan-free-batches.svg" width="240" height="148" alt="無料プラン：1回のダウンロードで10件まで。続きは次の10件を選んでもう一度保存" loading="lazy" decoding="async"><img src="/assets/illustrations/scope-open-page.svg" width="240" height="84" alt="無料プラン：選んだ1ページをHTMLに保存" loading="lazy" decoding="async"></div><ul><li>ファイル一括保存は1回のダウンロードにつき10件まで。続きは次のファイルを選んで、もう一度「選んだファイルを保存」</li><li>直近1時間に一括保存とページのリンク先ファイルを合わせて30件保存すると、1時間休止します。Webページの保存も、1時間に5ページ保存すると1時間休止します。</li><li>スキャンは画面に表示されている内容を読みます。長い一覧は、先に自分で最後までスクロールするか次のページを開いてからスキャン</li><li>ZIP・PDF結合・リネーム・フォルダ整理・リンクのCSV/JSON出力も無料プランに含まれます</li><li>関連ページ候補を探索して一覧表示</li><li>候補から常に1ページだけ選び、利用できる形式（目次・検索付きHTML、縦につないだHTML、ページ別HTML（ZIP）、サイトの形でフォルダに保存〔Chrome・Edge〕）のどれでも保存。保存前にページを最後まで自動でスクロールするので、スクロールで続きが出る投稿やコメントも入ります</li><li>選んだページ内の画像はプラン上の件数制限なし。そのページから直接リンクされたファイルは10件ずつ（「次の10件を保存」で続きを保存）</li><li>通常のリンクはそのままクリックでき、リンク先の本文は収集しません</li><li>架空の資料で文字認識やノート用出力の見本を確認できます。無料では1ページずつ追記でき、Proでは複数の章を一度にまとめられます。</li></ul></article><article class="plan-card plan-pro"><p class="plan-name">Pro</p><div class="plan-price">$19.99 <small>USD・買い切り</small></div><div class="art-frame plan-art"><img src="/assets/illustrations/plan-pro-all.svg" width="240" height="148" alt="Pro：選んだファイルを一度にすべて保存" loading="lazy" decoding="async"><img src="/assets/illustrations/scope-linked-pages.svg" width="240" height="84" alt="Pro：関連する複数のページを選んで1つにまとめる" loading="lazy" decoding="async"></div><ul><li>無料プランでできることすべて＋1回のダウンロードあたりのファイル数上限なし・1時間ごとの休止なし</li><li>ファイル一括保存：スキャン時にページを最後まで自動でスクロールし、同じ一覧の続きのページもたどって読み込み（1回のスキャンで100ページまで）</li><li>ページ収集：自動スクロールと「次へ」で続きのページを全部たどり、1回でまとめて保存（無料プランは1ページずつ保存）</li><li>Proでは、保存するページのリンク先ファイルを1回10件ずつに分ける必要はありません。1回の収集で対象になるのは設定した件数までで、最大5,000件です。0を指定すると5,000件まで収集します。</li><li>Obsidian・NotebookLM への書き出し、画像やスキャンPDFの端末内文字読み取り（OCR：日本語・英語）、保存した元ページの新着（ページ・PDF・X の投稿）の確認</li><li>複数の関連候補ページを選択</li><li>複数ページを共通目次付き・検索可能な1つのHTMLに結合（元の見た目のまま、または読みやすく整えて）</li><li>「サイトの形でフォルダに保存」（Chrome・Edgeでフォルダを選んだとき）：各ページを元のサイトのフォルダの形でHTMLにし、目次を付けます（無料プランでも1ページずつ同じフォルダに足していけます）</li><li>永続ライセンス・サブスクなし・1つのキーで最大3台</li><li>アップデート込み・Stripe決済・ライセンスキーは画面表示とメールでお届け</li><li>選んだファイルをSHA-256で比較し、重複を確認できます。書き込み可能な対応フォルダでは、旧版を残して出典・履歴付きの目次を保存します。フォルダなしのZIPは今回分のみです。最大500件、1件32 MiB、合計128 MiBまで。</li></ul></article></div><p class="plan-note"><span class="art-frame plan-local-art"><img src="/assets/illustrations/local-processing.svg" width="240" height="148" alt="ページの内容はブラウザの中で処理され、パソコンに保存されます。サーバーへはアップロードしません" loading="lazy" decoding="async"></span>両プランともページ内容は端末内で処理します。安全上限・認証・権限・サイト側・端末保護上の制限は適用されます。</p></div>
             
             
             
@@ -1615,7 +1678,7 @@
                 </a>
               </div>
               <a class="btn btn-ghost" href="/purchase/">
-                <span data-lang="ja" class="active">ライセンス購入 — $19.99</span>
+                <span data-lang="ja" class="active">ライセンス購入 · $19.99</span>
               </a>
             </div>
           </div>
@@ -1656,23 +1719,27 @@
         
         <div data-lang="ja" class="active"><div class="faq-list">
           <details><summary>対応しているファイル形式は？</summary><p>708種類（拡張子）のファイルに対応しています（PDF・Word・Excel・PowerPoint・画像・ZIP・CSVなど）。分割・マルチボリュームアーカイブ（.000/.001…、WinRAR .r00/.s00、WinZip .z01）も検出し、圧縮アーカイブとして分類します。拡張子で絞り込み、必要なものを選んでワンクリックで一括ダウンロードできます。</p></details>
-          <details><summary>無料で使えますか？</summary><p>はい。無料プランはファイルを1回のダウンロードで10件まで一括保存でき、関連ページを探して候補から常に1ページだけ選んでHTML保存できます。選んだページ内の画像にはプラン上の件数制限がなく、直接リンクされたファイルは10件ずつ保存します（結果画面の「次のファイル10件を保存」で続きを保存）。安全上限・サイト側制限は適用されます。1時間に30件保存すると、1時間休止します。Webページの保存も、1時間に5ページ保存すると1時間休止します。Proは$19.99の買い切りで、ファイル上限を解除し、選んだ複数ページを、元の見た目のまま、または読みやすく整えて1つのHTMLに結合します。</p></details>
-          <details><summary>10件の上限に達するとどうなりますか？</summary><p>何もロックされません。無料プランは1回のダウンロードで10件まで保存します。保存が終わったら、一覧で次のファイルを選んで、もう一度「選んだファイルを保存」を押してください。1時間に30件保存すると1時間休止し、再開できる時刻を表示します。Proには1回あたりの上限も休止もありません。</p></details>
+          <details><summary>無料で使えますか？</summary><p>はい。無料プランはファイルを1回のダウンロードで10件まで一括保存でき、関連ページを探して候補から常に1ページだけ選んでHTML保存できます。選んだページ内の画像にはプラン上の件数制限がなく、直接リンクされたファイルは10件ずつ保存します（結果画面の「次の10件を保存」で続きを保存）。安全上限・サイト側制限は適用されます。直近1時間に一括保存とページのリンク先ファイルを合わせて30件保存すると、1時間休止します。Webページの保存も、1時間に5ページ保存すると1時間休止します。Proは$19.99の買い切りで、ファイル上限を解除し、選んだ複数ページを、元の見た目のまま、または読みやすく整えて1つのHTMLに結合します。</p></details>
+          <details><summary>10件の上限に達するとどうなりますか？</summary><p>無料プランは1回のダウンロードで10件まで保存します。保存が終わったら、一覧で次のファイルを選んで、もう一度「選んだファイルを保存」を押してください。直近1時間に一括保存とページのリンク先ファイルを合わせて30件保存すると1時間休止し、再開できる時刻を表示します。Proには1回あたりの上限も休止もありません。ファイルとページは別々に集計します。30件に数えるのは保存に成功したファイルだけです。保存の失敗、CSV出力、URLリストの出力、URLのコピーは対象外です。実行中の保存は最後まで続き、休止は次の保存から適用します。</p></details>
+          <details><summary>選んだファイルを保存前に確認できますか？</summary><p>結果一覧の「選んだ○件を見る」で、保存予定の名前、リンク元、判明した容量を確認できます。画面が狭いときは「詳細設定」を開いてください。無料ではリンク元を1ページずつ、Proでは複数ページをまとめて指定して絞り込めます。</p></details>
+          <details><summary>PDFの1ページ目を確認できますか？</summary><p>無料では、拡張機能が読み取れるフォルダに保存済みのPDF原本から1ページ目を表示できます。Proでは、アクセス許可済みのサイトにある通常のPDFなら、保存前にも確認できます。「PDFを取得して1ページ目を見る」を押すと、そのPDFを取得します。プレビューは1件16 MiBまでです。</p></details>
           <details><summary>複数のWebページを1つのHTMLにまとめられますか？</summary><p>はい、Proで利用できます。無料プランでも関連候補を探索・一覧表示できますが、HTML保存するのは選んだ1ページです。Proでは複数候補を選び、共通目次付きで検索・印刷できる1つのHTMLにまとめます。各ページは元の見た目のまま残すことも、読みやすく整えることもできます。無料プランでも、前回保存したHTMLに1ページずつ追加できます。</p></details>
+          <details><summary>保存したWebページの旧版も残せますか？</summary><p>Chrome・EdgeのProでは、「保存したフォルダを更新」から、以前書き出した対応フォルダを選び、書き込みを許可します。比較したい保存済みページを選んで確認すると、そのページを再取得して本文を比較します。変更があったページだけ別名で保存し、旧版も残します。</p></details>
           <details><summary>X（旧Twitter）のポストを返信ごと保存できますか？</summary><p>はい。ブラウザでポストを開き（返信を見るのにログインが必要ならXにログインして）、「ページをHTMLにまとめる」で保存します。ページを最後まで自動でスクロールし、ポストとXに表示された返信を1つのHTMLにまとめて保存します（件数に上限はなく、1,000件読むごとに続けるかを確認します。広告のポストは入れません）。Xがあなたに表示しない返信は保存されません。無料プランでも使えます。Proなら、複数のポストやスレッドを1つのHTMLにまとめることもできます。YouTube・Reddit・Bluesky・Yahoo!ニュースのコメント欄も同じ手順で保存できます。コメントが次のページに続くYahoo!ニュースのようなサイトでは、続きのページをたどるのはPro、無料プランは開いたページだけを保存します。保存してよい内容だけを保存し、Xの利用規約に従ってください。</p></details>
-          <details><summary>Proの料金は？</summary><p>$19.99 USDの買い切りで、永続ライセンス（サブスクなし）です。最大3台で利用できます（1台＝1台のパソコン上のブラウザプロファイル1つ）。拡張機能のライセンス画面から端末を解除すれば、その枠を別の端末で使えます。</p></details>
-          <details><summary>購入後、Proはどう有効化しますか？</summary><p>ライセンスキーは決済直後の購入完了ページに表示され、メールでも届きます。拡張機能を開き、右上の「無料」（または「⋯」メニュー →「Pro・ライセンスキー」）から入力欄を開いてキーを貼り付け、「有効化」を押してください。右上の表示が「Pro」に変われば完了です。</p></details>
+          <details><summary>Proの料金は？</summary><p>$19.99 USDの買い切りで、永続ライセンス（サブスクなし）です。最大3台で利用できます（1台＝1台のパソコン上のブラウザプロファイル1つ）。拡張機能のライセンス画面から端末を解除すれば、その枠を別の端末で使えます。Proが有効な端末を1台も使えない場合は、購入時のメールアドレスから <a href="mailto:support@grab-all-files.app">support@grab-all-files.app</a> にご連絡ください。</p></details>
+          <details><summary>購入後、Proはどう有効化しますか？</summary><p>ライセンスキーは決済直後の購入完了ページに表示され、メールでも届きます。拡張機能を開き、右上の「無料」（または「⋯」メニュー →「Pro・ライセンスキー」）から入力欄を開いてキーを貼り付け、「有効化」を押してください。右上の表示が「Pro」に変われば完了です。メールが届かないときは迷惑メールフォルダを確認し、決済完了画面から再送できます。画面を閉じた場合は、購入時のメールアドレスから <a href="mailto:support@grab-all-files.app">support@grab-all-files.app</a> にご連絡ください。</p></details>
           <details><summary>閲覧データはどこかへ送信されますか？</summary><p>いいえ。ファイルはソースサイトから端末へ直接ダウンロードされます。当方サーバーへ送信されるのはライセンス検証、端末の管理（登録した端末の確認・解除）と、任意の仮名化利用統計だけです。利用統計は初期設定でオフで、明示的に同意した後にだけ送信され、内容はランダムなインストールID、拡張機能のバージョン、プラン、件数などの大まかな数値やラベル（例：見つかったファイル数）に限られます。ページ内容・URL・ファイル名は一切送信しません。詳しくは<a href="/ja/security.html">セキュリティと権限</a>をご覧ください。</p></details>
           <details><summary>対応ブラウザは？</summary><p>Google Chrome および Microsoft Edge（Chromium 111以降）、および Mozilla Firefox（128以降）。</p></details>
           <details><summary>返金はできますか？</summary><p>即時提供のデジタル製品のため、原則として返金には応じておりません。無料プランで互換性と1ページHTML保存・1回10件のファイル保存を確認してからProをご購入いただけます。技術的な不具合により動作しない場合は、購入日から30日以内に<a href="/contact/">お問い合わせフォーム</a>からご連絡いただければ全額返金いたします。</p></details>
           <details><summary>ログインが必要なサイトでも動きますか？</summary><p>はい。お使いのブラウザのセッションを利用し、社内ポータル、LMS、会員ページなど、すでに正当にアクセスできるページをスキャンできます。認証情報を収集したり、アクセス制御を回避したりするものではありません。</p></details>
           <details><summary>Webページ上のファイルをまとめてダウンロードするには？</summary><p>Grab All Files を Google Chrome、Microsoft Edge、または Mozilla Firefox にインストールし、対象ページを開く（またはURLを貼り付ける）だけで、iframe、ビューア、遅延読み込み、fetch/XHR、blob URL、CMSダウンロードルートに隠れたファイルまで含めて検出・一覧表示します。必要なファイルを選んでワンクリックで一括保存できます。</p></details>
-          <details><summary>サイト上のPDFをすべてダウンロードするには？</summary><p>iframe埋め込みPDFやPDFビューアのURLも含めてページ上のPDFを検出し、同一サイト内を1回の実行で最大10万ページまでクロールできます。PDFで絞り込んで全選択し、一括ダウンロード、またはブラウザ内で1つのPDFに結合できます。</p></details>
+          <details><summary>サイト上のPDFをすべてダウンロードするには？</summary><p>iframe埋め込みPDFやPDFビューアのURLも含めてページ上のPDFを検出し、同一サイト内を1回の実行で最大10万ページまでクロールできます。PDFで絞り込んで全選択し、一括ダウンロード、またはブラウザ内で1つのPDFに結合できます。ファイルを探す巡回は1回最大10万ページ、Proで同じ一覧の「次へ」を自動でたどるのは1回最大100ページです。投稿がスクロールで増えるページの保存では、どちらのプランも1,000件ごとに読み続けるか確認します。</p></details>
           <details><summary>ファイル一括ダウンロードに向いているChrome拡張機能は？</summary><p>Grab All Files は Google Chrome・Microsoft Edge・Mozilla Firefox 向けのファイル一括ダウンロード拡張機能です。通常のリンク抽出では見落としがちなPDF・Office文書・画像・ZIP・CSVを検出し、選んだファイルをワンクリックで保存、PDF結合、ZIP作成、ファイルURLのCSV出力ができます。無料プランは1回のダウンロードで10件まで（繰り返して続きを保存可能）、$19.99の買い切りのProで1回あたりの上限を解除できます。</p></details>
           <details><summary>Webページ上の画像をすべて保存するには？</summary><p>遅延読み込み画像、CSS背景画像、blob URLも含めて画像を検出します。画像種別で絞り込んで選択し、一括ダウンロード、または画像URLの一覧をCSV出力できます。</p></details>
+          <details><summary>ZIPにどのファイルが入ったか確認できますか？</summary><p>Proでは通常のZIPを作るときに、HTMLの目次を追加できます。解凍後に目次を開くと、ファイルごとの結果と、判明した出典サイトが分かります。対応する形式のファイルにはリンクが付き、収録できなかった項目も一覧に残ります。</p></details>
           <details><summary>PDFをサーバーにアップロードせずに結合できますか？</summary><p>はい。選択したPDFはブラウザ内（ローカル）で結合されます。アップロードは一切なく、ファイルが端末の外に出ることはありません。</p></details>
-          <details><summary>大容量・長時間のダウンロードに対応し、一時停止・再開できますか？</summary><p>はい。Grab All Files はビルトインのダウンロードマネージャを備え、並列数の調整・一時停止/再開・自動再試行・失敗分のみのワンクリック再試行に対応します。回線が切れても大量のバッチを継続できます。数GBの単一ファイルや長時間の無人ジョブは、URLリストを書き出して専用のダウンロードマネージャに渡すこともできます。</p></details>
-          <details><summary>JDownloaderやaria2などのダウンロードマネージャと併用できますか？</summary><p>はい。互いに補完します。Grab All Files は、iframe・ビューア・JavaScript・CMSルートの奥にあるファイルなど、複雑なページやログイン必須ページでの「発見」が得意です。結果を CSVやURLリストとして書き出し、専用のダウンロードマネージャに渡せば大量の一括ダウンロードを任せられます。発見は Grab All Files、重いダウンロードは専用のダウンロードマネージャ、という役割分担です。</p></details>
+          <details><summary>大容量・長時間のダウンロードに対応し、一時停止・再開できますか？</summary><p>はい。Grab All Files はビルトインのダウンロードマネージャーを備え、並列数の調整・一時停止/再開・自動再試行・失敗分のみのワンクリック再試行に対応します。回線が切れても大量のバッチを継続できます。数GBの単一ファイルや長時間の無人ジョブは、URLリストを書き出して専用のダウンロードマネージャーに渡すこともできます。</p></details>
+          <details><summary>JDownloaderやaria2などのダウンロードマネージャーと併用できますか？</summary><p>はい。互いに補完します。Grab All Files は、iframe・ビューア・JavaScript・CMSルートの奥にあるファイルなど、複雑なページやログイン必須ページでの「発見」が得意です。結果を CSVやURLリストとして書き出し、専用のダウンロードマネージャーに渡せば大量の一括ダウンロードを任せられます。発見は Grab All Files、重いダウンロードは専用のダウンロードマネージャー、という役割分担です。</p></details>
           <details><summary>JavaScriptのSPAやログイン必須ページ、ボット対策のあるサイトでも動きますか？</summary><p>はい。React・Next.js・Nuxt・VueなどのJavaScript描画後のSPAを読み取り、すでに正当にアクセスできるページではお使いのブラウザセッションを利用します。CSRF保護されたダウンロードフォームにも追従し、Cloudflare/WAF のボット対策を検出して回復を案内します。拡張子だけでなく署名（マジックバイト）でファイル種別を確認します。アクセス制御やセキュリティ保護を回避することはありません。</p></details>
           <details><summary>保存したHTMLの文字は選択・コピーできますか？</summary><p>はい。文字を自由に選択・検索・コピーしたいときは「読みやすく整える」で保存してください。本文を普通の文字として書き出すので、元のページで文字を選びにくい場合でも選べます。「元の見た目のまま」はページをそのまま残すため、元のページで文字を選べないようにしてある部分は、保存したファイルでも同じになります。引用や転載は、元のサイトの利用規約と著作権の範囲で行ってください。</p></details>
         </div></div>
@@ -1819,14 +1886,14 @@
       ko: '언어', pt_BR: 'Idioma', zh_CN: '语言', zh_TW: '語言'
     };
     var META = {
-      en: { title: 'Bulk file download & save web pages as HTML — Grab All Files', desc: 'Chrome, Edge and Firefox extension to bulk-download the files on a web page, or save web pages as one searchable HTML. Free to start. Pro is $19.99 once.' },
+      en: { title: 'Bulk file download & save web pages as HTML | Grab All Files', desc: 'Chrome, Edge and Firefox extension to bulk-download the files on a web page, or save web pages as one searchable HTML. Free to start. Pro is $19.99 once.' },
       ja: { title: 'ファイル一括ダウンロード・WebページをHTML保存｜Grab All Files', desc: 'Chrome・Edge・Firefox用の拡張機能。ページ上のPDFや画像をまとめてファイル一括保存し、WebページはHTMLに保存。無料で開始、Proは$19.99の買い切りで複数ページを1つのHTMLにまとめます。' },
-      es: { title: 'Descarga masiva y páginas web a HTML — Grab All Files', desc: 'Extensión para Chrome, Edge y Firefox: descarga en lote los archivos de una página web o guarda páginas en un HTML con búsqueda. Gratis, Pro, $19.99 pago único.' },
-      fr: { title: 'Téléchargement groupé et pages en HTML — Grab All Files', desc: 'Extension Chrome, Edge et Firefox : téléchargez tous les fichiers d’une page web ou enregistrez des pages web dans un seul HTML. Gratuit. Pro à 19,99 $.' },
-      de: { title: 'Stapel-Download & Webseiten als HTML — Grab All Files', desc: 'Erweiterung für Chrome, Edge und Firefox: alle Dateien einer Webseite herunterladen oder Webseiten als HTML-Datei speichern. Kostenlos. Pro einmalig 19,99 $.' },
-      it: { title: 'Download in blocco e pagine in HTML — Grab All Files', desc: 'Estensione per Chrome, Edge e Firefox: scarica tutti i file di una pagina web o salva pagine web in un unico HTML. Gratis per iniziare. Pro a $19.99 una tantum.' },
+      es: { title: 'Descarga masiva y páginas web a HTML | Grab All Files', desc: 'Extensión para Chrome, Edge y Firefox: descarga en lote los archivos de una página web o guarda páginas en un HTML con búsqueda. Gratis, Pro, $19.99 pago único.' },
+      fr: { title: 'Téléchargement groupé et pages en HTML | Grab All Files', desc: 'Extension Chrome, Edge et Firefox : téléchargez tous les fichiers d’une page web ou enregistrez des pages web dans un seul HTML. Gratuit. Pro à 19,99 $.' },
+      de: { title: 'Stapel-Download & Webseiten als HTML | Grab All Files', desc: 'Erweiterung für Chrome, Edge und Firefox: alle Dateien einer Webseite herunterladen oder Webseiten als HTML-Datei speichern. Kostenlos. Pro einmalig 19,99 $.' },
+      it: { title: 'Download in blocco e pagine in HTML | Grab All Files', desc: 'Estensione per Chrome, Edge e Firefox: scarica tutti i file di una pagina web o salva pagine web in un unico HTML. Gratis per iniziare. Pro a $19.99 una tantum.' },
       ko: { title: '파일 일괄 저장·웹페이지를 HTML로 저장｜Grab All Files', desc: 'Chrome·Edge·Firefox용 웹페이지 파일 일괄 다운로드 확장 프로그램. PDF·이미지를 한 번에 저장하고 웹페이지는 HTML로 저장. 무료로 시작, Pro는 $19.99 1회 결제.' },
-      pt_BR: { title: 'Download em lote e páginas em HTML — Grab All Files', desc: 'Extensão para Chrome, Edge e Firefox: baixe todos os arquivos de uma página ou salve páginas web em um único HTML. Comece grátis. Pro por $19.99, compra única.' },
+      pt_BR: { title: 'Download em lote e páginas em HTML | Grab All Files', desc: 'Extensão para Chrome, Edge e Firefox: baixe todos os arquivos de uma página ou salve páginas web em um único HTML. Comece grátis. Pro por $19.99, compra única.' },
       zh_CN: { title: '文件批量下载与网页保存为HTML｜Grab All Files', desc: '适用于 Chrome、Edge 和 Firefox 的扩展：批量下载网页文件（PDF、图片等），或将网页保存为一个可搜索的 HTML。免费即可开始，Pro 一次性 $19.99。' },
       zh_TW: { title: '檔案批次下載與網頁儲存為HTML｜Grab All Files', desc: '適用於 Chrome、Edge 與 Firefox 的擴充功能：批次下載網頁檔案（PDF、圖片等），或將網頁儲存為一個可搜尋的 HTML。免費即可開始，Pro 一次性 $19.99。' }
     };

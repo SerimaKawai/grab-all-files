@@ -737,8 +737,16 @@ function sourceDate(rel) {
 }
 const laterDate = (a, b) => (!a ? b : !b ? a : a > b ? a : b);
 
-// Footer language row: mark the page's own language (aria-current + bold via CSS).
-function markFooterLang(html, L) {
+// Present the same language in the header and footer before the runtime loads.
+function markHomeLanguage(html, L) {
+  const label = attrEsc(tables.UI[L].languageLabel);
+  const option = '<option value="' + L + '">';
+  html = html.replace(/(<select id="lang-sel"[^>]*>)([\s\S]*?)(<\/select>)/, (m, a, opts, c) => {
+    const items = opts.replace(/ selected(?=[ >])/g, '');
+    if (!items.includes(option)) throw new Error('Missing homepage language: ' + L);
+    return a.replace(/aria-label="[^"]*"/, () => 'aria-label="' + label + '"') +
+      items.replace(option, '<option value="' + L + '" selected>') + c;
+  });
   return html.replace(/(<nav class="wrap footer-langs"[^>]*>)([\s\S]*?)(<\/nav>)/, (m, o, body, c) => {
     const want = BCP47[L] || L;
     body = body.replace(/ aria-current="page"/g, '').replace(new RegExp('(<a [^>]*\\slang="' + want + '")'), '$1 aria-current="page"');
@@ -845,7 +853,7 @@ for (const page of PAGES) {
     if (page.src === SEC_SRC) out = out.replace(/href="(\/(?:contact\/|privacy-policy\.html|terms\.html|legal\.html))(?:\?lang=[A-Za-z_]+)?" data-href="(contact|privacy|terms|legal)"/g,
       (m, p, k) => `href="${p}?lang=${L}" data-href="${k}"`);
     if (page.rel === '') out = localizeIndexMeta(out, L, META);
-    if (page.rel === '') out = markFooterLang(out, L);
+    if (page.rel === '') out = markHomeLanguage(out, L);
     const dest = path.join(ROOT, L, page.src);
     const changed = writeIfChanged(dest, out, { repairLineEndings });
     const u = url(L, page.rel);
@@ -874,7 +882,7 @@ for (const page of PAGES) {
   if (page.source) {
     // Generated English root: same nine-language strip as the /<L>/ copies.
     if (!process.env.GAF_NO_STRIP) en = stripOtherLanguages(en, 'en');
-    if (page.rel === '') en = markFooterLang(en, 'en');
+    if (page.rel === '') en = markHomeLanguage(en, 'en');
     assertNotHandEdited(page.src, page.source);
     en = stampGenerated(en, page.source);
   }

@@ -108,9 +108,9 @@
         "caption": "Web Page Collector (Combine pages into HTML): Free saves one chosen page per run, optionally with its original look; Pro combines several selected pages into one HTML"
       }
     ],
-    "softwareVersion": "5.8.80",
+    "softwareVersion": "5.8.86",
     "datePublished": "2025-05-05",
-    "dateModified": "2026-12-10",
+    "dateModified": "2026-12-16",
     "browserRequirements": "Requires Google Chrome or Microsoft Edge (Chromium 111 or later), or Mozilla Firefox 128 or later.",
     "permissions": "Files are downloaded directly from the source site to the user's device; only license verification, device management (viewing or removing your activated devices), and optional pseudonymous usage statistics (off by default, sent only after explicit opt-in) reach our servers.",
     "inLanguage": "zh-TW",
@@ -128,7 +128,7 @@
         "price": "0",
         "priceCurrency": "USD",
         "availability": "https://schema.org/InStock",
-        "description": "Free plan with no time limit: bulk-download up to 10 files per download (then select the next files and download again), with ZIP, PDF merge, rename, folder organization and CSV/JSON export of links included; save one chosen page per run as HTML. After 30 files within an hour, saving pauses for 1 hour; after 5 web pages within an hour, saving pages pauses for 1 hour.",
+        "description": "Free plan with no time limit: bulk-download up to 10 files per download (then select the next files and download again), with ZIP, PDF merge, rename, folder organization and CSV/JSON export of links included; save one chosen page per run as HTML. After 30 files in total (bulk saves and files linked from saved pages) within an hour, saving pauses for 1 hour; after 5 web pages within an hour, saving pages pauses for 1 hour.",
         "url": "https://grab-all-files.app/#pricing"
       },
       {
@@ -211,7 +211,7 @@
         "name": "可以免費使用嗎？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "可以。免費版每次下載最多批次儲存 10 個檔案，並尋找相關頁面，讓您始終只選 1 頁儲存為 HTML。所選頁面內的圖片不受方案數量限制。該頁直接連結的檔案每次儲存 10 個，可在結果畫面用「儲存接下來的 10 個檔案」繼續儲存。1 小時內儲存 30 個檔案後，會暫停儲存 1 小時。1 小時內儲存 5 個網頁後，也會暫停儲存頁面 1 小時。Pro 為 $19.99 一次購買，可解除檔案上限，並將多個頁面合併成一個 HTML（保持原樣，或整理為易讀格式）。"
+          "text": "可以。免費版每次下載最多批次儲存 10 個檔案，並尋找相關頁面，讓您始終只選 1 頁儲存為 HTML。所選頁面內的圖片不受方案數量限制。該頁直接連結的檔案每次儲存 10 個，可在結果畫面用「儲存接下來的 10 個檔案」繼續儲存。1 小時內成功儲存 30 個檔案（批次儲存和網頁連結檔案合計）後，會暫停儲存 1 小時。1 小時內儲存 5 個網頁後，也會暫停儲存頁面 1 小時。Pro 為 $19.99 一次購買，可解除檔案上限，並將多個頁面合併成一個 HTML（保持原樣，或整理為易讀格式）。"
         }
       },
       {
@@ -219,7 +219,23 @@
         "name": "達到 10 個檔案的上限後會怎樣？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "不會鎖定任何功能。免費版每次下載最多儲存 10 個檔案。下載完成後，在清單中選取接下來的檔案，再次點擊「儲存所選檔案」即可。1 小時內儲存 30 個檔案後，會暫停儲存 1 小時，並顯示可以繼續的時間。Pro 沒有每次下載的數量上限，也沒有暫停。"
+          "text": "免費版每次下載最多儲存 10 個檔案。下載完成後，在清單中選取接下來的檔案，再次點擊「儲存所選檔案」即可。1 小時內成功儲存 30 個檔案（批次儲存和網頁連結檔案合計）後，會暫停儲存 1 小時，並顯示可以繼續的時間。Pro 沒有每次下載的數量上限，也沒有暫停。檔案和頁面分開計數。只有成功儲存的檔案才計入 30 個的額度。儲存失敗、匯出 CSV、匯出網址清單和複製網址都不計入。正在執行的儲存會繼續完成，暫停從下一次儲存開始。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "如何檢查已選取的檔案？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "在結果清單中按顯示已選數量的按鈕，例如「檢視已選的 3 個檔案」，即可查看預定儲存的名稱、來源頁面及已知大小。畫面較窄時，請先開啟「詳細設定」。免費版一次可依一個來源頁面篩選，Pro 可同時選取多個來源頁面。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "可以預覽 PDF 的第一頁嗎？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "免費版可顯示已儲存於擴充功能可讀取資料夾中的 PDF 原檔第一頁。使用 Pro 時，若已授權存取該網站，也能在儲存前預覽一般 PDF。只有您主動要求時才會擷取檔案。每個 PDF 的預覽上限為 16 MiB。"
         }
       },
       {
@@ -232,10 +248,18 @@
       },
       {
         "@type": "Question",
+        "name": "可以保留網頁的舊版本嗎？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "在 Chrome 或 Edge 中使用 Pro 時，請選取先前由擴充功能儲存且支援更新的網站資料夾，並授予寫入權限。選取已儲存的頁面並確認後，擴充功能會重新擷取這些頁面並比較內文。只有發生變更的頁面會以新檔名儲存，舊版本也會保留。"
+        }
+      },
+      {
+        "@type": "Question",
         "name": "可以把 X（原 Twitter）的貼文連同回覆一起儲存嗎？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "可以。在瀏覽器中開啟貼文（若需登入才能查看回覆，請先登入 X），然後用「將網頁合併為 HTML」儲存。頁面會自動捲動到底，貼文和 X 顯示的回覆會一起儲存為一個 HTML 檔案（則數沒有上限，每讀取 1,000 則會詢問是否繼續，推廣貼文不會儲存）。X 未向您顯示的回覆不會被儲存。免費版即可使用。Pro 還可以把多則貼文或討論串合併成一個 HTML。YouTube、Reddit、Bluesky 和 Yahoo! 新聞（日本）的留言區也可以用同樣方式儲存。留言延續到下一頁時（如 Yahoo! 新聞），Pro 會跟隨後續頁面，免費版只儲存您開啟的那一頁。請只儲存您有權保留的內容，並遵守 X 的條款。"
+          "text": "可以。在瀏覽器中開啟貼文（若需登入才能檢視回覆，請先登入 X），然後用「將網頁合併為 HTML」儲存。頁面會自動捲動到底，貼文和 X 顯示的回覆會一起儲存為一個 HTML 檔案（則數沒有上限，每讀取 1,000 則會詢問是否繼續，推廣貼文不會儲存）。X 未向您顯示的回覆不會被儲存。免費版即可使用。Pro 還可以把多則貼文或討論串合併成一個 HTML。YouTube、Reddit、Bluesky 和 Yahoo! 新聞（日本）的留言區也可以用同樣方式儲存。留言延續到下一頁時（如 Yahoo! 新聞），Pro 會跟隨後續頁面，免費版只儲存您開啟的那一頁。請只儲存您有權保留的內容，並遵守 X 的條款。"
         }
       },
       {
@@ -243,7 +267,7 @@
         "name": "Pro 費用是多少？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "$19.99 USD 一次購買。永久授權，無訂閱。最多可在 3 台裝置上啟用。1 台裝置指一台電腦上的一個瀏覽器設定檔，在擴充功能的授權畫面中移除裝置即可釋出名額。"
+          "text": "$19.99 USD 一次購買。永久授權，無訂閱。最多可在 3 台裝置上啟用。1 台裝置指一台電腦上的一個瀏覽器設定檔，在擴充功能的授權畫面中移除裝置即可釋出名額。如果無法使用任何已啟用 Pro 的裝置，請用購買時的信箱聯絡 support@grab-all-files.app。"
         }
       },
       {
@@ -251,7 +275,7 @@
         "name": "購買後如何啟用 Pro？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "付款後，授權金鑰會立即顯示在購買完成頁面上，並同時以電子郵件寄送給您。開啟擴充功能，點擊右上角的「免費」（或開啟「⋯」選單並選擇「Pro·授權金鑰」），貼上金鑰後點擊「啟用」。右上角的標籤變為「Pro」即表示完成。"
+          "text": "付款後，授權金鑰會立即顯示在購買完成頁面上，並同時以電子郵件寄送給您。開啟擴充功能，點擊右上角的「免費」（或開啟「⋯」選單並選擇「Pro·授權金鑰」），貼上金鑰後點擊「啟用」。右上角的標籤變為「Pro」即表示完成。如果沒收到郵件，請檢查垃圾郵件匣，或在付款確認頁面要求重寄。如果已關閉該頁面，請用購買時的信箱聯絡 support@grab-all-files.app。"
         }
       },
       {
@@ -283,7 +307,7 @@
         "name": "需要登入的受保護網站也能使用嗎？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "可以。擴充功能會使用您現有的瀏覽器工作階段，掃描您已獲授權存取的頁面，例如內網、LMS 入口網站和會員專區。不會收集憑證，也不會繞過存取控制。"
+          "text": "可以。擴充功能會使用您現有的瀏覽器工作階段，掃描您已獲授權存取的頁面，例如內部網路、LMS 入口網站和會員專區。不會收集憑證，也不會繞過存取控制。"
         }
       },
       {
@@ -299,7 +323,7 @@
         "name": "如何下載網站上的所有 PDF？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Grab All Files 能偵測頁面上的 PDF，包括嵌入 iframe 的 PDF 與 PDF 檢視器 URL，並可爬取同站連結，每次執行最多 100,000 頁。將結果篩選為 PDF，全選後批次下載，或在瀏覽器中於本機合併為一個 PDF。"
+          "text": "Grab All Files 能偵測頁面上的 PDF，包括嵌入 iframe 的 PDF 與 PDF 檢視器 URL，並可爬取同站連結，每次執行最多 100,000 頁。將結果篩選為 PDF，全選後批次下載，或在瀏覽器中於本機合併為一個 PDF。尋找檔案時，每次最多可巡覽 100,000 個頁面。Pro 每次掃描可在同一清單中自動翻頁，最多 100 頁。儲存捲動載入的動態消息時，兩種方案都會每讀取 1,000 則貼文詢問是否繼續。"
         }
       },
       {
@@ -316,6 +340,14 @@
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "Grab All Files 能偵測各類圖片，包括延遲載入圖片、CSS 背景圖片與 blob URL。將結果篩選為圖片類型，選取後一次全部下載，或將圖片 URL 清單匯出為 CSV。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "如何查看 ZIP 中包含哪些檔案？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Pro 可在建立一般 ZIP 時選擇加入 HTML 目錄。解壓縮後開啟目錄，即可查看每個檔案的處理結果及已知的來源網站。支援的檔案格式會提供連結，未收錄的項目也會列出。"
         }
       },
       {
@@ -347,7 +379,7 @@
         "name": "它能在 JavaScript 應用、僅登入頁面與有機器人防護的網站上運作嗎？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "可以。會在頁面建構後讀取 JavaScript 渲染的單頁應用（React、Next.js、Nuxt、Vue），在您已可開啟的頁面上使用您現有的瀏覽器工作階段，跟隨受 CSRF 保護的下載表單，並偵測 Cloudflare/WAF 機器人牆以引導復原。它透過檔案簽章而非僅憑副檔名確認檔案類型，且絕不繞過存取控制或安全防護。"
+          "text": "可以。會在頁面建構後讀取 JavaScript 算繪的單頁應用（React、Next.js、Nuxt、Vue），在您已可開啟的頁面上使用您現有的瀏覽器工作階段，跟隨受 CSRF 保護的下載表單，並偵測 Cloudflare/WAF 機器人牆以引導復原。它透過檔案簽章而非僅憑副檔名確認檔案類型，且絕不繞過存取控制或安全防護。"
         }
       },
       {
@@ -512,7 +544,7 @@
     .hero { padding: 4.5rem 0 4rem; position: relative; overflow: hidden; }
     .hero::before { content: ""; position: absolute; inset: 0; background: radial-gradient(900px 460px at 80% -12%, color-mix(in srgb, var(--primary) 14%, transparent), transparent 60%), linear-gradient(to right, color-mix(in srgb, var(--border) 60%, transparent) 1px, transparent 1px), linear-gradient(to bottom, color-mix(in srgb, var(--border) 60%, transparent) 1px, transparent 1px); background-size: 100% 100%, 54px 54px, 54px 54px; -webkit-mask-image: radial-gradient(125% 92% at 50% 0%, #000 52%, transparent 100%); mask-image: radial-gradient(125% 92% at 50% 0%, #000 52%, transparent 100%); pointer-events: none; }
     .hero-grid { display: grid; gap: 3rem; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); align-items: center; position: relative; }
-    @media (max-width: 940px) { .hero-grid { grid-template-columns: 1fr; gap: 2.5rem; } }
+    @media (max-width: 940px) { .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 2.5rem; } }
     .hero-eyebrow { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 0.3rem 0.5rem; background: var(--surface); border: 1px solid var(--border); color: var(--text-strong); padding: 0.3rem 0.75rem 0.3rem 0.4rem; border-radius: 999px; font-size: 0.78rem; font-weight: 500; box-shadow: var(--shadow-soft); }
     .hero-eyebrow .dot { width: 18px; height: 18px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-soft-text); display: inline-flex; align-items: center; justify-content: center; font-size: 0.7rem; }
     .hero-eyebrow .sep { color: var(--text-faint); }
@@ -811,13 +843,19 @@
       .lang-sel { max-width: 96px; }
     }
 
-    /* Phones/tablets: keep section links reachable as a swipeable second header row */
-    @media (max-width: 820px) {
+    /* Keep room for longer translations on tablets and narrow desktops. */
+    @media (min-width: 960px) and (max-width: 1100px) {
+      .nav-inner { gap: 0.6rem; }
+      .nav-links { gap: 0.8rem; margin-left: 0; }
+    }
+    @media (max-width: 959px) {
       .nav-inner { flex-wrap: wrap; row-gap: 0.4rem; padding-bottom: 0.55rem; }
       .nav-links { display: flex; order: 99; flex: 1 1 100%; margin-left: 0; gap: 0.4rem; overflow-x: auto; white-space: nowrap; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
       .nav-links::-webkit-scrollbar { display: none; }
       .nav-links a { flex: 0 0 auto; display: inline-flex; align-items: center; min-height: 36px; padding: 0 0.8rem; border: 1px solid var(--border); border-radius: 999px; background: var(--surface); }
       main section[id], .install-anchor, #latest-version { scroll-margin-top: 7.5rem; }
+    }
+    @media (max-width: 820px) {
       footer ul { gap: 0; }
       footer li a { display: inline-block; padding: 0.6rem 0; }
       .product-shot .shot-zoom::after { opacity: 1; }
@@ -992,7 +1030,7 @@
     .plan-card ul { margin: 0; padding-left: 1.2rem; }
     .plan-card li { margin: .55rem 0; }
     .plan-note { margin: .75rem 0 0; color: var(--text-muted); font-size: .88rem; line-height: 1.65; }
-    @media (max-width: 720px) { .plan-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 720px) { .plan-grid { grid-template-columns: minmax(0, 1fr); } }
     .tool-points { list-style: none; margin: 0 0 1.15rem; padding: 0; display: grid; gap: 0.55rem; }
     .tool-points li { position: relative; padding-left: 1.45rem; font-size: 0.92rem; line-height: 1.6; color: var(--text); }
     .tool-points li::before { content: "\2713"; position: absolute; left: 0; top: 0; color: var(--check); font-weight: 800; }
@@ -1037,14 +1075,15 @@
     .latest-panel { grid-template-columns: 1fr; gap: 0.9rem; }
     .latest-badge { flex-direction: row; align-items: baseline; justify-content: flex-start; gap: 0.6rem; width: fit-content; padding: 0.45rem 0.95rem; border-radius: 999px; }
     .latest-badge strong { font-size: 1.5rem; }
+    .latest-copy small { margin-top: 0.75rem; color: var(--text-muted); font-size: 0.875rem; }
     .latest-copy p { columns: 2 22rem; column-gap: 2.2rem; }
     /* Pricing: plans get the full width; the three facts sit below them in a row */
-    .pricing-split { grid-template-columns: 1fr; gap: 1.5rem; }
+    .pricing-split { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
     .pricing-aside { grid-template-columns: repeat(3, minmax(0, 1fr)); align-content: start; }
     .pricing-card .pricing-stores { margin-top: 1.1rem; }
     .pricing-card .pricing-stores .store-btn { flex: 1 1 0; min-width: 0; }
     @media (max-width: 880px) {
-      .pricing-aside { grid-template-columns: 1fr; }
+      .pricing-aside { grid-template-columns: minmax(0, 1fr); }
       .pricing-card .pricing-stores .store-btn { flex: 1 1 100%; }
     }
     @media (max-width: 640px) {
@@ -1052,6 +1091,24 @@
       .pricing-card::before { display: none; }
       .plan-card { padding: 1.1rem 1rem; }
       .plan-card ul { padding-left: 1.1rem; }
+    }
+    /* A long store label must not set the minimum width of the whole hero. */
+    @media (max-width: 560px) {
+      .hero-grid > * { min-width: 0; overflow-wrap: anywhere; }
+      .hero-grid :is(h1, .hero-eyebrow, .btn-release, .hero-stores > *) { min-width: 0; max-width: 100%; }
+      .hero-grid .hero-eyebrow .eb-seg, .hero-grid .hero-stores .store-btn { white-space: normal; }
+      .hero-grid .mock-summary { flex-wrap: wrap; gap: 0.25rem 0.5rem; }
+      .hero-grid .mock-btn { min-width: 0; white-space: normal; overflow-wrap: anywhere; }
+    }
+    @media (max-width: 400px) {
+      .hero-grid .hero-stores:has(.mobile-note) .store-btn { flex-basis: 100%; }
+      .hero-grid .hero-trust .ti:nth-child(n) { grid-column: span 3; }
+      .hero-grid .hero-trust .ti:last-child { grid-column: 1 / -1; }
+      .hero-grid .mock-footer-actions { grid-template-columns: minmax(0, 1fr); }
+      .hero-grid .mock-row { grid-template-columns: 16px 30px minmax(0, 1fr); }
+      .hero-grid .mock-size { grid-column: 3; }
+      .hero-grid .mock-name, .hero-grid .mock-search > span:not([aria-hidden]) { white-space: normal; overflow-wrap: anywhere; }
+      .hero-grid :is(.hero-eyebrow, .mock-search) { border-radius: 14px !important; }
     }
     /* Phones: buttons right after the intro; full-width CTA buttons; even mock buttons */
     @media (max-width: 560px) {
@@ -1069,7 +1126,7 @@
     .art-frame img { display: block; width: 100%; height: 100%; object-fit: contain; }
     .tool-panel .tool-art { aspect-ratio: 2 / 1; margin-bottom: 1rem; }
     .step .step-art { height: 120px; padding: .6rem; margin-bottom: .9rem; }
-    .plan-card .plan-art { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; padding: .5rem; margin: .8rem 0 .4rem; }
+    .plan-card .plan-art { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; padding: .5rem; margin: .8rem 0 .4rem; }
     .plan-card .plan-art img { height: 88px; }
     #choices .choice-group { color: var(--text-strong); font-size: 1.1rem; margin: 1.6rem 0 .8rem; }
     .choice-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: .9rem; }
@@ -1079,6 +1136,12 @@
     .choice-card figcaption strong { color: var(--text-strong); font-size: .95rem; }
     .choice-note { margin-top: 1.2rem; color: var(--text-muted); font-size: .92rem; }
     @media (max-width: 560px) { .choice-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; } .choice-card .art-frame { height: 76px; } .plan-card .plan-art img { height: 70px; } }
+    @media (max-width: 400px) {
+      .pricing-split { overflow-wrap: anywhere; }
+      .pricing-cta > * { min-width: 0; max-width: 100%; }
+      .plan-card .plan-art { grid-template-columns: minmax(0, 1fr); }
+      .plan-card .plan-art img { height: auto; aspect-ratio: auto; }
+    }
     .plan-note .plan-local-art { float: left; width: 132px; height: 82px; padding: .25rem; margin: 0 .9rem .4rem 0; }
     .plan-note::after { content: ""; display: block; clear: both; }
   </style>
@@ -1119,7 +1182,7 @@
           <span class="theme-icon-dark" aria-hidden="true">🌙</span>
           <span class="theme-icon-light" aria-hidden="true">☀️</span>
         </button>
-        <select id="lang-sel" class="lang-sel" aria-label="Language / 言語">
+        <select id="lang-sel" class="lang-sel" aria-label="語言">
           <option value="en">English</option>
           <option value="ja">日本語</option>
           <option value="es">Español</option>
@@ -1129,7 +1192,7 @@
           <option value="ko">한국어</option>
           <option value="pt_BR">Português (BR)</option>
           <option value="zh_CN">简体中文</option>
-          <option value="zh_TW">繁體中文</option>
+          <option value="zh_TW" selected>繁體中文</option>
         </select>
       </div>
     </div>
@@ -1152,11 +1215,11 @@
           
           
           <div data-lang="zh_TW" class="active">
-            <span class="hero-eyebrow"><span class="dot">✓</span><span class="eb-seg">免費 — 選擇 1 個頁面</span><span class="sep">·</span><span class="price-tag">Pro $19.99</span> <span class="eb-seg">一次購買 · 最多 3 台</span></span>
+            <span class="hero-eyebrow"><span class="dot">✓</span><span class="eb-seg">免費：選擇 1 個頁面</span><span class="sep">·</span><span class="price-tag">Pro $19.99</span> <span class="eb-seg">一次購買 · 最多 3 台</span></span>
             <h1>批次儲存檔案，將多個頁面合併成<span class="em">一個 HTML</span>。</h1>
             <p class="hero-lead">Grab All Files 是一款內含兩項工具的瀏覽器擴充功能。<strong>檔案批次下載</strong>可找出頁面上可下載的 PDF、圖片、Office 文件、ZIP 等檔案，並一次儲存您勾選的檔案。<strong>將網頁合併為 HTML</strong>可將網頁儲存為一個可搜尋的 HTML，可保持原樣，也可整理為易讀格式（Pro 可將多個相關頁面合為一個）。免費版：每次下載最多 10 個檔案，每次執行儲存 1 個頁面。Pro（$19.99 一次購買）：無檔案上限，可合併多個頁面。所有處理皆在裝置上完成。</p>
             <div class="hero-cta">
-              <a href="#latest-version" class="btn btn-release">查看最新版本的新功能 <span class="arrow" aria-hidden="true">→</span></a>
+              <a href="#latest-version" class="btn btn-release">檢視最新版本的新功能 <span class="arrow" aria-hidden="true">→</span></a>
             </div>
             <div class="hero-stores"><p class="mobile-note"><strong>正在使用手機或平板？</strong> 此擴充功能可安裝在電腦版 Chrome、Edge 或 Firefox。請在電腦上開啟本頁面進行安裝。 <button type="button" class="send-link-btn" data-copied="已複製連結">把連結傳送到電腦</button><span class="send-link-status" role="status" aria-live="polite"></span></p><span>在瀏覽器中下載 Grab All Files：</span>
               <a class="store-btn" href="https://chromewebstore.google.com/detail/deopoklicobmohifoikcgepdodohcaaf" target="_blank" rel="noopener" aria-label="從 Chrome 線上應用程式商店安裝">下載 Chrome 版 <span aria-hidden="true">↗</span></a>
@@ -1217,7 +1280,7 @@
               <div class="mock-row"><span class="mock-check"></span><span class="ext-tag ext-docx">DOC</span><span class="mock-name">working-paper-draft.docx<span class="src">CMS · /download/v2</span></span><span class="mock-size">214 KB</span></div>
               <div class="mock-row sel"><span class="mock-check"><svg viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="ext-tag ext-zip">ZIP</span><span class="mock-name">appendix-1-8.zip<span class="src">data-href · lazy</span></span><span class="mock-size">21.4 MB</span></div>
               <div class="mock-row"><span class="mock-check"></span><span class="ext-tag ext-csv">CSV</span><span class="mock-name">attendance-2024.csv<span class="src">XHR · /export</span></span><span class="mock-size">38 KB</span></div>
-              <div class="mock-row scanning"><span class="mock-check"></span><span class="ext-tag ext-png">PNG</span><span class="mock-name">map-overlay-tile-04.png<span class="src">data-bgimg · <span data-lang="zh_TW" class="active">掃描中…</span></span></span><span class="mock-size">—</span></div>
+              <div class="mock-row scanning"><span class="mock-check"></span><span class="ext-tag ext-png">PNG</span><span class="mock-name">map-overlay-tile-04.png<span class="src">data-bgimg · <span data-lang="zh_TW" class="active">掃描中…</span></span></span><span class="mock-size">…</span></div>
             </div>
             <div class="mock-footer">
               <div class="mock-footer-actions">
@@ -1262,7 +1325,7 @@
         
         
         <div data-lang="zh_TW" class="active">
-          <div class="tools-grid"><article class="tool-panel"><span class="art-frame tool-art"><img src="/assets/illustrations/bulk-download-animated.svg" width="640" height="320" alt="" loading="lazy" decoding="async"></span><span class="tool-kicker">工具 1</span><h3>檔案批次下載</h3><p>找出頁面上可偵測的下載檔案（支援 708 種類型），一鍵儲存您選取的檔案。</p><ul class="tool-points"><li>可偵測 iframe、檢視器、延遲載入、fetch/XHR 與 blob URL 背後的檔案</li><li>合併 PDF、打包 ZIP、匯出 CSV，全部在瀏覽器內完成</li><li>免費版每次下載最多儲存 10 個檔案，選取接下來的檔案並再次點擊「儲存所選檔案」即可儲存其餘檔案</li></ul><a class="tool-link" href="/zh_TW/use-cases/download-files-from-webpage.html">查看下載功能 <span class="arrow" aria-hidden="true">&rarr;</span></a></article><article class="tool-panel"><span class="art-frame tool-art"><img src="/assets/illustrations/combine-pages-animated.svg" width="640" height="320" alt="" loading="lazy" decoding="async"></span><span class="tool-kicker">工具 2</span><h3>將網頁合併為 HTML</h3><p>從您開啟的頁面出發，尋找相關頁面，並將所選頁面合併為一個附目錄、可搜尋的 HTML 檔案。</p><ul class="tool-points"><li>可自動尋找，也可透過選單、路徑、網站地圖與貼上的 URL 清單精確指定</li><li>開始收集前可在清單中檢視、調整順序或移除頁面</li><li>免費版僅儲存您選擇的 1 個頁面。Pro 可選擇並合併多個頁面（保持原樣，或整理為易讀格式）</li></ul><a class="tool-link" href="/zh_TW/use-cases/combine-web-pages-into-one-html.html">查看頁面收集的使用方法 <span class="arrow" aria-hidden="true">&rarr;</span></a></article></div>
+          <div class="tools-grid"><article class="tool-panel"><span class="art-frame tool-art"><img src="/assets/illustrations/bulk-download-animated.svg" width="640" height="320" alt="" loading="lazy" decoding="async"></span><span class="tool-kicker">工具 1</span><h3>檔案批次下載</h3><p>開啟擴充功能的「此頁面」分頁。找出頁面上可偵測的下載檔案（支援 708 種類型），一鍵儲存您選取的檔案。</p><ul class="tool-points"><li>可偵測 iframe、檢視器、延遲載入、fetch/XHR 與 blob URL 背後的檔案</li><li>合併 PDF、打包 ZIP、匯出 CSV，全部在瀏覽器內完成</li><li>免費版每次下載最多儲存 10 個檔案，選取接下來的檔案並再次點擊「儲存所選檔案」即可儲存其餘檔案</li></ul><a class="tool-link" href="/zh_TW/use-cases/download-files-from-webpage.html">查看下載功能 <span class="arrow" aria-hidden="true">&rarr;</span></a></article><article class="tool-panel"><span class="art-frame tool-art"><img src="/assets/illustrations/combine-pages-animated.svg" width="640" height="320" alt="" loading="lazy" decoding="async"></span><span class="tool-kicker">工具 2</span><h3>將網頁合併為 HTML</h3><p>從您開啟的頁面出發，尋找相關頁面，並將所選頁面合併為一個附目錄、可搜尋的 HTML 檔案。</p><ul class="tool-points"><li>可自動尋找，也可透過選單、路徑、網站地圖與貼上的 URL 清單精確指定</li><li>開始收集前可在清單中檢視、調整順序或移除頁面</li><li>免費版僅儲存您選擇的 1 個頁面。Pro 可選擇並合併多個頁面（保持原樣，或整理為易讀格式）</li></ul><a class="tool-link" href="/zh_TW/use-cases/combine-web-pages-into-one-html.html">查看頁面收集的使用方法 <span class="arrow" aria-hidden="true">&rarr;</span></a></article></div>
         </div>
       </div>
     </section>
@@ -1279,8 +1342,8 @@
         
         <div data-lang="zh_TW" class="active">
           <div class="latest-panel">
-            <div class="latest-badge"><span>最新版本</span><strong>5.8.80</strong></div>
-            <div class="latest-copy"><h3>YouTube 和 Bluesky 的留言現在也能像 X 一樣完整儲存，貼文數量沒有上限。</h3><p>網頁收集現在會像 X 一樣，完整儲存 YouTube 影片的留言，以及 Bluesky 個人檔案和貼文的回覆。貼文數量沒有上限：每讀取 1,000 則，就會附上檔案大小的估計，詢問要繼續讀取還是儲存目前的內容。在 X 上，會在讀取前先詢問圖片存取權限，並在儲存的檔案和結果畫面中寫明頁面顯示的回覆數與實際儲存的貼文數。讀取較慢的長動態不再判為失敗，而是從中斷處繼續讀取。開啟 Reddit 頁面幾分鐘後再儲存會失敗的問題也已修正。「交給 AI」現在可以把全部內容儲存為一個 Markdown 或文字檔，也可以複製內文。檔案批次下載現在會列出以格式命名的軟體下載連結（如「Windows 64-bit ZIP」），並排除更多廣告與追蹤元件。</p></div>
+            <div class="latest-badge"><span>最新版本</span><strong>5.8.86</strong></div>
+            <div class="latest-copy"><h3>儲存前即可核對檔名、大小和來源網頁</h3><p>您可以取消選取不需要的檔案。使用 Pro，還能和已儲存的副本比對內容，選出要更新的檔案。免費版會合併計算批次下載和透過收集頁面中的連結儲存的檔案。最近 1 小時內成功儲存 30 個檔案後，新檔案的儲存會暫停 1 小時。已開始的工作會繼續完成。暫停結束後，在收集結果中選擇「儲存接下來的 10 個檔案」即可繼續。儲存為 HTML 的 5 個頁面另行計算。</p><small>Chrome 和 Firefox 版已推出，Edge 版可能稍晚上線。</small></div>
           </div>
         </div>
       </div>
@@ -1348,7 +1411,7 @@
             <div class="feature-card feature-card--spotlight">
               <div class="spotlight-head">
                 <span class="tile">📑</span>
-                <div><span class="spotlight-kicker">將網頁合併為 HTML</span><h3>將相關網頁整合成一個 HTML 檔案——保持原樣，或整理為易讀格式。</h3><p>從瀏覽器目前開啟的頁面開始。Grab All Files 會尋找相關頁面，讓您檢視將收錄的內容，並將所選頁面合併成一個附有目錄、可搜尋且可列印的 HTML 檔案。</p></div>
+                <div><span class="spotlight-kicker">將網頁合併為 HTML</span><h3>將相關網頁整合成一個 HTML 檔案，保持原樣，或整理為易讀格式。</h3><p>從瀏覽器目前開啟的頁面開始。Grab All Files 會尋找相關頁面，讓您檢視將收錄的內容，並將所選頁面合併成一個附有目錄、可搜尋且可列印的 HTML 檔案。</p></div>
               </div>
               <div class="spotlight-grid">
                 <div class="spotlight-item"><strong>尋找並檢視頁面</strong><p>可使用自動探索快速開始，也可透過詳細設定指定選單、路徑、網站地圖和貼上的 URL 清單。收集前可檢查頁面標題，並移除不需要的頁面或調整順序。</p></div>
@@ -1357,7 +1420,7 @@
                 <div class="spotlight-item"><strong>時間軸和留言串也能存到底</strong><p>捲動時會繼續載入的頁面（時間軸、動態、留言串等）會自動捲動到底，載入的貼文和留言一起儲存為一個 HTML 檔案（則數沒有上限，每讀取 1,000 則會詢問是否繼續）。捲動時被網站從畫面移除的貼文也會保留。已在 X、YouTube、Reddit、Bluesky 和 Yahoo! 新聞（日本）上確認。免費版和 Pro 皆可使用。</p></div>
               </div>
               <p class="spotlight-plan">免費版可尋找並列出相關候選頁面，再儲存您選擇的 1 頁。該頁內的圖片不受方案數量限制。該頁直接連結的檔案每次儲存 10 個，可在結果畫面用「儲存接下來的 10 個檔案」繼續儲存。Pro 可選擇多個候選頁面，保持原樣或整理為易讀格式，合併成一個 HTML。兩種方案皆適用安全上限與來源網站限制。</p>
-              <a class="spotlight-link" href="/zh_TW/use-cases/combine-web-pages-into-one-html.html">查看如何將多個網頁合併成一個 HTML →</a>
+              <a class="spotlight-link" href="/zh_TW/use-cases/combine-web-pages-into-one-html.html">了解如何將多個網頁合併成一個 HTML →</a>
               <br><a class="spotlight-link" href="/zh_TW/use-cases/web-pages-for-reading-and-ai-analysis.html">收集、閱讀並用 AI 分析 →</a>
               <br><a class="spotlight-link" href="/zh_TW/use-cases/collect-and-analyze-web-comments.html">批次儲存與分析留言 →</a>
               <br><a class="spotlight-link" href="/zh_TW/use-cases/save-online-manuals-and-knowledge-pages.html">儲存業務手冊與知識文章 →</a>
@@ -1368,9 +1431,9 @@
             <div class="feature-card"><span class="tile">📚</span><h3>本機 PDF 合併</h3><p>一鍵將選取的 PDF 合併為單一檔案。無需上傳、無需伺服器。檔案保留在裝置上。</p></div>
             <div class="feature-card"><span class="tile">🗜️</span><h3>ZIP 封存</h3><p>將選取的檔案封存為單一 ZIP，方便發送、封存或分享，完全在瀏覽器中產生。</p></div>
             <div class="feature-card"><span class="tile">📊</span><h3>CSV 匯出</h3><p>將 URL、名稱、大小、類型和標題匯出為 CSV，用於文件整理、稽核、資料盤點或後續自動化。</p></div>
-            <div class="feature-card"><span class="tile">🔐</span><h3>掃描已授權頁面</h3><p>使用您目前的瀏覽器工作階段，檢查您已獲授權開啟的內網、LMS/入口網站和會員頁面。不收集憑證，也不繞過存取控制。</p></div>
-            <div class="feature-card"><span class="tile">🛡️</span><h3>也能處理複雜頁面</h3><p>在您已獲授權存取的頁面內，可處理 JavaScript 渲染的 SPA（React、Next、Nuxt、Vue）、檢視器路徑以及受 CSRF 保護的表單。檔案類型會透過簽章確認，而不只依賴副檔名，也可以掃描舊的 HTTP 網站。</p></div>
-            <div class="feature-card"><span class="tile">⚙️</span><h3>適合大量作業</h3><p>一次掃描多個網址或爬取整個網站，再控制並行下載數、暫停/繼續、失敗自動重試，並依類型或網域歸入子資料夾。檔名可依 <code style="white-space:nowrap">*num* - *title*.*ext*</code> 這樣的格式，用連結文字、原始檔名、網站名稱和序號組合命名，也能用 PDF 標題重新命名。</p></div>
+            <div class="feature-card"><span class="tile">🔐</span><h3>掃描已授權頁面</h3><p>使用您目前的瀏覽器工作階段，檢查您已獲授權開啟的內部網路、LMS/入口網站和會員頁面。不收集憑證，也不繞過存取控制。</p></div>
+            <div class="feature-card"><span class="tile">🛡️</span><h3>也能處理複雜頁面</h3><p>在您已獲授權存取的頁面內，可處理 JavaScript 算繪的 SPA（React、Next、Nuxt、Vue）、檢視器路徑以及受 CSRF 保護的表單。檔案類型會透過簽章確認，而不只依賴副檔名，也可以掃描舊的 HTTP 網站。</p></div>
+            <div class="feature-card"><span class="tile">⚙️</span><h3>適合大量作業</h3><p>從起始頁面沿連結尋找檔案。開啟「累積結果」後，可將多次掃描找到的檔案加入同一份清單。可調整同時下載數、暫停或繼續下載，也可重試失敗的檔案。依類型或網域分資料夾儲存，並可用 PDF 標題或頁面標題作為檔名。</p></div>
           </div>
         </div>
       </div>
@@ -1439,7 +1502,7 @@
         <div data-lang="zh_TW" class="active"><div class="usecase-grid">
           <div class="usecase-card"><h3><span class="icon">🏛️</span>公共檔案和政府資料</h3><p>從縣市及中央機關網站批次下載 PDF 報告、申請表格與公開揭露資料。</p></div>
           <div class="usecase-card"><h3><span class="icon">🎓</span>大學和研究機構</h3><p>收集分散在教師頁面和典藏庫中的論文、課程教材、實驗報告與資料集檔案。</p></div>
-          <div class="usecase-card"><h3><span class="icon">🏢</span>內部入口網站和 LMS</h3><p>從企業內網、學習管理系統（Moodle、Canvas、Blackboard）和會員網站擷取附件。</p></div>
+          <div class="usecase-card"><h3><span class="icon">🏢</span>內部入口網站和 LMS</h3><p>從企業內部網路、學習管理系統（Moodle、Canvas、Blackboard）和會員網站擷取附件。</p></div>
           <div class="usecase-card"><h3><span class="icon">🖼️</span>圖片庫和資料集</h3><p>儲存圖片庫、資料集檔案與 CSV 匯出檔，供離線查閱或後續處理。</p></div>
         </div></div>
         <div class="usecase-guides" aria-label="Use-case guides">
@@ -1568,7 +1631,7 @@
         
         
         
-        <div data-lang="zh_TW" class="active"><h3 class="choice-group">收集哪些頁面</h3><div class="choice-grid choice-grid-pages"><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/crawl-current.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>僅目前頁面</strong><span>僅合併目前開啟的頁面</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/crawl-links.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>追蹤本頁的連結</strong><span>頁面上的所有連結，選單與內文都包括在內</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/crawl-menu.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>在所選選單中</strong><span>透過目錄和側面選單中的連結導覽</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/crawl-path.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>同一路徑下</strong><span>只尋找目前 URL 所在階層內的頁面</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/crawl-pasted.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>貼上網址</strong><span>只將指定的 URL 依輸入順序歸為一組。</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/crawl-sitemap.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>網站地圖</strong><span>從 sitemap.xml 載入建議</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/crawl-basket.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>收集籃中的頁面</strong><span>依此順序合併收集的分頁與連結</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/crawl-local-folder.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>從電腦資料夾</strong><span>將資料夾中的 HTML 檔案合併為一個 HTML 檔案。</span></figcaption></figure></div><h3 class="choice-group">儲存後頁面的外觀</h3><div class="choice-grid choice-grid-look"><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/look-reader.svg" width="240" height="84" alt="" loading="lazy" decoding="async"></span><figcaption><strong>整理為易讀格式</strong><span>只保留內文，統一成同一種格式。快速輕便，適合閱讀、列印和交給 AI。</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/look-original.svg" width="240" height="84" alt="" loading="lazy" decoding="async"></span><figcaption><strong>保持原樣</strong><span>保留網站自己的設計。</span></figcaption></figure></div><h3 class="choice-group">儲存檔案的形式（Pro 的 1 個頁面）</h3><div class="choice-grid choice-grid-form1"><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/form-single-page.svg" width="240" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>保持頁面原樣</strong><span>與原頁面相同的一個 HTML。瀏覽器的尋找、列印和轉 PDF 都與該頁面一樣使用。不含附件清單和收集資訊。</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/form-single-framed.svg" width="240" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>附目錄及搜尋的 HTML</strong><span>將頁面放入框中，上方加上標題、來源和取得時間，並附目錄和搜尋框。可以加入找到的附件清單和收集資訊。</span></figcaption></figure></div><h3 class="choice-group">儲存檔案的形式（Pro 的 2 個以上頁面 / 免費版的 1 個頁面）</h3><div class="choice-grid choice-grid-form2"><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/form-contents-search.svg" width="160" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>附目錄及搜尋的 HTML</strong><span>將每個頁面放入框中，附標題、目錄和搜尋框。在這四種形式中檔案最小。</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/form-long-page.svg" width="160" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>直向串接 HTML（適合列印）</strong><span>將各頁直向串接為 HTML，列印時依頁分頁。需要 PDF 時，請在儲存後使用瀏覽器的列印功能。</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/form-pages-zip.svg" width="160" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>分頁 HTML（ZIP）</strong><span>將每個頁面儲存為與原頁面相同的 HTML，與目錄（index.html）一起打包成一個 ZIP。</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/form-site-folder.svg" width="160" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>依網站結構儲存到資料夾</strong><span>每頁儲存為與原頁面相同的 HTML，依原網站的資料夾結構，連同目錄（index.html）寫入所選資料夾。頁面之間的連結以及指向一併儲存之檔案的連結會開啟已儲存的檔案。</span></figcaption></figure></div><h3 class="choice-group">提供給 AI 工具的資料（選用）</h3><div class="choice-grid choice-grid-ai"><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/ai-single.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>單一 Markdown</strong><span>將所有頁面連同出處合併為一個.md。</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/ai-pages.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>逐頁 Markdown</strong><span>每頁一個.md 加 manifest.json，打包為 ZIP。</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/ai-package.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>完整套件</strong><span>將 corpus.md、chunks.jsonl、manifest.json、提示詞與閱讀用 HTML 放入一個 ZIP。</span></figcaption></figure></div><p class="choice-note">免費版一次儲存 1 個頁面。一次儲存多個頁面是 Pro 功能。</p></div>
+        <div data-lang="zh_TW" class="active"><h3 class="choice-group">收集哪些頁面</h3><div class="choice-grid choice-grid-pages"><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/crawl-current.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>僅目前頁面</strong><span>僅合併目前開啟的頁面</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/crawl-links.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>追蹤本頁的連結</strong><span>頁面上的所有連結，選單與內文都包括在內</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/crawl-menu.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>在所選選單中</strong><span>透過目錄和側面選單中的連結導覽</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/crawl-path.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>同一路徑下</strong><span>只尋找目前 URL 所在階層內的頁面</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/crawl-pasted.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>貼上網址</strong><span>只將指定的 URL 依輸入順序歸為一組。</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/crawl-sitemap.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>網站地圖</strong><span>從 sitemap.xml 載入建議</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/crawl-basket.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>收集籃中的頁面</strong><span>依此順序合併收集的分頁與連結</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/crawl-local-folder.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>從電腦資料夾</strong><span>將資料夾中的 HTML 檔案合併為一個 HTML 檔案。</span></figcaption></figure></div><h3 class="choice-group">儲存後頁面的外觀</h3><div class="choice-grid choice-grid-look"><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/look-reader.svg" width="240" height="84" alt="" loading="lazy" decoding="async"></span><figcaption><strong>整理為易讀格式</strong><span>只保留內文，統一成同一種格式。快速輕便，適合閱讀、列印和交給 AI。</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/look-original.svg" width="240" height="84" alt="" loading="lazy" decoding="async"></span><figcaption><strong>保持原樣</strong><span>保留網站自己的設計。</span></figcaption></figure></div><h3 class="choice-group">儲存檔案的形式（Pro 的 1 個頁面）</h3><div class="choice-grid choice-grid-form1"><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/form-single-page.svg" width="240" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>保持頁面原樣</strong><span>與原頁面相同的一個 HTML。瀏覽器的尋找、列印和轉 PDF 都與該頁面一樣使用。不含附件清單和收集資訊。</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/form-single-framed.svg" width="240" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>附目錄及搜尋的HTML</strong><span>將頁面放入框中，上方加上標題、來源和取得時間，並附目錄和搜尋框。可以加入找到的附件清單和收集資訊。</span></figcaption></figure></div><h3 class="choice-group">儲存檔案的形式（Pro 的 2 個以上頁面 / 免費版的 1 個頁面）</h3><div class="choice-grid choice-grid-form2"><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/form-contents-search.svg" width="160" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>附目錄及搜尋的HTML</strong><span>每個頁面分別顯示在框內，附有標題、目錄和搜尋框。需要較小的檔案時可選擇此格式。</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/form-long-page.svg" width="160" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>縱向拼接 HTML（適合列印）</strong><span>將各頁縱向拼接為 HTML，列印時依頁分頁。需要 PDF 時，請在儲存後使用瀏覽器的列印功能。</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/form-pages-zip.svg" width="160" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>分頁HTML（ZIP）</strong><span>將每個頁面儲存為與原頁面相同的 HTML，與目錄（index.html）一起打包成一個 ZIP。</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/form-site-folder.svg" width="160" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>依網站結構儲存到資料夾</strong><span>每頁儲存為與原頁面相同的 HTML，依原網站的資料夾結構，連同目錄（index.html）寫入所選資料夾。頁面之間的連結以及指向一併儲存之檔案的連結會開啟已儲存的檔案。</span></figcaption></figure></div><h3 class="choice-group">提供給 AI 工具的資料（選用）</h3><div class="choice-grid choice-grid-ai"><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/ai-single.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>單一Markdown</strong><span>將所有頁面連同出處合併為一個.md。</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/ai-pages.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>逐頁Markdown</strong><span>每頁一個.md加manifest.json，打包為ZIP。</span></figcaption></figure><figure class="choice-card"><span class="art-frame"><img src="/assets/illustrations/ai-package.svg" width="96" height="64" alt="" loading="lazy" decoding="async"></span><figcaption><strong>完整套件</strong><span>將 corpus.md、chunks.jsonl、manifest.json、提示詞與瀏覽用 HTML 放入一個 ZIP。</span></figcaption></figure></div><p class="choice-note">免費版一次儲存 1 個頁面。一次儲存多個頁面是 Pro 功能。</p></div>
       </div>
     </section>
     <section class="block alt" id="pricing">
@@ -1598,7 +1661,7 @@
             
             
             
-            <div data-lang="zh_TW" class="active"><div class="plan-grid"><article class="plan-card plan-free"><p class="plan-name">免費版</p><div class="plan-price">$0</div><div class="art-frame plan-art"><img src="/assets/illustrations/plan-free-batches.svg" width="240" height="148" alt="免費版：每次下載最多 10 個檔案，再選擇接下來的 10 個並再次儲存" loading="lazy" decoding="async"><img src="/assets/illustrations/scope-open-page.svg" width="240" height="84" alt="免費版：將所選的 1 個頁面儲存為 HTML" loading="lazy" decoding="async"></div><ul><li>每次下載最多批次儲存 10 個檔案。繼續時請選取接下來的檔案，再次點擊「儲存所選檔案」</li><li>1 小時內儲存 30 個檔案後，會暫停儲存 1 小時。1 小時內儲存 5 個網頁後，也會暫停儲存頁面 1 小時。</li><li>掃描讀取畫面上已顯示的內容：長清單請先自行捲動到底（或開啟下一頁）再掃描</li><li>ZIP、PDF 合併、重新命名、依資料夾整理以及連結的 CSV/JSON 匯出，免費版皆已包含</li><li>尋找並列出相關候選頁面</li><li>候選中始終只選 1 頁，並以 4 種儲存形式（附目錄及搜尋的 HTML、直向串接 HTML、分頁 HTML（ZIP）、依網站結構儲存到資料夾）中的任一種儲存。儲存前會自動把頁面捲動到底，捲動時才載入的貼文和留言也會儲存</li><li>所選頁面內圖片不受方案數量限制。該頁直接連結的檔案每次 10 個，可用「儲存接下來的 10 個檔案」繼續</li><li>一般頁面連結維持可點擊，不收集連結頁面的內文</li></ul></article><article class="plan-card plan-pro"><p class="plan-name">Pro</p><div class="plan-price">$19.99 <small>USD，一次購買</small></div><div class="art-frame plan-art"><img src="/assets/illustrations/plan-pro-all.svg" width="240" height="148" alt="Pro：一次儲存所有所選檔案" loading="lazy" decoding="async"><img src="/assets/illustrations/scope-linked-pages.svg" width="240" height="84" alt="Pro：選擇多個相關頁面並合併" loading="lazy" decoding="async"></div><ul><li>包含免費版的全部功能，且每次下載不限檔案數，也沒有每小時的暫停</li><li>檔案批次下載：掃描時自動把頁面捲動到底，並繼續讀取同一清單的後續頁面（每次掃描最多 100 頁）</li><li>網頁收集：自動捲動並沿「下一頁」跟隨全部後續頁面，一次儲存（免費版每次儲存一頁）</li><li>所選頁面連結的檔案：不限數量，在同一次收集中全部儲存</li><li>匯出到 Obsidian 與 NotebookLM、在裝置上辨識圖片與 PDF 的文字（OCR），以及檢查已儲存來源的新頁面、PDF 與 X 貼文</li><li>選擇多個相關候選頁面</li><li>將多個頁面合併成附統一目錄、可搜尋的一個 HTML（保持原樣，或整理為易讀格式）</li><li>「依網站結構儲存到資料夾」（Chrome 與 Edge，選擇資料夾時）：每頁儲存為一個 HTML，依原網站的資料夾結構，並附目錄頁（免費版也可以使用，每次向同一資料夾新增 1 頁）</li><li>永久授權，無訂閱，一組金鑰最多 3 台裝置</li><li>包含更新。Stripe 付款，授權金鑰於頁面顯示並以電子郵件寄送</li></ul></article></div><p class="plan-note"><span class="art-frame plan-local-art"><img src="/assets/illustrations/local-processing.svg" width="240" height="148" alt="頁面內容在瀏覽器中處理並儲存到您的電腦，不會上傳到伺服器" loading="lazy" decoding="async"></span>兩種方案皆在裝置上處理頁面內容。仍適用安全、身分驗證、權限、來源網站與裝置保護限制。</p></div>
+            <div data-lang="zh_TW" class="active"><div class="plan-grid"><article class="plan-card plan-free"><p class="plan-name">免費版</p><div class="plan-price">$0</div><div class="art-frame plan-art"><img src="/assets/illustrations/plan-free-batches.svg" width="240" height="148" alt="免費版：每次下載最多 10 個檔案，再選擇接下來的 10 個並再次儲存" loading="lazy" decoding="async"><img src="/assets/illustrations/scope-open-page.svg" width="240" height="84" alt="免費版：將所選的 1 個頁面儲存為 HTML" loading="lazy" decoding="async"></div><ul><li>每次下載最多批次儲存 10 個檔案。繼續時請選取接下來的檔案，再次點擊「儲存所選檔案」</li><li>1 小時內成功儲存 30 個檔案（批次儲存和網頁連結檔案合計）後，會暫停儲存 1 小時。1 小時內儲存 5 個網頁後，也會暫停儲存頁面 1 小時。</li><li>掃描讀取畫面上已顯示的內容：長清單請先自行捲動到底（或開啟下一頁）再掃描</li><li>ZIP、PDF 合併、重新命名、依資料夾整理以及連結的 CSV/JSON 匯出，免費版皆已包含</li><li>尋找並列出相關候選頁面</li><li>候選中始終只選 1 頁，並以 可用格式（附目錄及搜尋的 HTML、直向串接 HTML、分頁 HTML（ZIP）、依網站結構儲存到資料夾〔Chrome・Edge〕）中的任一種儲存。儲存前會自動把頁面捲動到底，捲動時才載入的貼文和留言也會儲存</li><li>所選頁面內圖片不受方案數量限制。該頁直接連結的檔案每次 10 個，可用「儲存接下來的 10 個檔案」繼續</li><li>一般頁面連結維持可點擊，不收集連結頁面的內文</li><li>可以使用虛構資料查看 OCR 和筆記匯出範例。免費版能逐頁附加，Pro 可一次合併多個章節。</li></ul></article><article class="plan-card plan-pro"><p class="plan-name">Pro</p><div class="plan-price">$19.99 <small>USD，一次購買</small></div><div class="art-frame plan-art"><img src="/assets/illustrations/plan-pro-all.svg" width="240" height="148" alt="Pro：一次儲存所有所選檔案" loading="lazy" decoding="async"><img src="/assets/illustrations/scope-linked-pages.svg" width="240" height="84" alt="Pro：選擇多個相關頁面並合併" loading="lazy" decoding="async"></div><ul><li>包含免費版的全部功能，且每次下載不限檔案數，也沒有每小時的暫停</li><li>檔案批次下載：掃描時自動把頁面捲動到底，並繼續讀取同一清單的後續頁面（每次掃描最多 100 頁）</li><li>網頁收集：自動捲動並沿「下一頁」跟隨全部後續頁面，一次儲存（免費版每次儲存一頁）</li><li>使用 Pro 時，儲存頁面連結的檔案不受免費版每次 10 個的限制。每次收集依設定的數量執行，最多 5,000 個檔案。輸入 0 即使用此上限。</li><li>匯出到 Obsidian 與 NotebookLM、在本機辨識圖片與掃描版 PDF 的文字（OCR：日文、英文），以及檢查已儲存來源的新頁面、PDF 與 X 貼文</li><li>選擇多個相關候選頁面</li><li>將多個頁面合併成附統一目錄、可搜尋的一個 HTML（保持原樣，或整理為易讀格式）</li><li>「依網站結構儲存到資料夾」（Chrome 與 Edge，選擇資料夾時）：每頁儲存為一個 HTML，依原網站的資料夾結構，並附目錄頁（免費版也可以使用，每次向同一資料夾新增 1 頁）</li><li>永久授權，無訂閱，一組金鑰最多 3 台裝置</li><li>包含更新。Stripe 付款，授權金鑰於頁面顯示並以電子郵件寄送</li><li>使用 SHA-256 比對所選檔案並找出重複內容。使用可寫入的相容資料夾時會保留舊版，並產生含來源與歷史紀錄的索引。未選資料夾時 ZIP 只含這次的結果。最多 500 個檔案，每個上限 32 MiB，合計上限 128 MiB。</li></ul></article></div><p class="plan-note"><span class="art-frame plan-local-art"><img src="/assets/illustrations/local-processing.svg" width="240" height="148" alt="頁面內容在瀏覽器中處理並儲存到您的電腦，不會上傳到伺服器" loading="lazy" decoding="async"></span>兩種方案皆在裝置上處理頁面內容。仍適用安全、身分驗證、權限、來源網站與裝置保護限制。</p></div>
             <div class="pricing-cta">
               <div class="hero-stores pricing-stores">
                 <span>
@@ -1664,24 +1727,28 @@
         
         <div data-lang="zh_TW" class="active"><div class="faq-list">
           <details><summary>支援哪些檔案類型？</summary><p>Grab All Files 支援 708 種檔案類型（副檔名），包括 PDF、Word、Excel、PowerPoint、圖片、ZIP 和 CSV。也能偵測分卷 / 多卷壓縮檔序列（.000/.001…、WinRAR .r00/.s00、WinZip .z01）並歸入壓縮檔類別。可依副檔名篩選，選擇所需檔案，一鍵全部下載。</p></details>
-          <details><summary>可以免費使用嗎？</summary><p>可以。免費版每次下載最多批次儲存 10 個檔案，並尋找相關頁面，讓您始終只選 1 頁儲存為 HTML。所選頁面內的圖片不受方案數量限制。該頁直接連結的檔案每次儲存 10 個，可在結果畫面用「儲存接下來的 10 個檔案」繼續儲存。1 小時內儲存 30 個檔案後，會暫停儲存 1 小時。1 小時內儲存 5 個網頁後，也會暫停儲存頁面 1 小時。Pro 為 $19.99 一次購買，可解除檔案上限，並將多個頁面合併成一個 HTML（保持原樣，或整理為易讀格式）。</p></details>
-          <details><summary>達到 10 個檔案的上限後會怎樣？</summary><p>不會鎖定任何功能。免費版每次下載最多儲存 10 個檔案。下載完成後，在清單中選取接下來的檔案，再次點擊「儲存所選檔案」即可。1 小時內儲存 30 個檔案後，會暫停儲存 1 小時，並顯示可以繼續的時間。Pro 沒有每次下載的數量上限，也沒有暫停。</p></details>
+          <details><summary>可以免費使用嗎？</summary><p>可以。免費版每次下載最多批次儲存 10 個檔案，並尋找相關頁面，讓您始終只選 1 頁儲存為 HTML。所選頁面內的圖片不受方案數量限制。該頁直接連結的檔案每次儲存 10 個，可在結果畫面用「儲存接下來的 10 個檔案」繼續儲存。1 小時內成功儲存 30 個檔案（批次儲存和網頁連結檔案合計）後，會暫停儲存 1 小時。1 小時內儲存 5 個網頁後，也會暫停儲存頁面 1 小時。Pro 為 $19.99 一次購買，可解除檔案上限，並將多個頁面合併成一個 HTML（保持原樣，或整理為易讀格式）。</p></details>
+          <details><summary>達到 10 個檔案的上限後會怎樣？</summary><p>免費版每次下載最多儲存 10 個檔案。下載完成後，在清單中選取接下來的檔案，再次點擊「儲存所選檔案」即可。1 小時內成功儲存 30 個檔案（批次儲存和網頁連結檔案合計）後，會暫停儲存 1 小時，並顯示可以繼續的時間。Pro 沒有每次下載的數量上限，也沒有暫停。檔案和頁面分開計數。只有成功儲存的檔案才計入 30 個的額度。儲存失敗、匯出 CSV、匯出網址清單和複製網址都不計入。正在執行的儲存會繼續完成，暫停從下一次儲存開始。</p></details>
+          <details><summary>如何檢查已選取的檔案？</summary><p>在結果清單中按顯示已選數量的按鈕，例如「檢視已選的 3 個檔案」，即可查看預定儲存的名稱、來源頁面及已知大小。畫面較窄時，請先開啟「詳細設定」。免費版一次可依一個來源頁面篩選，Pro 可同時選取多個來源頁面。</p></details>
+          <details><summary>可以預覽 PDF 的第一頁嗎？</summary><p>免費版可顯示已儲存於擴充功能可讀取資料夾中的 PDF 原檔第一頁。使用 Pro 時，若已授權存取該網站，也能在儲存前預覽一般 PDF。只有您主動要求時才會擷取檔案。每個 PDF 的預覽上限為 16 MiB。</p></details>
           <details><summary>可以將多個網頁合併成一個 HTML 檔案嗎？</summary><p>可以，Pro 支援此功能。免費版也會尋找並列出相關頁面，但只儲存您選擇的 1 頁。Pro 可選擇多個候選頁面，合併成附統一目錄、可搜尋、可列印的一個 HTML。每個頁面可以保持原樣，也可以整理為易讀格式。免費版也可以每次 1 頁地加入上次儲存的 HTML 中。</p></details>
-          <details><summary>可以把 X（原 Twitter）的貼文連同回覆一起儲存嗎？</summary><p>可以。在瀏覽器中開啟貼文（若需登入才能查看回覆，請先登入 X），然後用「將網頁合併為 HTML」儲存。頁面會自動捲動到底，貼文和 X 顯示的回覆會一起儲存為一個 HTML 檔案（則數沒有上限，每讀取 1,000 則會詢問是否繼續，推廣貼文不會儲存）。X 未向您顯示的回覆不會被儲存。免費版即可使用。Pro 還可以把多則貼文或討論串合併成一個 HTML。YouTube、Reddit、Bluesky 和 Yahoo! 新聞（日本）的留言區也可以用同樣方式儲存。留言延續到下一頁時（如 Yahoo! 新聞），Pro 會跟隨後續頁面，免費版只儲存您開啟的那一頁。請只儲存您有權保留的內容，並遵守 X 的條款。</p></details>
-          <details><summary>Pro 費用是多少？</summary><p>$19.99 USD 一次購買。永久授權，無訂閱。最多可在 3 台裝置上啟用。1 台裝置指一台電腦上的一個瀏覽器設定檔，在擴充功能的授權畫面中移除裝置即可釋出名額。</p></details>
-          <details><summary>購買後如何啟用 Pro？</summary><p>付款後，授權金鑰會立即顯示在購買完成頁面上，並同時以電子郵件寄送給您。開啟擴充功能，點擊右上角的「免費」（或開啟「⋯」選單並選擇「Pro·授權金鑰」），貼上金鑰後點擊「啟用」。右上角的標籤變為「Pro」即表示完成。</p></details>
+          <details><summary>可以保留網頁的舊版本嗎？</summary><p>在 Chrome 或 Edge 中使用 Pro 時，請選取先前由擴充功能儲存且支援更新的網站資料夾，並授予寫入權限。選取已儲存的頁面並確認後，擴充功能會重新擷取這些頁面並比較內文。只有發生變更的頁面會以新檔名儲存，舊版本也會保留。</p></details>
+          <details><summary>可以把 X（原 Twitter）的貼文連同回覆一起儲存嗎？</summary><p>可以。在瀏覽器中開啟貼文（若需登入才能檢視回覆，請先登入 X），然後用「將網頁合併為 HTML」儲存。頁面會自動捲動到底，貼文和 X 顯示的回覆會一起儲存為一個 HTML 檔案（則數沒有上限，每讀取 1,000 則會詢問是否繼續，推廣貼文不會儲存）。X 未向您顯示的回覆不會被儲存。免費版即可使用。Pro 還可以把多則貼文或討論串合併成一個 HTML。YouTube、Reddit、Bluesky 和 Yahoo! 新聞（日本）的留言區也可以用同樣方式儲存。留言延續到下一頁時（如 Yahoo! 新聞），Pro 會跟隨後續頁面，免費版只儲存您開啟的那一頁。請只儲存您有權保留的內容，並遵守 X 的條款。</p></details>
+          <details><summary>Pro 費用是多少？</summary><p>$19.99 USD 一次購買。永久授權，無訂閱。最多可在 3 台裝置上啟用。1 台裝置指一台電腦上的一個瀏覽器設定檔，在擴充功能的授權畫面中移除裝置即可釋出名額。如果無法使用任何已啟用 Pro 的裝置，請用購買時的信箱聯絡 <a href="mailto:support@grab-all-files.app">support@grab-all-files.app</a>。</p></details>
+          <details><summary>購買後如何啟用 Pro？</summary><p>付款後，授權金鑰會立即顯示在購買完成頁面上，並同時以電子郵件寄送給您。開啟擴充功能，點擊右上角的「免費」（或開啟「⋯」選單並選擇「Pro·授權金鑰」），貼上金鑰後點擊「啟用」。右上角的標籤變為「Pro」即表示完成。如果沒收到郵件，請檢查垃圾郵件匣，或在付款確認頁面要求重寄。如果已關閉該頁面，請用購買時的信箱聯絡 <a href="mailto:support@grab-all-files.app">support@grab-all-files.app</a>。</p></details>
           <details><summary>會傳送我的瀏覽資料嗎？</summary><p>不會。檔案直接從來源網站下載到您的裝置。只有授權驗證、裝置管理（查看或移除已啟用的裝置）和選用的假名化使用統計會到達我們的伺服器。使用統計預設關閉，僅在您明確同意後傳送。每筆事件只包含隨機安裝 ID、擴充功能版本、您的方案以及粗略的計數或標籤（例如找到的檔案數），絕不包含頁面內容、URL 或檔案名稱。詳情請參閱<a href="/zh_TW/security.html">安全和權限</a>。</p></details>
           <details><summary>支援哪些瀏覽器？</summary><p>Google Chrome 和 Microsoft Edge（Chromium 111 或更新版本），以及 Mozilla Firefox（128 或更新版本）。</p></details>
           <details><summary>可以退款嗎？</summary><p>作為立即交付的數位產品，原則上不接受退款。購買 Pro 前，可用免費版確認相容性並試用單頁 HTML 與每次 10 個檔案的下載流程。若技術故障導致無法使用，請在購買日起 30 天內<a href="/contact/">聯絡我們</a>以獲得全額退款。</p></details>
-          <details><summary>需要登入的受保護網站也能使用嗎？</summary><p>可以。擴充功能會使用您現有的瀏覽器工作階段，掃描您已獲授權存取的頁面，例如內網、LMS 入口網站和會員專區。不會收集憑證，也不會繞過存取控制。</p></details>
+          <details><summary>需要登入的受保護網站也能使用嗎？</summary><p>可以。擴充功能會使用您現有的瀏覽器工作階段，掃描您已獲授權存取的頁面，例如內部網路、LMS 入口網站和會員專區。不會收集憑證，也不會繞過存取控制。</p></details>
           <details><summary>如何一次下載網頁上的所有檔案？</summary><p>在 Google Chrome、Microsoft Edge 或 Mozilla Firefox 安裝 Grab All Files，開啟頁面（或貼上其 URL），擴充功能就會列出偵測到的檔案，包括隱藏在 iframe、檢視器、延遲載入、fetch/XHR 回應、blob URL 與 CMS 下載路徑背後的檔案。選取所需檔案，一鍵全部下載。</p></details>
-          <details><summary>如何下載網站上的所有 PDF？</summary><p>Grab All Files 能偵測頁面上的 PDF，包括嵌入 iframe 的 PDF 與 PDF 檢視器 URL，並可爬取同站連結，每次執行最多 100,000 頁。將結果篩選為 PDF，全選後批次下載，或在瀏覽器中於本機合併為一個 PDF。</p></details>
+          <details><summary>如何下載網站上的所有 PDF？</summary><p>Grab All Files 能偵測頁面上的 PDF，包括嵌入 iframe 的 PDF 與 PDF 檢視器 URL，並可爬取同站連結，每次執行最多 100,000 頁。將結果篩選為 PDF，全選後批次下載，或在瀏覽器中於本機合併為一個 PDF。尋找檔案時，每次最多可巡覽 100,000 個頁面。Pro 每次掃描可在同一清單中自動翻頁，最多 100 頁。儲存捲動載入的動態消息時，兩種方案都會每讀取 1,000 則貼文詢問是否繼續。</p></details>
           <details><summary>批次下載檔案最好用的 Chrome 擴充功能是哪個？</summary><p>Grab All Files 是適用於 Google Chrome、Microsoft Edge 與 Mozilla Firefox 的檔案批次下載工具。能找到一般連結擷取工具遺漏的 PDF、Office 文件、圖片、ZIP 與 CSV，一鍵儲存所選檔案，還能合併 PDF、封存為 ZIP，並將檔案 URL 匯出為 CSV。免費版每次下載最多儲存 10 個檔案。$19.99 一次購買的 Pro 授權可解除此上限。</p></details>
           <details><summary>如何儲存網頁上的所有圖片？</summary><p>Grab All Files 能偵測各類圖片，包括延遲載入圖片、CSS 背景圖片與 blob URL。將結果篩選為圖片類型，選取後一次全部下載，或將圖片 URL 清單匯出為 CSV。</p></details>
+          <details><summary>如何查看 ZIP 中包含哪些檔案？</summary><p>Pro 可在建立一般 ZIP 時選擇加入 HTML 目錄。解壓縮後開啟目錄，即可查看每個檔案的處理結果及已知的來源網站。支援的檔案格式會提供連結，未收錄的項目也會列出。</p></details>
           <details><summary>可以不上傳到伺服器就合併 PDF 嗎？</summary><p>可以。Grab All Files 在您的瀏覽器內於本機合併所選 PDF。不會上傳任何內容，檔案始終不會離開您的裝置。</p></details>
           <details><summary>能否處理大型檔案或長時間下載，並支援暫停與續傳？</summary><p>可以。Grab All Files 內建下載管理程式，支援並行數調整、暫停/續傳、自動重試以及一鍵重試失敗檔案，即使斷線也能讓大量任務繼續。對於數 GB 的單一檔案或長時間無人看管的任務，您也可以匯出 URL 清單，交給專用下載管理程式。</p></details>
           <details><summary>可以與 JDownloader 或 aria2 等下載管理程式搭配使用嗎？</summary><p>可以，兩者互補。Grab All Files 擅長在複雜或需登入的頁面上發現檔案（隱藏於 iframe、檢視器、JavaScript 與 CMS 路徑之後）。將結果匯出為 CSV 或 URL 清單，交給下載管理程式進行大量下載即可。</p></details>
-          <details><summary>它能在 JavaScript 應用、僅登入頁面與有機器人防護的網站上運作嗎？</summary><p>可以。會在頁面建構後讀取 JavaScript 渲染的單頁應用（React、Next.js、Nuxt、Vue），在您已可開啟的頁面上使用您現有的瀏覽器工作階段，跟隨受 CSRF 保護的下載表單，並偵測 Cloudflare/WAF 機器人牆以引導復原。它透過檔案簽章而非僅憑副檔名確認檔案類型，且絕不繞過存取控制或安全防護。</p></details>
+          <details><summary>它能在 JavaScript 應用、僅登入頁面與有機器人防護的網站上運作嗎？</summary><p>可以。會在頁面建構後讀取 JavaScript 算繪的單頁應用（React、Next.js、Nuxt、Vue），在您已可開啟的頁面上使用您現有的瀏覽器工作階段，跟隨受 CSRF 保護的下載表單，並偵測 Cloudflare/WAF 機器人牆以引導復原。它透過檔案簽章而非僅憑副檔名確認檔案類型，且絕不繞過存取控制或安全防護。</p></details>
           <details><summary>儲存的 HTML 中的文字可以選取和複製嗎？</summary><p>可以。想自由選取、搜尋和複製文字時，請用「整理為易讀格式」儲存：頁面內文會寫成一般文字，即使在原頁面上難以選取也可以選取。「保持原樣」會原樣保留頁面，因此原頁面不允許選取的文字，在儲存的檔案中也同樣無法選取。引用或再利用時，請在網站使用條款和著作權允許的範圍內進行。</p></details>
         </div></div>
       </div>
@@ -1819,14 +1886,14 @@
       ko: '언어', pt_BR: 'Idioma', zh_CN: '语言', zh_TW: '語言'
     };
     var META = {
-      en: { title: 'Bulk file download & save web pages as HTML — Grab All Files', desc: 'Chrome, Edge and Firefox extension to bulk-download the files on a web page, or save web pages as one searchable HTML. Free to start. Pro is $19.99 once.' },
+      en: { title: 'Bulk file download & save web pages as HTML | Grab All Files', desc: 'Chrome, Edge and Firefox extension to bulk-download the files on a web page, or save web pages as one searchable HTML. Free to start. Pro is $19.99 once.' },
       ja: { title: 'ファイル一括ダウンロード・WebページをHTML保存｜Grab All Files', desc: 'Chrome・Edge・Firefox用の拡張機能。ページ上のPDFや画像をまとめてファイル一括保存し、WebページはHTMLに保存。無料で開始、Proは$19.99の買い切りで複数ページを1つのHTMLにまとめます。' },
-      es: { title: 'Descarga masiva y páginas web a HTML — Grab All Files', desc: 'Extensión para Chrome, Edge y Firefox: descarga en lote los archivos de una página web o guarda páginas en un HTML con búsqueda. Gratis, Pro, $19.99 pago único.' },
-      fr: { title: 'Téléchargement groupé et pages en HTML — Grab All Files', desc: 'Extension Chrome, Edge et Firefox : téléchargez tous les fichiers d’une page web ou enregistrez des pages web dans un seul HTML. Gratuit. Pro à 19,99 $.' },
-      de: { title: 'Stapel-Download & Webseiten als HTML — Grab All Files', desc: 'Erweiterung für Chrome, Edge und Firefox: alle Dateien einer Webseite herunterladen oder Webseiten als HTML-Datei speichern. Kostenlos. Pro einmalig 19,99 $.' },
-      it: { title: 'Download in blocco e pagine in HTML — Grab All Files', desc: 'Estensione per Chrome, Edge e Firefox: scarica tutti i file di una pagina web o salva pagine web in un unico HTML. Gratis per iniziare. Pro a $19.99 una tantum.' },
+      es: { title: 'Descarga masiva y páginas web a HTML | Grab All Files', desc: 'Extensión para Chrome, Edge y Firefox: descarga en lote los archivos de una página web o guarda páginas en un HTML con búsqueda. Gratis, Pro, $19.99 pago único.' },
+      fr: { title: 'Téléchargement groupé et pages en HTML | Grab All Files', desc: 'Extension Chrome, Edge et Firefox : téléchargez tous les fichiers d’une page web ou enregistrez des pages web dans un seul HTML. Gratuit. Pro à 19,99 $.' },
+      de: { title: 'Stapel-Download & Webseiten als HTML | Grab All Files', desc: 'Erweiterung für Chrome, Edge und Firefox: alle Dateien einer Webseite herunterladen oder Webseiten als HTML-Datei speichern. Kostenlos. Pro einmalig 19,99 $.' },
+      it: { title: 'Download in blocco e pagine in HTML | Grab All Files', desc: 'Estensione per Chrome, Edge e Firefox: scarica tutti i file di una pagina web o salva pagine web in un unico HTML. Gratis per iniziare. Pro a $19.99 una tantum.' },
       ko: { title: '파일 일괄 저장·웹페이지를 HTML로 저장｜Grab All Files', desc: 'Chrome·Edge·Firefox용 웹페이지 파일 일괄 다운로드 확장 프로그램. PDF·이미지를 한 번에 저장하고 웹페이지는 HTML로 저장. 무료로 시작, Pro는 $19.99 1회 결제.' },
-      pt_BR: { title: 'Download em lote e páginas em HTML — Grab All Files', desc: 'Extensão para Chrome, Edge e Firefox: baixe todos os arquivos de uma página ou salve páginas web em um único HTML. Comece grátis. Pro por $19.99, compra única.' },
+      pt_BR: { title: 'Download em lote e páginas em HTML | Grab All Files', desc: 'Extensão para Chrome, Edge e Firefox: baixe todos os arquivos de uma página ou salve páginas web em um único HTML. Comece grátis. Pro por $19.99, compra única.' },
       zh_CN: { title: '文件批量下载与网页保存为HTML｜Grab All Files', desc: '适用于 Chrome、Edge 和 Firefox 的扩展：批量下载网页文件（PDF、图片等），或将网页保存为一个可搜索的 HTML。免费即可开始，Pro 一次性 $19.99。' },
       zh_TW: { title: '檔案批次下載與網頁儲存為HTML｜Grab All Files', desc: '適用於 Chrome、Edge 與 Firefox 的擴充功能：批次下載網頁檔案（PDF、圖片等），或將網頁儲存為一個可搜尋的 HTML。免費即可開始，Pro 一次性 $19.99。' }
     };

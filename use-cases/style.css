@@ -242,7 +242,8 @@ h1 {
 }
 .quick-facts li {
   display: grid;
-  grid-template-columns: 24px 1fr;
+  grid-template-columns: 24px minmax(0, 1fr);
+  overflow-wrap: anywhere;
   gap: 0.55rem;
   color: var(--text-muted);
   font-size: 0.93rem;
@@ -313,7 +314,8 @@ h1 {
 .check-list li,
 .step-list li {
   display: grid;
-  grid-template-columns: 28px 1fr;
+  grid-template-columns: 28px minmax(0, 1fr);
+  overflow-wrap: anywhere;
   gap: 0.65rem;
 }
 .num,
@@ -612,7 +614,7 @@ footer {
 .two-col.workflow-cards { align-items: start; }
 .usecase-guide-links .usecase-guide-link { min-width: 0; overflow-wrap: anywhere; hyphens: auto; }
 /* 2026-10-20: option pictures (the extension's own cards keep their light paper colour in dark mode too). */
-.option-art-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem; margin-top: 1rem; }
+.option-art-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(200px, 100%), 1fr)); gap: 1rem; margin-top: 1rem; }
 .option-art-flow { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .option-art-card { margin: 0; display: flex; flex-direction: column; gap: .6rem; padding: .75rem; border: 1px solid var(--border); border-radius: 14px; background: var(--surface-alt); }
 .option-art-frame { display: block; height: 104px; padding: .5rem; background: #FFFCF8; border: 1px solid #E9E0D5; border-radius: 10px; }
@@ -628,8 +630,9 @@ footer {
 .sample-cta { margin: 1rem 0 0; }
 .sample-link { max-width: 100%; white-space: normal; text-align: center; }
 .cta-note { margin: .6rem 0 0; color: var(--text-muted); font-size: .95rem; }
-.sample-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1rem; margin-top: 1rem; }
-.sample-card { display: grid; gap: .45rem; padding: 1rem 1.1rem; border: 1px solid var(--border); border-radius: 14px; background: var(--surface-alt); color: var(--text-muted); text-decoration: none; line-height: 1.6; }
+/* The content box inside a padded guide can be narrower than one sample. */
+.sample-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr)); gap: 1rem; margin-top: 1rem; }
+.sample-card { display: grid; grid-template-columns: minmax(0, 1fr); gap: .45rem; padding: 1rem 1.1rem; border: 1px solid var(--border); border-radius: 14px; background: var(--surface-alt); color: var(--text-muted); text-decoration: none; line-height: 1.6; overflow-wrap: anywhere; }
 .sample-card:hover, .sample-card:focus-visible { border-color: var(--accent); }
 .sample-card strong { color: var(--text-strong); font-size: 1.05rem; }
 .sample-badge { justify-self: start; padding: .1rem .6rem; border-radius: 999px; background: var(--surface); border: 1px solid var(--border); color: var(--text-strong); font-size: .85rem; }
@@ -648,6 +651,7 @@ footer {
 .hub-group + .hub-group { margin-top: 2.2rem; }
 .hub-group-title { display: flex; align-items: center; gap: .6rem; margin: 0 0 1rem; color: var(--text-strong); font-family: var(--font-display); font-size: clamp(1.35rem, 2.6vw, 1.8rem); line-height: 1.2; }
 .hub-group-count { display: inline-flex; align-items: center; justify-content: center; min-width: 1.9rem; height: 1.9rem; padding: 0 .5rem; border-radius: 999px; background: var(--surface); border: 1px solid var(--border); color: var(--text-muted); font-family: var(--font-body); font-size: .85rem; font-weight: 700; }
+.hub-card > p { overflow-wrap: anywhere; }
 .hub-card h3 { margin: 0 0 .4rem; color: var(--text-strong); font-family: var(--font-display); font-size: clamp(1.1rem, 2vw, 1.3rem); line-height: 1.25; }
 /* 2026-11-17: block-based guides (November 2026 set). */
 .block-text p { margin: .75rem 0 0; line-height: 1.75; }

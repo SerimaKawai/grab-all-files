@@ -132,6 +132,10 @@ for (const locale of locales) {
   const faqSchema = schemas.find((schema) => schema['@type'] === 'FAQPage');
   const faqSection = html.match(/<section\b[^>]*\bid="faq"[^>]*>([\s\S]*?)<\/section>/)?.[1] || '';
   const plain = (x) => x.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\s+/g, ' ').trim();
+  const proCard = html.match(/<article class="plan-card plan-pro">([\s\S]*?)<\/article>/)?.[1] || '';
+  const linkedFileRule = [...proCard.matchAll(/<li>([^<]+)<\/li>/g)].some((m) =>
+    /5[, .\u00a0\u202f]?000/.test(m[1]) && /(?:^|[^0-9])0(?:$|[^0-9])/.test(m[1]));
+  assert(linkedFileRule, `${locale.file}: Pro pricing must state the linked-file ceiling and explain a zero setting`);
   const visibleQs = [...faqSection.matchAll(/<summary\b[^>]*>([\s\S]*?)<\/summary>/g)].map((m) => plain(m[1]));
   const markedQs = (faqSchema?.mainEntity || []).map((q) => plain(q.name || ''));
   if (locale.code !== 'en') {
@@ -160,12 +164,13 @@ for (const locale of locales) {
 
 for (const required of [
   'two equally central tools',
-  'Tool 1 — Bulk File Download',
-  'Tool 2 — Web Page Collector',
+  'Tool 1: Bulk File Download',
+  'Tool 2: Web Page Collector',
   'describe both core tools',
   'download-files-from-webpage.html',
   'combine-web-pages-into-one-html.html',
   'default is 25 MB',
+  'up to 5,000 files',
   `Current version: ${currentVersion}`,
   'keeps exactly one page selected',
   'combines multiple selected readable page bodies',

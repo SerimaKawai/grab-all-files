@@ -117,6 +117,21 @@ footer .brand-block .b {
 .faq-list summary,
 th,
 #security-root .btn { font-weight: 700; }
+/* The privacy link shares the security hero's grid track with the heading
+   and store links. Let long translations wrap within the single column. */
+@media (max-width: 880px) {
+  #security-root > .hero {
+    grid-template-columns: minmax(0, 1fr);
+    overflow-wrap: anywhere;
+  }
+  #security-root > .hero .cta-row > .btn {
+    min-width: 0;
+    max-width: 100%;
+    white-space: normal;
+    text-align: center;
+    padding-block: 0.4rem;
+  }
+}
 .feature-card--spotlight p.spotlight-plan,
 .usecase-guide-links a,
 .usecase-guide-link,
@@ -201,7 +216,31 @@ th,
 .store-btn[href*="addons.mozilla.org"]::before {
   background-image: url("/assets/browser-logos/firefox.svg");
 }
-.pricing-stores .store-btn { min-height: 44px; }
+/* Pricing only. Keep the icon and outbound arrow in separate tracks.
+   The page controls which translation is visible and when the links stack. */
+.pricing-card .pricing-stores > .store-btn {
+  display: grid;
+  grid-template-columns: 20px minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: 0.45rem;
+  padding-inline: 0.75rem;
+  min-height: 44px;
+  white-space: normal;
+  line-height: 1.3;
+}
+.pricing-card .pricing-stores > .store-btn > [data-lang] {
+  min-width: 0;
+  white-space: normal;
+  word-break: normal;
+  hyphens: manual;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+.pricing-card .pricing-stores > .store-btn::after {
+  width: 1.25em;
+  margin-left: 0;
+  text-align: center;
+}
 
 @media (max-width: 560px) {
   .topbar-inner { gap: 0.5rem; }
@@ -313,6 +352,18 @@ th,
   .topbar-inner { gap: 0.4rem; }
   .lang-sel { max-width: 116px; }
 }
+/* Navigation already wraps here. Allow the complete Portuguese region label
+   without reducing the native selector's mobile type size. */
+@media (max-width: 920px) {
+  .topbar:has(.nav-links) .nav-controls .lang-sel,
+  header.nav .nav-controls .lang-sel {
+    width: 156px;
+    max-width: 156px;
+    flex-shrink: 0;
+    font-size: 1rem;
+    padding-inline: 8px 2px;
+  }
+}
 
 /* ── Shared type scale ────────────────────────────────────────────────────────
    One size per heading role so pages read as one site:
@@ -331,6 +382,20 @@ body:has(#license-box) .container h1 {
   line-height: 1.2;
 }
 .order .head h1 { font-size: 1.15rem; line-height: 1.3; }
+/* During checkout the translated redirect message is one flex item.
+   Let it take a full row below the spinner before breaking a long word. */
+@media (max-width: 360px) {
+  .checkout > .panel > .pay-btn[data-busy="1"] {
+    flex-wrap: wrap;
+    padding-inline: 0.5rem;
+    row-gap: 0.25rem;
+    overflow-wrap: anywhere;
+  }
+  .checkout > .panel > .pay-btn[data-busy="1"] > .btn-spinner {
+    flex: none;
+    margin-right: 0;
+  }
+}
 .section-card h2,
 #security-root .panel h2 {
   font-size: clamp(1.25rem, 2.5vw, 1.7rem);
@@ -369,7 +434,53 @@ body:has(.topbar) :is(.footer-links, .doc-foot .links) a:hover { color: var(--pr
    evens heading lines so no last line is left with one word or two kana.
    overflow-wrap: anywhere is only the fallback for a string that cannot fit. */
 :is(h1, h2, h3, .store-btn, .btn, summary) { overflow-wrap: anywhere; }
+/* Long URLs, addresses and compound words in the three policy documents.
+   Keep the icon beside the text only when a readable column fits. */
+main > .sticky-toc + article { min-width: 0; overflow-wrap: anywhere; }
+main > .sticky-toc + article .contact-card { flex-wrap: wrap; row-gap: 0.5rem; }
+main > .sticky-toc + article .contact-card > :not(.ic) { flex: 1 1 12rem; min-width: 0; }
+/* Long legal terms in expanded consent must not widen the checkout grid. */
+.checkout > .panel > .consent { overflow-wrap: anywhere; }
+.checkout > .panel > .consent summary::after { flex: none; }
 :is(h1, h2, h3) { text-wrap: balance; }
+/* A direct link can open any legal tab. Keep every choice in view without
+   depending on a horizontal scroll after the hash is restored. */
+@media (max-width: 820px) {
+  #doc-tabs {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    padding-inline: 1rem;
+  }
+  #doc-tabs > .doc-tab {
+    min-width: 0;
+    min-height: 44px;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.25rem;
+    padding: 0.5rem;
+    margin-bottom: 0;
+    white-space: normal;
+    line-height: 1.35;
+  }
+  #doc-tabs > .doc-tab > .ic { flex: none; }
+  #doc-tabs > .doc-tab > [data-lang] {
+    min-width: 0;
+    max-width: 100%;
+    hyphens: auto;
+    overflow-wrap: anywhere;
+    text-wrap: balance;
+  }
+  #doc-tabs > .doc-tab:focus-visible { outline-offset: -3px; }
+}
+@media (max-width: 640px) {
+  #doc-tabs { grid-template-columns: minmax(0, 1fr); padding-inline: 0.75rem; }
+  #doc-tabs > .doc-tab {
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 0.5rem;
+    text-align: start;
+  }
+}
 :is(.section-head p, .cta-strip p, .lead, .hero-lead) { text-wrap: pretty; }
 :root:lang(ja) :is(h1, h2, h3, .store-btn, .btn, summary, .plan-name, .hero-eyebrow) { word-break: keep-all; word-break: auto-phrase; }
 :root:lang(ko) :is(h1, h2, h3, h4, p, li, a, button, summary, span) { word-break: keep-all; }
@@ -384,6 +495,19 @@ a.btn.btn-release,
 a.breadcrumb, .breadcrumb a { align-items: center; min-height: 44px; }
 .breadcrumb a { display: inline-flex; }
 .breadcrumb { margin-bottom: 0.6rem; }
+/* On three-level document pages, keep the last separator with the current page. */
+@media (max-width: 320px) {
+  .page-head:has(> .breadcrumb > a:nth-child(3)) { width: 100%; }
+  .page-head > .breadcrumb:has(> a:nth-child(3)) {
+    display: grid;
+    grid-template-columns: fit-content(35%) max-content minmax(0, 1fr);
+    row-gap: 0;
+    overflow-wrap: anywhere;
+  }
+  .page-head > .breadcrumb:has(> a:nth-child(3)) > span:nth-child(4) {
+    grid-column: 2;
+  }
+}
 
 /* ── UI audit 2026-11-28 (all pages, all languages, PC and phone) ─────────────
    1. Line length: long prose stops at about 80 characters per line on wide
@@ -440,8 +564,44 @@ body:has(.topbar) p.links a,
 @media (max-width: 560px) {
   body:has(.topbar) .topbar-inner { padding-left: 1rem; padding-right: 1rem; }
 }
+/* Back-link pages share four controls. Keep the logo link named even
+   when there is only room for the icon beside the language selector. */
+@media (max-width: 560px) {
+  .topbar:has(.back-link) .lang-sel {
+    max-width: 124px;
+    padding-inline: 6px 2px;
+  }
+}
 @media (max-width: 420px) {
-  .topbar:has(.back-link) .lang-sel { max-width: 100px; }
+  .topbar:has(.back-link) .topbar-inner {
+    padding-inline: 8px;
+    gap: 4px;
+  }
+  .topbar:has(.back-link) .brand {
+    position: relative;
+    flex: 0 0 44px;
+    justify-content: center;
+  }
+  .topbar:has(.back-link) .brand > span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+  }
+  .topbar:has(.back-link) .back-link {
+    flex: 0 0 40px;
+    height: 40px;
+  }
+  .topbar:has(.back-link) .lang-sel {
+    min-width: 0;
+    flex: 0 1 140px;
+    max-width: 140px;
+  }
 }
 /* Homepage header (header.nav): the same 44px links and 40px icon button. */
 header.nav .brand { min-height: 44px; }
