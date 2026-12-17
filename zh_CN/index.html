@@ -681,6 +681,10 @@
     .feature-card .tile { display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 38px; border-radius: 9px; background: var(--accent-soft); color: var(--accent-icon); font-size: 1.1rem; margin-bottom: 0.9rem; }
     .feature-card h3 { font-size: 1.02rem; color: var(--text-strong); font-weight: 600; margin-bottom: 0.4rem; letter-spacing: -0.01em; }
     .feature-card p { font-size: 0.9rem; color: var(--text-muted); line-height: 1.6; }
+    .feature-card.feature-card--wide { grid-column: 1 / -1; display: flex; gap: 1.1rem; align-items: flex-start; }
+    .feature-card--wide .tile { flex: none; margin-bottom: 0; }
+    .feature-card p.feature-note { margin-top: 0.5rem; font-size: 0.82rem; }
+    @media (max-width: 560px) { .feature-card.feature-card--wide { display: block; } .feature-card--wide .tile { margin-bottom: 0.9rem; } }
     .feature-card.feature-card--spotlight {
       grid-column: 1 / -1;
       padding: 2rem;
@@ -1045,15 +1049,15 @@
     /* Feature cards: long, medium and short descriptions share rows, so equal-height
        rows no longer leave a tall empty card beside a short one. */
     @media (min-width: 881px) {
-      .features-grid > :nth-child(2) { order: 1; }
-      .features-grid > :nth-child(4) { order: 2; }
-      .features-grid > :nth-child(9) { order: 3; }
-      .features-grid > :nth-child(8) { order: 4; }
-      .features-grid > :nth-child(10) { order: 5; }
-      .features-grid > :nth-child(3) { order: 6; }
-      .features-grid > :nth-child(5) { order: 7; }
-      .features-grid > :nth-child(6) { order: 8; }
-      .features-grid > :nth-child(7) { order: 9; }
+      .features-grid > :nth-child(3) { order: 1; }
+      .features-grid > :nth-child(5) { order: 2; }
+      .features-grid > :nth-child(10) { order: 3; }
+      .features-grid > :nth-child(9) { order: 4; }
+      .features-grid > :nth-child(11) { order: 5; }
+      .features-grid > :nth-child(4) { order: 6; }
+      .features-grid > :nth-child(6) { order: 7; }
+      .features-grid > :nth-child(7) { order: 8; }
+      .features-grid > :nth-child(8) { order: 9; }
     }
     .tool-panel .tile svg { width: 22px; height: 22px; display: block; }
     .tool-panel .tile { display: inline-flex; align-items: center; justify-content: center; width: 46px; height: 46px; border-radius: 13px; font-size: 0; background: linear-gradient(150deg, color-mix(in srgb, var(--primary) 18%, var(--surface)), color-mix(in srgb, var(--primary) 6%, var(--surface))); color: var(--accent-icon); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--primary) 18%, transparent); }
@@ -1424,6 +1428,7 @@
               <br><a class="spotlight-link" href="/zh_CN/use-cases/collect-and-analyze-web-comments.html">批量保存与分析评论 →</a>
               <br><a class="spotlight-link" href="/zh_CN/use-cases/save-online-manuals-and-knowledge-pages.html">保存业务手册与知识文章 →</a>
             </div>
+            <div class="feature-card feature-card--wide"><span class="tile">🗂️</span><div><h3>整理到不同文件夹后，也能认出已保存的文件</h3><p>把保存的文件移到了不同的子文件夹？将上级文件夹选为保存位置，再点击“查找已保存的文件”，扩展会检查该文件夹及其中的所有文件夹。名称和大小都相同的文件会标记为已保存，显示所在位置并取消勾选，避免重复下载。大小不同的文件会保持勾选，并提示可能有更新。</p><p class="feature-note">适用于 Chrome 和 Edge，免费版和 Pro 均可使用。5.8.87 之后的版本提供此功能。无法找到已改名的文件。</p></div></div>
             <div class="feature-card"><span class="tile">🔎</span><h3>查找隐藏文件</h3><p>支持 <strong>708 种文件类型（扩展名）</strong>。检测 iframe 中的 PDF、懒加载图片、fetch/XHR 响应、blob URL、CMS 下载路径、表单隐藏值，以及普通链接抓取工具会忽略的 39 个 data-*属性。还能深入 Shadow DOM / Web Components、SPA 水合数据（Next.js、JSON-LD）、Cache Storage / OPFS / IndexedDB 以及带签名的云存储 URL（Cloudflare R2、Firebase、Supabase、Vercel Blob）。</p></div>
             <div class="feature-card"><span class="tile">⚙️</span><h3>按条件过滤</h3><p>可按扩展名、文件大小、修改日期，或文件名、标题中包含的词筛选，并排除包含指定词的文件。多个词可按“任意一个”或“全部”组合，精确条件还可用正则表达式指定。支持排序和手动重排，并可将 URL 复制为纯文本。</p></div>
             <div class="feature-card"><span class="tile">🕸️</span><h3>同站点爬取</h3><p>选择深度（0–5 或无限）访问起始页所在文件夹下的链接（从站点根目录开始可覆盖整站），找出子页面中的 PDF、查看器 URL 和 CMS 文档路径，每次运行最多 100,000 页。还会读取 sitemap.xml / robots.txt，并跟随 JavaScript 菜单（javascript:/onclick）、框架集、图像映射和 GET 搜索/分页表单中的链接，到达没有普通 HTML 链接的页面。</p></div>
@@ -2111,6 +2116,7 @@
       '\u2B07':    '<path d="M12 4v10"/><path d="M8 11l4 4 4-4"/><path d="M5 19h14"/>',
       '\u{1F69A}': '<path d="M3 6.5h11v9H3z"/><path d="M14 9.5h3.6l3.4 3.4v2.6H14"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/>',
       '\u{1F5FA}': '<path d="M9 4.5L3.5 6.5v13l5.5-2 6 2 5.5-2v-13l-5.5 2-6-2z"/><path d="M9 4.5v13"/><path d="M15 6.5v13"/>',
+      '\u{1F5C2}': '<path d="M3.5 18.5v-12a1 1 0 0 1 1-1h4.3l2 2.3h8.7a1 1 0 0 1 1 1v9.7a1 1 0 0 1-1 1h-15a1 1 0 0 1-1-1z"/><path d="M9 13.6l2.2 2.2 4-4.2"/>',
       '\u{1F4E5}': '<path d="M12 3.5v9"/><path d="M8.5 9.5L12 13l3.5-3.5"/><path d="M4 14.5v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4h-4.5a3.5 3.5 0 0 1-7 0H4z"/>'
     };
     function svg(p){ return '<svg ' + A + '>' + p + '</svg>'; }

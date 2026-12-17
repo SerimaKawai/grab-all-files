@@ -681,6 +681,10 @@
     .feature-card .tile { display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 38px; border-radius: 9px; background: var(--accent-soft); color: var(--accent-icon); font-size: 1.1rem; margin-bottom: 0.9rem; }
     .feature-card h3 { font-size: 1.02rem; color: var(--text-strong); font-weight: 600; margin-bottom: 0.4rem; letter-spacing: -0.01em; }
     .feature-card p { font-size: 0.9rem; color: var(--text-muted); line-height: 1.6; }
+    .feature-card.feature-card--wide { grid-column: 1 / -1; display: flex; gap: 1.1rem; align-items: flex-start; }
+    .feature-card--wide .tile { flex: none; margin-bottom: 0; }
+    .feature-card p.feature-note { margin-top: 0.5rem; font-size: 0.82rem; }
+    @media (max-width: 560px) { .feature-card.feature-card--wide { display: block; } .feature-card--wide .tile { margin-bottom: 0.9rem; } }
     .feature-card.feature-card--spotlight {
       grid-column: 1 / -1;
       padding: 2rem;
@@ -1045,15 +1049,15 @@
     /* Feature cards: long, medium and short descriptions share rows, so equal-height
        rows no longer leave a tall empty card beside a short one. */
     @media (min-width: 881px) {
-      .features-grid > :nth-child(2) { order: 1; }
-      .features-grid > :nth-child(4) { order: 2; }
-      .features-grid > :nth-child(9) { order: 3; }
-      .features-grid > :nth-child(8) { order: 4; }
-      .features-grid > :nth-child(10) { order: 5; }
-      .features-grid > :nth-child(3) { order: 6; }
-      .features-grid > :nth-child(5) { order: 7; }
-      .features-grid > :nth-child(6) { order: 8; }
-      .features-grid > :nth-child(7) { order: 9; }
+      .features-grid > :nth-child(3) { order: 1; }
+      .features-grid > :nth-child(5) { order: 2; }
+      .features-grid > :nth-child(10) { order: 3; }
+      .features-grid > :nth-child(9) { order: 4; }
+      .features-grid > :nth-child(11) { order: 5; }
+      .features-grid > :nth-child(4) { order: 6; }
+      .features-grid > :nth-child(6) { order: 7; }
+      .features-grid > :nth-child(7) { order: 8; }
+      .features-grid > :nth-child(8) { order: 9; }
     }
     .tool-panel .tile svg { width: 22px; height: 22px; display: block; }
     .tool-panel .tile { display: inline-flex; align-items: center; justify-content: center; width: 46px; height: 46px; border-radius: 13px; font-size: 0; background: linear-gradient(150deg, color-mix(in srgb, var(--primary) 18%, var(--surface)), color-mix(in srgb, var(--primary) 6%, var(--surface))); color: var(--accent-icon); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--primary) 18%, transparent); }
@@ -1417,6 +1421,7 @@
               <br><a class="spotlight-link" href="/ja/use-cases/collect-and-analyze-web-comments.html">コメントを一括保存・分析 →</a>
               <br><a class="spotlight-link" href="/ja/use-cases/save-online-manuals-and-knowledge-pages.html">業務マニュアル・ナレッジを保存 →</a>
             </div>
+            <div class="feature-card feature-card--wide"><span class="tile">🗂️</span><div><h3>仕分けたあとのファイルも、保存済みと分かる</h3><p>保存したファイルを、あとから別々のフォルダへ移しても大丈夫です。まとめている親フォルダを保存先に選んで「保存済みを探す」を押すと、中のフォルダまで調べます。名前とサイズが同じファイルには「保存済み」の印と保存場所が付き、チェックが外れるので、二重に保存せずに済みます。サイズが違うファイルは「更新の可能性あり」と表示し、チェックは残します。</p><p class="feature-note">ChromeとEdgeで使えます（無料・Pro）。5.8.87より後のバージョンが対象です。名前を変えたファイルは見つかりません。</p></div></div>
             <div class="feature-card"><span class="tile">🔎</span><h3>見落としがちなファイルも検出</h3><p><strong>708種類（拡張子）</strong>のファイルに対応。iframe内のPDF、遅延読み込み画像、fetch/XHRで取得されるファイル、blob URL、CMSダウンロードルート、hidden inputの値、39種類のdata-*属性まで網羅。通常のリンクスクレイパーでは拾えないファイルも検出します。さらにShadow DOM／Web Components内、SPAのハイドレーションデータ（Next.js・JSON-LD）、Cache Storage／OPFS／IndexedDB、署名付きクラウドストレージURL（Cloudflare R2・Firebase・Supabase・Vercel Blob）にも対応します。</p></div>
             <div class="feature-card"><span class="tile">⚙️</span><h3>スマートフィルター</h3><p>拡張子・ファイルサイズ・更新日、ファイル名やタイトルに含まれる語で絞り込み、指定した語を含むファイルは除外できます。複数の語は「どれか1つ」か「すべて」で組み合わせ、細かい条件は正規表現でも指定できます。並べ替え・手動の並べ替え・URLのテキストコピーにも対応。</p></div>
             <div class="feature-card"><span class="tile">🕸️</span><h3>同一サイトクロール</h3><p>深度0〜5または無制限を選んで、起点ページのフォルダ配下のリンク先を巡回（サイト全体を対象にするにはサイトのルートから開始）。サブページに散らばったPDF、ビューアURL、CMS文書ルートまで一気に収集。1回の実行で最大10万ページまで。さらに sitemap.xml／robots.txt を解析し、JavaScriptメニュー（javascript:／onclick）・フレームセット・イメージマップ・GET検索/ページャのリンクも辿るので、通常の&lt;a&gt;リンクが無いページにも到達します。</p></div>
@@ -2111,6 +2116,7 @@
       '\u2B07':    '<path d="M12 4v10"/><path d="M8 11l4 4 4-4"/><path d="M5 19h14"/>',
       '\u{1F69A}': '<path d="M3 6.5h11v9H3z"/><path d="M14 9.5h3.6l3.4 3.4v2.6H14"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/>',
       '\u{1F5FA}': '<path d="M9 4.5L3.5 6.5v13l5.5-2 6 2 5.5-2v-13l-5.5 2-6-2z"/><path d="M9 4.5v13"/><path d="M15 6.5v13"/>',
+      '\u{1F5C2}': '<path d="M3.5 18.5v-12a1 1 0 0 1 1-1h4.3l2 2.3h8.7a1 1 0 0 1 1 1v9.7a1 1 0 0 1-1 1h-15a1 1 0 0 1-1-1z"/><path d="M9 13.6l2.2 2.2 4-4.2"/>',
       '\u{1F4E5}': '<path d="M12 3.5v9"/><path d="M8.5 9.5L12 13l3.5-3.5"/><path d="M4 14.5v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4h-4.5a3.5 3.5 0 0 1-7 0H4z"/>'
     };
     function svg(p){ return '<svg ' + A + '>' + p + '</svg>'; }

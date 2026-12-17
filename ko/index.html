@@ -681,6 +681,10 @@
     .feature-card .tile { display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 38px; border-radius: 9px; background: var(--accent-soft); color: var(--accent-icon); font-size: 1.1rem; margin-bottom: 0.9rem; }
     .feature-card h3 { font-size: 1.02rem; color: var(--text-strong); font-weight: 600; margin-bottom: 0.4rem; letter-spacing: -0.01em; }
     .feature-card p { font-size: 0.9rem; color: var(--text-muted); line-height: 1.6; }
+    .feature-card.feature-card--wide { grid-column: 1 / -1; display: flex; gap: 1.1rem; align-items: flex-start; }
+    .feature-card--wide .tile { flex: none; margin-bottom: 0; }
+    .feature-card p.feature-note { margin-top: 0.5rem; font-size: 0.82rem; }
+    @media (max-width: 560px) { .feature-card.feature-card--wide { display: block; } .feature-card--wide .tile { margin-bottom: 0.9rem; } }
     .feature-card.feature-card--spotlight {
       grid-column: 1 / -1;
       padding: 2rem;
@@ -1045,15 +1049,15 @@
     /* Feature cards: long, medium and short descriptions share rows, so equal-height
        rows no longer leave a tall empty card beside a short one. */
     @media (min-width: 881px) {
-      .features-grid > :nth-child(2) { order: 1; }
-      .features-grid > :nth-child(4) { order: 2; }
-      .features-grid > :nth-child(9) { order: 3; }
-      .features-grid > :nth-child(8) { order: 4; }
-      .features-grid > :nth-child(10) { order: 5; }
-      .features-grid > :nth-child(3) { order: 6; }
-      .features-grid > :nth-child(5) { order: 7; }
-      .features-grid > :nth-child(6) { order: 8; }
-      .features-grid > :nth-child(7) { order: 9; }
+      .features-grid > :nth-child(3) { order: 1; }
+      .features-grid > :nth-child(5) { order: 2; }
+      .features-grid > :nth-child(10) { order: 3; }
+      .features-grid > :nth-child(9) { order: 4; }
+      .features-grid > :nth-child(11) { order: 5; }
+      .features-grid > :nth-child(4) { order: 6; }
+      .features-grid > :nth-child(6) { order: 7; }
+      .features-grid > :nth-child(7) { order: 8; }
+      .features-grid > :nth-child(8) { order: 9; }
     }
     .tool-panel .tile svg { width: 22px; height: 22px; display: block; }
     .tool-panel .tile { display: inline-flex; align-items: center; justify-content: center; width: 46px; height: 46px; border-radius: 13px; font-size: 0; background: linear-gradient(150deg, color-mix(in srgb, var(--primary) 18%, var(--surface)), color-mix(in srgb, var(--primary) 6%, var(--surface))); color: var(--accent-icon); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--primary) 18%, transparent); }
@@ -1422,6 +1426,7 @@
               <br><a class="spotlight-link" href="/ko/use-cases/collect-and-analyze-web-comments.html">댓글 일괄 저장·분석 →</a>
               <br><a class="spotlight-link" href="/ko/use-cases/save-online-manuals-and-knowledge-pages.html">업무 매뉴얼·지식 페이지 저장 →</a>
             </div>
+            <div class="feature-card feature-card--wide"><span class="tile">🗂️</span><div><h3>폴더별로 정리한 뒤에도 저장한 파일을 찾아 줍니다</h3><p>저장한 파일을 여러 하위 폴더로 옮겼나요? 상위 폴더를 저장 위치로 선택하고 ‘저장된 파일 찾기’를 누르면 그 안의 폴더까지 모두 확인합니다. 이름과 크기가 같은 파일은 저장됨으로 표시되고 위치가 나타나며, 선택이 해제되어 중복 다운로드를 막아 줍니다. 크기가 다르면 선택된 상태로 두고 업데이트 가능성이 있다고 표시합니다.</p><p class="feature-note">Chrome과 Edge에서 무료·Pro 모두 사용할 수 있습니다. 5.8.87 이후 버전부터 제공됩니다. 이름을 바꾼 파일은 찾지 못합니다.</p></div></div>
             <div class="feature-card"><span class="tile">🔎</span><h3>숨겨진 파일 검출</h3><p><strong>708종류(확장자)</strong>의 파일을 지원합니다. iframe 내 PDF, 지연 로딩 이미지, fetch/XHR 응답, blob URL, CMS 다운로드 경로, 폼의 숨겨진 값, 그리고 단순 링크 수집기가 놓치는 39개의 data-* 속성까지 감지합니다. Shadow DOM / Web Components 내부, SPA 하이드레이션 데이터(Next.js, JSON-LD), Cache Storage / OPFS / IndexedDB, 서명된 클라우드 스토리지 URL(Cloudflare R2, Firebase, Supabase, Vercel Blob)까지 찾아냅니다.</p></div>
             <div class="feature-card"><span class="tile">⚙️</span><h3>스마트 필터링</h3><p>확장자, 파일 크기, 수정일, 파일 이름이나 제목에 든 단어로 거르고, 지정한 단어가 든 파일은 제외할 수 있습니다. 여러 단어는 “하나라도” 또는 “모두”로 조합하고, 정확한 패턴은 정규식으로도 지정할 수 있습니다. 정렬, 수동 재정렬, URL 일반 텍스트 복사도 지원합니다.</p></div>
             <div class="feature-card"><span class="tile">🕸️</span><h3>동일 사이트 크롤링</h3><p>깊이(0~5 또는 무제한)를 선택해 시작 페이지의 폴더 아래에 있는 같은 사이트 링크를 방문하고(사이트 전체를 대상으로 하려면 사이트 루트에서 시작), 하위 페이지의 PDF, 뷰어 URL, CMS 문서 경로까지 찾아냅니다. 한 번 실행에 최대 100,000페이지. sitemap.xml / robots.txt도 읽고 JavaScript 메뉴(javascript:/onclick), 프레임셋, 이미지 맵, GET 검색/페이지네이션 폼의 링크까지 따라가 일반 HTML 링크가 없는 페이지에도 도달합니다.</p></div>
@@ -2111,6 +2116,7 @@
       '\u2B07':    '<path d="M12 4v10"/><path d="M8 11l4 4 4-4"/><path d="M5 19h14"/>',
       '\u{1F69A}': '<path d="M3 6.5h11v9H3z"/><path d="M14 9.5h3.6l3.4 3.4v2.6H14"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/>',
       '\u{1F5FA}': '<path d="M9 4.5L3.5 6.5v13l5.5-2 6 2 5.5-2v-13l-5.5 2-6-2z"/><path d="M9 4.5v13"/><path d="M15 6.5v13"/>',
+      '\u{1F5C2}': '<path d="M3.5 18.5v-12a1 1 0 0 1 1-1h4.3l2 2.3h8.7a1 1 0 0 1 1 1v9.7a1 1 0 0 1-1 1h-15a1 1 0 0 1-1-1z"/><path d="M9 13.6l2.2 2.2 4-4.2"/>',
       '\u{1F4E5}': '<path d="M12 3.5v9"/><path d="M8.5 9.5L12 13l3.5-3.5"/><path d="M4 14.5v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4h-4.5a3.5 3.5 0 0 1-7 0H4z"/>'
     };
     function svg(p){ return '<svg ' + A + '>' + p + '</svg>'; }

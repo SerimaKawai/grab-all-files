@@ -681,6 +681,10 @@
     .feature-card .tile { display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 38px; border-radius: 9px; background: var(--accent-soft); color: var(--accent-icon); font-size: 1.1rem; margin-bottom: 0.9rem; }
     .feature-card h3 { font-size: 1.02rem; color: var(--text-strong); font-weight: 600; margin-bottom: 0.4rem; letter-spacing: -0.01em; }
     .feature-card p { font-size: 0.9rem; color: var(--text-muted); line-height: 1.6; }
+    .feature-card.feature-card--wide { grid-column: 1 / -1; display: flex; gap: 1.1rem; align-items: flex-start; }
+    .feature-card--wide .tile { flex: none; margin-bottom: 0; }
+    .feature-card p.feature-note { margin-top: 0.5rem; font-size: 0.82rem; }
+    @media (max-width: 560px) { .feature-card.feature-card--wide { display: block; } .feature-card--wide .tile { margin-bottom: 0.9rem; } }
     .feature-card.feature-card--spotlight {
       grid-column: 1 / -1;
       padding: 2rem;
@@ -1045,15 +1049,15 @@
     /* Feature cards: long, medium and short descriptions share rows, so equal-height
        rows no longer leave a tall empty card beside a short one. */
     @media (min-width: 881px) {
-      .features-grid > :nth-child(2) { order: 1; }
-      .features-grid > :nth-child(4) { order: 2; }
-      .features-grid > :nth-child(9) { order: 3; }
-      .features-grid > :nth-child(8) { order: 4; }
-      .features-grid > :nth-child(10) { order: 5; }
-      .features-grid > :nth-child(3) { order: 6; }
-      .features-grid > :nth-child(5) { order: 7; }
-      .features-grid > :nth-child(6) { order: 8; }
-      .features-grid > :nth-child(7) { order: 9; }
+      .features-grid > :nth-child(3) { order: 1; }
+      .features-grid > :nth-child(5) { order: 2; }
+      .features-grid > :nth-child(10) { order: 3; }
+      .features-grid > :nth-child(9) { order: 4; }
+      .features-grid > :nth-child(11) { order: 5; }
+      .features-grid > :nth-child(4) { order: 6; }
+      .features-grid > :nth-child(6) { order: 7; }
+      .features-grid > :nth-child(7) { order: 8; }
+      .features-grid > :nth-child(8) { order: 9; }
     }
     .tool-panel .tile svg { width: 22px; height: 22px; display: block; }
     .tool-panel .tile { display: inline-flex; align-items: center; justify-content: center; width: 46px; height: 46px; border-radius: 13px; font-size: 0; background: linear-gradient(150deg, color-mix(in srgb, var(--primary) 18%, var(--surface)), color-mix(in srgb, var(--primary) 6%, var(--surface))); color: var(--accent-icon); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--primary) 18%, transparent); }
@@ -1421,6 +1425,7 @@
               <br><a class="spotlight-link" href="/it/use-cases/collect-and-analyze-web-comments.html">Salvare e analizzare commenti →</a>
               <br><a class="spotlight-link" href="/it/use-cases/save-online-manuals-and-knowledge-pages.html">Salvare manuali e pagine di conoscenza →</a>
             </div>
+            <div class="feature-card feature-card--wide"><span class="tile">🗂️</span><div><h3>Ritrova i file salvati anche dopo averli riordinati</h3><p>Hai spostato i file salvati in altre sottocartelle? Scegli la cartella principale come destinazione e fai clic su «Cerca i file salvati». L’estensione controlla quella cartella e tutte quelle al suo interno. I file con lo stesso nome e la stessa dimensione vengono segnati come salvati, con la loro posizione, e deselezionati, così non li scarichi due volte. Se la dimensione è diversa, il file resta selezionato e viene indicato come forse aggiornato.</p><p class="feature-note">Chrome ed Edge, piano gratuito e Pro. Disponibile nelle versioni successive alla 5.8.87. I file rinominati non vengono trovati.</p></div></div>
             <div class="feature-card"><span class="tile">🔎</span><h3>Trova file nascosti</h3><p>Supporta <strong>708 tipi di file (estensioni)</strong>. Rileva PDF in iframe, immagini a caricamento differito (lazy loading), risposte fetch/XHR, URL blob, percorsi di download CMS, valori nascosti dei moduli e 39 attributi data-* che i semplici estrattori di link ignorano. Arriva persino nello Shadow DOM / Web Components, nei dati di hydration delle SPA (Next.js, JSON-LD), in Cache Storage / OPFS / IndexedDB e negli URL firmati di cloud storage (Cloudflare R2, Firebase, Supabase, Vercel Blob).</p></div>
             <div class="feature-card"><span class="tile">⚙️</span><h3>Filtri sui risultati</h3><p>Filtra per estensione, dimensione, data di modifica o parole nel nome del file o nel titolo, e nascondi i file che contengono le parole indicate. Combina più parole come «una qualsiasi» o «tutte», oppure attiva le espressioni regolari per schemi precisi. Ordina, riordina a mano e copia gli URL come testo semplice.</p></div>
             <div class="feature-card"><span class="tile">🕸️</span><h3>Crawl dello stesso sito</h3><p>Scegli una profondità (0–5 o illimitata) e visita i link nella cartella della pagina iniziale (parti dalla radice del sito per coprire l’intero sito) per far emergere i PDF nelle sottopagine, gli URL dei viewer e i percorsi dei documenti CMS, fino a 100.000 pagine per esecuzione. Legge anche sitemap.xml / robots.txt e segue i link dei menu JavaScript (javascript:/onclick), dei frameset, delle image map e dei moduli GET di ricerca/paginazione, raggiungendo pagine senza link HTML normali.</p></div>
@@ -2111,6 +2116,7 @@
       '\u2B07':    '<path d="M12 4v10"/><path d="M8 11l4 4 4-4"/><path d="M5 19h14"/>',
       '\u{1F69A}': '<path d="M3 6.5h11v9H3z"/><path d="M14 9.5h3.6l3.4 3.4v2.6H14"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/>',
       '\u{1F5FA}': '<path d="M9 4.5L3.5 6.5v13l5.5-2 6 2 5.5-2v-13l-5.5 2-6-2z"/><path d="M9 4.5v13"/><path d="M15 6.5v13"/>',
+      '\u{1F5C2}': '<path d="M3.5 18.5v-12a1 1 0 0 1 1-1h4.3l2 2.3h8.7a1 1 0 0 1 1 1v9.7a1 1 0 0 1-1 1h-15a1 1 0 0 1-1-1z"/><path d="M9 13.6l2.2 2.2 4-4.2"/>',
       '\u{1F4E5}': '<path d="M12 3.5v9"/><path d="M8.5 9.5L12 13l3.5-3.5"/><path d="M4 14.5v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4h-4.5a3.5 3.5 0 0 1-7 0H4z"/>'
     };
     function svg(p){ return '<svg ' + A + '>' + p + '</svg>'; }
