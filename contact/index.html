@@ -121,6 +121,11 @@
     .verify-btn:disabled { background: var(--primary-disabled); cursor: not-allowed; }
     .link-btn { background: none; border: 0; padding: 0; font: inherit; font-size: 0.8rem; color: var(--primary); cursor: pointer; text-decoration: underline; }
     .link-btn:disabled { color: var(--text-faint); cursor: default; text-decoration: none; }
+    /* Touch: 44px tap targets for the text-only buttons */
+    @media (max-width: 640px), (pointer: coarse) {
+      .link-btn, .email-suggest button { display: inline-flex; align-items: center; min-height: 44px; text-align: left; }
+      .code-links { row-gap: 0; }
+    }
     .code-input { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 1.15rem !important; letter-spacing: 0.35em; }
     .verify-btn[hidden], .code-step[hidden], .verified-line[hidden], #after-verify[hidden] { display: none !important; }
     .code-step { display: grid; gap: 0.55rem; }
@@ -1110,7 +1115,8 @@
     if (!el) return;
     var input = document.getElementById('f-email');
     var t = STRINGS[currentLang] || STRINGS.en;
-    var s = suggestEmail(input.value.trim());
+    // Once a code is requested the address is fixed; only offer a correction before that.
+    var s = verify.step === 'email' && !verify.busy ? suggestEmail(input.value.trim()) : '';
     el.textContent = '';
     if (!s) { el.className = 'email-suggest'; return; }
     el.className = 'email-suggest show';
@@ -1180,7 +1186,8 @@
     var status = document.getElementById('verify-status');
     if (!emailInput || !codeStep) return;
 
-    emailInput.readOnly = verify.step !== 'email';
+    emailInput.readOnly = verify.step !== 'email' || verify.busy;
+    renderEmailSuggestion();
     sendBtn.hidden = verify.step !== 'email';
     sendBtn.disabled = verify.busy;
     codeStep.hidden = verify.step !== 'code';
