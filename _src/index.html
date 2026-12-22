@@ -1063,6 +1063,10 @@
     .pricing-split { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
     .pricing-aside { grid-template-columns: repeat(3, minmax(0, 1fr)); align-content: start; }
     .pricing-card .pricing-stores { margin-top: 1.1rem; padding: 0.9rem 1rem 1rem; }
+    .pricing-card .pricing-stores > span { text-wrap: balance; }
+    .pricing-card .pricing-stores > span:lang(ko) { word-break: keep-all; }
+    .pricing-card .pricing-stores .seg { display: inline-block; }
+    @media (max-width: 560px) { .pricing-card .pricing-stores { padding: 0.8rem 0.6rem; } }
     .pricing-card .pricing-stores .store-btn { flex: 1 1 0; min-width: 0; }
     @media (max-width: 880px) {
       .pricing-aside { grid-template-columns: minmax(0, 1fr); }
@@ -2388,7 +2392,7 @@
             <div class="pricing-cta">
               <div class="hero-stores pricing-stores">
                 <span>
-                  <span data-lang="en" class="active">Download Grab All Files in your browser:</span><span data-lang="ja">お使いのブラウザで Grab All Files をダウンロード：</span><span data-lang="es">Descarga Grab All Files en tu navegador:</span><span data-lang="fr">Téléchargez Grab All Files dans votre navigateur :</span><span data-lang="de">Grab All Files in Ihrem Browser herunterladen:</span><span data-lang="it">Scarica Grab All Files nel tuo browser:</span><span data-lang="ko">브라우저에서 Grab All Files 다운로드:</span><span data-lang="pt_BR">Baixe o Grab All Files no seu navegador:</span><span data-lang="zh_CN">在浏览器中下载 Grab All Files：</span><span data-lang="zh_TW">在瀏覽器中下載 Grab All Files：</span>
+                  <span data-lang="en" class="active">Download Grab All Files in your browser:</span><span data-lang="ja"><span class="seg">お使いのブラウザで</span> <span class="seg">Grab All Files を</span><span class="seg">ダウンロード：</span></span><span data-lang="es">Descarga Grab All Files en tu navegador:</span><span data-lang="fr">Téléchargez Grab All Files dans votre navigateur :</span><span data-lang="de">Grab All Files in Ihrem Browser herunterladen:</span><span data-lang="it">Scarica Grab All Files nel tuo browser:</span><span data-lang="ko">브라우저에서 Grab All Files 다운로드:</span><span data-lang="pt_BR">Baixe o Grab All Files no seu navegador:</span><span data-lang="zh_CN">在浏览器中下载 Grab All Files：</span><span data-lang="zh_TW">在瀏覽器中下載 Grab All Files：</span>
                 </span>
                 <a class="store-btn" href="https://chromewebstore.google.com/detail/deopoklicobmohifoikcgepdodohcaaf" target="_blank" rel="noopener">
                   <span data-lang="en" class="active">Download for Chrome</span><span data-lang="ja">Chrome用をダウンロード</span><span data-lang="es">Descargar para Chrome</span><span data-lang="fr">Télécharger pour Chrome</span><span data-lang="de">Für Chrome herunterladen</span><span data-lang="it">Scarica per Chrome</span><span data-lang="ko">Chrome용 다운로드</span><span data-lang="pt_BR">Baixar para Chrome</span><span data-lang="zh_CN">下载 Chrome 版</span><span data-lang="zh_TW">下載 Chrome 版</span>

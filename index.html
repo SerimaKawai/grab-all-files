@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- generated from _src/index.html by build-locales.mjs; edit that file, not this one; sha256:67f7edb43a53f83071567d5ce926ce938a164aa3cd00c9dcdc5d2b1ac2cdd19e -->
+<!-- generated from _src/index.html by build-locales.mjs; edit that file, not this one; sha256:17bd539a4147d29426e46848f91156a1796850521b7fab8808f9daa2590cf65a -->
 <html lang="en">
 <head>
   <script>window.__FORCE_LANG__="en";</script>
@@ -1064,6 +1064,10 @@
     .pricing-split { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
     .pricing-aside { grid-template-columns: repeat(3, minmax(0, 1fr)); align-content: start; }
     .pricing-card .pricing-stores { margin-top: 1.1rem; padding: 0.9rem 1rem 1rem; }
+    .pricing-card .pricing-stores > span { text-wrap: balance; }
+    .pricing-card .pricing-stores > span:lang(ko) { word-break: keep-all; }
+    .pricing-card .pricing-stores .seg { display: inline-block; }
+    @media (max-width: 560px) { .pricing-card .pricing-stores { padding: 0.8rem 0.6rem; } }
     .pricing-card .pricing-stores .store-btn { flex: 1 1 0; min-width: 0; }
     @media (max-width: 880px) {
       .pricing-aside { grid-template-columns: minmax(0, 1fr); }
