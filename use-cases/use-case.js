@@ -77,7 +77,7 @@
       local: "PDF結合・ZIP化・CSV出力はブラウザ内でローカル処理",
       privacy: "ファイルは元サイトから端末へ直接ダウンロード",
       ctaTitle: "実際のページで Grab All Files を試せます。",
-      ctaText: "無料プランはファイルを1回10件まで、HTMLを1回1ページ保存できます。ページのリンク先ファイルは「次の10件を保存」で続きを保存できます。一括保存とリンク先を合わせて直近1時間に30件のファイルを保存すると、新しいファイルの保存を1時間休止します。HTML保存は別枠で1時間に5ページまでです。Pro（買い切り$19.99、ブラウザープロファイル3つまで）はこれらの無料枠を解除し、複数ページを1つのHTMLにまとめられます。安全上の上限は適用されます。",
+      ctaText: "無料プランはファイルを1回10件まで、HTMLを1回1ページ保存できます。ページのリンク先ファイルは「次の10件を保存」で続きを保存できます。一括保存とリンク先を合わせて直近1時間に30件のファイルを保存すると、新しいファイルの保存を1時間休止します。HTML保存は別枠で1時間に5ページまでです。Pro（買い切り$19.99、ブラウザプロファイル3つまで）はこれらの無料枠を解除し、複数ページを1つのHTMLにまとめられます。安全上の上限は適用されます。",
       skip: "本文へスキップ",
       primaryNav: "メインナビゲーション",
       themeToggle: "表示テーマを切り替え",
@@ -176,7 +176,7 @@
       local: "PDF, ZIP und CSV werden lokal im Browser verarbeitet",
       privacy: "Dateien werden direkt von der Quellseite auf Ihr Gerät geladen",
       ctaTitle: "Testen Sie Grab All Files in Ihrem Browser.",
-      ctaText: "Kostenlos speichern Sie pro Vorgang bis zu 10 Dateien oder eine HTML-Seite. Für weitere verlinkte Dateien klicken Sie auf „Nächste 10 Dateien speichern“. Sobald Sie in der letzten Stunde insgesamt 30 Dateien aus Downloads und Seitenlinks gespeichert haben, pausiert das Speichern neuer Dateien für eine Stunde. Für HTML gilt ein eigenes Limit von 5 Seiten pro Stunde. Pro (einmalig 19,99 $, bis zu 3 Browserprofile) hebt diese Tarifgrenzen auf und bündelt mehrere Seiten in einer HTML-Datei. Die Sicherheitsgrenzen gelten weiterhin.",
+      ctaText: "Kostenlos speichern Sie pro Vorgang bis zu 10 Dateien oder eine HTML-Seite. Für weitere verlinkte Dateien klicken Sie auf „Nächste 10 Dateien speichern“. Sobald Sie in der letzten Stunde insgesamt 30 Dateien aus Downloads und Seitenlinks gespeichert haben, pausiert das Speichern neuer Dateien für eine Stunde. Für HTML gilt ein eigenes Limit von 5 Seiten pro Stunde. Pro (einmalig 19,99 $, bis zu 3 Browserprofile) hebt diese Limits auf und bündelt mehrere Seiten in einer HTML-Datei. Die Sicherheitsgrenzen gelten weiterhin.",
       skip: "Zum Inhalt springen",
       primaryNav: "Hauptnavigation",
       themeToggle: "Darstellung wechseln",
@@ -729,7 +729,7 @@
       "save-entire-website": "Salvar um site inteiro",
       "website-to-notebooklm-chatgpt-claude": "Dar um site ao NotebookLM, ChatGPT ou Claude",
       "save-all-blog-and-news-articles": "Salvar todos os artigos de um blog ou site de notícias",
-      "archive-website-before-it-closes": "Guardar um site antes que ele feche",
+      "archive-website-before-it-closes": "Salvar um site antes que ele feche",
       "save-pages-and-files-behind-login": "Salvar páginas e arquivos atrás de um login",
       "bulk-download-word-excel-powerpoint": "Baixar em massa Word, Excel e PowerPoint",
       "follow-next-page-links-and-collect": "Seguir os links “Próximo” e coletar",
@@ -1077,10 +1077,10 @@
                 {
                   "h": "向いている場面",
                   "items": [
-                    "見るのにログインが要る。会員サイト、取引先のポータル、受講中の講座など。",
-                    "ページが JavaScript で描かれていて、HTML をそのまま取ってもほとんど空になる。",
-                    "数十〜数百ページのサイトを、元のレイアウトのままオフラインで読みたい。",
-                    "ページからリンクされた PDF・Word・Excel も同じフォルダにまとめたい。"
+                    "見るのにログインが必要なページ。会員サイト、取引先のポータル、受講中の講座など。",
+                    "ページが JavaScript で描かれていて、HTML をそのまま取ってもほとんど空になるサイト。",
+                    "数十〜数百ページのサイトを、元のレイアウトのままオフラインで読みたいとき。",
+                    "ページからリンクされた PDF・Word・Excel も同じフォルダにまとめたいとき。"
                   ]
                 },
                 {
@@ -1088,7 +1088,7 @@
                   "no": true,
                   "items": [
                     "何千ページもある、または起点のページがはっきりしないドメイン全体。",
-                    "毎週取り直して、変わったところだけダウンロードしたい。",
+                    "毎週取り直して、変わったところだけダウンロードしたいとき。",
                     "ファイルとしてではなく、配信（ストリーミング）で再生される動画や音声。",
                     "自分のブラウザで開けないページ。"
                   ]
@@ -1223,7 +1223,7 @@
                 ],
                 [
                   "crawler-vs-page-saver-vs-download-manager",
-                  "巡回ソフト・1ページ保存・ダウンロード管理ソフトを方式で比べる。"
+                  "巡回ソフト・1ページ保存・ダウンロード管理ソフトの方式の違い。"
                 ]
               ]
             }
@@ -2229,7 +2229,7 @@
             },
             {
               "t": "art",
-              "h": "Quatro formas de guardar a cópia",
+              "h": "Quatro formas de salvar a cópia",
               "p": [
                 "As quatro estão disponíveis com “Manter a aparência original”. No plano gratuito você salva uma página por execução em qualquer uma delas. O Pro salva várias páginas em uma só execução."
               ],
@@ -2270,7 +2270,7 @@
               "num": true,
               "items": [
                 "Se o site exigir login, entre nele no mesmo navegador e abra a página de onde quer começar, geralmente a página inicial ou o índice.",
-                "Abra o Grab All Files e mude para “Juntar páginas em HTML”. Em até onde coletar, escolha procurar as páginas ligadas, ou use um mapa do site ou uma lista de URLs colada para ter mais controle.",
+                "Abra o Grab All Files e mude para “Juntar páginas em HTML”. Em até onde coletar, escolha procurar as páginas vinculadas, ou use um mapa do site ou uma lista de URLs colada para ter mais controle.",
                 "Confira a lista de candidatas. Remova as páginas de que não precisa e coloque as demais na ordem que quiser.",
                 "Escolha “Manter a aparência original” e a forma “Cópia do site em uma pasta” (ou um ZIP, se você usa o Firefox), depois escolha a pasta de destino e inicie.",
                 "Se as páginas tiverem links para PDFs ou arquivos do Office, eles são salvos ao lado das páginas. O Pro salva todos na mesma execução."
@@ -2311,7 +2311,7 @@
               "t": "text",
               "h": "Como as páginas salvas se comportam",
               "p": [
-                "Cada página mantém suas próprias folhas de estilo, fontes da web e imagens. Os arquivos compartilhados por muitas páginas são guardados uma só vez. Os scripts do site são removidos e as páginas salvas não se conectam à rede quando você as abre. Por isso abas, acordeões e setas de carrossel continuam funcionando, mas formulários, caixas de pesquisa que consultam o servidor e players de vídeo incorporados não funcionam.",
+                "Cada página mantém suas próprias folhas de estilo, fontes da web e imagens. Os arquivos compartilhados por muitas páginas são salvos uma só vez. Os scripts do site são removidos e as páginas salvas não se conectam à rede quando você as abre. Por isso abas, acordeões e setas de carrossel continuam funcionando, mas formulários, caixas de pesquisa que consultam o servidor e players de vídeo incorporados não funcionam.",
                 "Antes de salvar, cada página é aberta em uma aba e rolada para que as imagens de carregamento tardio apareçam. O tempo gasto nisso segue a configuração “Tempo de rolagem” (45, 90 ou 180 segundos). Os anúncios ficam de fora por padrão, e o cabeçalho, o menu e o rodapé repetidos em todas as páginas podem ser mantidos só na primeira."
               ]
             },
@@ -2337,7 +2337,7 @@
               "items": [
                 [
                   "save-web-pages-with-original-design",
-                  "Como “Manter a aparência original” guarda fontes, imagens e quadros."
+                  "Como “Manter a aparência original” salva fontes, imagens e quadros."
                 ],
                 [
                   "archive-website-before-it-closes",
@@ -2357,7 +2357,7 @@
             },
             {
               "q": "Funciona em páginas que exigem login?",
-              "a": "Sim, se você consegue abri-las no mesmo navegador. Ele usa o seu login atual e não guarda nem envia a sua senha. Se a sessão expirar durante uma execução longa, ele pausa. Entre de novo e clique em Retomar."
+              "a": "Sim, se você consegue abri-las no mesmo navegador. Ele usa o seu login atual e não armazena nem envia a sua senha. Se a sessão expirar durante uma execução longa, ele pausa. Entre de novo e clique em Retomar."
             },
             {
               "q": "Quantas páginas posso salvar no plano gratuito?",
@@ -2611,7 +2611,7 @@
                 [
                   "form-site-folder",
                   "依網站結構儲存到資料夾",
-                  "頁面會寫入您選擇的資料夾，資料夾結構與網站相同。點擊連結即可離線瀏覽。僅限 Chrome 和 Edge。",
+                  "頁面會寫入您選擇的資料夾，資料夾結構與網站相同。點選連結即可離線瀏覽。僅限 Chrome 和 Edge。",
                   160,
                   64
                 ],
@@ -2631,7 +2631,7 @@
                 ],
                 [
                   "form-long-page",
-                  "直向串接 HTML（適合列印）",
+                  "縱向拼接 HTML（適合列印）",
                   "頁面由上到下串接，列印時每頁之間會換頁。如果需要 PDF，請用瀏覽器列印成 PDF。",
                   160,
                   64
@@ -2726,7 +2726,7 @@
           ],
           "faq": [
             {
-              "q": "儲存的副本可以點擊連結離線瀏覽嗎？",
+              "q": "儲存的副本可以點選連結離線瀏覽嗎？",
               "a": "可以，使用「依網站結構儲存到資料夾」（Chrome 和 Edge）或「分頁HTML（ZIP）」。已儲存頁面之間的連結會開啟已儲存的檔案。指向未儲存頁面的連結，仍會連到線上的網站。"
             },
             {
@@ -2929,8 +2929,8 @@
                 "サイトのトップページか、読ませたい範囲の目次ページを開きます。ログインが要るサイトなら、先に同じブラウザでログインします。",
                 "Grab All Files を開いて「ページをHTMLにまとめる」に切り替え、どこから集めるかを選びます。ページのリンク・サイトマップ・同じパス配下・貼り付けた URL の一覧が使えます。候補の一覧を見て、読ませたくないページを外します。",
                 "出力設定で「AI分析用データ（Markdown・出典付き）」を開き、出力する形式を選びます。「主要本文（既定）」は、記事の本文を残してメニューや広告を除きます。",
-                "収集を実行し、終わったら「AI分析用ZIPを保存」か「1つのMarkdownを保存」を押します。「AIへの依頼文をコピー」を押すと、チャットに貼れる依頼文がコピーされます。",
-                "NotebookLM・ChatGPT・Claude などを自分で開き、ファイルを追加して依頼文を貼ります。回答を読むときは、元になったページの source_url と captured_at で原文を確かめます。"
+                "収集を実行し、終わったら「AI分析用ZIPを保存」か「1つのMarkdownを保存」を押します。「AIへの依頼文をコピー」を押すと、チャットに貼れるプロンプトがコピーされます。",
+                "NotebookLM・ChatGPT・Claude などを自分で開き、ファイルを追加してプロンプトを貼ります。回答を読むときは、元になったページの source_url と captured_at で原文を確かめます。"
               ]
             },
             {
@@ -2963,12 +2963,12 @@
                 [
                   "ページ別Markdown",
                   "ページごとの .md と manifest.json を ZIP にまとめたもの",
-                  "渡すページを選びたい。ファイル数の上限がゆるいサービスを使う"
+                  "渡すページを選びたいとき。ファイル数の上限がゆるいサービスを使うとき"
                 ],
                 [
                   "フルパッケージ",
-                  "corpus.md・chunks.jsonl（見出しごとに分割）・manifest.json・依頼文・閲覧用 HTML を1つの ZIP に",
-                  "確認用のファイル一覧も含めて、すべて手元に置きたい"
+                  "corpus.md・chunks.jsonl（見出しごとに分割）・manifest.json・プロンプト・閲覧用 HTML を1つの ZIP に",
+                  "確認用のファイル一覧も含めて、すべて手元に置きたいとき"
                 ],
                 [
                   "表を CSV/JSON で（任意）",
@@ -2984,7 +2984,7 @@
               "t": "text",
               "h": "25MB の設定の意味",
               "p": [
-                "既定の25MBは、Markdown の本文をファイルに分ける目安です。ZIP 全体の上限ではなく、サービスがそのサイズのファイルを受け付けるという保証でもありません。フルパッケージは corpus.md・chunks.jsonl・manifest.json・依頼文・閲覧用 HTML を入れた ZIP なので、Markdown だけより大きくなります。",
+                "既定の25MBは、Markdown の本文をファイルに分ける目安です。ZIP 全体の上限ではなく、サービスがそのサイズのファイルを受け付けるという保証でもありません。フルパッケージは corpus.md・chunks.jsonl・manifest.json・プロンプト・閲覧用 HTML を入れた ZIP なので、Markdown だけより大きくなります。",
                 "使うサービスが小さいファイルしか受け付けないなら、「ファイルサイズを指定」の目標を下げます。ファイルの数に上限があるなら、目標を上げるか、1つの Markdown にします。適切な目安サイズはサービス側の上限で決まり、その上限は変わることがあります。"
               ]
             },
@@ -2994,17 +2994,17 @@
                 {
                   "h": "1ファイルで足りる場面",
                   "items": [
-                    "数十ページ程度で、Markdown がサービスの上限に十分収まる。",
-                    "サイト全体を通して質問したい。管理するソースは1つにしたい。",
-                    "あとから特定のページだけを外す必要がない。"
+                    "数十ページ程度で、Markdown がサービスの上限に十分収まるとき。",
+                    "サイト全体を通して質問したいとき。管理するソースを1つにしたいとき。",
+                    "あとから特定のページだけを外す必要がないとき。"
                   ]
                 },
                 {
                   "h": "ページ別・サイズ別に分ける場面",
                   "items": [
-                    "本文がサービスの1ファイルの上限を超える。",
-                    "一部の章だけを渡したい。サイトが変わったときに1ページだけ差し替えたい。",
-                    "回答が指す元のファイルを、1ページ1ファイルで特定したい。"
+                    "本文がサービスの1ファイルの上限を超えるとき。",
+                    "一部の章だけを渡したいとき。サイトが変わり、1ページだけ差し替えたいとき。",
+                    "回答が指す元のファイルを、1ページ1ファイルで特定したいとき。"
                   ]
                 }
               ]
@@ -3015,7 +3015,7 @@
               "items": [
                 [
                   "web-pages-for-reading-and-ai-analysis",
-                  "リンク先の PDF・Office 文書、依頼文、回答の確かめ方まで含む、全体の流れ。"
+                  "リンク先の PDF・Office 文書、プロンプト、回答の確かめ方まで含む、全体の流れ。"
                 ],
                 [
                   "save-web-pages-as-markdown",
@@ -3654,8 +3654,8 @@
                 "사이트의 첫 페이지나 필요한 섹션의 목차 페이지를 엽니다. 로그인이 필요한 페이지라면 같은 브라우저에서 먼저 로그인합니다.",
                 "Grab All Files를 열고 “페이지를 HTML로 합치기”로 바꾼 뒤 어디서 수집할지 고릅니다. 페이지의 링크, 사이트맵, 같은 경로, 붙여넣은 URL 목록 중에서 선택합니다. 후보 목록을 확인하고 읽고 싶지 않은 페이지는 뺍니다.",
                 "출력 설정에서 “AI 분석용 데이터(출처 포함 Markdown)”를 열고 출력 형식을 고릅니다. “주요 본문(기본)”은 기사 본문만 남기고 메뉴와 광고는 제외합니다.",
-                "수집을 실행합니다. 끝나면 “AI 분석용 ZIP 저장” 또는 “하나의 Markdown으로 저장”을 누릅니다. “AI 요청문 복사”를 누르면 채팅에 붙여넣을 수 있는 요청문이 복사됩니다.",
-                "NotebookLM, ChatGPT, Claude 등의 서비스를 직접 열어 파일을 추가하고 요청문을 붙여넣습니다. 답변을 읽을 때는 근거가 된 페이지의 source_url과 captured_at으로 대조해 확인하세요."
+                "수집을 실행합니다. 끝나면 “AI 분석용 ZIP 저장” 또는 “하나의 Markdown으로 저장”을 누릅니다. “AI 프롬프트 복사”를 누르면 채팅에 붙여넣을 수 있는 프롬프트가 복사됩니다.",
+                "NotebookLM, ChatGPT, Claude 등의 서비스를 직접 열어 파일을 추가하고 프롬프트를 붙여넣습니다. 답변을 읽을 때는 근거가 된 페이지의 source_url과 captured_at으로 대조해 확인하세요."
               ]
             },
             {
@@ -3692,7 +3692,7 @@
                 ],
                 [
                   "전체 패키지",
-                  "corpus.md, chunks.jsonl(제목 단위로 분할), manifest.json, AI 요청문, 읽기 쉬운 HTML을 ZIP 하나에 담은 것",
+                  "corpus.md, chunks.jsonl(제목 단위로 분할), manifest.json, AI 프롬프트, 읽기 쉬운 HTML을 ZIP 하나에 담은 것",
                   "확인용 파일 목록까지 포함해 전부 갖고 싶을 때"
                 ],
                 [
@@ -3709,8 +3709,8 @@
               "t": "text",
               "h": "25MB 설정의 의미",
               "p": [
-                "기본값 25MB는 Markdown 텍스트를 파일로 나눌 때의 목표 크기입니다. ZIP 전체의 상한이 아니며, 서비스가 그 크기의 파일을 받아 준다는 보증도 아닙니다. 전체 패키지는 corpus.md, chunks.jsonl, manifest.json, 요청문, 읽기 쉬운 HTML을 묶은 ZIP이므로 Markdown만보다 큽니다.",
-                "사용하는 서비스가 더 작은 파일만 받는다면 “파일 크기로 지정”에서 목표를 낮추세요. 추가할 수 있는 파일 수에 제한이 있다면 목표를 높이거나 하나의 Markdown를 고르세요. 알맞은 값은 서비스 자체의 제한에서 나오며, 그 제한은 바뀔 수 있습니다."
+                "기본값 25MB는 Markdown 텍스트를 파일로 나눌 때의 목표 크기입니다. ZIP 전체의 상한이 아니며, 서비스가 그 크기의 파일을 받아 준다는 보증도 아닙니다. 전체 패키지는 corpus.md, chunks.jsonl, manifest.json, 프롬프트, 읽기 쉬운 HTML을 묶은 ZIP이므로 Markdown만보다 큽니다.",
+                "사용하는 서비스가 더 작은 파일만 받는다면 “파일 크기로 지정”에서 목표를 낮추세요. 추가할 수 있는 파일 수에 제한이 있다면 목표를 높이거나 하나의 Markdown을 고르세요. 알맞은 값은 서비스 자체의 제한에서 나오며, 그 제한은 바뀔 수 있습니다."
               ]
             },
             {
@@ -3740,7 +3740,7 @@
               "items": [
                 [
                   "web-pages-for-reading-and-ai-analysis",
-                  "더 넓은 작업 흐름: 링크된 PDF와 Office 파일, 요청문, 답변 확인."
+                  "더 넓은 작업 흐름: 링크된 PDF와 Office 파일, 프롬프트, 답변 확인."
                 ],
                 [
                   "save-web-pages-as-markdown",
@@ -4425,7 +4425,7 @@
                 [
                   "目次・検索付きHTML",
                   "全記事を1つの HTML にまとめ、目次と検索欄を付けたもの",
-                  "画面で読む。数百本の記事から語句を探す。4つの形で最も小さい。"
+                  "画面で読むとき、数百本の記事から語句を探すときに。4つの形で最も小さくなります。"
                 ],
                 [
                   "縦につないだHTML（印刷向け）",
@@ -4479,7 +4479,7 @@
               "t": "text",
               "h": "向かない場面",
               "p": [
-                "Grab All Files は記事をブラウザの中で読むので、何千本もの記事になると時間がかかり、ファイルもとても大きくなります。それほど大きなニュースの蓄積には、サーバーに直接ページを求めるパソコン用のサイト複製ソフトのほうが向きます。ただし、ログインの先のページは見えません。",
+                "Grab All Files は記事をブラウザの中で読むので、何千本もの記事になると時間がかかり、ファイルもとても大きくなります。それほど大きなニュースの蓄積には、サーバーから直接ページを取得するパソコン用のサイト複製ソフトのほうが向きます。ただし、ログインが必要なページは取得できません。",
                 "「次へ」ではなく、スクロールすると記事が増える一覧は別の場面です。始める前にスクロールで増えるページのガイドを読んでください。"
               ]
             },
@@ -5628,7 +5628,7 @@
                   "在螢幕上閱讀，並在數百篇文章中找出某個詞句。這是各種形式中檔案最小的。"
                 ],
                 [
-                  "直向串接 HTML（適合列印）",
+                  "縱向拼接 HTML（適合列印）",
                   "文章由上到下串接，列印時每篇之間會換頁",
                   "列印或製作 PDF：使用瀏覽器的列印對話方塊另存為 PDF。Grab All Files 本身不會產生 PDF。"
                 ],
@@ -5713,7 +5713,7 @@
             },
             {
               "q": "可以把所有文章做成 PDF 嗎？",
-              "a": "請儲存為「直向串接HTML（適合列印）」，在瀏覽器中開啟，再用列印對話方塊另存為 PDF。列印時每篇文章都會從新的一頁開始。"
+              "a": "請儲存為「縱向拼接 HTML（適合列印）」，在瀏覽器中開啟，再用列印對話方塊另存為 PDF。列印時每篇文章都會從新的一頁開始。"
             },
             {
               "q": "要怎麼在所有儲存的文章中搜尋？",
@@ -5914,7 +5914,7 @@
                 [
                   "2",
                   "ページからリンクされた PDF と Word・Excel・PowerPoint のファイル",
-                  "リンク先ファイルをページと一緒に保存するオプションを使う（無料は1回10件、Pro はすべて）。または「ファイル一括ダウンロード」で深さ1〜5にして、種類で絞り込み、ZIP で保存。"
+                  "リンク先ファイルをページと一緒に保存するオプションを使います（無料は1回10件、Pro はすべて）。または「ファイル一括ダウンロード」で深さ1〜5にして、種類で絞り込み、ZIP で保存。"
                 ],
                 [
                   "3",
@@ -5956,7 +5956,7 @@
                 {
                   "h": "保存できるもの",
                   "items": [
-                    "ブラウザに表示されたとおりのページ。JavaScript で作られたページや、自分のログインの先のページも含みます。",
+                    "ブラウザに表示されたとおりのページ。JavaScript で作られたページや、自分のアカウントでログインして見るページも含みます。",
                     "ページからリンクされた PDF・Word・Excel・PowerPoint のファイル。",
                     "ページから直接リンクされた動画・音声のファイル（mp4・mp3 など）。",
                     "失敗したファイル。再試行できるほか、失敗した URL と理由を書き出せます。"
@@ -5968,7 +5968,7 @@
                   "items": [
                     "配信（ストリーミング）の動画。HLS・DASH の配信や、blob: のアドレスで再生するプレーヤーなど。",
                     "サーバーに問い合わせる検索欄やフォーム。保存したページはネットワークにつながりません。",
-                    "自分のブラウザで開けないページや、持っていないログインが要るページ。",
+                    "自分のブラウザで開けないページや、自分のアカウントでは見られないページ。",
                     "DRM・暗号化されたビューアの中のファイルや、Canvas だけで描かれた文字。"
                   ]
                 }
@@ -5990,7 +5990,7 @@
               "t": "text",
               "h": "何千ページもあるサイトのとき",
               "p": [
-                "Grab All Files は、ブラウザの中でページを1つずつ読みます。そのため、ログインの先のページにも届きます。ただし、とても大きなサイトでは時間がかかります。何千ページもあって残り時間が少ないなら、サーバーに直接ページを求めるパソコン用のサイト複製ソフトのほうが、1時間に進む量が多くなります。そのツールに見えないページと、リンク先の文書を種類別に取り出す場面に、Grab All Files を使ってください。"
+                "Grab All Files は、ブラウザの中でページを1つずつ読みます。そのため、ログインが必要なページも読み取れます。ただし、とても大きなサイトでは時間がかかります。何千ページもあって残り時間が少ないなら、サーバーから直接ページを取得するパソコン用のサイト複製ソフトのほうが、1時間に進む量が多くなります。そのツールに見えないページと、リンク先の文書を種類別に取り出す場面に、Grab All Files を使ってください。"
               ]
             },
             {
@@ -6015,7 +6015,7 @@
           "faq": [
             {
               "q": "閉鎖されるサイトは、何から保存すればよいですか？",
-              "a": "そこにしかないページ（お知らせ・料金・手続きなど）と、それがリンクする PDF・Office 文書です。見た目や古い過去分のページはそのあとにします。"
+              "a": "そこにしかないページ（お知らせ・料金・手続きなど）と、そこからリンクされた PDF・Office 文書です。見た目や古い過去分のページはそのあとにします。"
             },
             {
               "q": "保存したサイトを、リンクをクリックしてオフラインで見られますか？",
@@ -6031,7 +6031,7 @@
             },
             {
               "q": "何千ページもあるサイトには何を使えばよいですか？",
-              "a": "サーバーに直接ページを求めるパソコン用のサイト複製ソフトです。大きな公開サイトでは速くなります。Grab All Files は、ログインのページや、文書を取り出す場面に使います。"
+              "a": "サーバーから直接ページを取得するパソコン用のサイト複製ソフトです。大きな公開サイトでは速くなります。Grab All Files は、ログインのページや、文書を取り出す場面に使います。"
             }
           ]
         },
@@ -6425,7 +6425,7 @@
               "items": [
                 "Notieren Sie die Startseiten: die Startseite, die Dokumentenbibliothek, das Nachrichtenarchiv, die Kontaktseite.",
                 "Melden Sie sich zuerst an, wenn ein Teil der Website Mitgliedern vorbehalten ist. Läuft die Sitzung während eines langen Durchlaufs ab, pausiert der Durchlauf. Melden Sie sich erneut an und drücken Sie „Fortsetzen“. Bereits gespeicherte Seiten bleiben erhalten.",
-                "Zählen Sie die verlinkten Dokumente früh. Kostenlos werden verlinkte Dateien zu 10 pro Durchlauf gespeichert, für den Rest gibt es auf dem Ergebnisbildschirm eine Schaltfläche. Eine Bibliothek mit Hunderten Dateien braucht daher mehrere Runden. Im kostenlosen Tarif pausiert das Speichern neuer Dateien für 1 Stunde, sobald in der letzten Stunde insgesamt 30 Dateien über den Scanner und die Links gesammelter Seiten erfolgreich gespeichert wurden. Pro speichert alle in einem Durchlauf.",
+                "Zählen Sie die verlinkten Dokumente früh. Kostenlos werden verlinkte Dateien zu 10 pro Durchlauf gespeichert, für den Rest gibt es auf dem Ergebnisbildschirm eine Schaltfläche. Eine Bibliothek mit Hunderten Dateien braucht daher mehrere Runden. In der kostenlosen Version pausiert das Speichern neuer Dateien für 1 Stunde, sobald in der letzten Stunde insgesamt 30 Dateien über den Scanner und die Links gesammelter Seiten erfolgreich gespeichert wurden. Pro speichert alle in einem Durchlauf.",
                 "Öffnen Sie die gespeicherte Kopie ohne Netzwerk. Klicken Sie ein paar Seiten durch und prüfen Sie, ob die Links zwischen gespeicherten Seiten die gespeicherten Dateien öffnen.",
                 "Halten Sie das Datum fest. Mit „Ursprüngliches Aussehen behalten“ und „HTML mit Inhaltsverzeichnis und Suche“ erscheinen die Quell-URL und der Erfassungszeitpunkt unter dem Titel jeder Seite."
               ]
@@ -6777,7 +6777,7 @@
         },
         "pt_BR": {
           "title": "Arquivar um site antes que ele feche ou seja redesenhado | Grab All Files",
-          "desc": "Um site vai fechar ou ser refeito: decida o que salvar primeiro, guarde as páginas com a aparência original, pegue os PDFs e arquivos do Office e veja o que não dá.",
+          "desc": "Um site vai fechar ou ser refeito: decida o que salvar primeiro, salve as páginas com a aparência original, pegue os PDFs e arquivos do Office e veja o que não dá.",
           "eyebrow": "Antes do prazo",
           "h1": "Um site está prestes a fechar ou ser refeito. Veja o que salvar primeiro.",
           "lead": "Quando um site tem uma data a partir da qual vai mudar ou desaparecer, o problema não é como salvar as páginas, e sim quais salvar antes que o tempo acabe. Este guia ordena o trabalho: primeiro as páginas que não existem em nenhum outro lugar, depois os documentos para os quais elas têm links, depois a aparência e a estrutura, e por fim o resto. Ele também lista o que não pode ser salvo, para que haja menos surpresas perto do prazo.",
@@ -6797,7 +6797,7 @@
                 [
                   "1",
                   "Páginas que existem só neste site: avisos, preços, procedimentos, histórico, dados de contato",
-                  "“Juntar páginas em HTML”, aparência “Manter a aparência original”, forma “Cópia do site em uma pasta” (Chrome e Edge) ou “Páginas HTML separadas (ZIP)”. Cada página mantém seus estilos, fontes e imagens. Os arquivos compartilhados por várias páginas são guardados uma só vez."
+                  "“Juntar páginas em HTML”, aparência “Manter a aparência original”, forma “Cópia do site em uma pasta” (Chrome e Edge) ou “Páginas HTML separadas (ZIP)”. Cada página mantém seus estilos, fontes e imagens. Os arquivos compartilhados por várias páginas são salvos uma só vez."
                 ],
                 [
                   "2",
@@ -6871,7 +6871,7 @@
                 "Entre primeiro no site se parte dele for para membros. Se a sessão expirar durante uma execução longa, a execução pausa. Entre de novo e clique em Retomar. As páginas já salvas permanecem.",
                 "Conte os documentos vinculados logo no início. No plano gratuito, os arquivos vinculados são salvos 10 por execução, com um botão na tela de resultado para o restante, então uma biblioteca de centenas de arquivos exige várias rodadas. No plano gratuito, ao salvar com sucesso 30 arquivos na última hora, somando a varredura e os links das páginas coletadas, o salvamento de novos arquivos fica pausado por 1 hora. O Pro salva todos em uma única execução.",
                 "Abra a cópia salva com a rede desligada. Clique em algumas páginas e confira se os links entre as páginas salvas abrem os arquivos salvos.",
-                "Guarde a data. Com “Manter a aparência original” e “HTML com índice e pesquisa”, a URL de origem e a hora da captura aparecem sob o título de cada página."
+                "Registre a data. Com “Manter a aparência original” e “HTML com índice e pesquisa”, a URL de origem e a hora da captura aparecem sob o título de cada página."
               ]
             },
             {
@@ -7121,7 +7121,7 @@
                 [
                   "form-site-folder",
                   "網站的結構",
-                  "「依網站結構儲存到資料夾」會將頁面寫入您選擇的資料夾，資料夾結構與網站相同。點擊連結即可離線瀏覽。僅限 Chrome 和 Edge。Firefox 請使用 ZIP。",
+                  "「依網站結構儲存到資料夾」會將頁面寫入您選擇的資料夾，資料夾結構與網站相同。點選連結即可離線瀏覽。僅限 Chrome 和 Edge。Firefox 請使用 ZIP。",
                   160,
                   64
                 ],
@@ -7166,7 +7166,7 @@
                 "寫下起點頁面：首頁、文件庫、新聞存檔、聯絡頁面。",
                 "如果網站有一部分是會員專屬，請先登入。如果長時間執行期間登入工作階段過期，執行會暫停。請重新登入後按「繼續」。已儲存的頁面會保留。",
                 "及早計算連結的文件數量。免費版每次執行儲存 10 個連結的檔案，其餘的可在結果畫面按按鈕繼續儲存，因此有數百個檔案的文件庫需要進行好幾輪。免費版在最近 1 小時內透過掃描器和已收集頁面的連結合計成功儲存 30 個檔案後，會暫停儲存新檔案 1 小時。Pro 一次就能全部儲存。",
-                "關閉網路後開啟儲存的副本。點擊幾個頁面，確認已儲存頁面之間的連結會開啟已儲存的檔案。",
+                "關閉網路後開啟儲存的副本。點選幾個頁面，確認已儲存頁面之間的連結會開啟已儲存的檔案。",
                 "記下日期。使用「保持原樣」和「附目錄及搜尋的HTML」時，來源網址與擷取時間會顯示在每個頁面標題的下方。"
               ]
             },
@@ -7202,7 +7202,7 @@
               "a": "先存只有那裡才有的頁面，例如公告、價格和辦理流程，以及它們連結的 PDF 和 Office 檔案。外觀和舊的存檔頁面放在後面。"
             },
             {
-              "q": "我可以點擊連結離線瀏覽儲存的網站嗎？",
+              "q": "我可以點選連結離線瀏覽儲存的網站嗎？",
               "a": "可以，在 Chrome 或 Edge 使用「依網站結構儲存到資料夾」，或使用「分頁HTML（ZIP）」。已儲存頁面之間的連結會開啟已儲存的檔案。指向未儲存頁面的連結，仍會連到線上的網站。"
             },
             {
@@ -7446,7 +7446,7 @@
                   "h": "向いている場面",
                   "items": [
                     "価格表や図面が多くのページに添付された、取引先のポータル。",
-                    "会員向けライブラリーや講座のサイトで、授業のページと配布資料をまとめて残したい。",
+                    "会員向けライブラリーや講座のサイトで、授業のページと配布資料をまとめて残したいとき。",
                     "ログインしたあとに JavaScript で描かれるページ。ブラウザが描いた結果を保存します。"
                   ]
                 },
@@ -8195,7 +8195,7 @@
               "t": "text",
               "h": "A única condição: a sua própria conta",
               "p": [
-                "Use apenas em contas que você tem permissão de usar, para material que você tem permissão de guardar. Consulte os termos do site se não tiver certeza de que salvar uma cópia é permitido. Um login, por si só, não concede esse direito.",
+                "Use apenas em contas que você tem permissão de usar, para material que você tem permissão de salvar. Consulte os termos do site se não tiver certeza de que salvar uma cópia é permitido. Um login, por si só, não concede esse direito.",
                 "O Grab All Files usa o login que o seu navegador já tem. Ele não coleta nem envia a sua senha, o valor de um cookie ou qualquer coisa digitada em um campo de formulário. Ele não automatiza o login, não contorna um login e não resolve CAPTCHA."
               ]
             },
@@ -8316,7 +8316,7 @@
             },
             {
               "q": "Posso salvar tudo o que consigo ver?",
-              "a": "Isso depende dos termos do site e de quem é dono do material. Estar conectado não muda isso. Salve apenas o que você tem permissão de guardar."
+              "a": "Isso depende dos termos do site e de quem é dono do material. Estar conectado não muda isso. Salve apenas o que você tem permissão de salvar."
             }
           ]
         },
@@ -8467,7 +8467,7 @@
               "t": "text",
               "h": "唯一的條件：使用您自己的帳號",
               "p": [
-                "請只用於您有權使用的帳號，並且只儲存您有權保留的資料。若不確定是否允許儲存副本，請先查看該網站的使用條款。登入本身並不代表取得這項權利。",
+                "請只用於您有權使用的帳號，並且只儲存您有權保留的資料。若不確定是否允許儲存副本，請先確認該網站的使用條款。登入本身並不代表取得這項權利。",
                 "Grab All Files 使用的是您的瀏覽器已有的登入狀態。不會收集或傳送您的密碼、Cookie 的值，或您在表單欄位中輸入的任何內容。不會自動登入、不會繞過登入，也不會破解 CAPTCHA。"
               ]
             },
@@ -8572,7 +8572,7 @@
           "faq": [
             {
               "q": "Grab All Files 可以從需要登入的網站下載嗎？",
-              "a": "可以，只要您能在同一個瀏覽器中開啟該頁面。使用您現有的登入狀態。不會替您登入，也無法開啟您的帳號無權查看的頁面。"
+              "a": "可以，只要您能在同一個瀏覽器中開啟該頁面。使用您現有的登入狀態。不會替您登入，也無法開啟您的帳號無權檢視的頁面。"
             },
             {
               "q": "它會收集或傳送我的密碼或 Cookie 嗎？",
@@ -8748,7 +8748,7 @@
           ]
         },
         "ja": {
-          "title": "Word・Excel・PowerPoint を Web ページから一括ダウンロード | Grab All Files",
+          "title": "Word・Excel・PowerPoint を Webページから一括ダウンロード | Grab All Files",
           "desc": "ページにリンクされた Word・Excel・PowerPoint を見つけて、「文書」「表計算」「プレゼン」で絞り込み、まとめて保存。無料は1回10件まで。",
           "eyebrow": "Office 文書",
           "h1": "ページにある Word・Excel・PowerPoint を、まとめてダウンロードする。",
@@ -8880,7 +8880,7 @@
               "a": "様式50件をすべて保存する場合、無料では10件ずつ選び、最短5回に分けて保存します。無料プランでは、スキャナーとページ収集のリンク先で保存に成功したファイルが直近1時間で計30件に達すると、新たなファイルの保存を1時間休止します。Pro は50件を一度に保存します。"
             },
             {
-              "q": "Office 文書を、リンク元の Web ページと一緒に保存できますか？",
+              "q": "Office 文書を、リンク元の Webページと一緒に保存できますか？",
               "a": "できます。「ページをHTMLにまとめる」は、リンク先の PDF や Office 文書をページと一緒に保存できます。無料は1回10件、Pro はすべてです。"
             },
             {
@@ -9303,7 +9303,7 @@
             },
             {
               "q": "Wie viele Office-Dateien kann ich kostenlos speichern?",
-              "a": "Für 50 Formulare wählen und speichern Sie im kostenlosen Tarif jeweils 10 Dateien in mindestens fünf Durchgängen. Im kostenlosen Tarif pausiert das Speichern neuer Dateien für 1 Stunde, sobald in der letzten Stunde insgesamt 30 Dateien über den Scanner und die Links gesammelter Seiten erfolgreich gespeichert wurden. Pro speichert alle 50 auf einmal."
+              "a": "Für 50 Formulare wählen und speichern Sie in der kostenlosen Version jeweils 10 Dateien in mindestens fünf Durchgängen. In der kostenlosen Version pausiert das Speichern neuer Dateien für 1 Stunde, sobald in der letzten Stunde insgesamt 30 Dateien über den Scanner und die Links gesammelter Seiten erfolgreich gespeichert wurden. Pro speichert alle 50 auf einmal."
             },
             {
               "q": "Kann es Office-Dateien zusammen mit den Webseiten speichern, die auf sie verlinken?",
@@ -9590,7 +9590,7 @@
               "a": "서식 50개를 모두 저장하려면 무료 플랜에서 10개씩 선택해 최소 다섯 번 저장해야 합니다. 무료 플랜에서는 최근 1시간 동안 스캐너와 수집한 페이지의 링크에서 저장에 성공한 파일이 총 30개에 이르면 새 파일 저장이 1시간 동안 중지됩니다. Pro는 50개를 한 번에 저장합니다."
             },
             {
-              "q": "Office 파일을 그것을 링크한 웹 페이지와 함께 저장할 수 있나요?",
+              "q": "Office 파일과 그 파일이 링크된 웹 페이지를 함께 저장할 수 있나요?",
               "a": "네. 페이지를 HTML로 합치기에서 링크된 PDF·Office 파일을 페이지와 함께 저장할 수 있습니다. 무료는 1회 10개, Pro는 전부입니다."
             },
             {
@@ -10210,13 +10210,13 @@
                 ],
                 [
                   "無料で「次へ」をたどる",
-                  "たどらない。画面に出ている分を読む。長い一覧は自分で最後までスクロールしてからスキャン",
-                  "たどる。候補のページを探すため。rel=next や「次へ」「next」「older」などのリンクを認識"
+                  "たどりません。画面に出ている分を読みます。長い一覧は、自分で最後までスクロールしてからスキャンします",
+                  "候補のページを探すためにたどります。rel=next や「次へ」「next」「older」などのリンクを認識します"
                 ],
                 [
                   "Pro で「次へ」をたどる",
-                  "たどる。「全ページをスキャン」。ページを最後まで自動でスクロールもする",
-                  "たどる。見つけたページを全部、1回で保存"
+                  "「全ページをスキャン」でたどります。ページを最後まで自動でスクロールします",
+                  "たどります。見つけたページは全部、1回で保存します"
                 ],
                 [
                   "無料での保存",
@@ -10672,7 +10672,7 @@
                 ],
                 [
                   "Wie weit es geht",
-                  "6, 20 oder 100 Seiten, festgelegt durch „Scroll-Zeit“. Darüber hinaus: „Nächste 100 Seiten lesen“",
+                  "6, 20 oder 100 Seiten, festgelegt durch „Scroll-Zeit“. Für weitere Seiten: „Nächste 100 Seiten lesen“",
                   "Bis zu 100.000 Kandidaten. Ab 100 Seiten fragt es vor dem Start, ob nach jeweils 100 pausiert werden soll"
                 ]
               ]
@@ -10771,7 +10771,7 @@
             },
             {
               "q": "Wie vielen Seiten folgt „Alle Seiten scannen“?",
-              "a": "6, 20 oder 100 Seiten, je nach „Scroll-Zeit“. 100, wenn Sie nichts gewählt haben. Darüber hinaus drücken Sie „Nächste 100 Seiten lesen“. Die Einstellungen stehen in der Anleitung zum endlosen Scrollen."
+              "a": "6, 20 oder 100 Seiten, je nach „Scroll-Zeit“. 100, wenn Sie nichts gewählt haben. Für weitere Seiten drücken Sie „Nächste 100 Seiten lesen“. Die Einstellungen stehen in der Anleitung zum endlosen Scrollen."
             },
             {
               "q": "Wie viele Seiten kann ich kostenlos speichern?",
@@ -11061,7 +11061,7 @@
           "faq": [
             {
               "q": "“다음”을 스스로 클릭해서 모든 페이지를 훑어 주나요?",
-              "a": "네. 파일은 Pro가 “모든 페이지 스캔”으로 합니다. 페이지는 무료와 Pro 모두 “다음”을 따라가 후보 목록을 만들고, Pro는 그것을 1회에 모두 저장할 수 있습니다."
+              "a": "네. 파일은 Pro가 “모든 페이지 스캔”으로 합니다. 페이지는 무료와 Pro 모두 “다음”을 따라가 후보 목록을 만들고, Pro는 이 페이지들을 1회에 모두 저장할 수 있습니다."
             },
             {
               "q": "파일을 수집할 때 무료도 “다음”을 따라가나요?",
@@ -11622,7 +11622,7 @@
               "num": true,
               "items": [
                 "Open the page in the browser tab where you are signed in, if it needs a sign-in.",
-                "Open Grab All Files and switch to “Combine pages into HTML”. Choose the current page only.",
+                "Open Grab All Files and switch to “Combine pages into HTML”. Keep the scope on “Current page and its continuation”.",
                 "Choose the look and the form, and start the save. The page scrolls on its own.",
                 "At every 1,000 items it asks whether to continue. Answer, or leave it: after 10 minutes without an answer it saves what has been read so far.",
                 "Open the saved file and compare its last item with the end of the live page, and the item count with the count the page shows, if it shows one."
@@ -11722,13 +11722,13 @@
                 ],
                 [
                   "「元の見た目のまま」の、各ページ",
-                  "ページをタブで開き、最後までスクロールしてから保存する。遅延読み込みの画像も出る",
-                  "かける時間は「読み込み時間」の設定（45秒・90秒・180秒）に従う",
+                  "ページをタブで開き、最後までスクロールしてから保存します。遅延読み込みの画像も入ります",
+                  "かける時間は「読み込み時間」の設定（45秒・90秒・180秒）に従います",
                   "無料・Pro 共通"
                 ],
                 [
                   "ファイル一括ダウンロードの、ファイルのスキャン",
-                  "画面に出ている分だけを読む。自分で最後までスクロールしてからスキャンする",
+                  "画面に出ている分だけを読みます。自分で最後までスクロールしてからスキャンします",
                   "スクロールした分まで",
                   "無料"
                 ],
@@ -11760,7 +11760,7 @@
                     "一般の一覧ページは既定で10回のスクロールで止まります。長い商品一覧は途中で切れることがあります。",
                     "Canvas だけで描かれた文字や、閉じた Shadow DOM の中は読めません。",
                     "別のドメインのフレームは、許可したあとで読めます。",
-                    "自分のブラウザで開けないページ。持っていないログインが要るページなど。"
+                    "自分のブラウザで開けないページ。自分のアカウントでは見られないページなど。"
                   ]
                 }
               ]
@@ -11771,7 +11771,7 @@
               "num": true,
               "items": [
                 "ログインが要るページなら、ログインしているブラウザのタブで開きます。",
-                "Grab All Files を開いて「ページをHTMLにまとめる」に切り替え、現在のページのみを選びます。",
+                "Grab All Files を開いて「ページをHTMLにまとめる」に切り替え、収集範囲は「現在のページと、その続き」を選びます。",
                 "見た目と保存の形を選んで、保存を始めます。ページは自動でスクロールされます。",
                 "1,000件ごとに、続けるかを聞かれます。答えるか、そのままにします。10分答えがなければ、そこまで読んだ分を保存します。",
                 "保存したファイルを開き、最後の項目を元のページの終わりと見比べます。ページに件数が出ていれば、それとも見比べます。"
@@ -11920,7 +11920,7 @@
               "num": true,
               "items": [
                 "Abre la página en la pestaña del navegador donde has iniciado sesión, si requiere iniciar sesión.",
-                "Abre Grab All Files y cambia a «Combinar páginas en HTML». Elige solo la página actual.",
+                "Abre Grab All Files y cambia a «Combinar páginas en HTML». Deja el alcance en «Página actual y páginas siguientes».",
                 "Elige el aspecto y la forma, y empieza el guardado. La página se desplaza sola.",
                 "Cada 1000 elementos pregunta si continuar. Responde, o déjalo: tras 10 minutos sin respuesta guarda lo leído hasta ese momento.",
                 "Abre el archivo guardado y compara su último elemento con el final de la página real, y el número de elementos con el que muestra la página, si lo muestra."
@@ -12069,7 +12069,7 @@
               "num": true,
               "items": [
                 "Ouvrez la page dans l’onglet du navigateur où vous êtes connecté, si elle demande une connexion.",
-                "Ouvrez Grab All Files et passez à « Regrouper les pages en HTML ». Choisissez la page actuelle uniquement.",
+                "Ouvrez Grab All Files et passez à « Regrouper les pages en HTML ». Gardez la portée sur « Page actuelle et pages suivantes ».",
                 "Choisissez l’apparence et la forme, puis lancez l’enregistrement. La page défile toute seule.",
                 "Tous les 1 000 éléments, il demande s’il faut continuer. Répondez, ou laissez faire : après 10 minutes sans réponse, il enregistre ce qui a été lu jusque-là.",
                 "Ouvrez le fichier enregistré et comparez son dernier élément avec la fin de la page en ligne, ainsi que le nombre d’éléments avec celui que la page affiche, si elle en affiche un."
@@ -12152,7 +12152,7 @@
                 "Fall",
                 "Was geschieht",
                 "Grenze",
-                "Tarif"
+                "Version"
               ],
               "rows": [
                 [
@@ -12218,7 +12218,7 @@
               "num": true,
               "items": [
                 "Öffnen Sie die Seite im Browser-Tab, in dem Sie angemeldet sind, falls sie eine Anmeldung braucht.",
-                "Öffnen Sie Grab All Files und wechseln Sie zu „Seiten als HTML bündeln“. Wählen Sie nur die aktuelle Seite.",
+                "Öffnen Sie Grab All Files und wechseln Sie zu „Seiten als HTML bündeln“. Belassen Sie den Erfassungsbereich auf „Aktuelle Seite und ihre Folgeseiten“.",
                 "Wählen Sie Aussehen und Form und starten Sie das Speichern. Die Seite scrollt von selbst.",
                 "Bei jeweils 1.000 Einträgen fragt es, ob es weitergehen soll. Antworten Sie oder lassen Sie es: Nach 10 Minuten ohne Antwort speichert es, was bisher gelesen wurde.",
                 "Öffnen Sie die gespeicherte Datei und vergleichen Sie ihren letzten Eintrag mit dem Ende der Live-Seite und die Zahl der Einträge mit der Zahl, die die Seite anzeigt, falls sie eine anzeigt."
@@ -12306,13 +12306,13 @@
               "rows": [
                 [
                   "«Unisci pagine in HTML», nei siti confermati (X, YouTube, Reddit, Bluesky, Yahoo! News): un feed come una timeline o una sezione di commenti",
-                  "La pagina viene scorsa automaticamente finché il feed non finisce",
+                  "La pagina scorre automaticamente finché il feed non finisce",
                   "Nessun tetto al numero di elementi. Ogni 1.000 elementi chiede se continuare. Senza risposta per 10 minuti, salva ciò che ha",
                   "Gratis e Pro"
                 ],
                 [
                   "Qualsiasi altra pagina lunga in «Unisci pagine in HTML»",
-                  "La pagina viene scorsa automaticamente, poi si ferma",
+                  "La pagina scorre automaticamente, poi si ferma",
                   "Fino a 10 scorrimenti per impostazione predefinita",
                   "Gratis e Pro"
                 ],
@@ -12367,7 +12367,7 @@
               "num": true,
               "items": [
                 "Apri la pagina nella scheda del browser in cui hai effettuato l’accesso, se la pagina lo richiede.",
-                "Apri Grab All Files e passa a «Unisci pagine in HTML». Scegli solo la pagina corrente.",
+                "Apri Grab All Files e passa a «Unisci pagine in HTML». Lascia l’ambito su «Pagina attuale e pagine successive».",
                 "Scegli l’aspetto e la forma, e avvia il salvataggio. La pagina scorre automaticamente.",
                 "Ogni 1.000 elementi chiede se continuare. Rispondi, oppure lascia perdere: dopo 10 minuti senza risposta salva ciò che è stato letto fino a quel momento.",
                 "Apri il file salvato e confronta il suo ultimo elemento con la fine della pagina online, e il numero di elementi con il conteggio mostrato dalla pagina, se ne mostra uno."
@@ -12516,7 +12516,7 @@
               "num": true,
               "items": [
                 "로그인이 필요한 페이지라면 로그인한 브라우저 탭에서 페이지를 엽니다.",
-                "Grab All Files를 열고 “페이지를 HTML로 합치기”로 바꿉니다. 현재 페이지만 선택합니다.",
+                "Grab All Files를 열고 “페이지를 HTML로 합치기”로 바꿉니다. 수집 범위는 “현재 페이지와 이어지는 페이지”로 둡니다.",
                 "모양과 저장 형태를 고르고 저장을 시작합니다. 페이지가 저절로 스크롤됩니다.",
                 "1,000개마다 계속할지 묻습니다. 답하거나 그냥 두세요. 10분 동안 답이 없으면 지금까지 읽은 것을 저장합니다.",
                 "저장된 파일을 열어 마지막 항목을 실제 페이지의 끝과 비교하고, 페이지가 항목 수를 표시한다면 그 수와도 비교합니다."
@@ -12665,7 +12665,7 @@
               "num": true,
               "items": [
                 "Abra a página na aba do navegador em que você está conectado, se ela exigir login.",
-                "Abra o Grab All Files e mude para “Juntar páginas em HTML”. Escolha apenas a página atual.",
+                "Abra o Grab All Files e mude para “Juntar páginas em HTML”. Deixe o escopo em “Página atual e páginas seguintes”.",
                 "Escolha a aparência e a forma e inicie o salvamento. A página rola sozinha.",
                 "A cada 1.000 itens ele pergunta se deve continuar. Responda, ou deixe: depois de 10 minutos sem resposta, ele salva o que foi lido até então.",
                 "Abra o arquivo salvo e compare o último item com o fim da página real, e a contagem de itens com a contagem que a página mostra, se ela mostrar uma."
@@ -12814,7 +12814,7 @@
               "num": true,
               "items": [
                 "如果页面需要登录，请在您已登录的浏览器标签页中打开该页面。",
-                "打开 Grab All Files，切换到“将网页合并为 HTML”。只选择当前页面。",
+                "打开 Grab All Files，切换到“将网页合并为 HTML”。收集范围选择“当前页和后续页面”。",
                 "选择外观和形式，然后开始保存。页面会自行滚动。",
                 "每 1,000 条会询问是否继续。可以回答，也可以不管：10 分钟没有回答，就会保存到目前为止读取的内容。",
                 "打开保存的文件，把它的最后一条与线上页面的末尾对比，如果页面显示了条目数量，也对比一下条目数。"
@@ -12963,7 +12963,7 @@
               "num": true,
               "items": [
                 "如果頁面需要登入，請在您已登入的瀏覽器分頁中開啟該頁面。",
-                "開啟 Grab All Files，切換到「將網頁合併為 HTML」。只選擇目前這一頁。",
+                "開啟 Grab All Files，切換到「將網頁合併為 HTML」。收集範圍選擇「目前頁面與後續頁面」。",
                 "選擇外觀與形式，然後開始儲存。頁面會自行捲動。",
                 "每 1,000 個項目會詢問是否繼續。請回答，或不理會：10 分鐘沒有回應後，會儲存目前已讀取的內容。",
                 "開啟儲存的檔案，把它的最後一個項目與實際頁面的底端相比，如果頁面有顯示項目數，也請與之比對。"
@@ -13262,18 +13262,18 @@
                 {
                   "h": "ZIP が向く場面",
                   "items": [
-                    "ひとまとまりを、1つのファイルで送る、または保管したい。",
-                    "数十件で、合計が 200MB よりずっと小さい。",
-                    "ばらばらのダウンロードではなく、ZIP ファイル1つにしたい。"
+                    "ひとまとまりを、1つのファイルで送る、または保管したいとき。",
+                    "数十件で、合計が 200MB よりずっと小さいとき。",
+                    "ばらばらのダウンロードではなく、ZIP ファイル1つにしたいとき。"
                   ]
                 },
                 {
                   "h": "フォルダに保存したほうがよい場面",
                   "no": true,
                   "items": [
-                    "合計が 256MB に近い、または超える。動画、大きな図面、スキャンした本など。",
-                    "種類別・サイト別に、別々のフォルダに分けたい。",
-                    "すぐに1つずつ開いたり、名前を変えたりしたい。"
+                    "合計が 256MB に近い、または超えるとき。動画、大きな図面、スキャンした本など。",
+                    "種類別・サイト別に、別々のフォルダに分けたいとき。",
+                    "すぐに1つずつ開いたり、名前を変えたりしたいとき。"
                   ]
                 }
               ]
@@ -13298,7 +13298,7 @@
               "t": "text",
               "h": "「ページ別HTML（ZIP）」とは別の機能です",
               "p": [
-                "「ページ別HTML（ZIP）」は、もう一つのツールである「ページをHTMLにまとめる」の保存の形です。保存した Web ページを、1ページ1つの HTML と index.html にして ZIP に入れます。「ファイル一括ダウンロード」の ZIP ボタンは、PDF や Office 文書などをそのままの形でまとめます。2つは別々の機能で、ここに書いた上限は ZIP ボタンの数字です。"
+                "「ページ別HTML（ZIP）」は、もう一つのツールである「ページをHTMLにまとめる」の保存の形です。保存した Webページを、1ページ1つの HTML と index.html にして ZIP に入れます。「ファイル一括ダウンロード」の ZIP ボタンは、PDF や Office 文書などをそのままの形でまとめます。2つは別々の機能で、ここに書いた上限は ZIP ボタンの数字です。"
               ]
             },
             {
@@ -13774,7 +13774,7 @@
             },
             {
               "q": "Wie viele Dateien passen kostenlos in eine ZIP?",
-              "a": "10. Aus 30 Berichten werden drei ZIP-Dateien mit je 10: Wählen Sie die nächsten 10 aus und drücken Sie erneut „ZIP“. Im kostenlosen Tarif pausiert das Speichern neuer Dateien für 1 Stunde, sobald in der letzten Stunde insgesamt 30 Dateien über den Scanner und die Links gesammelter Seiten erfolgreich gespeichert wurden."
+              "a": "10. Aus 30 Berichten werden drei ZIP-Dateien mit je 10: Wählen Sie die nächsten 10 aus und drücken Sie erneut „ZIP“. In der kostenlosen Version pausiert das Speichern neuer Dateien für 1 Stunde, sobald in der letzten Stunde insgesamt 30 Dateien über den Scanner und die Links gesammelter Seiten erfolgreich gespeichert wurden."
             },
             {
               "q": "Wie groß darf eine ZIP höchstens sein?",
@@ -14192,7 +14192,7 @@
               "t": "text",
               "h": "Não confunda com “Páginas HTML separadas (ZIP)”",
               "p": [
-                "“Páginas HTML separadas (ZIP)” pertence ao Juntar páginas em HTML, a outra ferramenta. Ele guarda as páginas da web salvas como um arquivo HTML por página, com um index.html, dentro de um ZIP. O botão ZIP do Baixador de arquivos empacota arquivos como PDFs e documentos do Office do jeito que são. São recursos separados, e os limites desta página são os números do botão ZIP."
+                "“Páginas HTML separadas (ZIP)” pertence ao Juntar páginas em HTML, a outra ferramenta. Ele salva as páginas da web como um arquivo HTML por página, com um index.html, dentro de um ZIP. O botão ZIP do Baixador de arquivos empacota arquivos como PDFs e documentos do Office do jeito que são. São recursos separados, e os limites desta página são os números do botão ZIP."
               ]
             },
             {
@@ -14443,7 +14443,7 @@
               "num": true,
               "items": [
                 "開啟頁面，用「檔案批次下載」掃描。",
-                "篩選清單，勾選需要的檔案。請查看大小：接近 200 MB 時，先自行加總。",
+                "篩選清單，勾選需要的檔案。請確認大小：接近 200 MB 時，先自行加總。",
                 "按下「ZIP」。如果詢問大小，請確認。",
                 "在下載資料夾中開啟 ZIP。免費版若要處理更多檔案，請選取接下來的檔案，再按一次 ZIP。"
               ]
@@ -14799,7 +14799,7 @@
           ],
           "faq": [
             {
-              "q": "Web ページの mp4 ファイルをダウンロードできますか？",
+              "q": "Webページの mp4 ファイルをダウンロードできますか？",
               "a": "ページが mp4 ファイルを直接リンクしていれば、できます。一覧の「動画」にファイルが出るので、選んで保存します。"
             },
             {
@@ -15454,7 +15454,7 @@
               "t": "text",
               "h": "원하는 동영상이 목록에 없을 때",
               "p": [
-                "페이지의 플레이어로 동영상은 재생되는데 파일이 나타나지 않는다면, 그 페이지는 대개 스트리밍으로 전송하고 있으며 Grab All Files는 그것을 저장하지 않습니다. 사이트 자체의 다운로드 링크나 제공 방법을 찾아보거나, 게시한 쪽에 파일을 요청하세요.",
+                "페이지의 플레이어로 동영상은 재생되는데 파일이 나타나지 않는다면, 그 페이지는 대개 스트리밍으로 전송하고 있으며 Grab All Files는 이런 스트리밍을 저장하지 않습니다. 사이트 자체의 다운로드 링크나 제공 방법을 찾아보거나, 게시한 쪽에 파일을 요청하세요.",
                 "권리는 내 책임입니다. 접근할 수 있는 파일을 저장했다고 해서 자유롭게 다시 쓸 수 있게 되지는 않습니다. 직접 녹화한 것, 사용 허가를 받은 자료, 소유자가 다운로드를 제공하는 파일에 사용하세요."
               ]
             },
@@ -15505,7 +15505,7 @@
           "desc": "Salve vídeo e áudio para os quais uma página tem link como arquivos comuns (mp4, mp3 e outros). Streaming como HLS e DASH, sites de vídeo e DRM não são salvos. Gratuito e Pro.",
           "eyebrow": "Arquivos de vídeo e áudio",
           "h1": "Salve os arquivos de vídeo e áudio para os quais uma página tem link, e saiba o que não é coberto.",
-          "lead": "Algumas páginas simplesmente têm link para um arquivo: a gravação de uma aula em .mp4, um episódio de podcast em .mp3, uma demonstração de produto em .mov. O Grab All Files detecta esses links, os lista e salva os que você selecionar. Ele não salva vídeo transmitido por streaming. Use apenas para material que você tem o direito de guardar.",
+          "lead": "Algumas páginas simplesmente têm link para um arquivo: a gravação de uma aula em .mp4, um episódio de podcast em .mp3, uma demonstração de produto em .mov. O Grab All Files detecta esses links, os lista e salva os que você selecionar. Ele não salva vídeo transmitido por streaming. Use apenas para material que você tem o direito de salvar.",
           "blocks": [
             {
               "t": "pair",
@@ -15632,7 +15632,7 @@
             },
             {
               "q": "Posso baixar qualquer vídeo que eu encontrar?",
-              "a": "Somente se você tiver o direito de guardá-lo. O fato de um arquivo estar acessível não significa que você possa copiá-lo ou reutilizá-lo."
+              "a": "Somente se você tiver o direito de salvá-lo. O fato de um arquivo estar acessível não significa que você possa copiá-lo ou reutilizá-lo."
             }
           ]
         },
@@ -16099,16 +16099,16 @@
                 [
                   "「元の見た目のまま」＋ページ別HTML（ZIP）",
                   "各 HTML の先頭のコメントに、url と saved date",
-                  "見えない。ページのソースで見る"
+                  "見えません。ページのソースで確認します"
                 ],
                 [
                   "「元の見た目のまま」＋縦につないだHTML（印刷向け）",
                   "HTML のコメントに、タイトル・URL・saved date",
-                  "見えない。ページのソースで見る"
+                  "見えません。ページのソースで確認します"
                 ],
                 [
                   "「読みやすく整える」",
-                  "各ページの元 URL の行は出ない。文書の先頭の取得日時は、「取得情報と失敗一覧を入れる」を ON にしたときだけ（既定は OFF）",
+                  "各ページの元 URL の行は出ません。文書の先頭の取得日時は、「取得情報と失敗一覧を入れる」を ON にしたときだけ（既定は OFF）",
                   "ON のときだけ、日時だけ"
                 ],
                 [
@@ -16997,12 +16997,12 @@
           "title": "Salvar páginas da web com a URL de origem e a hora da captura | Grab All Files",
           "desc": "Onde a URL original e a hora da captura ficam em cada forma salva do Grab All Files, quais as mostram na tela e quais não registram uma URL por página.",
           "eyebrow": "Origem e hora",
-          "h1": "Guarde o endereço de origem e a hora da captura junto com cada página salva.",
+          "h1": "Salve o endereço de origem e a hora da captura junto com cada página salva.",
           "lead": "Se uma página salva informa de onde veio e quando, isso depende da aparência e da forma que você escolheu. Em algumas combinações, a URL e a hora são impressas sob o título de cada página. Em outras, ficam em um comentário dentro do HTML, ou no texto Markdown, ou não são registradas por página. A tabela abaixo lista cada uma.",
           "blocks": [
             {
               "t": "table",
-              "h": "Onde a URL e a hora ficam guardadas",
+              "h": "Onde a URL e a hora ficam registradas",
               "head": [
                 "Aparência e forma",
                 "Onde ficam",
@@ -17060,7 +17060,7 @@
                 [
                   "ai-package",
                   "Saída para IA",
-                  "Markdown, JSONL e um manifesto com source_url e captured_at guardados para cada página.",
+                  "Markdown, JSONL e um manifesto com source_url e captured_at registrados para cada página.",
                   96,
                   64
                 ]
@@ -17075,7 +17075,7 @@
                   "“Manter a aparência original” com “HTML com índice e pesquisa”. A URL e a hora ficam sob cada título, então uma impressão as mostra."
                 ],
                 [
-                  "Você guarda um arquivo HTML por página",
+                  "Você salva um arquivo HTML por página",
                   "“Manter a aparência original” com “Páginas HTML separadas (ZIP)”. A URL e a data ficam em um comentário no início de cada arquivo, e as páginas são listadas no index.html."
                 ],
                 [
@@ -17101,7 +17101,7 @@
               "h": "O que isso diz e o que não diz",
               "p": [
                 "Uma página salva registra o endereço de onde foi lida e a hora em que foi capturada. Isso permite achar o original de novo e distinguir uma captura antiga de uma nova. Se você compara capturas do mesmo site ao longo do tempo, o botão “Salvar relatório de mudanças vs. execução anterior” grava um relatório de mudanças em Markdown que compara a última coleta concluída do site com a nova, por URL, título e texto.",
-                "Um arquivo no seu computador pode ser editado como qualquer outro, então a URL e a hora são uma anotação guardada com a página, e não um selo. Este guia não diz como um tribunal, um auditor ou uma plataforma trataria esse arquivo."
+                "Um arquivo no seu computador pode ser editado como qualquer outro, então a URL e a hora são uma anotação registrada com a página, e não um selo. Este guia não diz como um tribunal, um auditor ou uma plataforma trataria esse arquivo."
               ]
             },
             {
@@ -17110,7 +17110,7 @@
               "items": [
                 [
                   "save-web-pages-with-original-design",
-                  "Como “Manter a aparência original” guarda fontes, imagens e quadros."
+                  "Como “Manter a aparência original” salva fontes, imagens e quadros."
                 ],
                 [
                   "save-web-pages-as-markdown",
@@ -17129,7 +17129,7 @@
               "a": "Com “Manter a aparência original” e “HTML com índice e pesquisa”, sim: sob o título de cada página, com a hora da captura. Com “Fácil de ler”, não há linha de URL por página."
             },
             {
-              "q": "Onde a URL fica guardada no ZIP de páginas HTML separadas?",
+              "q": "Onde a URL fica registrada no ZIP de páginas HTML separadas?",
               "a": "Em um comentário no início de cada arquivo HTML, como url e data de salvamento, quando você usa “Manter a aparência original”. Ela não é impressa na página."
             },
             {
@@ -17137,7 +17137,7 @@
               "a": "Sim, ative “Incluir os dados da coleta e a lista de falhas”. Ela vem desativada por padrão e acrescenta a hora da captura no início do documento, e não uma linha de URL para cada página."
             },
             {
-              "q": "Qual saída guarda a URL e a hora em formato legível por máquina?",
+              "q": "Qual saída registra a URL e a hora em formato legível por máquina?",
               "a": "A saída em Markdown para IA. Cada página tem source_url e captured_at, e o chunks.jsonl e o manifest.json trazem os dois."
             },
             {
@@ -17323,12 +17323,12 @@
                 [
                   "「保持原樣」＋分頁 HTML（ZIP）",
                   "每個 HTML 檔案開頭的註解：網址（url）與儲存日期",
-                  "否。需在網頁原始碼中查看"
+                  "否。需在網頁原始碼中檢視"
                 ],
                 [
-                  "「保持原樣」＋直向串接 HTML（適合列印）",
+                  "「保持原樣」＋縱向拼接 HTML（適合列印）",
                   "含標題、網址與儲存日期的 HTML 註解",
-                  "否。需在網頁原始碼中查看"
+                  "否。需在網頁原始碼中檢視"
                 ],
                 [
                   "「整理為易讀格式」",
@@ -17342,7 +17342,7 @@
                 ]
               ],
               "after": [
-                "此表涵蓋的是為本指南確認過的組合。「依網站結構儲存到資料夾」不在其中：它尚未針對這一點確認過，因此與其他任何組合一樣，請先開啟儲存的檔案查看，再決定是否依賴。"
+                "此表涵蓋的是為本指南確認過的組合。「依網站結構儲存到資料夾」不在其中：它尚未針對這一點確認過，因此與其他任何組合一樣，請先開啟儲存的檔案確認，再決定是否依賴。"
               ]
             },
             {
@@ -17396,9 +17396,9 @@
               "num": true,
               "items": [
                 "先用您打算使用的外觀與形式，儲存一兩個頁面。",
-                "在瀏覽器中開啟檔案。若是附目錄及搜尋的形式，請在頁面標題下方查看網址和時間。",
-                "若是 ZIP 與直向串接的形式，請在瀏覽器中檢視網頁原始碼，閱讀開頭的註解，或用文字編輯器開啟檔案。",
-                "若是 Markdown，請開啟 .md 檔案，在每個頁面查看 source_url 與 captured_at。",
+                "在瀏覽器中開啟檔案。若是附目錄及搜尋的形式，請在頁面標題下方檢視網址和時間。",
+                "若是 ZIP 與縱向拼接的形式，請在瀏覽器中檢視網頁原始碼，閱讀開頭的註解，或用文字編輯器開啟檔案。",
+                "若是 Markdown，請開啟 .md 檔案，在每個頁面檢視 source_url 與 captured_at。",
                 "如果找不到網址或時間，請更換外觀或形式，或開啟擷取資訊選項，再儲存一次。"
               ]
             },
@@ -17448,7 +17448,7 @@
             },
             {
               "q": "列印出來會顯示來源嗎？",
-              "a": "使用「保持原樣」與「附目錄及搜尋的HTML」時會：網址和時間印在每個標題下方。直向串接的形式只放在 HTML 註解中，所以列印出來看不到。"
+              "a": "使用「保持原樣」與「附目錄及搜尋的HTML」時會：網址和時間印在每個標題下方。縱向拼接的形式只放在 HTML 註解中，所以列印出來看不到。"
             }
           ]
         }
@@ -17661,7 +17661,7 @@
                 ],
                 [
                   "改定の案内",
-                  "変更点と日付のお知らせ。PDF のこともあれば、普通の Web ページのこともあります。"
+                  "変更点と日付のお知らせ。PDF のこともあれば、普通の Webページのこともあります。"
                 ],
                 [
                   "申込書・手続きの案内",
@@ -17707,7 +17707,7 @@
                 [
                   "取得した日",
                   "ファイルを保存した日",
-                  "ZIP の名前に日付が入る。自分でも記録する",
+                  "ZIP の名前に日付が入ります。自分でも記録します",
                   "商品A_パンフ_取得2026-11-17.pdf"
                 ],
                 [
@@ -17741,11 +17741,11 @@
               "h": "拡張機能がすることと、自分ですること",
               "num": false,
               "items": [
-                "拡張機能：ページにある PDF をすべて見つけて、タイトル・サイズ・見つかったページと一緒に一覧にする。",
-                "拡張機能：チェックを付けたものを、PDF のタイトルを保存名にして、種類別かサイト別のフォルダに保存する。",
-                "自分で：商品名・版・改定日。ファイル名か自分の表に書き足す。",
+                "拡張機能：ページにある PDF をすべて見つけて、タイトル・サイズ・見つかったページと一緒に一覧にします。",
+                "拡張機能：チェックを付けたものを、PDF のタイトルを保存名にして、種類別かサイト別のフォルダに保存します。",
+                "自分で：商品名・版・改定日。ファイル名か自分の表に書き足します。",
                 "自分で：どの版が契約に当てはまるか、商品が顧客に合うかの判断。",
-                "自分で：会社が改定を出したことに気づくこと。お知らせのページをもう一度開いて確かめる。",
+                "自分で：会社が改定を出したことに気づくこと。お知らせのページをもう一度開いて確かめます。",
                 "できない：自分にログイン権限のないページ。2 つの PDF の中の文章の比較。"
               ]
             },
@@ -17754,7 +17754,7 @@
               "h": "改定を比べるには",
               "p": [
                 "2 つの版を比べるいちばん簡単な方法は、同じ商品のフォルダに版か日付を名前に入れて両方残し、並べて開くことです。ファイル情報CSVの「Modified」は、サーバーが返すファイルの更新日です。会社が印刷した改定日ではないので、改定日として使わないでください。",
-                "改定のお知らせが普通の Web ページなら、訪ねるたびに「ページをHTMLにまとめる」でそのページを保存できます。差分レポートは、同じサイトの直前の完了した収集と今回の収集を、URL・タイトル・本文で比べます。比べるのは Web ページで、PDF の中身ではありません。"
+                "改定のお知らせが普通の Webページなら、訪ねるたびに「ページをHTMLにまとめる」でそのページを保存できます。差分レポートは、同じサイトの直前の完了した収集と今回の収集を、URL・タイトル・本文で比べます。比べるのは Webページで、PDF の中身ではありません。"
               ]
             },
             {
@@ -17763,7 +17763,7 @@
               "items": [
                 [
                   "rename-and-organize-bulk-pdf-downloads",
-                  "PDF のタイトルを保存名にする。フォルダは種類別かサイト別。"
+                  "PDF のタイトルを保存名にします。フォルダは種類別かサイト別です。"
                 ],
                 [
                   "save-and-compare-document-revisions",
@@ -17787,7 +17787,7 @@
             },
             {
               "q": "会社が約款を改定したことを自動で見つけられますか？",
-              "a": "自動ではできません。お知らせのページや商品ページをもう一度開いて、変わったところを保存します。普通の Web ページなら、同じサイトの前回の収集と今回の収集を差分レポートで比べられます。"
+              "a": "自動ではできません。お知らせのページや商品ページをもう一度開いて、変わったところを保存します。普通の Webページなら、同じサイトの前回の収集と今回の収集を差分レポートで比べられます。"
             },
             {
               "q": "ファイル名に商品名を入れてくれますか？",
@@ -18685,7 +18685,7 @@
               "t": "table",
               "h": "O que você registra por conta própria",
               "p": [
-                "A extensão salva os arquivos. Ela não sabe qual versão das condições um PDF representa. Guarde essa informação no nome do arquivo ou em uma planilha sua."
+                "A extensão salva os arquivos. Ela não sabe qual versão das condições um PDF representa. Registre essa informação no nome do arquivo ou em uma planilha sua."
               ],
               "head": [
                 "",
@@ -18722,7 +18722,7 @@
                   "Página de origem",
                   "A página onde você o achou",
                   "A coluna Páginas de origem do CSV com informações dos arquivos",
-                  "(guardada no CSV)"
+                  "(registrada no CSV)"
                 ]
               ]
             },
@@ -18755,7 +18755,7 @@
               "t": "text",
               "h": "Comparando revisões",
               "p": [
-                "A forma mais simples de comparar duas edições é guardar os dois PDFs na mesma pasta do produto, com a edição ou a data no nome, e abri-los lado a lado. A coluna “Modificado” no CSV com informações dos arquivos é a data que o servidor informa para o arquivo. Não é a data de revisão impressa pela seguradora, então não a use como tal.",
+                "A forma mais simples de comparar duas edições é salvar os dois PDFs na mesma pasta do produto, com a edição ou a data no nome, e abri-los lado a lado. A coluna “Modificado” no CSV com informações dos arquivos é a data que o servidor informa para o arquivo. Não é a data de revisão impressa pela seguradora, então não a use como tal.",
                 "Se a seguradora publica seus avisos de revisão como uma página da web comum, você pode salvar essa página com “Juntar páginas em HTML” a cada visita. O relatório de mudanças então compara a coleta mais recente desse mesmo site com a anterior concluída, por URL, título e texto do corpo. Ele compara páginas da web, e não o interior dos PDFs."
               ]
             },
@@ -18963,7 +18963,7 @@
               "a": "它可以把 PDF 的标题用作文件名，并按类型或网站分文件夹。标题或网站名称中没有的产品名，需要您自己添加，可以事后重命名，或记在您的表格里。"
             },
             {
-              "q": "有关保单的任何内容会发送到你们的服务器吗？",
+              "q": "有关保单的任何内容会发送到 Grab All Files 的服务器吗？",
               "a": "不会。文件从保险公司的网站直接到电脑，处理在浏览器中完成。只有许可证检查，以及您开启后的可选使用统计，才会发送给开发者。"
             }
           ]
@@ -19031,7 +19031,7 @@
                 [
                   "版本或版次",
                   "PDF 中印刷的版次標記",
-                  "開啟 PDF，查看封面或頁尾",
+                  "開啟 PDF，檢視封面或頁尾",
                   "ProductA_terms_edition-12.pdf"
                 ],
                 [
@@ -19354,7 +19354,7 @@
                 [
                   "dl-depth",
                   "どこまで探すか",
-                  "結果ページ 1 つなら「このページのみ」。PDF が詳細ページにあるときは「深さ 1」〜「深さ 5」でリンクをたどる。",
+                  "結果ページ 1 つなら「このページのみ」。PDF が詳細ページにあるときは「深さ 1」〜「深さ 5」でリンクをたどります。",
                   240,
                   148
                 ],
@@ -19392,10 +19392,10 @@
               "h": "提供元の方法を使うほうがよい場面",
               "num": false,
               "items": [
-                "何万件もの文書や、1 年分の判決の全部：一括ダウンロードや API を探す。",
-                "PDF ではなく構造化したデータが要る：提供元のデータファイルのほうが向く。",
-                "常に最新に保ちたい：拡張機能は変更を見張らない。",
-                "条文が施行中か、どう当てはまるかの判断：資格のある人と原典に当たる。"
+                "何万件もの文書や、1 年分の判決の全部：一括ダウンロードや API を探します。",
+                "PDF ではなく構造化したデータが必要なとき：提供元のデータファイルのほうが向いています。",
+                "常に最新に保ちたいとき：拡張機能は変更を見張りません。",
+                "条文が施行中か、どう当てはまるかの判断：資格のある人に相談し、原典を確認します。"
               ]
             },
             {
@@ -19878,7 +19878,7 @@
           "faq": [
             {
               "q": "Kann ich alle Suchergebnisse als PDF herunterladen?",
-              "a": "Die meisten PDFs, die der Scan auf den gelesenen Seiten findet, lassen sich speichern. PDFs hinter DRM oder im integrierten PDF-Viewer eines Browsers nicht. In der kostenlosen Version nimmt ein Speichern 10 ausgewählte Dateien auf, eine lange Ergebnisliste geht also in Runden. Pro hat keine Grenze pro Speichern und kann scrollen und „Weiter“-Seiten folgen. Für sehr große Mengen nutzen Sie den Massendownload oder die API des Anbieters. Im kostenlosen Tarif pausiert das Speichern neuer Dateien für 1 Stunde, sobald in der letzten Stunde insgesamt 30 Dateien über den Scanner und die Links gesammelter Seiten erfolgreich gespeichert wurden."
+              "a": "Die meisten PDFs, die der Scan auf den gelesenen Seiten findet, lassen sich speichern. PDFs hinter DRM oder im integrierten PDF-Viewer eines Browsers nicht. In der kostenlosen Version nimmt ein Speichern 10 ausgewählte Dateien auf, eine lange Ergebnisliste geht also in Runden. Pro hat keine Grenze pro Speichern und kann scrollen und „Weiter“-Seiten folgen. Für sehr große Mengen nutzen Sie den Massendownload oder die API des Anbieters. In der kostenlosen Version pausiert das Speichern neuer Dateien für 1 Stunde, sobald in der letzten Stunde insgesamt 30 Dateien über den Scanner und die Links gesammelter Seiten erfolgreich gespeichert wurden."
             },
             {
               "q": "Werden die PDFs nach Titel benannt?",
@@ -20241,7 +20241,7 @@
                 ]
               ],
               "after": [
-                "Só o título do PDF pode ser aplicado automaticamente como nome do arquivo (ou o nome original). Tribunal, data, número do processo e número da publicação não são acrescentados por você: renomeie à mão, ou guarde-os em uma planilha ao lado do CSV com informações dos arquivos. Confira alguns títulos antes de depender deles."
+                "Só o título do PDF pode ser aplicado automaticamente como nome do arquivo (ou o nome original). Tribunal, data, número do processo e número da publicação não são acrescentados por você: renomeie à mão, ou registre-os em uma planilha ao lado do CSV com informações dos arquivos. Confira alguns títulos antes de depender deles."
               ]
             },
             {
@@ -20284,7 +20284,7 @@
                 "Reduza a lista a PDF. O plano gratuito lê apenas o que está na tela, então role uma lista longa de resultados até o fim antes de escanear. O Pro pode rolar e seguir por você as páginas “Próximo” da lista, por padrão até 100 páginas por varredura.",
                 "Escolha o nome de arquivo “título do PDF” e uma separação de pastas que sirva ao trabalho: por tipo, por site ou nenhuma.",
                 "Salve os arquivos selecionados. No plano gratuito, um salvamento leva até 10 arquivos. Selecione os próximos e clique em salvar de novo.",
-                "Exporte o CSV com informações dos arquivos. Ele tem a URL, o nome do arquivo, o título e a página de onde veio cada arquivo, que você pode guardar como a sua lista de fontes."
+                "Exporte o CSV com informações dos arquivos. Ele tem a URL, o nome do arquivo, o título e a página de onde veio cada arquivo, que você pode salvar como a sua lista de fontes."
               ]
             },
             {
@@ -20837,20 +20837,20 @@
                 {
                   "h": "してよいこと",
                   "items": [
-                    "受講している授業のスライド・配布資料・読み物の PDF を、自分の学習のために保存する。",
-                    "公開されているなら、履修を考えている授業のシラバスや日程を保存する。",
-                    "授業のページが閉じてアクセスできなくなる前に、資料を手元に残す。",
-                    "授業ごとの決まりを確かめる。コピーや配布を禁じている先生もいる。"
+                    "受講している授業のスライド・配布資料・読み物の PDF を、自分の学習のために保存すること。",
+                    "公開されているなら、履修を考えている授業のシラバスや日程を保存すること。",
+                    "授業のページが閉じてアクセスできなくなる前に、資料を手元に残すこと。",
+                    "授業ごとの決まりを確かめること。コピーや配布を禁じている先生もいます。"
                   ]
                 },
                 {
                   "h": "してはいけないこと",
                   "no": true,
                   "items": [
-                    "授業を受けていない人に、ファイルを共有・掲載・販売する。",
-                    "他人のログインを使って、受講していない授業の資料を集める。",
-                    "「ダウンロードできた」ことを、再利用してよい許可と考える。決めるのは配布元の利用条件。",
-                    "ファイルではなく配信（ストリーミング）で再生される動画講義が取れると考える。"
+                    "授業を受けていない人に、ファイルを共有・掲載・販売すること。",
+                    "他人のログインを使って、受講していない授業の資料を集めること。",
+                    "「ダウンロードできた」ことを、再利用してよい許可と考えること。決めるのは配布元の利用条件です。",
+                    "ファイルではなく配信（ストリーミング）で再生される動画講義も保存できると考えること。"
                   ]
                 }
               ]
@@ -20938,7 +20938,7 @@
               "t": "text",
               "h": "ページとしてのシラバス",
               "p": [
-                "シラバスはファイルではなく Web ページのことが多いです。残したいときは「ページをHTMLにまとめる」で、そのページを HTML として保存します。ノートアプリで読むなら Markdown でも保存できます。無料プランは 1 回に候補から選んだ 1 ページ、Pro は複数ページを 1 回で保存します。"
+                "シラバスはファイルではなく Webページのことが多いです。残したいときは「ページをHTMLにまとめる」で、そのページを HTML として保存します。ノートアプリで読むなら Markdown でも保存できます。無料プランは 1 回に候補から選んだ 1 ページ、Pro は複数ページを 1 回で保存します。"
               ]
             },
             {
@@ -21817,7 +21817,7 @@
                   "items": [
                     "Salvar slides de aulas, apostilas e PDFs de leitura de um curso em que você está matriculado, para o seu próprio estudo.",
                     "Salvar as páginas de ementa e os cronogramas de cursos que você está avaliando, se forem públicos.",
-                    "Guardar os materiais antes do fim do curso, caso o acesso seja encerrado.",
+                    "Salvar os materiais antes do fim do curso, caso o acesso seja encerrado.",
                     "Conferir as regras de cada curso: alguns professores pedem para não copiar nem repassar os arquivos."
                   ]
                 },
@@ -21916,7 +21916,7 @@
               "t": "text",
               "h": "Ementas como páginas",
               "p": [
-                "Uma ementa costuma ser uma página da web, e não um arquivo. Se quiser guardá-la, use “Juntar páginas em HTML” para salvar essa página como HTML, ou como Markdown se quiser lê-la em um aplicativo de anotações. No plano gratuito, uma execução salva uma página que você escolhe na lista de candidatas. O Pro salva várias em uma só execução."
+                "Uma ementa costuma ser uma página da web, e não um arquivo. Se quiser salvá-la, use “Juntar páginas em HTML” para salvar essa página como HTML, ou como Markdown se quiser lê-la em um aplicativo de anotações. No plano gratuito, uma execução salva uma página que você escolhe na lista de candidatas. O Pro salva várias em uma só execução."
               ]
             },
             {
@@ -22494,7 +22494,7 @@
                 [
                   "dl-filter",
                   "種類で選ぶ",
-                  "一覧を PDF、画像、またはその両方に絞る。サイズで絞って、サムネイルを外す。",
+                  "一覧を PDF、画像、またはその両方に絞ります。サイズでも絞って、サムネイルを外します。",
                   240,
                   148
                 ],
@@ -22508,7 +22508,7 @@
                 [
                   "images-links",
                   "画像とリンク",
-                  "ページに表示された画像も、リンクされたファイルも、一覧の候補になる。",
+                  "ページに表示された画像も、リンクされたファイルも、一覧の候補になります。",
                   96,
                   64
                 ]
@@ -23095,7 +23095,7 @@
             },
             {
               "q": "Gibt es in der kostenlosen Version eine Grenze?",
-              "a": "Die kostenlose Version speichert bis zu 10 ausgewählte Dateien auf einmal, ein Angebot mit 30 Grundrissen braucht also drei Runden aus Auswählen und Speichern. Im kostenlosen Tarif pausiert das Speichern neuer Dateien für 1 Stunde, sobald in der letzten Stunde insgesamt 30 Dateien über den Scanner und die Links gesammelter Seiten erfolgreich gespeichert wurden. Pro hebt die Grenze pro Speichern auf."
+              "a": "Die kostenlose Version speichert bis zu 10 ausgewählte Dateien auf einmal, ein Angebot mit 30 Grundrissen braucht also drei Runden aus Auswählen und Speichern. In der kostenlosen Version pausiert das Speichern neuer Dateien für 1 Stunde, sobald in der letzten Stunde insgesamt 30 Dateien über den Scanner und die Links gesammelter Seiten erfolgreich gespeichert wurden. Pro hebt die Grenze pro Speichern auf."
             }
           ]
         },
@@ -23422,7 +23422,7 @@
           "desc": "Salve fichas de imóveis, plantas, memoriais descritivos e PDFs e imagens de informações de páginas que você tem direito de usar, por site e por tipo, com uma lista em CSV.",
           "eyebrow": "Mercado imobiliário e arquitetura",
           "h1": "Colete fichas de imóveis, plantas e desenhos em pastas por site e por tipo.",
-          "lead": "Uma página de anúncio de imóvel, o site de uma incorporadora ou uma página de informações de um empreendimento têm links para uma mistura de PDFs e imagens: a ficha do imóvel, plantas, fachadas, memoriais descritivos, documentos explicativos da venda. O Grab All Files os lista, deixa você escolher e os salva em pastas por site ou por tipo, com um CSV do que você coletou. Use para materiais que você tem o direito de guardar, por exemplo os seus próprios anúncios, o empreendimento do seu cliente ou documentos que o provedor liberou para download.",
+          "lead": "Uma página de anúncio de imóvel, o site de uma incorporadora ou uma página de informações de um empreendimento têm links para uma mistura de PDFs e imagens: a ficha do imóvel, plantas, fachadas, memoriais descritivos, documentos explicativos da venda. O Grab All Files os lista, deixa você escolher e os salva em pastas por site ou por tipo, com um CSV do que você coletou. Use para materiais que você tem o direito de salvar, por exemplo os seus próprios anúncios, o empreendimento do seu cliente ou documentos que o provedor liberou para download.",
           "blocks": [
             {
               "t": "list",
@@ -23520,7 +23520,7 @@
                 "Abra o Grab All Files, use o “Baixador de arquivos” e escaneie. Use “Apenas esta página” para um só imóvel, ou “Profundidade 1” quando cada imóvel tem a própria página de detalhes vinculada a partir de um índice.",
                 "Reduza a lista a PDF e imagens, e por tamanho. Marque o que quer.",
                 "Escolha uma separação em pastas e salve. No plano gratuito, um salvamento leva até 10 arquivos, então um imóvel com muitas plantas vai em rodadas.",
-                "Exporte o CSV com informações dos arquivos e guarde-o junto com a pasta. Ele lista a URL, o nome do arquivo, o título, o tamanho e a página de onde veio cada arquivo."
+                "Exporte o CSV com informações dos arquivos e mantenha-o junto com a pasta. Ele lista a URL, o nome do arquivo, o título, o tamanho e a página de onde veio cada arquivo."
               ]
             },
             {
@@ -23528,7 +23528,7 @@
               "h": "Antes de coletar",
               "num": false,
               "items": [
-                "Fotos e plantas pertencem ao seu dono. Guarde-as para os seus próprios anúncios, o empreendimento do seu cliente ou documentos oferecidos para download, e não as republique.",
+                "Fotos e plantas pertencem ao seu dono. Salve-as para os seus próprios anúncios, o empreendimento do seu cliente ou documentos oferecidos para download, e não as republique.",
                 "Um portal pode proibir a cópia automatizada. Leia os termos dele antes de coletar centenas de anúncios de uma vez.",
                 "Desenhos dentro de visualizadores que bloqueiam o download, ou dentro de um visualizador de CAD na página, não são salvos.",
                 "Colete apenas o que a sua própria conta tem permissão de ver."
@@ -23849,7 +23849,7 @@
                 "照片與圖面屬於其所有者。請僅留作您自己的刊登物件、客戶的案件，或開放下載的文件之用，不要再次張貼。",
                 "入口網站可能禁止自動複製。一次收集數百筆刊登內容之前，請先閱讀其條款。",
                 "位於禁止下載的檢視器中，或頁面內的 CAD 檢視器中的圖面，無法儲存。",
-                "只收集您自己的帳號被允許查看的內容。"
+                "只收集您自己的帳號被允許檢視的內容。"
               ]
             },
             {
@@ -24079,8 +24079,8 @@
                 [
                   "カタログ・価格表の PDF",
                   "タイトルに日付があるリンク先の PDF",
-                  "ファイルそのまま。タイトルで名前を付ける",
-                  "手で比べる。改訂の比較のページを参照"
+                  "ファイルをそのまま保存。タイトルで名前を付けます",
+                  "手で比べます。改訂の比較のページをご覧ください"
                 ],
                 [
                   "キャンペーン・お知らせのページ",
@@ -24119,8 +24119,8 @@
                 {
                   "h": "この流れでできること",
                   "items": [
-                    "ページの日付入りの写しが残り、その月にページに何が書いてあったかが分かる。",
-                    "表が画像ではなく、並べ替えて比べられる表として手に入る。",
+                    "ページの日付入りの写しが残り、その月にページに何が書いてあったかが分かります。",
+                    "表が画像ではなく、並べ替えて比べられる表として手に入ります。",
                     "前回から URL・タイトル・本文が変わったページの報告。",
                     "元の URL と取得した時刻。保存の形によって、画面に表示されるか、ファイルの中に記録されます。"
                   ]
@@ -24841,7 +24841,7 @@
               "t": "text",
               "h": "잘못되기 쉬운 몇 가지",
               "p": [
-                "지역이나 플랜을 고른 뒤에야 가격이 표시되는 경우에는 먼저 브라우저에서 그것을 고르세요. 페이지는 브라우저에 표시된 그대로 저장됩니다. 표가 스크립트로 만들어진다면 표가 나타날 때까지 기다린 뒤 저장하세요.",
+                "지역이나 플랜을 고른 뒤에야 가격이 표시되는 경우에는 먼저 브라우저에서 해당 항목을 고르세요. 페이지는 브라우저에 표시된 그대로 저장됩니다. 표가 스크립트로 만들어진다면 표가 나타날 때까지 기다린 뒤 저장하세요.",
                 "시작 페이지가 달마다 바뀌면 변경 보고서가 비교할 만한 기준이 없습니다. 시작 페이지와 수집 방법을 같게 유지하세요."
               ]
             },
@@ -24926,7 +24926,7 @@
                   "Página de campanha ou aviso",
                   "Uma página de banner que muda com frequência",
                   "HTML com a data visível",
-                  "Guarde como registro datado do que foi oferecido"
+                  "Mantenha como registro datado do que foi oferecido"
                 ]
               ]
             },
@@ -24947,7 +24947,7 @@
               "t": "shot",
               "h": "Onde fica o relatório de mudanças",
               "src": "/assets/screenshots/use-case-save-and-compare-document-revisions-en.png",
-              "alt": "O menu Mais do Grab All Files depois que uma coleta terminou, com opções para salvar o HTML de novo, salvar um relatório de mudanças em relação à execução anterior e salvar a lista de URLs das páginas como CSV, e um botão para apagar os dados guardados.",
+              "alt": "O menu Mais do Grab All Files depois que uma coleta terminou, com opções para salvar o HTML de novo, salvar um relatório de mudanças em relação à execução anterior e salvar a lista de URLs das páginas como CSV, e um botão para apagar os dados salvos.",
               "cap": "O menu Mais real em uma coleta concluída. O relatório de mudanças compara esta coleta com a anterior concluída do mesmo site.",
               "w": 1816,
               "hgt": 810,
@@ -24962,7 +24962,7 @@
                     "Uma cópia datada de cada página, para você ver o que a página dizia em determinado mês.",
                     "Tabelas que você pode ordenar e comparar em uma planilha, e não imagens de tabelas.",
                     "Um relatório das páginas cuja URL, título ou texto do corpo mudou desde a última vez.",
-                    "A URL de origem e a hora da captura, mostradas ou guardadas em lugares diferentes conforme a forma em que você salva."
+                    "A URL de origem e a hora da captura, mostradas ou registradas em lugares diferentes conforme a forma em que você salva."
                   ]
                 },
                 {
@@ -24999,7 +24999,7 @@
                 ],
                 [
                   "save-pages-with-source-url-and-date",
-                  "Quais formas de salvamento guardam a URL de origem e a data."
+                  "Quais formas de salvamento registram a URL de origem e a data."
                 ]
               ]
             }
@@ -25011,7 +25011,7 @@
             },
             {
               "q": "Como ele compara este mês com o mês passado?",
-              "a": "O relatório de mudanças compara uma coleta com a anterior concluída do mesmo site, por URL, título e texto do corpo. Para tabelas, guarde o CSV de cada mês e compare-os em uma planilha."
+              "a": "O relatório de mudanças compara uma coleta com a anterior concluída do mesmo site, por URL, título e texto do corpo. Para tabelas, salve o CSV de cada mês e compare-os em uma planilha."
             },
             {
               "q": "Posso obter as tabelas de preços como CSV?",
@@ -25169,7 +25169,7 @@
         },
         "zh_TW": {
           "title": "定期儲存競爭對手的價目表與產品頁面並比較 | Grab All Files",
-          "desc": "每月儲存競爭對手價格表與產品頁面、將表格轉為CSV並查看變更報告的作業流程。需手動執行，沒有排程功能。",
+          "desc": "每月儲存競爭對手價格表與產品頁面、將表格轉為CSV並檢視變更報告的作業流程。需手動執行，沒有排程功能。",
           "eyebrow": "價格與產品研究",
           "h1": "定期儲存競爭對手的價目表與產品頁面，並看出哪裡有變動。",
           "lead": "想知道競爭對手改了什麼，就需要有他們上次頁面上的內容。本頁介紹的作業流程，使用 Grab All Files 現有的兩項功能：儲存一組頁面並將其中的表格轉為 CSV，以及用變更報告把同一網站的新收集內容與上一次比較。每次執行都由您自己啟動，例如每月 1 日。擴充功能沒有排程執行的功能，也不會自行執行。請遵守該網站的使用條款。",
@@ -25194,7 +25194,7 @@
                   "產品頁面",
                   "說明、規格、選項、運送注意事項",
                   "保持原樣的 HTML，或 Markdown",
-                  "查看變更報告，了解文字的修改"
+                  "檢視變更報告，了解文字的修改"
                 ],
                 [
                   "型錄或價目表 PDF",
@@ -25303,7 +25303,7 @@
             },
             {
               "q": "儲存的頁面會顯示是在哪裡、何時擷取的嗎？",
-              "a": "依儲存形式而定。選擇「保持原樣」與附目錄及搜尋的形式時，每個頁面都會在標題下方顯示原始網址與擷取時間。分頁 HTML（ZIP）則記錄在每個 HTML 開頭的註解中，直向串接 HTML 則記錄在 HTML 註解中。選擇「整理為易讀格式」時，不會顯示來源網址那一行，只有開啟擷取詳情與失敗清單的選項後，擷取時間才會顯示在最上方。"
+              "a": "依儲存形式而定。選擇「保持原樣」與附目錄及搜尋的形式時，每個頁面都會在標題下方顯示原始網址與擷取時間。分頁 HTML（ZIP）則記錄在每個 HTML 開頭的註解中，縱向拼接 HTML 則記錄在 HTML 註解中。選擇「整理為易讀格式」時，不會顯示來源網址那一行，只有開啟擷取詳情與失敗清單的選項後，擷取時間才會顯示在最上方。"
             }
           ]
         }
@@ -25559,7 +25559,7 @@
           "desc": "上限を1つの表に。無料は1回10件で、直近1時間の一括保存とページのリンク先ファイルが合計30件で1時間休止。巡回は1回10万ページ、ZIP は256MB。保存できないものも書きます。",
           "eyebrow": "上限と向き不向き",
           "h1": "Grab All Files でできること・できないこと。数字つきで。",
-          "lead": "Grab All Files は、Chrome・Edge・Firefox 向けの拡張機能で、ページ内のファイル一括保存とページの HTML 化を行います。以下では、件数上限、無料プランと Pro の違い、保存できないページやファイル、および別の種類のツールが向く場面を一覧でまとめています。",
+          "lead": "Grab All Files は、Chrome・Edge・Firefox 向けの拡張機能で、ページ内のファイル一括保存とページの HTML 化を行います。件数上限、無料プランと Pro の違い、保存できないページやファイル、および別の種類のツールが向く場面を一覧でまとめています。",
           "blocks": [
             {
               "t": "table",
@@ -25658,7 +25658,7 @@
                 ],
                 [
                   "ページを HTML に保存する",
-                  "保存の形が4つ、見た目が「読みやすく整える」と「元の見た目のまま」の2つ。保存したページに、元の URL と取得日時を残せます。"
+                  "保存の形が4つ、見た目が「読みやすく整える」と「元の見た目のまま」の2つです。保存したページに、元の URL と取得日時を残せます。"
                 ],
                 [
                   "ログイン後のページや、JavaScript で作られたページを保存する",
@@ -25681,7 +25681,7 @@
                 "無料プランでは、保存ボタンの下に、上限と続け方の説明が出ます。"
               ],
               "src": "/assets/screenshots/use-case-download-files-from-webpage-ja.png",
-              "alt": "無料プランのファイル一括ダウンロードの画面。検出された PDF・DOCX・XLSX・ZIP の4件が選択され、ボタンは「選んだファイルを保存（4）」。その下に10件の上限と続け方の説明が出ている。",
+              "alt": "無料プランのファイル一括ダウンロードの画面。検出された PDF・DOCX・XLSX・ZIP の4件が選択され、ボタンは「選んだファイルを保存（4）」。その下に10件の上限と続け方の説明が出ています。",
               "cap": "無料プランの実際の画面です。保存ボタンの下に、無料は1回のダウンロードで10件まで保存でき、続けるときは次のファイルを選んでもう一度ダウンロードを押す、と出ています。",
               "w": 2240,
               "hgt": 2000,
@@ -25727,7 +25727,7 @@
                 [
                   "ログインできないページ、見る権限のないページ",
                   "ブラウザが持っている権限で動くので、それを超えることはできません。",
-                  "権利者にファイルを依頼するか、提供元の一括ダウンロードや API を使う。"
+                  "権利者にファイルを依頼するか、提供元の一括ダウンロードや API を使います。"
                 ],
                 [
                   "数千ページの複製、サイト全体の変更分の定期同期",
@@ -26054,7 +26054,7 @@
                 ],
                 [
                   "Fichiers liés enregistrés avec le HTML",
-                  "Gratuit : 10 par collecte. Pro : jusqu’au nombre configuré.",
+                  "Gratuit : 10 par collecte. Pro : jusqu’au nombre configuré.",
                   "PDF, Word, Excel et fichiers similaires vers lesquels pointent les pages enregistrées. Un bouton de l’écran de résultat enregistre le lot suivant.",
                   "Pro lève la limite de 10 fichiers liés depuis les pages enregistrées. Chaque collecte respecte le nombre configuré, dans la limite de 5 000 fichiers. Saisissez 0 pour utiliser ce maximum."
                 ],
@@ -26277,7 +26277,7 @@
                   "Auf einmal gespeicherte Dateien (Datei-Downloader)",
                   "10 kostenlos, keine Obergrenze mit Pro",
                   "Die Dateien, die Sie für ein Speichern auswählen: Download, ZIP, PDF-Zusammenführung oder CSV. Kostenlos wählen Sie die nächsten 10 aus und drücken die Schaltfläche erneut.",
-                  "Das ist der Unterschied zwischen den Tarifen beim Datei-Downloader. Die kostenlose Version pausiert das Speichern außerdem für 1 Stunde nach insgesamt 30 Dateien (Sammeldownloads und verlinkte Dateien gespeicherter Seiten) innerhalb einer Stunde."
+                  "Das ist der Unterschied zwischen der kostenlosen Version und Pro beim Datei-Downloader. Die kostenlose Version pausiert das Speichern außerdem für 1 Stunde nach insgesamt 30 Dateien (Sammeldownloads und verlinkte Dateien gespeicherter Seiten) innerhalb einer Stunde."
                 ],
                 [
                   "In einem Durchlauf gespeicherte Seiten (Seitensammler)",
@@ -26289,19 +26289,19 @@
                   "Mit dem HTML gespeicherte verlinkte Dateien",
                   "Kostenlos: 10 pro Durchlauf. Pro: bis zur eingestellten Anzahl.",
                   "PDF-, Word-, Excel- und ähnliche Dateien, auf die die gespeicherten Seiten verlinken. Eine Schaltfläche auf dem Ergebnisbildschirm speichert den nächsten Stapel.",
-                  "Mit Pro entfällt die Tarifgrenze von 10 verlinkten Dateien pro Durchlauf. Für jede Seitensammlung gilt die eingestellte Anzahl, höchstens 5.000 Dateien. Mit 0 wählen Sie diesen Höchstwert."
+                  "Mit Pro entfällt das Limit von 10 verlinkten Dateien pro Durchlauf. Für jede Seitensammlung gilt die eingestellte Anzahl, höchstens 5.000 Dateien. Mit 0 wählen Sie diesen Höchstwert."
                 ],
                 [
                   "Seiten in einem Crawl",
                   "100.000",
                   "Wie viele Seiten ein Crawl liest, wenn er nach Dateien oder Kandidatenseiten sucht. sitemap.xml und robots.txt werden ebenfalls gelesen.",
-                  "In beiden Tarifen gleich."
+                  "In beiden Versionen gleich."
                 ],
                 [
                   "Crawl-Tiefe",
                   "Nur diese Seite, Tiefe 1 bis 5 oder unbegrenzt",
                   "Wie viele Link-Ebenen es von der Startseite aus verfolgt. Die Tiefe wirkt innerhalb des Ordners, in dem die Startseite liegt.",
-                  "In beiden Tarifen gleich."
+                  "In beiden Versionen gleich."
                 ],
                 [
                   "Größe einer ZIP",
@@ -26327,7 +26327,7 @@
               "t": "text",
               "h": "Grenzen für Dateidownload und Seitensammlung",
               "p": [
-                "Beim Datei-Downloader gibt es mit Pro keine tarifbedingte Obergrenze für die Dateizahl. Mit Pro entfällt die Tarifgrenze von 10 verlinkten Dateien pro Durchlauf. Für jede Seitensammlung gilt die eingestellte Anzahl, höchstens 5.000 Dateien. Mit 0 wählen Sie diesen Höchstwert. Die kostenlose Version speichert davon 10 pro Durchlauf. Sind mehr verlinkt, hat der Ergebnisbildschirm eine Schaltfläche für den nächsten Stapel. Die kostenlose Version pausiert das Speichern außerdem für 1 Stunde nach insgesamt 30 Dateien (Sammeldownloads und verlinkte Dateien gespeicherter Seiten) innerhalb einer Stunde und nach 5 Webseiten innerhalb einer Stunde. Pro hat keine Pause.",
+                "Beim Datei-Downloader hebt Pro die Obergrenze für die Dateizahl auf. Mit Pro entfällt das Limit von 10 verlinkten Dateien pro Durchlauf. Für jede Seitensammlung gilt die eingestellte Anzahl, höchstens 5.000 Dateien. Mit 0 wählen Sie diesen Höchstwert. Die kostenlose Version speichert davon 10 pro Durchlauf. Sind mehr verlinkt, hat der Ergebnisbildschirm eine Schaltfläche für den nächsten Stapel. Die kostenlose Version pausiert das Speichern außerdem für 1 Stunde nach insgesamt 30 Dateien (Sammeldownloads und verlinkte Dateien gespeicherter Seiten) innerhalb einer Stunde und nach 5 Webseiten innerhalb einer Stunde. Pro hat keine Pause.",
                 "Zwei andere Zahlen lassen sich leicht mit der Rückfrage alle 100 Seiten bei der Seitensammlung verwechseln. 100.000 ist die Seitengrenze eines Crawls, und 100 ist auch die Zahl der „Weiter“-Seiten, denen ein Pro-Scan mit der längsten Einstellung „Scroll-Zeit“ folgt. Alle drei sind getrennte Einstellungen."
               ]
             },
@@ -26466,7 +26466,7 @@
             },
             {
               "q": "Ist Pro auf 100 Downloads begrenzt?",
-              "a": "Beim Datei-Downloader gibt es mit Pro keine tarifbedingte Obergrenze für die Dateizahl. Mit Pro entfällt die Tarifgrenze von 10 verlinkten Dateien pro Durchlauf. Für jede Seitensammlung gilt die eingestellte Anzahl, höchstens 5.000 Dateien. Mit 0 wählen Sie diesen Höchstwert. Die kostenlose Version speichert 10 verlinkte Dateien pro Durchlauf, mit einer Schaltfläche auf dem Ergebnisbildschirm für den nächsten Stapel. Im kostenlosen Tarif pausiert das Speichern neuer Dateien für 1 Stunde, sobald in der letzten Stunde insgesamt 30 Dateien über den Scanner und die Links gesammelter Seiten erfolgreich gespeichert wurden."
+              "a": "Beim Datei-Downloader hebt Pro die Obergrenze für die Dateizahl auf. Mit Pro entfällt das Limit von 10 verlinkten Dateien pro Durchlauf. Für jede Seitensammlung gilt die eingestellte Anzahl, höchstens 5.000 Dateien. Mit 0 wählen Sie diesen Höchstwert. Die kostenlose Version speichert 10 verlinkte Dateien pro Durchlauf, mit einer Schaltfläche auf dem Ergebnisbildschirm für den nächsten Stapel. In der kostenlosen Version pausiert das Speichern neuer Dateien für 1 Stunde, sobald in der letzten Stunde insgesamt 30 Dateien über den Scanner und die Links gesammelter Seiten erfolgreich gespeichert wurden."
             },
             {
               "q": "Wie viele Seiten kann es crawlen?",
@@ -26793,7 +26793,7 @@
               "t": "text",
               "h": "파일 다운로드와 페이지 수집의 제한",
               "p": [
-                "Pro의 파일 일괄 다운로드에는 요금제에 따른 파일 수 제한이 없습니다. Pro에서는 저장할 페이지에 연결된 파일을 10개씩 나누어 저장할 필요가 없습니다. 한 번에 수집할 수 있는 파일은 설정한 개수까지이며 최대 5,000개입니다. 0을 입력하면 최대 5,000개를 수집합니다. 무료는 1회에 그것을 10개 저장합니다. 더 많이 링크되어 있다면 결과 화면에 다음 묶음을 위한 버튼이 있습니다. 무료는 1시간 안에 파일 총 30개(일괄 저장 및 페이지 링크 파일 합산)를 저장하거나 웹페이지 5개를 저장하면 1시간 동안 저장을 일시 중지합니다. Pro에는 일시 중지가 없습니다.",
+                "Pro의 파일 일괄 다운로드에는 요금제에 따른 파일 수 제한이 없습니다. Pro에서는 저장할 페이지에 연결된 파일을 10개씩 나누어 저장할 필요가 없습니다. 한 번에 수집할 수 있는 파일은 설정한 개수까지이며 최대 5,000개입니다. 0을 입력하면 최대 5,000개를 수집합니다. 무료는 1회에 10개까지 저장합니다. 더 많이 링크되어 있다면 결과 화면에 다음 묶음을 위한 버튼이 있습니다. 무료는 1시간 안에 파일 총 30개(일괄 저장 및 페이지 링크 파일 합산)를 저장하거나 웹페이지 5개를 저장하면 1시간 동안 저장을 일시 중지합니다. Pro에는 일시 중지가 없습니다.",
                 "페이지 수집의 100페이지마다 묻는 확인과 혼동하기 쉬운 숫자가 두 개 더 있습니다. 100,000은 탐색 1회의 페이지 한도이고, 100은 가장 긴 “스크롤 시간” 설정에서 Pro 파일 스캔이 따라가는 “다음” 페이지 수이기도 합니다. 이 세 가지는 서로 별개의 설정입니다."
               ]
             },
@@ -26891,7 +26891,7 @@
                 ],
                 [
                   "로그인할 수 없거나 볼 권한이 없는 페이지",
-                  "브라우저의 접근 권한을 쓰며 그것을 늘릴 수는 없습니다.",
+                  "브라우저의 접근 권한을 쓰며 그 권한을 늘릴 수는 없습니다.",
                   "소유자에게 파일을 요청하거나 제공처의 일괄 다운로드나 API를 쓰세요."
                 ],
                 [
@@ -27060,7 +27060,7 @@
                 ],
                 [
                   "Salvar páginas que você vê depois do login e páginas feitas com JavaScript",
-                  "Ele salva o que o seu navegador mostra, usando o seu login existente. Não guarda a sua senha e não passa por um CAPTCHA."
+                  "Ele salva o que o seu navegador mostra, usando o seu login existente. Não armazena a sua senha e não passa por um CAPTCHA."
                 ],
                 [
                   "Ler feeds até o fim, nos sites em que foi verificado",
@@ -27921,9 +27921,9 @@
                 {
                   "h": "Grab All Files が向く場面",
                   "items": [
-                    "見るのにログインが要り、そのページを自分のブラウザですでに開ける。",
-                    "ページが JavaScript で作られていて、そのまま取ると空になる。",
-                    "PDF や Office 文書を先に一覧にして、確かめてから一部だけ残したい。",
+                    "見るのにログインが必要で、そのページを自分のブラウザですでに開けるとき。",
+                    "ページが JavaScript で作られていて、そのまま取ると空になるサイト。",
+                    "PDF や Office 文書を先に一覧にして、確かめてから一部だけ残したいとき。",
                     "限られた数のページ、または数ページにまたがる長いファイルの一覧。"
                   ]
                 },
@@ -27931,8 +27931,8 @@
                   "h": "向かない場面",
                   "no": true,
                   "items": [
-                    "何千ページものサイトを、1回でまるごとコピーする。",
-                    "毎週コピーを更新して、変わったファイルだけを取る。",
+                    "何千ページものサイトを、1回でまるごとコピーしたいとき。",
+                    "毎週コピーを更新して、変わったファイルだけを取りたいとき。",
                     "ファイルではなく、配信（ストリーミング）される動画。",
                     "自分のブラウザで開けないページ。"
                   ]
@@ -28888,7 +28888,7 @@
                   "Muitas vezes pede as páginas direto ao servidor, então o login exige uma configuração extra e às vezes não dá para fazer.",
                   "Funciona, porque salva a página que o seu navegador já está mostrando.",
                   "Em geral feito para links de arquivos. Alguns conseguem reutilizar o login do navegador, muitos não.",
-                  "Funciona. Usa o login do navegador em que você está. Não guarda senhas nem passa por um CAPTCHA."
+                  "Funciona. Usa o login do navegador em que você está. Não armazena senhas nem passa por um CAPTCHA."
                 ],
                 [
                   "Páginas desenhadas por JavaScript",
@@ -28949,7 +28949,7 @@
                   "items": [
                     "Você precisa fazer login para ver as páginas e já consegue abri-las no seu navegador.",
                     "As páginas são montadas por JavaScript e um download simples vem vazio.",
-                    "Você quer os PDFs e arquivos do Office listados primeiro, para conferir e guardar só alguns.",
+                    "Você quer os PDFs e arquivos do Office listados primeiro, para conferir e salvar só alguns.",
                     "O trabalho é um conjunto limitado de páginas, ou uma longa lista de arquivos em poucas páginas."
                   ]
                 },
@@ -29649,18 +29649,18 @@
                 {
                   "h": "Firefox で足りる場面",
                   "items": [
-                    "いつものダウンロードフォルダに保存すればよく、毎回フォルダを選ぶ必要がない。",
-                    "サイトの形のフォルダの代わりに、ページ別 HTML の ZIP で足りる。",
-                    "欲しいファイルがページに直接リンクされていて、スクリプトで始まるダウンロードを捕捉しなくても、スキャンで見つかる。"
+                    "いつものダウンロードフォルダに保存すればよく、毎回フォルダを選ぶ必要がないとき。",
+                    "サイトの形のフォルダの代わりに、ページ別 HTML の ZIP で足りるとき。",
+                    "欲しいファイルがページに直接リンクされていて、スクリプトで始まるダウンロードを捕捉しなくても、スキャンで見つかるとき。"
                   ]
                 },
                 {
                   "h": "Chrome・Edge が向く場面",
                   "no": true,
                   "items": [
-                    "保存先のフォルダを選びたい。たとえばドライブの共有フォルダ。",
-                    "サイト本来のフォルダの形をディスクに書き出し、リンクをクリックして見て回りたい。",
-                    "ファイルへの普通のリンクがなく、JavaScript を実行するボタンでダウンロードが始まる。"
+                    "保存先のフォルダ（ドライブの共有フォルダなど）を選びたいとき。",
+                    "サイト本来のフォルダの形をディスクに書き出し、リンクをクリックして見て回りたいとき。",
+                    "ファイルへの普通のリンクがなく、JavaScript を実行するボタンでダウンロードが始まるとき。"
                   ]
                 }
               ]
@@ -30947,7 +30947,7 @@
                   "no": true,
                   "items": [
                     "您想自己選擇資料夾，例如磁碟機上的共用資料夾。",
-                    "您想將網站本身的資料夾結構寫到磁碟上，透過點擊連結來瀏覽。",
+                    "您想將網站本身的資料夾結構寫到磁碟上，透過點選連結來瀏覽。",
                     "下載是由執行 JavaScript 的按鈕觸發的，沒有指向檔案的一般連結。"
                   ]
                 }
@@ -32100,7 +32100,7 @@
           ],
           "steps": [
             "Open the post, video, thread or article whose comments you want in your browser.",
-            "In Grab All Files, choose “Combine pages into HTML”, set the collection scope to “Current page only” and start.",
+            "In Grab All Files, choose “Combine pages into HTML”, set the collection scope to “Current page and its continuation” and start.",
             "The page opens in a collection tab and scrolls to the end on its own. Buttons such as “N replies”, “Show more replies” and “View more comments” are clicked for you, and the screen shows how many posts have been loaded.",
             "Every 1,000 posts, it asks whether to keep going or save what it has so far. If you don’t answer within 10 minutes, it saves the comments loaded up to that point.",
             "When it finishes, the comments and replies are saved in one HTML file. To analyze them with AI, follow up with “Copy the text”, “Save as one Markdown file” or “Save as a text file (.txt)”."
@@ -32112,7 +32112,7 @@
             },
             {
               "q": "Are hidden replies included?",
-              "a": "Yes. The reply buttons are clicked for you on YouTube (“N replies”, “Show more replies”), Reddit (“more replies”, “View more comments”) and Yahoo! News (“N replies”, “More”). With Pro, replies that continue on another page, such as Bluesky’s “Read more replies”, are followed too, even with “Current page only” selected."
+              "a": "Yes. The reply buttons are clicked for you on YouTube (“N replies”, “Show more replies”), Reddit (“more replies”, “View more comments”) and Yahoo! News (“N replies”, “More”). With Pro, replies that continue on another page, such as Bluesky’s “Read more replies”, are followed too."
             },
             {
               "q": "Is there a limit on how many comments I can save?",
@@ -32183,11 +32183,11 @@
               ],
               [
                 "Bluesky",
-                "Saves post threads and profile post lists. With Pro, pages behind “Read more replies” are followed too, even with “Current page only” selected."
+                "Saves post threads and profile post lists. With Pro, pages behind “Read more replies” are followed too."
               ],
               [
                 "Yahoo! News",
-                "Opens “N replies” and “More” on an article’s comment list. With Pro, the second page onward is collected too, even with “Current page only” selected."
+                "Opens “N replies” and “More” on an article’s comment list. With Pro, the second page onward is collected too."
               ],
               [
                 "Other sites",
@@ -32271,7 +32271,7 @@
           ],
           "steps": [
             "保存したいポスト・動画・スレッド・記事のコメント欄を、ブラウザで開きます。",
-            "Grab All Filesで「ページをHTMLにまとめる」を選び、収集範囲を「現在のページのみ」にして保存を始めます。",
+            "Grab All Filesで「ページをHTMLにまとめる」を選び、収集範囲を「現在のページと、その続き」にして保存を始めます。",
             "ページが収集用のタブで開き、最後まで自動でスクロールします。「返信○件」「他の返信を表示」「コメントをさらに表示」などのボタンも自動で押します。画面には読み込んだ件数が表示されます。",
             "1,000件読むごとに、続けて読むか、ここまでの分を保存するかを聞かれます。10分たっても応答がなければ、それまでに読んだコメントを保存します。",
             "読み終わると、コメントと返信が1つのHTMLファイルとして保存されます。AIで分析するときは、続けて「本文をコピー」「1つのMarkdownを保存」「テキスト（.txt）で保存」のいずれかを使います。"
@@ -32283,7 +32283,7 @@
             },
             {
               "q": "閉じている返信も保存されますか？",
-              "a": "保存されます。YouTubeの「返信○件」「他の返信を表示」、Redditの「その他の返信」「コメントをさらに表示」、Yahoo!ニュースの「返信○件」「もっと見る」は、自動で押して開きます。Blueskyの「さらに返信を読む」のように別のページに続く返信は、Proなら「現在のページのみ」を選んでいても、その先のページまでたどって読みます。"
+              "a": "保存されます。YouTubeの「返信○件」「他の返信を表示」、Redditの「その他の返信」「コメントをさらに表示」、Yahoo!ニュースの「返信○件」「もっと見る」は、自動で押して開きます。Blueskyの「さらに返信を読む」のように別のページに続く返信は、Proならその先のページまでたどって読みます。"
             },
             {
               "q": "何件まで保存できますか？",
@@ -32354,11 +32354,11 @@
               ],
               [
                 "Bluesky",
-                "ポストのスレッドとプロフィールの投稿一覧を保存します。「さらに返信を読む」の先のページは、Proなら「現在のページのみ」を選んでいてもたどって読みます。"
+                "ポストのスレッドとプロフィールの投稿一覧を保存します。「さらに返信を読む」の先のページは、Proならたどって読みます。"
               ],
               [
                 "Yahoo!ニュース",
-                "記事のコメント一覧で「返信○件」「もっと見る」を押して開きます。2ページ目以降は、Proなら「現在のページのみ」を選んでいてもたどって集めます。"
+                "記事のコメント一覧で「返信○件」「もっと見る」を押して開きます。2ページ目以降は、Proならたどって集めます。"
               ],
               [
                 "そのほかのサイト",
@@ -32442,7 +32442,7 @@
           ],
           "steps": [
             "Abre en el navegador la publicación, el vídeo, el hilo o el artículo cuyos comentarios quieres guardar.",
-            "En Grab All Files, elige «Combinar páginas en HTML», pon el alcance de la recopilación en «Solo la página actual» y empieza.",
+            "En Grab All Files, elige «Combinar páginas en HTML», pon el alcance de la recopilación en «Página actual y páginas siguientes» y empieza.",
             "La página se abre en una pestaña de recopilación y baja sola hasta el final. Los botones que despliegan respuestas o cargan más comentarios se pulsan automáticamente, y en pantalla ves cuántas publicaciones se han cargado.",
             "Cada 1.000 publicaciones te pregunta qué hacer: «Seguir leyendo» o «Guardar estas publicaciones». Si no respondes en 10 minutos, guarda los comentarios cargados hasta entonces.",
             "Al terminar, los comentarios y las respuestas quedan guardados en un solo archivo HTML. Para analizarlos con IA, usa después «Copiar el texto», «Guardar como un solo Markdown» o «Guardar como archivo de texto (.txt)»."
@@ -32454,7 +32454,7 @@
             },
             {
               "q": "¿Se incluyen las respuestas ocultas?",
-              "a": "Sí. En YouTube, Reddit y Yahoo! News se pulsan automáticamente los botones que despliegan respuestas o cargan más comentarios. Con Pro también se siguen las respuestas que continúan en otra página, como las de Bluesky que se abren desde el enlace para leer más respuestas, aunque tengas seleccionado «Solo la página actual»."
+              "a": "Sí. En YouTube, Reddit y Yahoo! News se pulsan automáticamente los botones que despliegan respuestas o cargan más comentarios. Con Pro también se siguen las respuestas que continúan en otra página, como las de Bluesky que se abren desde el enlace para leer más respuestas."
             },
             {
               "q": "¿Hay un límite de comentarios?",
@@ -32525,11 +32525,11 @@
               ],
               [
                 "Bluesky",
-                "Guarda hilos de publicaciones y listas de publicaciones de perfiles. Con Pro sigue también las páginas que se abren para leer más respuestas, aunque tengas seleccionado «Solo la página actual»."
+                "Guarda hilos de publicaciones y listas de publicaciones de perfiles. Con Pro sigue también las páginas que se abren para leer más respuestas."
               ],
               [
                 "Yahoo! News (Japón)",
-                "En la lista de comentarios de un artículo, despliega las respuestas y carga más comentarios. Con Pro recoge también la segunda página y las siguientes, aunque tengas seleccionado «Solo la página actual»."
+                "En la lista de comentarios de un artículo, despliega las respuestas y carga más comentarios. Con Pro recoge también la segunda página y las siguientes."
               ],
               [
                 "Otros sitios",
@@ -32613,7 +32613,7 @@
           ],
           "steps": [
             "Ouvrez dans votre navigateur le post, la vidéo, le fil ou l’article dont vous voulez les commentaires.",
-            "Dans Grab All Files, choisissez « Regrouper les pages en HTML », réglez la portée de la collecte sur « Page actuelle uniquement » et lancez la collecte.",
+            "Dans Grab All Files, choisissez « Regrouper les pages en HTML », réglez la portée de la collecte sur « Page actuelle et pages suivantes » et lancez la collecte.",
             "La page s’ouvre dans un onglet de collecte et défile seule jusqu’au bout. Les boutons qui affichent les réponses ou chargent d’autres commentaires sont cliqués pour vous, et l’écran indique combien de publications ont été chargées.",
             "Toutes les 1 000 publications, l’extension vous laisse le choix entre « Continuer la lecture » et « Enregistrer ces publications ». Sans réponse dans les 10 minutes, elle enregistre les commentaires chargés jusque-là.",
             "Une fois la collecte terminée, les commentaires et les réponses sont enregistrés dans un seul fichier HTML. Pour les analyser avec une IA, utilisez ensuite « Copier le texte », « Enregistrer en un seul Markdown » ou « Enregistrer en fichier texte (.txt) »."
@@ -32625,7 +32625,7 @@
             },
             {
               "q": "Les réponses masquées sont-elles incluses ?",
-              "a": "Oui. Sur YouTube, Reddit et Yahoo! News, les boutons qui affichent les réponses ou chargent d’autres commentaires sont cliqués pour vous. Avec Pro, les réponses qui se poursuivent sur une autre page, comme celles de Bluesky accessibles par le lien pour lire d’autres réponses, sont suivies elles aussi, même avec « Page actuelle uniquement » sélectionné."
+              "a": "Oui. Sur YouTube, Reddit et Yahoo! News, les boutons qui affichent les réponses ou chargent d’autres commentaires sont cliqués pour vous. Avec Pro, les réponses qui se poursuivent sur une autre page, comme celles de Bluesky accessibles par le lien pour lire d’autres réponses, sont suivies elles aussi."
             },
             {
               "q": "Y a-t-il une limite au nombre de commentaires ?",
@@ -32696,11 +32696,11 @@
               ],
               [
                 "Bluesky",
-                "Enregistre les fils de posts et les listes de posts des profils. Avec Pro, les pages ouvertes par le lien pour lire d’autres réponses sont suivies elles aussi, même avec « Page actuelle uniquement » sélectionné."
+                "Enregistre les fils de posts et les listes de posts des profils. Avec Pro, les pages ouvertes par le lien pour lire d’autres réponses sont suivies elles aussi."
               ],
               [
                 "Yahoo! News (Japon)",
-                "Dans la liste de commentaires d’un article, ouvre les réponses et charge la suite. Avec Pro, la deuxième page et les suivantes sont collectées aussi, même avec « Page actuelle uniquement » sélectionné."
+                "Dans la liste de commentaires d’un article, ouvre les réponses et charge la suite. Avec Pro, la deuxième page et les suivantes sont collectées aussi."
               ],
               [
                 "Autres sites",
@@ -32784,7 +32784,7 @@
           ],
           "steps": [
             "Öffnen Sie im Browser den Post, das Video, den Thread oder den Artikel, dessen Kommentare Sie speichern möchten.",
-            "Wählen Sie in Grab All Files „Seiten als HTML bündeln“, stellen Sie den Erfassungsbereich auf „Nur die aktuelle Seite“ und starten Sie.",
+            "Wählen Sie in Grab All Files „Seiten als HTML bündeln“, stellen Sie den Erfassungsbereich auf „Aktuelle Seite und ihre Folgeseiten“ und starten Sie.",
             "Die Seite öffnet sich in einem Sammel-Tab und scrollt automatisch bis zum Ende. Schaltflächen, die Antworten aufklappen oder weitere Kommentare laden, werden für Sie angeklickt, und auf dem Bildschirm sehen Sie, wie viele Beiträge bereits geladen sind.",
             "Alle 1.000 Beiträge fragt die Erweiterung nach, wie es weitergehen soll: „Weiterlesen“ oder „Diese Beiträge speichern“. Kommt innerhalb von 10 Minuten keine Antwort, speichert sie die bis dahin geladenen Kommentare.",
             "Ist alles geladen, werden Kommentare und Antworten in einer HTML-Datei gespeichert. Für eine KI-Analyse verwenden Sie anschließend „Text kopieren“, „Als eine Markdown-Datei speichern“ oder „Als Textdatei speichern (.txt)“."
@@ -32796,7 +32796,7 @@
             },
             {
               "q": "Werden ausgeblendete Antworten mitgespeichert?",
-              "a": "Ja. Auf YouTube, Reddit und Yahoo! News werden die Schaltflächen, die Antworten aufklappen oder weitere Kommentare laden, für Sie angeklickt. Mit Pro werden auch Antworten verfolgt, die auf einer anderen Seite weitergehen, etwa bei Bluesky hinter dem Link zu weiteren Antworten, selbst wenn „Nur die aktuelle Seite“ ausgewählt ist."
+              "a": "Ja. Auf YouTube, Reddit und Yahoo! News werden die Schaltflächen, die Antworten aufklappen oder weitere Kommentare laden, für Sie angeklickt. Mit Pro werden auch Antworten verfolgt, die auf einer anderen Seite weitergehen, etwa bei Bluesky hinter dem Link zu weiteren Antworten."
             },
             {
               "q": "Gibt es eine Obergrenze für die Zahl der Kommentare?",
@@ -32867,11 +32867,11 @@
               ],
               [
                 "Bluesky",
-                "Speichert Post-Threads und die Beitragslisten von Profilen. Mit Pro werden auch die Seiten hinter dem Link zu weiteren Antworten verfolgt, selbst wenn „Nur die aktuelle Seite“ ausgewählt ist."
+                "Speichert Post-Threads und die Beitragslisten von Profilen. Mit Pro werden auch die Seiten hinter dem Link zu weiteren Antworten verfolgt."
               ],
               [
                 "Yahoo! News (Japan)",
-                "Klappt in der Kommentarliste eines Artikels die Antworten auf und lädt weitere Kommentare. Mit Pro werden auch die zweite und alle folgenden Seiten gesammelt, selbst wenn „Nur die aktuelle Seite“ ausgewählt ist."
+                "Klappt in der Kommentarliste eines Artikels die Antworten auf und lädt weitere Kommentare. Mit Pro werden auch die zweite und alle folgenden Seiten gesammelt."
               ],
               [
                 "Andere Websites",
@@ -32955,7 +32955,7 @@
           ],
           "steps": [
             "Apri nel browser il post, il video, il thread o l’articolo di cui vuoi i commenti.",
-            "In Grab All Files scegli «Unisci pagine in HTML», imposta l’ambito della raccolta su «Solo la pagina attuale» e avvia.",
+            "In Grab All Files scegli «Unisci pagine in HTML», imposta l’ambito della raccolta su «Pagina attuale e pagine successive» e avvia.",
             "La pagina si apre in una scheda di raccolta e scorre automaticamente fino in fondo. I pulsanti che aprono le risposte o caricano altri commenti vengono premuti al posto tuo, e sullo schermo vedi quanti post sono stati caricati.",
             "Ogni 1.000 post ti chiede come proseguire: «Continua a leggere» oppure «Salva questi post». Se non rispondi entro 10 minuti, salva i commenti caricati fino a quel momento.",
             "Alla fine, commenti e risposte vengono salvati in un unico file HTML. Per analizzarli con l’IA, usa poi «Copia il testo», «Salva come un unico Markdown» o «Salva come file di testo (.txt)»."
@@ -32967,7 +32967,7 @@
             },
             {
               "q": "Le risposte nascoste vengono salvate?",
-              "a": "Sì. Su YouTube, Reddit e Yahoo! News i pulsanti che aprono le risposte o caricano altri commenti vengono premuti al posto tuo. Con Pro vengono seguite anche le risposte che continuano su un’altra pagina, come quelle di Bluesky raggiungibili dal link per leggere altre risposte, anche se è selezionato «Solo la pagina attuale»."
+              "a": "Sì. Su YouTube, Reddit e Yahoo! News i pulsanti che aprono le risposte o caricano altri commenti vengono premuti al posto tuo. Con Pro vengono seguite anche le risposte che continuano su un’altra pagina, come quelle di Bluesky raggiungibili dal link per leggere altre risposte."
             },
             {
               "q": "C’è un limite al numero di commenti?",
@@ -33038,11 +33038,11 @@
               ],
               [
                 "Bluesky",
-                "Salva i thread dei post e gli elenchi di post dei profili. Con Pro segue anche le pagine aperte dal link per leggere altre risposte, anche se è selezionato «Solo la pagina attuale»."
+                "Salva i thread dei post e gli elenchi di post dei profili. Con Pro segue anche le pagine aperte dal link per leggere altre risposte."
               ],
               [
                 "Yahoo! News (Giappone)",
-                "Nell’elenco dei commenti di un articolo apre le risposte e carica altri commenti. Con Pro raccoglie anche la seconda pagina e le successive, anche se è selezionato «Solo la pagina attuale»."
+                "Nell’elenco dei commenti di un articolo apre le risposte e carica altri commenti. Con Pro raccoglie anche la seconda pagina e le successive."
               ],
               [
                 "Altri siti",
@@ -33126,7 +33126,7 @@
           ],
           "steps": [
             "저장할 게시물·동영상·스레드·기사의 댓글란을 브라우저에서 엽니다.",
-            "Grab All Files에서 “페이지를 HTML로 합치기”를 선택하고, 수집 범위를 “현재 페이지만”으로 정한 뒤 저장을 시작합니다.",
+            "Grab All Files에서 “페이지를 HTML로 합치기”를 선택하고, 수집 범위를 “현재 페이지와 이어지는 페이지”로 정한 뒤 저장을 시작합니다.",
             "페이지가 수집용 탭에서 열리고 끝까지 자동으로 스크롤됩니다. 답글을 펼치는 버튼과 답글·댓글을 더 불러오는 버튼도 자동으로 누릅니다. 화면에는 지금까지 불러온 개수가 표시됩니다.",
             "1,000개를 읽을 때마다 계속할지 묻습니다. “계속 읽기”를 누르면 이어서 읽고, “이 게시물 저장”을 누르면 지금까지 읽은 분량을 저장합니다. 10분 동안 답이 없으면 그때까지 읽은 댓글을 저장합니다.",
             "다 읽으면 댓글과 답글이 HTML 파일 하나로 저장됩니다. AI로 분석하려면 이어서 “본문 복사”, “하나의 Markdown으로 저장”, “텍스트 파일(.txt)로 저장” 중 하나를 사용하세요."
@@ -33138,7 +33138,7 @@
             },
             {
               "q": "접힌 답글도 저장되나요?",
-              "a": "네. YouTube, Reddit, Yahoo! 뉴스에서는 접힌 답글을 펼치는 버튼과 답글·댓글을 더 불러오는 버튼을 자동으로 눌러 엽니다. Bluesky처럼 답글이 다른 페이지로 이어지는 경우, Pro에서는 “현재 페이지만”을 선택해 두어도 그 페이지까지 따라가서 읽습니다."
+              "a": "네. YouTube, Reddit, Yahoo! 뉴스에서는 접힌 답글을 펼치는 버튼과 답글·댓글을 더 불러오는 버튼을 자동으로 눌러 엽니다. Bluesky처럼 답글이 다른 페이지로 이어지는 경우, Pro에서는 그 페이지까지 따라가서 읽습니다."
             },
             {
               "q": "몇 개까지 저장할 수 있나요?",
@@ -33209,11 +33209,11 @@
               ],
               [
                 "Bluesky",
-                "게시물 스레드와 프로필의 게시물 목록을 저장합니다. 답글이 다른 페이지로 이어지면, Pro에서는 “현재 페이지만”을 선택해 두어도 따라가서 읽습니다."
+                "게시물 스레드와 프로필의 게시물 목록을 저장합니다. 답글이 다른 페이지로 이어지면, Pro에서는 따라가서 읽습니다."
               ],
               [
                 "Yahoo! 뉴스(일본)",
-                "기사의 댓글 목록에서 답글 버튼과 더 보기 버튼을 눌러 펼칩니다. Pro에서는 “현재 페이지만”을 선택해 두어도 2페이지 이후까지 따라가서 모읍니다."
+                "기사의 댓글 목록에서 답글 버튼과 더 보기 버튼을 눌러 펼칩니다. Pro에서는 2페이지 이후까지 따라가서 모읍니다."
               ],
               [
                 "그 밖의 사이트",
@@ -33290,14 +33290,14 @@
           "h1": "Carregue a seção de comentários inteira e salve todas as respostas em um único arquivo HTML.",
           "lead": "A seção de comentários só mostra mais quando você rola a página ou clica para ver as respostas. O Grab All Files rola a página até o fim por você, abre as respostas ocultas e salva todos os comentários em um único arquivo HTML. Dá para ler o arquivo offline ou entregá-lo a uma IA para encontrar padrões em centenas de comentários.",
           "best": [
-            "Guardar os comentários dos seus próprios vídeos ou publicações para reler depois.",
+            "Salvar os comentários dos seus próprios vídeos ou publicações para reler depois.",
             "Reunir uma seção de comentários inteira para saber o que as pessoas acham de um produto ou serviço.",
             "Registrar uma thread ou os comentários de uma notícia muito comentada antes que desapareçam.",
             "Pedir a uma IA que leia uma seção de comentários longa e resuma os principais argumentos a favor e contra."
           ],
           "steps": [
-            "No navegador, abra a publicação, o vídeo, a thread ou a matéria cujos comentários você quer guardar.",
-            "No Grab All Files, escolha “Juntar páginas em HTML”, defina o escopo da coleta como “Somente a página atual” e comece.",
+            "No navegador, abra a publicação, o vídeo, a thread ou a matéria cujos comentários você quer salvar.",
+            "No Grab All Files, escolha “Juntar páginas em HTML”, defina o escopo da coleta como “Página atual e páginas seguintes” e comece.",
             "A página abre em uma aba de coleta e rola até o fim sozinha. Os botões que abrem as respostas ou carregam mais comentários são clicados automaticamente, e a tela mostra quantas publicações já foram carregadas.",
             "A cada 1.000 publicações, ele pergunta se você quer “Continuar lendo” ou “Salvar estas publicações”. Se você não responder em 10 minutos, ele salva os comentários carregados até ali.",
             "Ao terminar, os comentários e as respostas ficam salvos em um único arquivo HTML. Para analisá-los com IA, use em seguida “Copiar o texto”, “Salvar como um único Markdown” ou “Salvar como arquivo de texto (.txt)”."
@@ -33309,7 +33309,7 @@
             },
             {
               "q": "As respostas ocultas também são salvas?",
-              "a": "Sim. No YouTube, no Reddit e no Yahoo! News, os botões que abrem as respostas e carregam mais respostas ou comentários são clicados automaticamente. Com o Pro, respostas que continuam em outra página, como acontece no Bluesky, também são seguidas, mesmo com “Somente a página atual” selecionado."
+              "a": "Sim. No YouTube, no Reddit e no Yahoo! News, os botões que abrem as respostas e carregam mais respostas ou comentários são clicados automaticamente. Com o Pro, respostas que continuam em outra página, como acontece no Bluesky, também são seguidas."
             },
             {
               "q": "Existe limite de comentários?",
@@ -33380,11 +33380,11 @@
               ],
               [
                 "Bluesky",
-                "Salva threads de publicações e listas de publicações de perfis. Com o Pro, quando as respostas continuam em outra página, essa página também é seguida, mesmo com “Somente a página atual” selecionado."
+                "Salva threads de publicações e listas de publicações de perfis. Com o Pro, quando as respostas continuam em outra página, essa página também é seguida."
               ],
               [
                 "Yahoo! News (Japão)",
-                "Clica nos botões de respostas e de ver mais na lista de comentários de uma matéria. Com o Pro, a segunda página em diante também é coletada, mesmo com “Somente a página atual” selecionado."
+                "Clica nos botões de respostas e de ver mais na lista de comentários de uma matéria. Com o Pro, a segunda página em diante também é coletada."
               ],
               [
                 "Outros sites",
@@ -33468,7 +33468,7 @@
           ],
           "steps": [
             "在浏览器中打开要保存评论的帖子、视频、讨论帖或文章。",
-            "在 Grab All Files 中选择“将网页合并为 HTML”，把收集范围设为“仅当前页面”，然后开始保存。",
+            "在 Grab All Files 中选择“将网页合并为 HTML”，把收集范围设为“当前页和后续页面”，然后开始保存。",
             "页面会在收集用的标签页中打开，并自动滚动到底。展开回复、加载更多回复或评论的按钮也会自动点击。界面上会显示已加载的条数。",
             "每读取 1,000 条，会询问是否继续：选择“继续读取”会接着读，选择“保存这些帖子”会先保存已读取的部分。如果 10 分钟内没有回应，就保存目前已读取的评论。",
             "读取完成后，评论和回复会保存为一个 HTML 文件。要用 AI 分析，接着使用“复制正文”“保存为单个Markdown”或“保存为文本文件（.txt）”中的任一项。"
@@ -33480,7 +33480,7 @@
             },
             {
               "q": "折叠的回复也会保存吗？",
-              "a": "会。在 YouTube、Reddit 和 Yahoo! 新闻上，展开回复、加载更多回复或评论的按钮都会自动点开。像 Bluesky 那样回复延续到另一个页面的情况，使用 Pro 时即使选择了“仅当前页面”，也会继续读取后面的页面。"
+              "a": "会。在 YouTube、Reddit 和 Yahoo! 新闻上，展开回复、加载更多回复或评论的按钮都会自动点开。像 Bluesky 那样回复延续到另一个页面的情况，使用 Pro 时会继续读取后面的页面。"
             },
             {
               "q": "最多能保存多少条？",
@@ -33551,11 +33551,11 @@
               ],
               [
                 "Bluesky",
-                "保存帖子串和个人主页的帖子列表。回复延续到其他页面时，使用 Pro 即使选择了“仅当前页面”，也会继续读取。"
+                "保存帖子串和个人主页的帖子列表。回复延续到其他页面时，使用 Pro 会继续读取。"
               ],
               [
                 "Yahoo! 新闻（日本）",
-                "在文章的评论列表中点击回复按钮和加载更多的按钮，把内容展开。使用 Pro 时，即使选择了“仅当前页面”，也会继续收集第 2 页及之后的页面。"
+                "在文章的评论列表中点击回复按钮和加载更多的按钮，把内容展开。使用 Pro 时会继续收集第 2 页及之后的页面。"
               ],
               [
                 "其他网站",
@@ -33639,8 +33639,8 @@
           ],
           "steps": [
             "在瀏覽器中開啟要儲存留言的貼文、影片、討論串或文章。",
-            "在 Grab All Files 中選擇「將網頁合併為 HTML」，將收集範圍設為「僅目前頁面」，然後開始儲存。",
-            "頁面會在收集用的分頁中開啟，並自動捲動到最後。展開回覆、載入更多回覆或留言的按鈕也會自動點擊。畫面上會顯示已載入的則數。",
+            "在 Grab All Files 中選擇「將網頁合併為 HTML」，將收集範圍設為「目前頁面與後續頁面」，然後開始儲存。",
+            "頁面會在收集用的分頁中開啟，並自動捲動到最後。展開回覆、載入更多回覆或留言的按鈕也會自動點選。畫面上會顯示已載入的則數。",
             "每讀取 1,000 則，會詢問是否繼續：選擇「繼續讀取」會接著讀，選擇「儲存這些貼文」會先儲存已讀取的部分。如果 10 分鐘內沒有回應，就儲存目前已讀取的留言。",
             "讀取完成後，留言與回覆會儲存成一個 HTML 檔案。要用 AI 分析時，接著使用「複製內文」「儲存為單一Markdown」或「儲存為文字檔（.txt）」其中一項。"
           ],
@@ -33651,7 +33651,7 @@
             },
             {
               "q": "收合的回覆也會儲存嗎？",
-              "a": "會。在 YouTube、Reddit 與 Yahoo! 新聞上，展開回覆、載入更多回覆或留言的按鈕都會自動點開。像 Bluesky 那樣回覆延續到另一個頁面的情況，使用 Pro 時即使選擇了「僅目前頁面」，也會繼續讀取後面的頁面。"
+              "a": "會。在 YouTube、Reddit 與 Yahoo! 新聞上，展開回覆、載入更多回覆或留言的按鈕都會自動點開。像 Bluesky 那樣回覆延續到另一個頁面的情況，使用 Pro 時會繼續讀取後面的頁面。"
             },
             {
               "q": "最多能儲存幾則？",
@@ -33714,23 +33714,23 @@
               ],
               [
                 "YouTube",
-                "將影片留言區載入到最後，並點擊回覆按鈕與載入更多回覆的按鈕，把回覆也展開。"
+                "將影片留言區載入到最後，並點選回覆按鈕與載入更多回覆的按鈕，把回覆也展開。"
               ],
               [
                 "Reddit",
-                "儲存討論串的留言，包括回覆的回覆。載入更多回覆與更多留言的按鈕也會自動點擊。子版的貼文列表也能儲存。"
+                "儲存討論串的留言，包括回覆的回覆。載入更多回覆與更多留言的按鈕也會自動點選。子版的貼文列表也能儲存。"
               ],
               [
                 "Bluesky",
-                "儲存貼文的討論串與個人檔案的貼文列表。回覆延續到其他頁面時，使用 Pro 即使選擇了「僅目前頁面」，也會繼續讀取。"
+                "儲存貼文的討論串與個人檔案的貼文列表。回覆延續到其他頁面時，使用 Pro 會繼續讀取。"
               ],
               [
                 "Yahoo! 新聞（日本）",
-                "在文章的留言列表中點擊回覆按鈕與載入更多的按鈕，將內容展開。使用 Pro 時，即使選擇了「僅目前頁面」，也會繼續收集第 2 頁及之後的頁面。"
+                "在文章的留言列表中點選回覆按鈕與載入更多的按鈕，將內容展開。使用 Pro 時會繼續收集第 2 頁及之後的頁面。"
               ],
               [
                 "其他網站",
-                "往下捲動就會繼續載入的時間軸或留言區，有時也能捲動到最後並儲存。視網站結構而定，展開回覆的按鈕可能不會被點擊。"
+                "往下捲動就會繼續載入的時間軸或留言區，有時也能捲動到最後並儲存。視網站結構而定，展開回覆的按鈕可能不會被點選。"
               ]
             ]
           },
@@ -33835,7 +33835,7 @@
           "text": "무료 플랜은 1회 실행에 한 페이지를 원래 디자인 그대로 오프라인 HTML 파일 하나로 저장합니다. Pro($19.99, 1회 결제)는 선택한 페이지를 각각의 디자인을 유지한 채 목차와 검색이 있는 파일로 합칩니다. 페이지는 브라우저에서 수집되어 기기에 저장됩니다."
         },
         "pt_BR": {
-          "title": "Guarde as páginas com a aparência original.",
+          "title": "Salve as páginas com a aparência original.",
           "text": "A versão gratuita salva uma página por execução com o design original, em um arquivo HTML offline. O Pro ($19.99, compra única) combina as páginas que você escolher, cada uma com o próprio design, com sumário e busca. As páginas são coletadas no seu navegador e salvas no seu dispositivo."
         },
         "zh_CN": {
@@ -34153,17 +34153,17 @@
               ],
               [
                 "ヘッダー・メニュー・フッター",
-                "既定では全ページに残す。オプションで最初のページだけに残せる",
+                "既定では全ページに残します。オプションで最初のページだけに残せます",
                 "除く"
               ],
               [
                 "複数ページ",
-                "ページごとに独立した枠に入り、デザインがぶつからない",
-                "1続きの文書になる"
+                "ページごとに独立した枠に入り、デザインがぶつかりません",
+                "1続きの文書になります"
               ],
               [
                 "動く部品",
-                "タブ・アコーディオン・カルーセルの矢印は動く。ほかのスクリプトは動かない",
+                "タブ・アコーディオン・カルーセルの矢印は動きます。ほかのスクリプトは動きません",
                 "読みやすいよう開いた状態で表示"
               ],
               [
@@ -34588,8 +34588,8 @@
           ],
           "faq": [
             {
-              "q": "Kann ich „Ursprüngliches Aussehen behalten“ im kostenlosen Tarif nutzen?",
-              "a": "Ja. Die Option für das Aussehen ist nicht vom Tarif abhängig. Die kostenlose Version speichert eine Seite pro Durchlauf, sodass Sie jede einzelne Seite mit ihrem Originaldesign als HTML-Datei sichern können. Mehrere Seiten mit gemeinsamem Inhaltsverzeichnis in einer Datei zu bündeln, erfordert Pro (19,99 $, einmalig, bis zu 3 Geräte). Auch die kostenlose Version kann Seiten einzeln zum zuletzt gespeicherten HTML hinzufügen."
+              "q": "Kann ich „Ursprüngliches Aussehen behalten“ in der kostenlosen Version nutzen?",
+              "a": "Ja. Die Option für das Aussehen gibt es in beiden Versionen. Die kostenlose Version speichert eine Seite pro Durchlauf, sodass Sie jede einzelne Seite mit ihrem Originaldesign als HTML-Datei sichern können. Mehrere Seiten mit gemeinsamem Inhaltsverzeichnis in einer Datei zu bündeln, erfordert Pro (19,99 $, einmalig, bis zu 3 Geräte). Auch die kostenlose Version kann Seiten einzeln zum zuletzt gespeicherten HTML hinzufügen."
             },
             {
               "q": "Worin unterscheidet sich das von „Seite speichern unter“ oder einem Ein-Seiten-Speicher?",
@@ -35110,12 +35110,12 @@
         },
         "pt_BR": {
           "title": "Salvar páginas da web com o design original | Grab All Files",
-          "desc": "Guarde uma ou várias páginas com layout, fontes e imagens originais em um único arquivo HTML offline. Os scripts são removidos e nada é enviado.",
+          "desc": "Salve uma ou várias páginas com layout, fontes e imagens originais em um único arquivo HTML offline. Os scripts são removidos e nada é enviado.",
           "eyebrow": "Manter a aparência original",
           "h1": "Salve as páginas exatamente como elas são, em um único arquivo HTML.",
           "lead": "Escolha “Manter a aparência original” e o Grab All Files salva cada página com as próprias folhas de estilo, fontes e imagens: o layout, as cores e a tipografia que você viu no navegador, em um único arquivo HTML autossuficiente. Junte várias páginas de um site ou de uma pasta do seu computador, e cada página mantém o próprio design dentro do próprio quadro, com sumário e busca em todas elas. Os scripts são removidos, então o arquivo abre offline, sem rastreamento nem pop-ups.",
           "best": [
-            "Guardar o registro de como um site era antes de uma reformulação, de uma migração ou do encerramento do site.",
+            "Salvar o registro de como um site era antes de uma reformulação, de uma migração ou do encerramento do site.",
             "Arquivar páginas com a data e o endereço de onde foram capturadas, para evidências, conformidade ou auditoria.",
             "Enviar um conjunto de páginas, inclusive as que ficam atrás do seu login, a um cliente ou colega em um único arquivo que abre em qualquer lugar.",
             "Transformar uma pasta de site salvo ou um site de ajuda exportado em um único arquivo que continua com a aparência do original."
@@ -35124,16 +35124,16 @@
             "Abra o Grab All Files e escolha “Juntar páginas em HTML”. Comece pela página aberta no navegador, deixe a extensão encontrar páginas relacionadas ou mude a origem para “De uma pasta do computador” para usar uma pasta ou um ZIP de arquivos HTML.",
             "Confira as páginas que serão incluídas. Em “Aparência”, escolha “Manter a aparência original”. Ao juntar várias páginas do mesmo site, ative “Manter só na primeira página o cabeçalho, o menu e o rodapé repetidos em todas”. “Deixar de fora os anúncios” já vem ativado para um arquivo mais leve. Desative se quiser manter os espaços de anúncios.",
             "Para páginas da web, permita o acesso aos sites que fornecem as folhas de estilo e as imagens quando for solicitado. A permissão é pedida uma única vez para todos. Cada página é aberta em uma aba e rolada até o fim, para incluir as imagens e o conteúdo que carregam durante a rolagem.",
-            "Salve. Antes de salvar, escolha como o resultado é montado. Para uma página com o Pro: “A página como está” ou “HTML com índice e pesquisa”. Para várias páginas com o Pro, ou a página única do plano gratuito: “HTML com índice e pesquisa”, “HTML vertical (para impressão)”, “Páginas HTML separadas (ZIP)” ou “Cópia do site em uma pasta” (Chrome, Edge). No HTML com índice e pesquisa, cada página mantém o design original dentro de um quadro, com o endereço de origem e o horário da captura acima, e o índice e a caixa de pesquisa levam de uma página a outra. “A página como está” e o HTML vertical não têm índice nem painel de pesquisa; use a busca do navegador (Ctrl+F / ⌘F). Uma única página salva guarda o endereço de origem e o horário em um comentário no início do HTML. Na impressão, o HTML vertical começa cada página em uma nova folha. Para um PDF, imprima pelo navegador depois de salvar. “Páginas HTML separadas (ZIP)” inclui uma página de índice (index.html) com links para cada página. “Cópia do site em uma pasta” grava as páginas na pasta escolhida com a mesma estrutura de pastas do site original, junto com uma página de índice (index.html). Os links entre as páginas salvas abrem os arquivos salvos, então você pode navegar pela cópia offline. Para listar também as imagens ou partes que não puderam ser mantidas, escolha “HTML com índice e pesquisa” e ative “Incluir os dados da coleta e a lista de falhas”."
+            "Salve. Antes de salvar, escolha como o resultado é montado. Para uma página com o Pro: “A página como está” ou “HTML com índice e pesquisa”. Para várias páginas com o Pro, ou a página única do plano gratuito: “HTML com índice e pesquisa”, “HTML vertical (para impressão)”, “Páginas HTML separadas (ZIP)” ou “Cópia do site em uma pasta” (Chrome, Edge). No HTML com índice e pesquisa, cada página mantém o design original dentro de um quadro, com o endereço de origem e o horário da captura acima, e o índice e a caixa de pesquisa levam de uma página a outra. “A página como está” e o HTML vertical não têm índice nem painel de pesquisa; use a busca do navegador (Ctrl+F / ⌘F). Uma única página salva registra o endereço de origem e o horário em um comentário no início do HTML. Na impressão, o HTML vertical começa cada página em uma nova folha. Para um PDF, imprima pelo navegador depois de salvar. “Páginas HTML separadas (ZIP)” inclui uma página de índice (index.html) com links para cada página. “Cópia do site em uma pasta” grava as páginas na pasta escolhida com a mesma estrutura de pastas do site original, junto com uma página de índice (index.html). Os links entre as páginas salvas abrem os arquivos salvos, então você pode navegar pela cópia offline. Para listar também as imagens ou partes que não puderam ser mantidas, escolha “HTML com índice e pesquisa” e ative “Incluir os dados da coleta e a lista de falhas”."
           ],
           "faq": [
             {
               "q": "Posso usar “Manter a aparência original” na versão gratuita?",
-              "a": "Sim. A opção de aparência não depende do plano. A versão gratuita salva uma página por execução, então você pode guardar qualquer página com o design original em um arquivo HTML. Combinar várias páginas em um só arquivo com sumário compartilhado exige o Pro ($19.99, compra única, até 3 dispositivos). A versão gratuita também pode adicionar páginas, uma por vez, ao HTML salvo da última vez."
+              "a": "Sim. A opção de aparência não depende do plano. A versão gratuita salva uma página por execução, então você pode salvar qualquer página com o design original em um arquivo HTML. Combinar várias páginas em um só arquivo com sumário compartilhado exige o Pro ($19.99, compra única, até 3 dispositivos). A versão gratuita também pode adicionar páginas, uma por vez, ao HTML salvo da última vez."
             },
             {
               "q": "Qual é a diferença em relação a “Salvar página como” ou a um salvador de página única?",
-              "a": "“Salvar página como” grava uma pasta de arquivos ao lado do HTML, e os salvadores de página única geram um arquivo por página. O Grab All Files coloca várias páginas em um só arquivo e mantém cada página em seu próprio quadro, para que os designs de páginas diferentes não entrem em conflito. Folhas de estilo, imagens e fontes compartilhadas são guardadas uma só vez, os links entre as páginas salvas funcionam dentro do arquivo e você pode pesquisar todas as páginas de uma vez."
+              "a": "“Salvar página como” grava uma pasta de arquivos ao lado do HTML, e os salvadores de página única geram um arquivo por página. O Grab All Files coloca várias páginas em um só arquivo e mantém cada página em seu próprio quadro, para que os designs de páginas diferentes não entrem em conflito. Folhas de estilo, imagens e fontes compartilhadas são salvas uma só vez, os links entre as páginas salvas funcionam dentro do arquivo e você pode pesquisar todas as páginas de uma vez."
             },
             {
               "q": "Menus, abas e sliders continuam funcionando?",
@@ -35149,7 +35149,7 @@
             },
             {
               "q": "Quando devo escolher “Fácil de ler”?",
-              "a": "Escolha “Fácil de ler” quando o texto importa mais que o design: para ler materiais longos, imprimir, gerar arquivos menores ou preparar Markdown e dados para uma ferramenta de IA. Ele mostra todas as páginas em um único estilo limpo, sem o cabeçalho, os menus e o rodapé do site. “Manter a aparência original” serve para guardar e compartilhar as páginas como elas apareciam."
+              "a": "Escolha “Fácil de ler” quando o texto importa mais que o design: para ler materiais longos, imprimir, gerar arquivos menores ou preparar Markdown e dados para uma ferramenta de IA. Ele mostra todas as páginas em um único estilo limpo, sem o cabeçalho, os menus e o rodapé do site. “Manter a aparência original” serve para salvar e compartilhar as páginas como elas apareciam."
             },
             {
               "q": "E se uma página pedir login?",
@@ -35183,26 +35183,26 @@
             "output": "example-site.html",
             "toc": "Sumário · busca",
             "example": "Exemplo ilustrativo · site fictício",
-            "note": "A versão gratuita salva uma página por execução com o design original. O Pro combina as páginas que você selecionar. Folhas de estilo, imagens e fontes compartilhadas são guardadas uma só vez.",
+            "note": "A versão gratuita salva uma página por execução com o design original. O Pro combina as páginas que você selecionar. Folhas de estilo, imagens e fontes compartilhadas são salvas uma só vez.",
             "referenceTitle": "",
             "referenceNote": "",
             "referenceLabel": "",
             "referenceUrl": null
           },
           "scenarios": {
-            "title": "Quem guarda páginas com o design original",
+            "title": "Quem salva páginas com o design original",
             "items": [
               [
                 "Antes de uma reformulação ou migração",
-                "Equipes de web e agências guardam o site atual como ele é hoje, página por página, antes de refazê-lo, migrá-lo para um novo sistema ou tirá-lo do ar."
+                "Equipes de web e agências salvam o site atual como ele é hoje, página por página, antes de refazê-lo, migrá-lo para um novo sistema ou tirá-lo do ar."
               ],
               [
                 "Registros de evidência e conformidade",
-                "Equipes jurídicas, de conformidade e de revisão de publicidade guardam como uma página, uma oferta ou um aviso foi exibido, com o endereço de origem e o horário da captura em cada página."
+                "Equipes jurídicas, de conformidade e de revisão de publicidade salvam como uma página, uma oferta ou um aviso foi exibido, com o endereço de origem e o horário da captura em cada página."
               ],
               [
                 "Sites e serviços que estão sendo encerrados",
-                "Pesquisadores, comunidades e fãs guardam páginas de um serviço que vai acabar, em um arquivo que não depende de o site continuar no ar."
+                "Pesquisadores, comunidades e fãs salvam páginas de um serviço que vai acabar, em um arquivo que não depende de o site continuar no ar."
               ],
               [
                 "Compartilhar páginas protegidas por login",
@@ -35248,7 +35248,7 @@
               ],
               [
                 "Tamanho do arquivo",
-                "Maior. Arquivos compartilhados são guardados uma só vez e regras de CSS não usadas ficam de fora",
+                "Maior. Arquivos compartilhados são salvos uma só vez e regras de CSS não usadas ficam de fora",
                 "Menor"
               ],
               [
@@ -35283,7 +35283,7 @@
               ],
               [
                 "Um arquivo mais leve",
-                "A mesma folha de estilo, imagem ou fonte usada em várias páginas é guardada uma só vez. Os espaços de anúncios de redes de publicidade ficam de fora por padrão, e você pode mantê-los se preferir."
+                "A mesma folha de estilo, imagem ou fonte usada em várias páginas é salva uma só vez. Os espaços de anúncios de redes de publicidade ficam de fora por padrão, e você pode mantê-los se preferir."
               ]
             ]
           }
@@ -35484,7 +35484,7 @@
             "開啟 Grab All Files，選擇「將網頁合併為 HTML」。可以從瀏覽器目前開啟的網頁開始，讓擴充功能自動尋找相關網頁，也可以將來源切換為「從電腦資料夾」，選擇包含 HTML 檔案的資料夾或 ZIP。",
             "確認要納入的網頁。在「外觀」中選擇「保持原樣」。合併同一網站的多個網頁時，請開啟「每頁重複的頁首、選單和頁尾只保留在第一頁」。「不儲存廣告」預設為開啟，可讓檔案更小。如需保留廣告版位，請將其關閉。",
             "對於網頁，當系統要求存取提供樣式表與圖片的網站時，請予以允許。所有網站只會詢問一次。每個網頁都會在分頁中開啟並捲動到底部，讓捲動時才載入的圖片與內容也能納入。",
-            "儲存。儲存前先選擇結果的組成方式。使用 Pro 且只有 1 個網頁時，可選「保持頁面原樣」或「附目錄及搜尋的HTML」。使用 Pro 且有多個網頁時，或免費版的 1 個網頁，可選「附目錄及搜尋的HTML」「直向串接HTML（適合列印）」「分頁HTML（ZIP）」或「依網站結構儲存到資料夾」（Chrome、Edge）。在附目錄及搜尋的 HTML 中，每個網頁都以原有設計放在框中，框的上方顯示來源網址與擷取時間，可透過目錄與搜尋框在網頁之間切換。「保持頁面原樣」和直向串接 HTML 不含目錄與搜尋介面，請使用瀏覽器的尋找功能（Ctrl+F／⌘F）。只儲存 1 個網頁時，來源網址與時間記錄在 HTML 開頭的註解中。直向串接 HTML 列印時每個網頁從新的一頁開始。如需 PDF，請在儲存後用瀏覽器的列印功能產生。「分頁HTML（ZIP）」包含一個連結到各網頁的目錄頁（index.html）。「依網站結構儲存到資料夾」會依與原網站相同的資料夾結構，連同目錄頁（index.html）一起寫入所選資料夾。已儲存頁面之間的連結會開啟已儲存的檔案，離線也能瀏覽。如果也想列出未能保留的圖片或部分，請選擇「附目錄及搜尋的HTML」，並開啟「包含擷取資訊與失敗清單」。"
+            "儲存。儲存前先選擇結果的組成方式。使用 Pro 且只有 1 個網頁時，可選「保持頁面原樣」或「附目錄及搜尋的HTML」。使用 Pro 且有多個網頁時，或免費版的 1 個網頁，可選「附目錄及搜尋的HTML」「縱向拼接 HTML（適合列印）」「分頁HTML（ZIP）」或「依網站結構儲存到資料夾」（Chrome、Edge）。在附目錄及搜尋的 HTML 中，每個網頁都以原有設計放在框中，框的上方顯示來源網址與擷取時間，可透過目錄與搜尋框在網頁之間切換。「保持頁面原樣」和縱向拼接 HTML 不含目錄與搜尋介面，請使用瀏覽器的尋找功能（Ctrl+F／⌘F）。只儲存 1 個網頁時，來源網址與時間記錄在 HTML 開頭的註解中。縱向拼接 HTML 列印時每個網頁從新的一頁開始。如需 PDF，請在儲存後用瀏覽器的列印功能產生。「分頁HTML（ZIP）」包含一個連結到各網頁的目錄頁（index.html）。「依網站結構儲存到資料夾」會依與原網站相同的資料夾結構，連同目錄頁（index.html）一起寫入所選資料夾。已儲存頁面之間的連結會開啟已儲存的檔案，離線也能瀏覽。如果也想列出未能保留的圖片或部分，請選擇「附目錄及搜尋的HTML」，並開啟「包含擷取資訊與失敗清單」。"
           ],
           "faq": [
             {
@@ -35493,7 +35493,7 @@
             },
             {
               "q": "這和「另存新檔」或單頁儲存工具有什麼不同？",
-              "a": "「另存新檔」會在 HTML 旁產生一個檔案資料夾，單頁儲存工具則是每個網頁產生一個檔案。Grab All Files 將多個網頁放進同一個檔案，並讓每個網頁保留在各自的框架中，因此不同網頁的設計不會互相衝突。共用的樣式表、圖片與字型只儲存一份，已儲存網頁之間的連結會在檔案內跳轉，還能一次搜尋全部網頁。"
+              "a": "「另存新檔」會在 HTML 旁產生一個檔案資料夾，單頁儲存工具則是每個網頁產生一個檔案。Grab All Files 將多個網頁放進同一個檔案，並讓每個網頁保留在各自的框架中，因此不同網頁的設計不會互相衝突。共用的樣式表、圖片與字型只儲存一份，已儲存網頁之間的連結會在檔案內移動，還能一次搜尋全部網頁。"
             },
             {
               "q": "選單、分頁標籤和滑動圖片還能用嗎？",
@@ -35513,7 +35513,7 @@
             },
             {
               "q": "需要登入的頁面怎麼辦？",
-              "a": "收集直接使用您瀏覽器的登入狀態，不收集憑證。頁面顯示「需要登入」時，請點擊「開啟網站進行登入」，在開啟的分頁中登入後點擊「繼續」。仍需登入的頁面不會被儲存，結果中會顯示剩餘頁面數。"
+              "a": "收集直接使用您瀏覽器的登入狀態，不收集憑證。頁面顯示「需要登入」時，請點選「開啟網站進行登入」，在開啟的分頁中登入後點選「繼續」。仍需登入的頁面不會被儲存，結果中會顯示剩餘頁面數。"
             }
           ],
           "industry": {
@@ -36051,7 +36051,7 @@
             },
             {
               "q": "Que deviennent les images, les PDF et les liens entre pages ?",
-              "a": "Les images locales PNG, JPEG, GIF, WebP et AVIF sont intégrées. Les liens entre les pages fusionnées deviennent des sauts à l’intérieur du fichier. Les fichiers liés, comme les PDF, Office ou ZIP, peuvent être « Copier à côté du HTML » (par défaut), « Intégrer dans le HTML » (20 MiB par fichier et 100 MiB au total par défaut) ou « Les laisser en liens »."
+              "a": "Les images locales PNG, JPEG, GIF, WebP et AVIF sont intégrées. Les liens entre les pages fusionnées deviennent des sauts à l’intérieur du fichier. Les fichiers liés, comme les PDF, Office ou ZIP, peuvent être « Copier à côté du HTML » (par défaut), « Intégrer dans le HTML » (20 Mo par fichier et 100 Mo au total par défaut) ou « Les laisser en liens »."
             },
             {
               "q": "Quels fichiers peut-il lire ?",
@@ -36449,7 +36449,7 @@
           "h1": "Juntar vários arquivos HTML em um só.",
           "lead": "Tem um site salvo, um manual exportado ou um ZIP cheio de páginas .html? Escolha a pasta ou o ZIP no seu computador e o Grab All Files junta as páginas em um único arquivo HTML com índice. As páginas seguem a ordem dos links do próprio site, as imagens locais são incorporadas e os links entre páginas passam a apontar para trechos dentro do arquivo. Tudo roda no seu navegador. Nada é enviado.",
           "best": [
-            "Um site que você salvou ou espelhou anos atrás (index.html e dezenas de páginas) e quer guardar, ler ou pesquisar como um só arquivo.",
+            "Um site que você salvou ou espelhou anos atrás (index.html e dezenas de páginas) e quer salvar, ler ou pesquisar como um só arquivo.",
             "Arquivos de ajuda, manuais de produto ou documentação exportados como uma pasta de páginas HTML.",
             "Compartilhar um documento HTML de várias páginas como um único anexo, ou imprimi-lo em PDF de uma vez.",
             "Entregar a uma ferramenta de IA um conjunto completo de documentos locais como um pacote de Markdown ou de dados com a fonte de cada página."
@@ -36656,10 +36656,10 @@
         },
         "zh_TW": {
           "title": "把多個HTML檔案合併成一個附目錄的檔案 | Grab All Files",
-          "desc": "把電腦上資料夾或ZIP裡的多個HTML檔案合併成一個附目錄的離線HTML。圖片內嵌，頁面間連結在檔案內跳轉，全程在瀏覽器中完成，不上傳任何檔案。",
+          "desc": "把電腦上資料夾或ZIP裡的多個HTML檔案合併成一個附目錄的離線HTML。圖片內嵌，頁面間連結在檔案內移動，全程在瀏覽器中完成，不上傳任何檔案。",
           "eyebrow": "電腦裡的 HTML → 一個 HTML",
           "h1": "把多個 HTML 檔案合併成一個 HTML 檔案。",
-          "lead": "手邊有存下來的網站、匯出的手冊，或裝滿 .html 頁面的 ZIP？在電腦上選擇資料夾或 ZIP，Grab All Files 就會把這些頁面合併成一個附目錄的 HTML 檔案。頁面依網站本身的連結順序排列，本機圖片會內嵌，頁面之間的連結變為檔案內跳轉。所有處理都在瀏覽器中完成，不會上傳任何內容。",
+          "lead": "手邊有存下來的網站、匯出的手冊，或裝滿 .html 頁面的 ZIP？在電腦上選擇資料夾或 ZIP，Grab All Files 就會把這些頁面合併成一個附目錄的 HTML 檔案。頁面依網站本身的連結順序排列，本機圖片會內嵌，頁面之間的連結變為檔案內連結。所有處理都在瀏覽器中完成，不會上傳任何內容。",
           "best": [
             "多年前儲存或鏡像下來的網站（index.html 加上幾十個頁面），想合成一個檔案來儲存、閱讀或搜尋。",
             "以 HTML 頁面資料夾形式匯出的說明檔、產品手冊或技術文件。",
@@ -36670,7 +36670,7 @@
             "開啟 Grab All Files，選擇「將網頁合併為 HTML」，並把來源切換為「從電腦資料夾」。",
             "選擇資料夾或 ZIP 檔案，也可以直接拖曳到頁面上。.html、.htm 和 .xhtml 檔案會依網站從 index.html 出發的連結順序排列，沒有被連結的頁面依名稱排在後面。",
             "檢查清單：保留或移除頁面，切換為「依檔名順序」，限定為「僅此資料夾」，或用「排除（每行一個）」排除路徑。再選擇用途：「儲存網站」、「以單一檔案分享」、「列印或製作 PDF」或「交給 AI 閱讀」。",
-            "產生 HTML。在報告中查看無法讀取的檔案、指向被排除頁面的連結，以及無法內嵌的圖片。"
+            "產生 HTML。在報告中檢視無法讀取的檔案、指向被排除頁面的連結，以及無法內嵌的圖片。"
           ],
           "faq": [
             {
@@ -36687,7 +36687,7 @@
             },
             {
               "q": "圖片、PDF 和頁面間的連結會怎樣？",
-              "a": "本機的 PNG、JPEG、GIF、WebP 和 AVIF 圖片會被內嵌。合併後各頁面之間的連結變為檔案內跳轉。PDF、Office、ZIP 等被連結的檔案，可以選擇「複製到 HTML 旁邊」（預設）、「嵌入到 HTML 中」（預設每個檔案上限 20 MiB，總計 100 MiB）或「保留為連結」。"
+              "a": "本機的 PNG、JPEG、GIF、WebP 和 AVIF 圖片會被內嵌。合併後各頁面之間的連結變為檔案內連結。PDF、Office、ZIP 等被連結的檔案，可以選擇「複製到 HTML 旁邊」（預設）、「嵌入到 HTML 中」（預設每個檔案上限 20 MiB，總計 100 MiB）或「保留為連結」。"
             },
             {
               "q": "可以讀取哪些檔案？",
@@ -36699,7 +36699,7 @@
             },
             {
               "q": "為什麼結果中缺少某個頁面或圖片？",
-              "a": "產生 HTML 後請查看報告：其中列出無法讀取的檔案、指向已排除頁面的連結以及無法嵌入的圖片。所選子資料夾以外或已排除路徑中的頁面不會包含，線上圖片保留為連結。框架版面頁面（frameset）預設略過，但框架內的頁面會保留。"
+              "a": "產生 HTML 後請檢視報告：其中列出無法讀取的檔案、指向已排除頁面的連結以及無法嵌入的圖片。所選子資料夾以外或已排除路徑中的頁面不會包含，線上圖片保留為連結。框架版面頁面（frameset）預設略過，但框架內的頁面會保留。"
             }
           ],
           "industry": {
@@ -37239,7 +37239,7 @@
             "Abra a página de downloads do fabricante para a família de produtos necessária. Mantenha outros modelos, software e áreas exclusivas para membros fora do conjunto escolhido.",
             "Abra o Grab All Files e escaneie a página da linha de produtos. Se cada modelo tem a própria página dentro da pasta da página de partida, aumente a “Profundidade” para 1. Filtre por PDF e marque catálogo, especificação e ficha técnica dos modelos necessários.",
             "Confira os números dos modelos, o idioma, as datas de revisão e a função de cada documento. Edite os títulos para distinguir catálogo, especificação e ficha técnica.",
-            "Em “Detalhes”, escolha “Título” em “Salvar como” para usar os nomes editados e, em “Mais ações”, deixe “Organizar” em “Por tipo” para separar os PDFs de planilhas e arquivos compactados. Baixe ou crie um ZIP (grátis: 10 arquivos por download). “Exportar info de arquivos em CSV” guarda as URLs de origem.",
+            "Em “Detalhes”, escolha “Título” em “Salvar como” para usar os nomes editados e, em “Mais ações”, deixe “Organizar” em “Por tipo” para separar os PDFs de planilhas e arquivos compactados. Baixe ou crie um ZIP (grátis: 10 arquivos por download). “Exportar info de arquivos em CSV” registra as URLs de origem.",
             "Abra os documentos salvos e compare as condições descritas com a fonte. Anote modelo e edição: a pasta é material de referência e não uma avaliação automática da adequação do produto."
           ],
           "faq": [
@@ -37390,7 +37390,7 @@
               "a": "可以。免費版的下載、ZIP 和檔案資訊 CSV 每次最多處理 10 個選取的檔案，接下來的檔案再選取一次即可。免費版在一小時內成功儲存 30 個檔案（批次儲存和網頁連結檔案合計）後，會暫停儲存檔案一小時。Pro（$19.99，一次購買，最多 3 台裝置）沒有這個上限。"
             },
             {
-              "q": "資料表要填寫表單或點擊下載按鈕後才出現，能取得嗎？",
+              "q": "資料表要填寫表單或點選下載按鈕後才出現，能取得嗎？",
               "a": "若網站要求填寫資料索取表單，請先自行送出，再掃描列出檔案的頁面。若下載由網站本身的 JavaScript 觸發，「主動擷取」會讓頁面逐一啟動下載，從而把檔案一起儲存。會員專屬資料只有在瀏覽器已登入時才能取得。"
             }
           ],
@@ -37899,7 +37899,7 @@
             "Abra o arquivo oficial de relações com investidores do emissor e escolha o exercício fiscal ou trimestre. Confira separadamente comunicados, apresentações e perguntas e respostas publicadas.",
             "Abra o Grab All Files e escaneie a página desse período. Filtre por PDF (inclua Excel se o emissor publica planilhas de dados) e marque só o comunicado, a apresentação e o relatório do período.",
             "Verifique emissor, período, data de publicação e revisões. Acrescente o período ao início dos títulos quando útil e trabalhe em lotes separados para não misturar relatórios.",
-            "Clique duas vezes em cada título para incluir o período (por exemplo “FY2025 T2 – Apresentação”), escolha “Título” em “Salvar como” dentro de “Detalhes” e baixe ou crie um ZIP por período (grátis: 10 arquivos por download). Use “Exportar info de arquivos em CSV” para guardar as URLs de origem.",
+            "Clique duas vezes em cada título para incluir o período (por exemplo “FY2025 T2 – Apresentação”), escolha “Título” em “Salvar como” dentro de “Detalhes” e baixe ou crie um ZIP por período (grátis: 10 arquivos por download). Use “Exportar info de arquivos em CSV” para registrar as URLs de origem.",
             "Leia as fontes salvas ou entregue manualmente os arquivos compatíveis e sua pergunta à IA escolhida. Confira unidades, escopo contábil e números nos PDFs originais. A extensão não toma decisões de investimento nem garante a extração completa de dados numéricos."
           ],
           "faq": [
@@ -38035,7 +38035,7 @@
           "faq": [
             {
               "q": "會自動識別會計年度與季度嗎？",
-              "a": "不會。請查看發行人文件中的期間標示，自行決定命名和分批方式。會計年度不一定與曆年一致。"
+              "a": "不會。請檢視發行人文件中的期間標示，自行決定命名和分批方式。會計年度不一定與曆年一致。"
             },
             {
               "q": "CSV 包含財務報表數值嗎？",
@@ -39347,9 +39347,9 @@
             "在任何人下載之前，把核對過的檔案清單交給同事。"
           ],
           "steps": [
-            "開啟列出檔案的頁面，點擊 Grab All Files 圖示後點擊「掃描」。若要包含起始頁面資料夾內連結到的頁面，請提高「深度」。",
+            "開啟列出檔案的頁面，點選 Grab All Files 圖示後點選「掃描」。若要包含起始頁面資料夾內連結到的頁面，請提高「深度」。",
             "篩選出需要的檔案類型，勾選要放入清單的列（免費版每次匯出最多 10 列）。",
-            "開啟「其他操作」，點擊「匯出檔案資訊CSV」。列數較多時，勾選接下來的列再匯出一次。",
+            "開啟「其他操作」，點選「匯出檔案資訊CSV」。列數較多時，勾選接下來的列再匯出一次。",
             "在 Excel 中使用「資料」→「從文字/CSV」，選擇 UTF-8，並將 URL 和編號欄設為文字。將各列與所選檔案核對。"
           ],
           "faq": [
@@ -39367,7 +39367,7 @@
             },
             {
               "q": "可以免費使用嗎？",
-              "a": "可以。免費版每次 CSV 最多匯出 10 個選取列，每次下載最多儲存 10 個檔案。清單較長時，勾選接下來的列並再次點擊「匯出檔案資訊CSV」即可。免費版在一小時內成功儲存 30 個檔案（批次儲存和網頁連結檔案合計）後，會暫停儲存檔案一小時。Pro（$19.99，一次購買，最多 3 台裝置）沒有每次操作的上限。"
+              "a": "可以。免費版每次 CSV 最多匯出 10 個選取列，每次下載最多儲存 10 個檔案。清單較長時，勾選接下來的列並再次點選「匯出檔案資訊CSV」即可。免費版在一小時內成功儲存 30 個檔案（批次儲存和網頁連結檔案合計）後，會暫停儲存檔案一小時。Pro（$19.99，一次購買，最多 3 台裝置）沒有每次操作的上限。"
             },
             {
               "q": "檔案清單會被上傳到哪裡嗎？",
@@ -40705,7 +40705,7 @@
           "desc": "掃描arXiv搜尋結果，篩選並選取所需論文PDF，依標題命名後儲存為檔案或ZIP，並用檔案清單CSV記錄來源URL。附實際擴充畫面與流程圖。",
           "eyebrow": "arXiv PDF 與研究檔案",
           "h1": "儲存需要的 arXiv 論文。",
-          "lead": "先在 arXiv 搜尋，再把正在查看的論文清單整理成閱讀資料夾。Grab All Files 偵測該頁面的 PDF 與支援格式的公開檔案連結。由您核對清單並選取要儲存的資料。",
+          "lead": "先在 arXiv 搜尋，再把正在檢視的論文清單整理成閱讀資料夾。Grab All Files 偵測該頁面的 PDF 與支援格式的公開檔案連結。由您核對清單並選取要儲存的資料。",
           "best": [
             "從篩選後的搜尋或類別清單建立閱讀清單。",
             "以易辨識的標題儲存選定 PDF。",
@@ -40714,7 +40714,7 @@
           "steps": [
             "在 arXiv 依關鍵字、類別和期間篩選，開啟目標搜尋結果或論文清單。",
             "開啟 Grab All Files 並掃描目前頁面。在 arXiv 搜尋結果中先選擇每頁顯示 200 筆，一次掃描即可涵蓋整個清單。檢查偵測到的標題和來源 URL。「取得所選PDF的標題」可從 PDF 本身讀取標題。",
-            "依 PDF 篩選並選擇需要的論文。免費版每次下載最多 10 個，繼續時勾選接下來的 10 個並再次點擊「儲存所選檔案」。其他公開檔案連結請另行檢查，只選擇與研究相關的支援格式。",
+            "依 PDF 篩選並選擇需要的論文。免費版每次下載最多 10 個，繼續時勾選接下來的 10 個並再次點選「儲存所選檔案」。其他公開檔案連結請另行檢查，只選擇與研究相關的支援格式。",
             "檢查或編輯標題，選擇儲存名稱與資料夾方式。個別儲存或打包 ZIP，並匯出檔案清單 CSV 記錄 URL。",
             "開啟已儲存 PDF 核對結果。記錄來源 URL 與論文版本。大規模論文集合使用 arXiv 官方批次存取服務。"
           ],
@@ -40733,7 +40733,7 @@
             },
             {
               "q": "可以免費儲存這些論文嗎？",
-              "a": "可以。免費版每次下載最多儲存 10 個選取的檔案，若要繼續，請選取接下來的論文並再次點擊「儲存所選檔案」。免費版在一小時內成功儲存 30 個檔案（批次儲存和網頁連結檔案合計）後，會暫停儲存檔案一小時。Pro（$19.99，一次購買，最多 3 台裝置）沒有每次下載的上限。"
+              "a": "可以。免費版每次下載最多儲存 10 個選取的檔案，若要繼續，請選取接下來的論文並再次點選「儲存所選檔案」。免費版在一小時內成功儲存 30 個檔案（批次儲存和網頁連結檔案合計）後，會暫停儲存檔案一小時。Pro（$19.99，一次購買，最多 3 台裝置）沒有每次下載的上限。"
             },
             {
               "q": "標題、ZIP 與 CSV 有什麼幫助？",
@@ -41247,7 +41247,7 @@
             },
             {
               "q": "La tabella compare solo dopo lo scorrimento o «Mostra altro». Cosa faccio?",
-              "a": "Apri «Se in una pagina manca del testo: impostazioni di contenuto e JavaScript», attiva «Premi “Mostra altro” per includere la continuazione» e ripeti la raccolta. Le tabelle disegnate come immagine o dentro un PDF non vengono esportate in CSV."
+              "a": "Apri «Se in una pagina manca del testo: impostazioni di contenuto e JavaScript», attiva «Premi ‘Mostra altro’ per includere la continuazione» e ripeti la raccolta. Le tabelle disegnate come immagine o dentro un PDF non vengono esportate in CSV."
             }
           ],
           "guide": {
@@ -41565,7 +41565,7 @@
           "steps": [
             "開啟允許儲存的來源，在擴充功能中選擇「將網頁合併為 HTML」。選擇含表格的頁面。",
             "收集前啟用「AI分析資料（附出處的Markdown）」，選擇「逐頁Markdown」或「完整套件」並啟用「同時將表格匯出為CSV/JSON」。",
-            "收集頁面後點擊「儲存AI分析ZIP」。將 CSV、JSON 表格檔案的欄名、儲存格、單位與註記和原表核對。",
+            "收集頁面後點選「儲存AI分析ZIP」。將 CSV、JSON 表格檔案的欄名、儲存格、單位與註記和原表核對。",
             "將 CSV 匯入 Excel，或手動將支援檔案交給外部 AI。檢查日期、識別編號與分析結果。"
           ],
           "faq": [
@@ -41587,7 +41587,7 @@
             },
             {
               "q": "需要登入的頁面怎麼辦？",
-              "a": "收集直接使用您瀏覽器的登入狀態，不收集憑證。頁面顯示「需要登入」時，請點擊「開啟網站進行登入」，在開啟的分頁中登入後點擊「繼續」。仍需登入的頁面不會被儲存，結果中會顯示剩餘頁面數。"
+              "a": "收集直接使用您瀏覽器的登入狀態，不收集憑證。頁面顯示「需要登入」時，請點選「開啟網站進行登入」，在開啟的分頁中登入後點選「繼續」。仍需登入的頁面不會被儲存，結果中會顯示剩餘頁面數。"
             },
             {
               "q": "表格要捲動或點選「顯示更多」後才出現，怎麼辦？",
@@ -42096,7 +42096,7 @@
             },
             {
               "q": "Perché nella pagina salvata manca del testo?",
-              "a": "Alcuni siti aggiungono testo solo dopo uno scorrimento o un clic. Apri «Se in una pagina manca del testo: impostazioni di contenuto e JavaScript», attiva «Premi “Mostra altro” per includere la continuazione» e ripeti la raccolta. Se è stata salvata un’altra parte della pagina, usa lì «Seleziona sullo schermo» per indicare il testo principale."
+              "a": "Alcuni siti aggiungono testo solo dopo uno scorrimento o un clic. Apri «Se in una pagina manca del testo: impostazioni di contenuto e JavaScript», attiva «Premi ‘Mostra altro’ per includere la continuazione» e ripeti la raccolta. Se è stata salvata un’altra parte della pagina, usa lì «Seleziona sullo schermo» per indicare il testo principale."
             }
           ],
           "guide": {
@@ -42224,16 +42224,16 @@
         },
         "pt_BR": {
           "title": "Salvar e comparar revisões de documentos | Grab All Files",
-          "h1": "Guarde antes e depois. Confira as mudanças.",
-          "desc": "Guarde os materiais de antes e depois, revise o relatório da coleta anterior e compare a redação com originais ou ferramentas externas.",
-          "lead": "Guarde cópias separadas para explicar qual texto você conferiu. O relatório da coleta anterior indica páginas afetadas. Depois leia os originais ou use ferramentas externas ou IA para comparar o conteúdo.",
+          "h1": "Salve antes e depois. Confira as mudanças.",
+          "desc": "Salve os materiais de antes e depois, revise o relatório da coleta anterior e compare a redação com originais ou ferramentas externas.",
+          "lead": "Salve cópias separadas para explicar qual texto você conferiu. O relatório da coleta anterior indica páginas afetadas. Depois leia os originais ou use ferramentas externas ou IA para comparar o conteúdo.",
           "best": [
             "Conferir procedimentos ou requisitos revisados com uma cópia salva.",
             "Manter revisão declarada e fonte para explicar atualizações."
           ],
           "steps": [
             "Abra a fonte permitida e escolha “Juntar páginas em HTML” na extensão. Escolha as páginas e anote a revisão declarada.",
-            "Salve um conjunto ‘antes’. Depois colete manualmente o mesmo site com escopo comparável e guarde ‘depois’ separadamente.",
+            "Salve um conjunto ‘antes’. Depois colete manualmente o mesmo site com escopo comparável e salve ‘depois’ separadamente.",
             "Após a nova coleta, clique em “Salvar relatório de mudanças vs. execução anterior”. Confira os itens adicionados, atualizados e removidos ou indisponíveis com os resultados.",
             "Leia os dois originais ou entregue arquivos aceitos manualmente a ferramenta externa ou IA. Confirme mudanças nos textos."
           ],
@@ -42290,7 +42290,7 @@
             "rows": [
               [
                 "HTML antes / depois",
-                "Guarde separado e leia o contexto."
+                "Salve separado e leia o contexto."
               ],
               [
                 "Relatório Markdown anterior",
@@ -42398,7 +42398,7 @@
           "steps": [
             "開啟允許儲存的來源，在擴充功能中選擇「將網頁合併為 HTML」。選擇頁面並自行記錄資料標明的版本。",
             "以「修訂前」等清楚名稱儲存。之後手動重新收集同一網站的可比較範圍，另存「修訂後」。",
-            "後一次收集完成後，點擊「儲存與上次收集的變更報告」。將新增、更新、移除或無法取得的項目和收集結果核對。",
+            "後一次收集完成後，點選「儲存與上次收集的變更報告」。將新增、更新、移除或無法取得的項目和收集結果核對。",
             "並排閱讀原文，或手動將支援檔案交給外部 AI、比較工具。判斷為變化的內容須在兩份原文中確認。"
           ],
           "faq": [
@@ -42420,11 +42420,11 @@
             },
             {
               "q": "需要登入的頁面怎麼辦？",
-              "a": "收集直接使用您瀏覽器的登入狀態，不收集憑證。頁面顯示「需要登入」時，請點擊「開啟網站進行登入」，在開啟的分頁中登入後點擊「繼續」。仍需登入的頁面不會被儲存，結果中會顯示剩餘頁面數。"
+              "a": "收集直接使用您瀏覽器的登入狀態，不收集憑證。頁面顯示「需要登入」時，請點選「開啟網站進行登入」，在開啟的分頁中登入後點選「繼續」。仍需登入的頁面不會被儲存，結果中會顯示剩餘頁面數。"
             },
             {
               "q": "為什麼儲存的頁面缺少部分文字？",
-              "a": "有些網站要捲動或點擊後才顯示內文。請開啟「頁面缺少文字時：內容和 JavaScript 設定」，開啟「點選『顯示更多』以包含後續內容」，然後重新收集。如果儲存的是頁面的其他部分，可在那裡用「在螢幕上選擇」指定內文範圍。"
+              "a": "有些網站要捲動或點選後才顯示內文。請開啟「頁面缺少文字時：內容和 JavaScript 設定」，開啟「點選『顯示更多』以包含後續內容」，然後重新收集。如果儲存的是頁面的其他部分，可在那裡用「在螢幕上選擇」指定內文範圍。"
             }
           ],
           "guide": {
@@ -43190,9 +43190,9 @@
           ],
           "steps": [
             "掃描列出 PDF 的頁面，依 PDF 篩選結果，並勾選要儲存的檔案。",
-            "檢查標題。點擊「取得所選PDF的標題」可從 PDF 本身讀取標題。雙擊標題、按 F2 或使用鉛筆按鈕（「編輯標題」）即可修改，「重設標題」可復原修改。",
+            "檢查標題。點選「取得所選PDF的標題」可從 PDF 本身讀取標題。雙擊標題、按 F2 或使用鉛筆按鈕（「編輯標題」）即可修改，「重設標題」可復原修改。",
             "開啟「詳細設定」，在「儲存名稱」中選擇「自動（可用時使用標題）」「標題」或「原始檔名」。若要分資料夾，請開啟「其他操作」，在「整理」中選擇「依類型」「依網域」或「不分資料夾」。",
-            "點擊「儲存所選檔案」或儲存為 ZIP（免費版每次下載最多 10 個）。檢查結果中的名稱、副檔名和資料夾，在 Firefox 中檔案會儲存到 Downloads/GrabAllFiles。"
+            "點選「儲存所選檔案」或儲存為 ZIP（免費版每次下載最多 10 個）。檢查結果中的名稱、副檔名和資料夾，在 Firefox 中檔案會儲存到 Downloads/GrabAllFiles。"
           ],
           "faq": [
             {
@@ -43209,7 +43209,7 @@
             },
             {
               "q": "大量 PDF 可以免費重新命名嗎？",
-              "a": "可以。「儲存名稱」、標題編輯和「整理」在免費版中皆可使用。免費版每次下載最多儲存 10 個選取的檔案，若要繼續，請選取接下來的檔案並再次點擊「儲存所選檔案」。Pro（$19.99，一次購買，最多 3 台裝置）沒有每次下載的上限。"
+              "a": "可以。「儲存名稱」、標題編輯和「整理」在免費版中皆可使用。免費版每次下載最多儲存 10 個選取的檔案，若要繼續，請選取接下來的檔案並再次點選「儲存所選檔案」。Pro（$19.99，一次購買，最多 3 台裝置）沒有每次下載的上限。"
             }
           ],
           "guide": {
@@ -43279,7 +43279,7 @@
             "Record sources and dates for research or an internal briefing."
           ],
           "steps": [
-            "A. The guidance page. Open the official page you may save and click “Combine pages into HTML”. Keep “Only the open page”, or choose “Also find the pages it links to” and pick one relevant topic. Free saves one page per run. Pro combines several selected pages into one HTML.",
+            "A. The guidance page. Open the official page you may save and click “Combine pages into HTML”. Keep “Current page and its continuation”, or choose “Also find the pages it links to” and pick one relevant topic. Free saves one page per run. Pro combines several selected pages into one HTML.",
             "Before collecting, turn on “AI analysis data (Markdown with sources)” if you want source-tracked files, choose the image and linked-document settings, then save the page as HTML.",
             "B. The attachments. Switch to “File downloader”, scan the same page, filter to PDF and Word and tick the forms and guidance you need. Free saves 10 files per download: select the next files and press “Save selected files” again, or save them as a ZIP to keep beside the HTML.",
             "C. The AI ZIP. After collecting, press “Save AI analysis ZIP”. Check source_url and captured_at, then record the stated revision and the date you checked in your own notes.",
@@ -43371,7 +43371,7 @@
             "調査や社内説明に使う出典と確認日を残す。"
           ],
           "steps": [
-            "A：案内ページ。保存が許可された公式ページを開き、「ページをHTMLにまとめる」を押します。「開いているページのみ」のままにするか、「リンク先のページも探す」を選んで必要なテーマを1つ選びます。無料プランは1回1ページ、Proは選んだ複数ページを1つのHTMLにまとめられます。",
+            "A：案内ページ。保存が許可された公式ページを開き、「ページをHTMLにまとめる」を押します。「現在のページと、その続き」のままにするか、「リンク先のページも探す」を選んで必要なテーマを1つ選びます。無料プランは1回1ページ、Proは選んだ複数ページを1つのHTMLにまとめられます。",
             "出典付きAI資料も使う場合は、収集前に「AI分析用データ（Markdown・出典付き）」を有効にし、画像・リンク文書の設定を選んでからページをHTMLで保存します。",
             "B：添付資料。「ファイル一括ダウンロード」に切り替えて同じページをスキャンし、PDFとWordで絞り込んで必要な様式・要領にチェックを入れます。無料プランは1回のダウンロードで10件まで。次のファイルを選んでもう一度「選んだファイルを保存」を押すか、ZIPにしてHTMLの隣に保存します。",
             "C：AI用ZIP。収集完了後に「AI分析用ZIPを保存」を押します。source_url・captured_atを確認し、記載された版と確認日は自分のメモに残します。",
@@ -43463,7 +43463,7 @@
             "Anotar fuentes y fechas para una investigación o informe interno."
           ],
           "steps": [
-            "A: la página de la guía. Abre la página oficial que puedas guardar y haz clic en «Combinar páginas en HTML». Deja «Solo la página abierta» o elige «Buscar también las páginas enlazadas» y quédate con un tema. El plan gratuito guarda una página por vez. Pro combina varias páginas seleccionadas en un HTML.",
+            "A: la página de la guía. Abre la página oficial que puedas guardar y haz clic en «Combinar páginas en HTML». Deja «Página actual y páginas siguientes» o elige «Buscar también las páginas enlazadas» y quédate con un tema. El plan gratuito guarda una página por vez. Pro combina varias páginas seleccionadas en un HTML.",
             "Antes de recopilar, activa «Datos para análisis con IA (Markdown con fuentes)» si quieres archivos con fuentes, elige los ajustes de imágenes y documentos enlazados y guarda la página en HTML.",
             "B: los adjuntos. Cambia a «Descargador de archivos», escanea la misma página, filtra por PDF y Word y marca los formularios y guías que necesitas. El plan gratuito guarda 10 archivos por descarga: selecciona los siguientes y vuelve a pulsar «Guardar seleccionados», o guárdalos en un ZIP junto al HTML.",
             "C: el ZIP para IA. Tras recopilar, pulsa «Guardar ZIP de análisis IA». Comprueba source_url y captured_at y anota tú la versión indicada y la fecha de comprobación.",
@@ -43555,7 +43555,7 @@
             "Noter les sources et dates pour une recherche ou une présentation interne."
           ],
           "steps": [
-            "A. La page du guide. Ouvrez la page officielle que vous pouvez enregistrer et cliquez sur « Regrouper les pages en HTML ». Gardez « Seulement la page ouverte » ou choisissez « Chercher aussi les pages liées » et retenez un seul sujet. La version gratuite enregistre une page par passage. Pro regroupe plusieurs pages choisies en un HTML.",
+            "A. La page du guide. Ouvrez la page officielle que vous pouvez enregistrer et cliquez sur « Regrouper les pages en HTML ». Gardez « Page actuelle et pages suivantes » ou choisissez « Chercher aussi les pages liées » et retenez un seul sujet. La version gratuite enregistre une page par passage. Pro regroupe plusieurs pages choisies en un HTML.",
             "Avant la collecte, activez « Données pour analyse par IA (Markdown avec sources) » si vous voulez des fichiers sourcés, réglez images et documents liés, puis enregistrez la page en HTML.",
             "B. Les pièces jointes. Passez au « Téléchargeur de fichiers », analysez la même page, filtrez sur PDF et Word et cochez les formulaires et notices utiles. La version gratuite enregistre 10 fichiers par téléchargement : sélectionnez les suivants et cliquez à nouveau sur « Enregistrer la sélection », ou réunissez-les dans un ZIP à côté du HTML.",
             "C. Le ZIP pour l’IA. Après la collecte, cliquez sur « Enregistrer le ZIP d’analyse IA ». Vérifiez source_url et captured_at, puis notez vous-même la révision indiquée et la date de vérification.",
@@ -43647,7 +43647,7 @@
             "Quellen und Prüfdaten für Recherche oder interne Information festhalten."
           ],
           "steps": [
-            "A – die Hinweisseite. Öffnen Sie die offizielle Seite, die Sie speichern dürfen, und klicken Sie auf „Seiten als HTML bündeln“. Belassen Sie „Nur die geöffnete Seite“ oder wählen Sie „Auch verlinkte Seiten suchen“ und ein passendes Thema. Kostenlos wird eine Seite pro Durchgang gespeichert. Pro bündelt mehrere ausgewählte Seiten in einem HTML.",
+            "A – die Hinweisseite. Öffnen Sie die offizielle Seite, die Sie speichern dürfen, und klicken Sie auf „Seiten als HTML bündeln“. Belassen Sie „Aktuelle Seite und ihre Folgeseiten“ oder wählen Sie „Auch verlinkte Seiten suchen“ und ein passendes Thema. Kostenlos wird eine Seite pro Durchgang gespeichert. Pro bündelt mehrere ausgewählte Seiten in einem HTML.",
             "Aktivieren Sie vor der Sammlung „KI-Analysedaten (Markdown mit Quellen)“, wenn Sie Dateien mit Quellenangaben möchten, wählen Sie die Einstellungen für Bilder und verlinkte Dokumente und speichern Sie die Seite als HTML.",
             "B – die Anlagen. Wechseln Sie zum „Datei-Downloader“, scannen Sie dieselbe Seite, filtern Sie auf PDF und Word und haken Sie die benötigten Formulare und Hinweise an. Kostenlos sind es 10 Dateien pro Download: Wählen Sie die nächsten aus und klicken Sie erneut auf „Ausgewählte speichern“, oder speichern Sie sie als ZIP neben dem HTML.",
             "C – das KI-ZIP. Klicken Sie nach der Sammlung auf „KI-Analyse-ZIP speichern“. Prüfen Sie source_url und captured_at und notieren Sie die angegebene Revision und Ihr Prüfdatum selbst.",
@@ -43739,7 +43739,7 @@
             "Annotare fonti e date per ricerche o comunicazioni interne."
           ],
           "steps": [
-            "A. La pagina della guida. Apri la pagina ufficiale che puoi salvare e fai clic su «Unisci pagine in HTML». Lascia «Solo la pagina aperta» oppure scegli «Cerca anche le pagine collegate» e tieni un solo argomento. La versione gratuita salva una pagina per volta. Pro unisce più pagine scelte in un unico HTML.",
+            "A. La pagina della guida. Apri la pagina ufficiale che puoi salvare e fai clic su «Unisci pagine in HTML». Lascia «Pagina attuale e pagine successive» oppure scegli «Cerca anche le pagine collegate» e tieni un solo argomento. La versione gratuita salva una pagina per volta. Pro unisce più pagine scelte in un unico HTML.",
             "Prima della raccolta attiva «Dati per analisi con IA (Markdown con fonti)» se vuoi file con le fonti, scegli le impostazioni per immagini e documenti collegati e salva la pagina in HTML.",
             "B. Gli allegati. Passa a «Downloader di file», scansiona la stessa pagina, filtra per PDF e Word e seleziona i moduli e le guide che ti servono. La versione gratuita salva 10 file per download: seleziona i successivi e fai di nuovo clic su «Salva i selezionati», oppure raccoglili in uno ZIP accanto all’HTML.",
             "C. Lo ZIP per l’IA. Dopo la raccolta fai clic su «Salva ZIP di analisi IA». Controlla source_url e captured_at e annota tu la revisione indicata e la data del controllo.",
@@ -43831,7 +43831,7 @@
             "조사나 내부 설명에 쓸 출처와 확인일 기록하기."
           ],
           "steps": [
-            "A: 안내 페이지. 저장이 허용된 공식 페이지를 열고 “페이지를 HTML로 합치기”를 누릅니다. “열려 있는 페이지만”을 그대로 두거나 “링크된 페이지도 찾기”를 골라 필요한 주제 하나를 선택합니다. 무료 플랜은 한 번에 1페이지, Pro는 선택한 여러 페이지를 하나의 HTML로 합칩니다.",
+            "A: 안내 페이지. 저장이 허용된 공식 페이지를 열고 “페이지를 HTML로 합치기”를 누릅니다. “현재 페이지와 이어지는 페이지”를 그대로 두거나 “링크된 페이지도 찾기”를 골라 필요한 주제 하나를 선택합니다. 무료 플랜은 한 번에 1페이지, Pro는 선택한 여러 페이지를 하나의 HTML로 합칩니다.",
             "출처가 있는 AI 파일도 쓰려면 수집 전에 “AI 분석용 데이터(출처 포함 Markdown)”를 켜고, 이미지·연결 문서 설정을 고른 뒤 페이지를 HTML로 저장합니다.",
             "B: 첨부 자료. “파일 일괄 다운로드”로 전환해 같은 페이지를 스캔하고, PDF와 Word로 필터링해 필요한 양식·안내 자료를 체크합니다. 무료 플랜은 다운로드당 10개까지이므로 다음 파일을 선택해 “선택한 파일 저장”을 다시 누르거나 ZIP으로 묶어 HTML 옆에 둡니다.",
             "C: AI용 ZIP. 수집이 끝나면 “AI 분석용 ZIP 저장”을 누릅니다. source_url·captured_at을 확인하고, 표기된 버전과 확인일은 직접 기록합니다.",
@@ -43913,17 +43913,17 @@
         },
         "pt_BR": {
           "title": "Reunir documentos do governo e orientações públicas | Grab All Files",
-          "desc": "Guarde em HTML a página de um serviço público e os anexos PDF ou Word como arquivos, com as fontes. Grátis: 1 página por vez, 10 por download.",
+          "desc": "Salve em HTML a página de um serviço público e os anexos PDF ou Word como arquivos, com as fontes. Grátis: 1 página por vez, 10 por download.",
           "eyebrow": "Documentos e orientações do governo",
-          "h1": "Guarde orientações públicas com seus documentos.",
+          "h1": "Salve orientações públicas com seus documentos.",
           "lead": "Coloque a apresentação de um programa, as instruções e os anexos relevantes na mesma pasta. Leia páginas escolhidas em HTML e mantenha os documentos originais ao lado para voltar à fonte sem pesquisar tudo novamente.",
           "best": [
             "Preparar referências sobre um programa ou serviço público.",
-            "Guardar uma orientação com PDF e formulários Word vinculados.",
+            "Salvar uma orientação com PDF e formulários Word vinculados.",
             "Registrar fontes e datas para pesquisa ou apresentação interna."
           ],
           "steps": [
-            "A: a página de orientação. Abra a página oficial que você pode salvar e clique em “Juntar páginas em HTML”. Mantenha “Somente a página aberta” ou escolha “Procurar também as páginas vinculadas” e fique com um tema. A versão gratuita salva uma página por vez. O Pro junta várias páginas escolhidas em um HTML.",
+            "A: a página de orientação. Abra a página oficial que você pode salvar e clique em “Juntar páginas em HTML”. Mantenha “Página atual e páginas seguintes” ou escolha “Procurar também as páginas vinculadas” e fique com um tema. A versão gratuita salva uma página por vez. O Pro junta várias páginas escolhidas em um HTML.",
             "Antes da coleta, ative “Dados para análise com IA (Markdown com fontes)” se quiser arquivos com fontes, escolha as opções de imagens e documentos vinculados e salve a página em HTML.",
             "B: os anexos. Mude para “Baixador de arquivos”, escaneie a mesma página, filtre por PDF e Word e marque os formulários e orientações necessários. A versão gratuita salva 10 arquivos por download: selecione os próximos e clique em “Salvar selecionados” de novo, ou reúna-os em um ZIP ao lado do HTML.",
             "C: o ZIP para IA. Depois da coleta, clique em “Salvar ZIP de análise IA”. Confira source_url e captured_at e anote você mesmo a revisão indicada e a data da conferência.",
@@ -43936,7 +43936,7 @@
             },
             {
               "q": "O texto de PDF ou Word entra no HTML?",
-              "a": "Guarde os originais separadamente. O texto não se integra ao HTML de leitura. Texto extraído com sucesso de documentos compatíveis pode entrar na saída para IA. Confira lacunas e falhas."
+              "a": "Salve os originais separadamente. O texto não se integra ao HTML de leitura. Texto extraído com sucesso de documentos compatíveis pode entrar na saída para IA. Confira lacunas e falhas."
             },
             {
               "q": "O conjunto salvo está completo e atualizado?",
@@ -43960,7 +43960,7 @@
               ],
               [
                 "Documentos originais",
-                "Guarde PDF e Word em outra pasta ou ZIP, mantendo nomes originais úteis."
+                "Salve PDF e Word em outra pasta ou ZIP, mantendo nomes originais úteis."
               ]
             ],
             "examplesTitle": "Um exemplo genérico",
@@ -43994,7 +43994,7 @@
               ],
               [
                 "Lista de páginas / CSV dos arquivos",
-                "Guarde URL, título, status e motivo de falha das páginas coletadas. Use o CSV de informações do baixador de arquivos para organizar anexos."
+                "Registre URL, título, status e motivo de falha das páginas coletadas. Use o CSV de informações do baixador de arquivos para organizar anexos."
               ],
               [
                 "Suas notas",
@@ -44015,7 +44015,7 @@
             "为研究或内部说明记录来源和核对日期。"
           ],
           "steps": [
-            "A：说明页面。打开允许保存的官方页面，点击“将网页合并为 HTML”。保持“仅当前打开的页面”，或选择“同时查找链接到的页面”并只选一个相关主题。免费版每次保存 1 个页面。Pro 可把选中的多个页面合并为一个 HTML。",
+            "A：说明页面。打开允许保存的官方页面，点击“将网页合并为 HTML”。保持“当前页和后续页面”，或选择“同时查找链接到的页面”并只选一个相关主题。免费版每次保存 1 个页面。Pro 可把选中的多个页面合并为一个 HTML。",
             "需要带来源的 AI 文件时，请在收集前启用“AI分析数据（带出处的Markdown）”，选择图片和链接文档设置，然后将页面保存为 HTML。",
             "B：附件。切换到“文件批量下载”，扫描同一页面，按 PDF 和 Word 筛选并勾选需要的表格与指南。免费版每次下载最多 10 个：选择接下来的文件再次点击“保存所选文件”，或打包为 ZIP 与 HTML 放在一起。",
             "C：AI 用 ZIP。收集完成后点击“保存AI分析ZIP”。核对 source_url 和 captured_at，标示的版本和确认日期请自行记录。",
@@ -44107,10 +44107,10 @@
             "為研究或內部說明記錄來源和核對日期。"
           ],
           "steps": [
-            "A：說明頁面。開啟允許儲存的官方頁面，點擊「將網頁合併為 HTML」。保持「僅目前開啟的頁面」，或選擇「同時尋找連結到的頁面」並只選一個相關主題。免費版每次儲存 1 個頁面。Pro 可把選取的多個頁面合併為一個 HTML。",
+            "A：說明頁面。開啟允許儲存的官方頁面，點選「將網頁合併為 HTML」。保持「目前頁面與後續頁面」，或選擇「同時尋找連結到的頁面」並只選一個相關主題。免費版每次儲存 1 個頁面。Pro 可把選取的多個頁面合併為一個 HTML。",
             "需要附來源的 AI 檔案時，請在收集前啟用「AI分析資料（附出處的Markdown）」，選擇圖片和連結文件設定，然後將頁面儲存為 HTML。",
-            "B：附件。切換到「檔案批次下載」，掃描同一頁面，依 PDF 和 Word 篩選並勾選需要的表單與說明。免費版每次下載最多 10 個：選取接下來的檔案再次點擊「儲存所選檔案」，或打包為 ZIP 與 HTML 放在一起。",
-            "C：AI 用 ZIP。收集完成後點擊「儲存AI分析ZIP」。核對 source_url 和 captured_at，標示的版本和確認日期請自行記錄。",
+            "B：附件。切換到「檔案批次下載」，掃描同一頁面，依 PDF 和 Word 篩選並勾選需要的表單與說明。免費版每次下載最多 10 個：選取接下來的檔案再次點選「儲存所選檔案」，或打包為 ZIP 與 HTML 放在一起。",
+            "C：AI 用 ZIP。收集完成後點選「儲存AI分析ZIP」。核對 source_url 和 captured_at，標示的版本和確認日期請自行記錄。",
             "依主題與日期命名資料夾，整理概覽、指南與表格。日後使用前回到官方來源，檢查文件和日期是否更新。"
           ],
           "faq": [
@@ -44124,7 +44124,7 @@
             },
             {
               "q": "儲存後能確定資料完整且最新嗎？",
-              "a": "請將結果與所需官方資料清單核對。自行記錄標示版本，取得時間不等於文件版本。使用期限或條件前仍需查看最新來源。"
+              "a": "請將結果與所需官方資料清單核對。自行記錄標示版本，取得時間不等於文件版本。使用期限或條件前仍需確認最新來源。"
             },
             {
               "q": "如何在內部說明使用來源清單？",
@@ -44313,7 +44313,7 @@
             "収集前に「AI分析用データ（Markdown・出典付き）」を有効にします。読み物なら「1つのMarkdown」、出典別ノートなら「ページ別Markdown」、構造化データも使うなら「フルパッケージ」を選びます。",
             "収集結果を確認し、見出し・リンク・重要な本文を元ページと照合します。失敗した項目も確認。目次や本文検索で読むならHTMLも保存します。",
             "「AI分析用ZIPを保存」を使い、ZIPを展開して対応するエディターでMarkdownを開きます。source_url・captured_atを残し、自分のテーマ名や確認日をメモに加えます。",
-            "ノートで使うファイルは、対応する方法で自分でコピー・取り込みます。外部AIへは必要なファイルと「AIへの依頼文をコピー」で用意した依頼文・質問を渡し、回答を原文と最新の出典で確認します。"
+            "ノートで使うファイルは、対応する方法で自分でコピー・取り込みます。外部AIへは必要なファイルと「AIへの依頼文をコピー」で用意したプロンプト・質問を渡し、回答を原文と最新の出典で確認します。"
           ],
           "faq": [
             {
@@ -44388,7 +44388,7 @@
               ],
               [
                 "フルパッケージ",
-                "corpus.md・chunks.jsonl・manifest.json・依頼文・閲覧用HTMLをZIPにまとめ、構造化データも再利用します。フルパッケージでは閲覧用HTMLを同梱します。伏字モードではHTMLを同梱しません。"
+                "corpus.md・chunks.jsonl・manifest.json・プロンプト・閲覧用HTMLをZIPにまとめ、構造化データも再利用します。フルパッケージでは閲覧用HTMLを同梱します。伏字モードではHTMLを同梱しません。"
               ],
               [
                 "HTML／原本文書",
@@ -44638,7 +44638,7 @@
             },
             {
               "q": "Kann ich das kostenlos nutzen?",
-              "a": "Ja. Die kostenlose Version speichert pro Durchgang eine gewählte Seite. Für die Bilder dieser Seite gilt kein Tariflimit, und direkt verlinkte Dateien werden auf der Ergebnisseite mit „Nächste 10 Dateien speichern“ in Zehnergruppen gespeichert. Pro (19,99 $, einmalig, bis zu 3 Geräte) bündelt mehrere ausgewählte Seiten in einem HTML."
+              "a": "Ja. Die kostenlose Version speichert pro Durchgang eine gewählte Seite. Für die Bilder dieser Seite gilt kein Mengenlimit, und direkt verlinkte Dateien werden auf der Ergebnisseite mit „Nächste 10 Dateien speichern“ in Zehnergruppen gespeichert. Pro (19,99 $, einmalig, bis zu 3 Geräte) bündelt mehrere ausgewählte Seiten in einem HTML."
             },
             {
               "q": "Was passiert, wenn eine Seite eine Anmeldung verlangt?",
@@ -44746,7 +44746,7 @@
             },
             {
               "q": "Perché nella pagina salvata manca del testo?",
-              "a": "Alcuni siti aggiungono testo solo dopo uno scorrimento o un clic. Apri «Se in una pagina manca del testo: impostazioni di contenuto e JavaScript», attiva «Premi “Mostra altro” per includere la continuazione» e ripeti la raccolta. Se è stata salvata un’altra parte della pagina, usa lì «Seleziona sullo schermo» per indicare il testo principale."
+              "a": "Alcuni siti aggiungono testo solo dopo uno scorrimento o un clic. Apri «Se in una pagina manca del testo: impostazioni di contenuto e JavaScript», attiva «Premi ‘Mostra altro’ per includere la continuazione» e ripeti la raccolta. Se è stata salvata un’altra parte della pagina, usa lì «Seleziona sullo schermo» per indicare il testo principale."
             }
           ],
           "guide": {
@@ -44813,7 +44813,7 @@
             "수집 전에 “AI 분석용 데이터(출처 포함 Markdown)”를 활성화합니다. 읽기용은 “하나의 Markdown”, 개별 노트는 “페이지별 Markdown”, 구조화 자료도 쓸 때는 “전체 패키지”를 선택합니다.",
             "결과 화면에서 제목, 링크, 중요한 본문을 원본 페이지와 견주어 보고 실패 항목도 살펴보세요. 목차와 본문 검색을 쓰려면 HTML도 저장합니다.",
             "“AI 분석용 ZIP 저장”을 사용해 ZIP을 풀고 지원 편집기에서 Markdown을 엽니다. source_url·captured_at을 남기고 주제 이름과 확인일을 메모에 추가합니다.",
-            "노트 도구에 지원 파일을 직접 복사·가져옵니다. 외부 AI에는 필요한 파일과 “AI 요청문 복사”로 준비한 요청문·질문을 수동으로 전달하고 답변을 본문과 최신 출처로 확인합니다."
+            "노트 도구에 지원 파일을 직접 복사·가져옵니다. 외부 AI에는 필요한 파일과 “AI 프롬프트 복사”로 준비한 프롬프트·질문을 수동으로 전달하고 답변을 본문과 최신 출처로 확인합니다."
           ],
           "faq": [
             {
@@ -44888,7 +44888,7 @@
               ],
               [
                 "전체 패키지",
-                "corpus.md·chunks.jsonl·manifest.json·요청문·HTML을 ZIP에 담아 구조화 자료도 재사용합니다. 전체 패키지에는 열람용 HTML이 포함됩니다. 마스킹 모드에서는 HTML을 포함하지 않습니다."
+                "corpus.md·chunks.jsonl·manifest.json·프롬프트·HTML을 ZIP에 담아 구조화 자료도 재사용합니다. 전체 패키지에는 열람용 HTML이 포함됩니다. 마스킹 모드에서는 HTML을 포함하지 않습니다."
               ],
               [
                 "HTML / 원본 문서",
@@ -44902,7 +44902,7 @@
           "desc": "Exporte texto web em um Markdown, notas por página ou pacote completo. Preserve fontes para pesquisa, escrita e reutilização manual em notas ou IA externa.",
           "eyebrow": "Fontes web em Markdown",
           "h1": "Transforme fontes web em notas reutilizáveis.",
-          "lead": "Guarde títulos, texto, listas, tabelas HTML compatíveis e links comuns em Markdown, com fontes e datas de captura. Escolha um arquivo de leitura ou notas separadas para pesquisa, escrita ou sua ferramenta preferida.",
+          "lead": "Salve títulos, texto, listas, tabelas HTML compatíveis e links comuns em Markdown, com fontes e datas de captura. Escolha um arquivo de leitura ou notas separadas para pesquisa, escrita ou sua ferramenta preferida.",
           "best": [
             "Criar notas de pesquisa com fontes de artigos relacionados.",
             "Manter o texto de referência ao lado de rascunhos ou notas.",
@@ -44930,7 +44930,7 @@
             },
             {
               "q": "O que acontece com PDF ou Word vinculados?",
-              "a": "Texto extraído com sucesso de documentos selecionados compatíveis pode entrar na saída para IA. Guarde os originais necessários à parte e confira texto faltante ou ilegível. Os PDFs com camada de texto podem ser lidos diretamente. Para imagens e PDFs digitalizados, o Pro oferece OCR no dispositivo em japonês e inglês. O texto não se integra ao HTML de leitura."
+              "a": "Texto extraído com sucesso de documentos selecionados compatíveis pode entrar na saída para IA. Salve os originais necessários à parte e confira texto faltante ou ilegível. Os PDFs com camada de texto podem ser lidos diretamente. Para imagens e PDFs digitalizados, o Pro oferece OCR no dispositivo em japonês e inglês. O texto não se integra ao HTML de leitura."
             },
             {
               "q": "Exportar envia o material para IA?",
@@ -44992,7 +44992,7 @@
               ],
               [
                 "HTML / originais",
-                "Guarde a referência legível e anexos originais junto do Markdown."
+                "Salve a referência legível e anexos originais junto do Markdown."
               ]
             ]
           }
@@ -45142,11 +45142,11 @@
             },
             {
               "q": "需要登入的頁面怎麼辦？",
-              "a": "收集直接使用您瀏覽器的登入狀態，不收集憑證。頁面顯示「需要登入」時，請點擊「開啟網站進行登入」，在開啟的分頁中登入後點擊「繼續」。仍需登入的頁面不會被儲存，結果中會顯示剩餘頁面數。"
+              "a": "收集直接使用您瀏覽器的登入狀態，不收集憑證。頁面顯示「需要登入」時，請點選「開啟網站進行登入」，在開啟的分頁中登入後點選「繼續」。仍需登入的頁面不會被儲存，結果中會顯示剩餘頁面數。"
             },
             {
               "q": "為什麼儲存的頁面缺少部分文字？",
-              "a": "有些網站要捲動或點擊後才顯示內文。請開啟「頁面缺少文字時：內容和 JavaScript 設定」，開啟「點選『顯示更多』以包含後續內容」，然後重新收集。如果儲存的是頁面的其他部分，可在那裡用「在螢幕上選擇」指定內文範圍。"
+              "a": "有些網站要捲動或點選後才顯示內文。請開啟「頁面缺少文字時：內容和 JavaScript 設定」，開啟「點選『顯示更多』以包含後續內容」，然後重新收集。如果儲存的是頁面的其他部分，可在那裡用「在螢幕上選擇」指定內文範圍。"
             }
           ],
           "guide": {
@@ -45351,7 +45351,7 @@
             },
             {
               "q": "AIへ手順や条件の抽出を依頼できますか？",
-              "a": "収集前にAI向け出力を有効にし、収集後にAI ZIPを保存して依頼文をコピーします。使う資料を選び、必要ならZIPを展開して対応ファイルを外部AIへ自分で渡します。回答は提供した原文と照合してください。"
+              "a": "収集前にAI向け出力を有効にし、収集後にAI ZIPを保存してプロンプトをコピーします。使う資料を選び、必要ならZIPを展開して対応ファイルを外部AIへ自分で渡します。回答は提供した原文と照合してください。"
             },
             {
               "q": "ログインが必要なページはどうなりますか？",
@@ -45787,7 +45787,7 @@
             },
             {
               "q": "Perché nella pagina salvata manca del testo?",
-              "a": "Alcuni siti aggiungono testo solo dopo uno scorrimento o un clic. Apri «Se in una pagina manca del testo: impostazioni di contenuto e JavaScript», attiva «Premi “Mostra altro” per includere la continuazione» e ripeti la raccolta. Se è stata salvata un’altra parte della pagina, usa lì «Seleziona sullo schermo» per indicare il testo principale."
+              "a": "Alcuni siti aggiungono testo solo dopo uno scorrimento o un clic. Apri «Se in una pagina manca del testo: impostazioni di contenuto e JavaScript», attiva «Premi ‘Mostra altro’ per includere la continuazione» e ripeti la raccolta. Se è stata salvata un’altra parte della pagina, usa lì «Seleziona sullo schermo» per indicare il testo principale."
             },
             {
               "q": "Posso selezionare e copiare il testo dell’HTML salvato?",
@@ -45886,7 +45886,7 @@
             },
             {
               "q": "AI에 절차나 조건 추출을 요청할 수 있나요?",
-              "a": "수집 전에 AI 출력을 켜고 수집 후 AI ZIP을 저장해 요청문을 복사합니다. 필요한 파일을 골라(필요하면 압축을 풀고) 외부 AI에 직접 전달합니다. 답변이 제공한 원문과 맞는지 견주어 보세요."
+              "a": "수집 전에 AI 출력을 켜고 수집 후 AI ZIP을 저장해 프롬프트를 복사합니다. 필요한 파일을 골라(필요하면 압축을 풀고) 외부 AI에 직접 전달합니다. 답변이 제공한 원문과 맞는지 견주어 보세요."
             },
             {
               "q": "로그인이 필요한 페이지는 어떻게 되나요?",
@@ -45958,10 +45958,10 @@
         },
         "pt_BR": {
           "title": "Salvar manuais e páginas de conhecimento juntos | Grab All Files",
-          "desc": "Guarde manuais on-line e artigos permitidos como referência legível, com capítulos HTML, PDFs incorporados e fontes reunidos.",
+          "desc": "Salve manuais on-line e artigos permitidos como referência legível, com capítulos HTML, PDFs incorporados e fontes reunidos.",
           "eyebrow": "Salvar manuais e conhecimento",
           "h1": "Reúna manuais e artigos em uma referência fácil de consultar.",
-          "lead": "Leia capítulos úteis juntos, encontre procedimentos com sumário e busca e guarde os PDFs com suas explicações. Use materiais que você pode visualizar e salvar. A versão gratuita salva uma página escolhida. O Pro reúne várias.",
+          "lead": "Leia capítulos úteis juntos, encontre procedimentos com sumário e busca e salve os PDFs com suas explicações. Use materiais que você pode visualizar e salvar. A versão gratuita salva uma página escolhida. O Pro reúne várias.",
           "best": [
             "Consultar procedimentos de solicitação, documentos necessários e instruções operacionais juntos.",
             "Organizar a página explicativa e o PDF original como materiais relacionados.",
@@ -45980,7 +45980,7 @@
               "a": "Compare candidatas com o menu e acrescente URLs úteis quando apropriado. Depois de salvar, confronte títulos e resultados com as fontes para conferir o que obteve sem presumir que tudo foi encontrado."
             },
             {
-              "q": "Como guardo PDF incorporado e explicação?",
+              "q": "Como salvo o PDF incorporado e a explicação?",
               "a": "Confira URL ou link do PDF na ferramenta de arquivos e salve o PDF acessível separadamente. Colete a explicação em HTML e gerencie ambos juntos. O texto PDF não é integrado ao HTML."
             },
             {
@@ -46027,7 +46027,7 @@
                   "PDF original",
                   "Notas"
                 ],
-                "Confira se a URL ou o link do PDF pode ser obtido. Salve o PDF na ferramenta de arquivos e guarde-o com o HTML explicativo."
+                "Confira se a URL ou o link do PDF pode ser obtido. Salve o PDF na ferramenta de arquivos e mantenha-o com o HTML explicativo."
               ],
               [
                 "Artigos em menus hierárquicos",
@@ -46051,7 +46051,7 @@
               ],
               [
                 "PDFs originais",
-                "Guarde-os como arquivos separados com o HTML. Links de documentos não integram o texto PDF ao corpo HTML."
+                "Salve-os como arquivos separados com o HTML. Links de documentos não integram o texto PDF ao corpo HTML."
               ],
               [
                 "Notas de referência",
@@ -46172,17 +46172,17 @@
         },
         "zh_TW": {
           "title": "集中儲存業務手冊與知識頁面 | Grab All Files",
-          "desc": "將允許查看與儲存的業務手冊及知識文章整理為易讀資料集。依章節HTML、內嵌PDF與階層選單文章選擇儲存方式，並準備向外部AI提問。",
+          "desc": "將允許檢視與儲存的業務手冊及知識文章整理為易讀資料集。依章節HTML、內嵌PDF與階層選單文章選擇儲存方式，並準備向外部AI提問。",
           "eyebrow": "儲存業務手冊與知識文章",
           "h1": "將業務手冊與知識文章整理為便於查閱的資料集。",
-          "lead": "把需要的章節與文章一起閱讀，透過目錄與內文搜尋找到操作步驟，並將 PDF 原件與說明頁面一起管理。使用允許查看與儲存的資料。免費版儲存所選 1 頁，Pro 可合併多個頁面內文。",
+          "lead": "把需要的章節與文章一起閱讀，透過目錄與內文搜尋找到操作步驟，並將 PDF 原件與說明頁面一起管理。使用允許檢視與儲存的資料。免費版儲存所選 1 頁，Pro 可合併多個頁面內文。",
           "best": [
             "一起查閱申請步驟、所需文件說明與操作手冊。",
             "將說明頁面與 PDF 原件整理為相關資料。",
             "選擇原文資料，為向外部 AI 擷取步驟或條件作準備。"
           ],
           "steps": [
-            "在平常瀏覽器登入狀態下開啟允許查看與儲存的起始頁面。接著開啟擴充功能中的「將網頁合併為 HTML」。",
+            "在平常瀏覽器登入狀態下開啟允許檢視與儲存的起始頁面。接著開啟擴充功能中的「將網頁合併為 HTML」。",
             "對照原始選單檢查候選清單，選擇所需章節或文章。Pro 可移除多餘候選並調整順序。",
             "選擇圖片與連結文件設定，收集並儲存 HTML。內嵌 PDF 請在檔案下載工具中確認可存取的 PDF URL 或下載連結，再單獨儲存 PDF 原件。",
             "開啟 HTML 使用目錄與搜尋閱讀。將儲存的標題及結果與原文核對，檢查缺少或取得失敗的資料。",
@@ -46211,11 +46211,11 @@
             },
             {
               "q": "需要登入的頁面怎麼辦？",
-              "a": "收集直接使用您瀏覽器的登入狀態，不收集憑證。頁面顯示「需要登入」時，請點擊「開啟網站進行登入」，在開啟的分頁中登入後點擊「繼續」。仍需登入的頁面不會被儲存，結果中會顯示剩餘頁面數。"
+              "a": "收集直接使用您瀏覽器的登入狀態，不收集憑證。頁面顯示「需要登入」時，請點選「開啟網站進行登入」，在開啟的分頁中登入後點選「繼續」。仍需登入的頁面不會被儲存，結果中會顯示剩餘頁面數。"
             },
             {
               "q": "為什麼儲存的頁面缺少部分文字？",
-              "a": "有些網站要捲動或點擊後才顯示內文。請開啟「頁面缺少文字時：內容和 JavaScript 設定」，開啟「點選『顯示更多』以包含後續內容」，然後重新收集。如果儲存的是頁面的其他部分，可在那裡用「在螢幕上選擇」指定內文範圍。"
+              "a": "有些網站要捲動或點選後才顯示內文。請開啟「頁面缺少文字時：內容和 JavaScript 設定」，開啟「點選『顯示更多』以包含後續內容」，然後重新收集。如果儲存的是頁面的其他部分，可在那裡用「在螢幕上選擇」指定內文範圍。"
             },
             {
               "q": "儲存的 HTML 中的文字可以選取和複製嗎？",
@@ -46402,7 +46402,7 @@
           "faq": [
             {
               "q": "拡張機能がAI分析やAIへの送信も行いますか？",
-              "a": "行いません。収集と出力は端末内で処理します。AI ZIPを保存して依頼文をコピーし、外部AIへ渡すファイルをご自身で選びます。AI側の対応形式とプライバシー設定もご確認ください。"
+              "a": "行いません。収集と出力は端末内で処理します。AI ZIPを保存してプロンプトをコピーし、外部AIへ渡すファイルをご自身で選びます。AI側の対応形式とプライバシー設定もご確認ください。"
             },
             {
               "q": "どのページや文書を資料にできますか？",
@@ -46438,7 +46438,7 @@
               ],
               [
                 "外部AIで分析する",
-                "出典付きの資料と依頼文を使い、外部AIへ要約・比較・条件抽出を依頼できます。使う資料を選び、質問を変えて同じ資料を何度でも使えます。"
+                "出典付きの資料とプロンプトを使い、外部AIへ要約・比較・条件抽出を依頼できます。使う資料を選び、質問を変えて同じ資料を何度でも使えます。"
               ]
             ],
             "examplesTitle": "資料の範囲を決めて、具体的に質問する",
@@ -46806,7 +46806,7 @@
             },
             {
               "q": "Perché nella pagina salvata manca del testo?",
-              "a": "Alcuni siti aggiungono testo solo dopo uno scorrimento o un clic. Apri «Se in una pagina manca del testo: impostazioni di contenuto e JavaScript», attiva «Premi “Mostra altro” per includere la continuazione» e ripeti la raccolta. Se è stata salvata un’altra parte della pagina, usa lì «Seleziona sullo schermo» per indicare il testo principale."
+              "a": "Alcuni siti aggiungono testo solo dopo uno scorrimento o un clic. Apri «Se in una pagina manca del testo: impostazioni di contenuto e JavaScript», attiva «Premi ‘Mostra altro’ per includere la continuazione» e ripeti la raccolta. Se è stata salvata un’altra parte della pagina, usa lì «Seleziona sullo schermo» per indicare il testo principale."
             }
           ],
           "guide": {
@@ -46825,7 +46825,7 @@
             "examples": [
               [
                 "Condizioni assicurative",
-                "Confronta requisiti, esclusioni ed eccezioni dichiarati. Cita la URL fonte e indica gli elementi mancanti come «non specificati nel materiale fornito»."
+                "Confronta requisiti, esclusioni ed eccezioni dichiarati. Cita l’URL di origine e indica gli elementi mancanti come «non specificati nel materiale fornito»."
               ],
               [
                 "Manuali",
@@ -46871,13 +46871,13 @@
           "steps": [
             "접근이 허용된 시작 페이지에서 페이지 HTML 결합을 실행합니다. 후보를 검토하고 필요한 자료만 선택합니다.",
             "이미지와 링크 문서 설정을 선택합니다. AI 출력이 필요하면 수집 전에 “AI 분석용 데이터(출처 포함 Markdown)”를 활성화합니다. HTML을 저장하고 목차와 본문 검색으로 읽습니다.",
-            "수집 완료 후 “AI 분석용 ZIP 저장”과 “AI 요청문 복사”를 사용하고 내용을 확인합니다. AI 서비스가 개별 파일을 요구하면 ZIP을 풉니다.",
+            "수집 완료 후 “AI 분석용 ZIP 저장”과 “AI 프롬프트 복사”를 사용하고 내용을 확인합니다. AI 서비스가 개별 파일을 요구하면 ZIP을 풉니다.",
             "외부 AI에는 지원 파일과 질문을 직접 전달합니다. 받은 답변은 원문, 출처, 수집 시점과 맞는지 따져 봅니다."
           ],
           "faq": [
             {
               "q": "확장 프로그램이 AI 분석이나 AI 전송도 하나요?",
-              "a": "아니요. 수집과 출력은 기기에서 처리합니다. AI ZIP을 저장하고 요청문을 복사해 외부 AI에 전달할 파일을 직접 선택합니다. AI의 지원 형식과 개인정보 설정을 확인하세요."
+              "a": "아니요. 수집과 출력은 기기에서 처리합니다. AI ZIP을 저장하고 프롬프트를 복사해 외부 AI에 전달할 파일을 직접 선택합니다. AI의 지원 형식과 개인정보 설정을 확인하세요."
             },
             {
               "q": "어떤 페이지와 문서를 사용할 수 있나요?",
@@ -46885,7 +46885,7 @@
             },
             {
               "q": "무료 플랜으로도 시도할 수 있나요?",
-              "a": "무료 플랜은 후보를 찾고 선택한 정확히 1페이지를 HTML로 저장합니다. Pro는 여러 페이지 본문을 선택하고 결합합니다. 인증·권한·안전 제한은 계속 적용됩니다."
+              "a": "무료 플랜은 후보를 찾고 선택한 1페이지만 HTML로 저장합니다. Pro는 여러 페이지 본문을 선택하고 결합합니다. 인증·권한·안전 제한은 계속 적용됩니다."
             },
             {
               "q": "AI에 전달할 파일의 형식과 크기는 어떻게 선택하나요?",
@@ -46913,7 +46913,7 @@
               ],
               [
                 "외부 AI로 분석하기",
-                "출처가 있는 자료와 요청문으로 외부 AI에 요약·비교·조건 추출을 요청할 수 있습니다. 필요한 파일을 선택하고 질문을 바꾸어 같은 자료를 활용하세요."
+                "출처가 있는 자료와 프롬프트로 외부 AI에 요약·비교·조건 추출을 요청할 수 있습니다. 필요한 파일을 선택하고 질문을 바꾸어 같은 자료를 활용하세요."
               ]
             ],
             "examplesTitle": "자료의 범위를 정하고 구체적으로 질문하기",
@@ -47182,11 +47182,11 @@
             },
             {
               "q": "需要登入的頁面怎麼辦？",
-              "a": "收集直接使用您瀏覽器的登入狀態，不收集憑證。頁面顯示「需要登入」時，請點擊「開啟網站進行登入」，在開啟的分頁中登入後點擊「繼續」。仍需登入的頁面不會被儲存，結果中會顯示剩餘頁面數。"
+              "a": "收集直接使用您瀏覽器的登入狀態，不收集憑證。頁面顯示「需要登入」時，請點選「開啟網站進行登入」，在開啟的分頁中登入後點選「繼續」。仍需登入的頁面不會被儲存，結果中會顯示剩餘頁面數。"
             },
             {
               "q": "為什麼儲存的頁面缺少部分文字？",
-              "a": "有些網站要捲動或點擊後才顯示內文。請開啟「頁面缺少文字時：內容和 JavaScript 設定」，開啟「點選『顯示更多』以包含後續內容」，然後重新收集。如果儲存的是頁面的其他部分，可在那裡用「在螢幕上選擇」指定內文範圍。"
+              "a": "有些網站要捲動或點選後才顯示內文。請開啟「頁面缺少文字時：內容和 JavaScript 設定」，開啟「點選『顯示更多』以包含後續內容」，然後重新收集。如果儲存的是頁面的其他部分，可在那裡用「在螢幕上選擇」指定內文範圍。"
             }
           ],
           "guide": {
@@ -47194,7 +47194,7 @@
             "modes": [
               [
                 "閱讀與重新查閱",
-                "透過 HTML 目錄跳轉到所需段落，在收集的資料中搜尋詞語並重新閱讀。儲存的資料可以反覆查閱。"
+                "透過 HTML 目錄前往所需段落，在收集的資料中搜尋詞語並重新閱讀。儲存的資料可以反覆查閱。"
               ],
               [
                 "使用外部 AI 分析",
@@ -47265,7 +47265,7 @@
         },
         "de": {
           "title": "Eine Seite kostenlos speichern oder mehrere mit Pro bündeln.",
-          "text": "Die Seitensuche und die HTML-Erstellung erfolgen auf Ihrem Gerät. Kostenlos speichern Sie pro Durchgang eine gewählte Seite ohne tarifbedingte Begrenzung ihrer Bilder. Verlinkte Dateien werden in Gruppen von bis zu 10 gespeichert. Klicken Sie für jede weitere Gruppe auf „Nächste 10 Dateien speichern“. Nur in der letzten Stunde erfolgreich gespeicherte Seiten und Dateien zählen. Nach 5 Seiten pausiert das Speichern neuer HTML-Seiten für eine Stunde. Nach insgesamt 30 Dateien aus Sammeldownloads und Seitenlinks pausiert das Speichern neuer Dateien für eine Stunde. Pro bündelt mehrere Seiten ohne diese Pausen in einer HTML-Datei. Sicherheitsgrenzen und Einschränkungen der Website gelten weiterhin."
+          "text": "Die Seitensuche und die HTML-Erstellung erfolgen auf Ihrem Gerät. Kostenlos speichern Sie pro Durchgang eine gewählte Seite ohne Mengenbegrenzung für ihre Bilder. Verlinkte Dateien werden in Gruppen von bis zu 10 gespeichert. Klicken Sie für jede weitere Gruppe auf „Nächste 10 Dateien speichern“. Nur in der letzten Stunde erfolgreich gespeicherte Seiten und Dateien zählen. Nach 5 Seiten pausiert das Speichern neuer HTML-Seiten für eine Stunde. Nach insgesamt 30 Dateien aus Sammeldownloads und Seitenlinks pausiert das Speichern neuer Dateien für eine Stunde. Pro bündelt mehrere Seiten ohne diese Pausen in einer HTML-Datei. Sicherheitsgrenzen und Einschränkungen der Website gelten weiterhin."
         },
         "it": {
           "title": "Salva gratis una pagina o uniscine più con Pro.",
@@ -47303,7 +47303,7 @@
           ],
           "steps": [
             "Open the starting page, click the Grab All Files icon and choose “Combine pages into HTML”.",
-            "Under “Collection scope”, keep “Only the open page”, or choose “Also find the pages it links to” to list related candidates.",
+            "Under “Collection scope”, keep “Current page and its continuation”, or choose “Also find the pages it links to” to list related candidates.",
             "Review the candidates. Free keeps exactly one selected and saves it per run (you can add pages one at a time to the HTML saved last time). With Pro you can pick several pages, remove them and set their order (“In the order found”, “By title”, “By URL / path” or “As arranged by hand”).",
             "Choose the image and linked-file options and save. Pro creates one HTML with a shared table of contents and search across all pages."
           ],
@@ -47348,7 +47348,7 @@
           ],
           "steps": [
             "起点ページを開き、Grab All Filesのアイコンを押して「ページをHTMLにまとめる」を選びます。",
-            "「収集範囲」で「開いているページのみ」のままにするか、「リンク先のページも探す」を選んで関連する候補を一覧にします。",
+            "「収集範囲」で「現在のページと、その続き」のままにするか、「リンク先のページも探す」を選んで関連する候補を一覧にします。",
             "候補を確認します。無料プランは常に1ページだけを選んで1回ずつ保存します（前回保存したHTMLに1ページずつ追加することもできます）。Proでは複数のページを選び、外したり、並び順（「見つかった順」「タイトル順」「URL・パス順」「手で並べた順」）を選んだりできます。",
             "画像と直接リンクされたファイルの保存方法を選んで保存します。Proは全ページ共通の目次と検索が付いた1つのHTMLを作成します。"
           ],
@@ -47393,7 +47393,7 @@
           ],
           "steps": [
             "Abre la página de partida, haz clic en el icono de Grab All Files y elige «Combinar páginas en HTML».",
-            "En «Alcance de la recopilación», deja «Solo la página abierta» o elige «Buscar también las páginas enlazadas» para listar candidatas relacionadas.",
+            "En «Alcance de la recopilación», deja «Página actual y páginas siguientes» o elige «Buscar también las páginas enlazadas» para listar candidatas relacionadas.",
             "Revisa las candidatas. El plan gratuito mantiene exactamente una seleccionada y la guarda en cada ejecución (puedes añadir páginas de una en una al HTML guardado la última vez). Con Pro puedes elegir varias páginas, quitarlas y fijar su orden («En el orden encontrado», «Por título», «Por URL / ruta» u «Ordenadas a mano»).",
             "Elige las opciones de imágenes y archivos enlazados y guarda. Pro crea un HTML con un índice común y búsqueda en todas las páginas."
           ],
@@ -47438,7 +47438,7 @@
           ],
           "steps": [
             "Ouvrez la page de départ, cliquez sur l’icône Grab All Files et choisissez « Regrouper les pages en HTML ».",
-            "Dans « Portée de la collecte », gardez « Seulement la page ouverte » ou choisissez « Chercher aussi les pages liées » pour lister des pages candidates.",
+            "Dans « Portée de la collecte », gardez « Page actuelle et pages suivantes » ou choisissez « Chercher aussi les pages liées » pour lister des pages candidates.",
             "Vérifiez les candidates. La version gratuite en garde exactement une sélectionnée et l’enregistre à chaque passage (vous pouvez ajouter des pages une à une au HTML enregistré la dernière fois). Avec Pro, vous pouvez choisir plusieurs pages, en retirer et fixer leur ordre (« Dans l’ordre trouvé », « Par titre », « Par URL / chemin » ou « Ordre choisi à la main »).",
             "Choisissez les options d’images et de fichiers liés, puis enregistrez. Pro crée un seul HTML avec sommaire commun et recherche dans toutes les pages."
           ],
@@ -47483,7 +47483,7 @@
           ],
           "steps": [
             "Öffnen Sie die Ausgangsseite, klicken Sie auf das Grab-All-Files-Symbol und wählen Sie „Seiten als HTML bündeln“.",
-            "Belassen Sie unter „Erfassungsbereich“ die Option „Nur die geöffnete Seite“ oder wählen Sie „Auch verlinkte Seiten suchen“, um verwandte Kandidaten aufzulisten.",
+            "Belassen Sie unter „Erfassungsbereich“ die Option „Aktuelle Seite und ihre Folgeseiten“ oder wählen Sie „Auch verlinkte Seiten suchen“, um verwandte Kandidaten aufzulisten.",
             "Prüfen Sie die Kandidaten. Die kostenlose Version hält genau einen ausgewählt und speichert ihn pro Durchgang (Sie können Seiten einzeln zum zuletzt gespeicherten HTML hinzufügen). Mit Pro wählen Sie mehrere Seiten, entfernen sie und legen ihre Reihenfolge fest („In Fundreihenfolge“, „Nach Titel“, „Nach URL / Pfad“ oder „Von Hand angeordnet“).",
             "Wählen Sie die Optionen für Bilder und verlinkte Dateien und speichern Sie. Pro erstellt ein HTML mit gemeinsamem Inhaltsverzeichnis und Suche über alle Seiten."
           ],
@@ -47528,7 +47528,7 @@
           ],
           "steps": [
             "Apri la pagina di partenza, fai clic sull’icona di Grab All Files e scegli «Unisci pagine in HTML».",
-            "In «Ambito della raccolta» lascia «Solo la pagina aperta» oppure scegli «Cerca anche le pagine collegate» per elencare pagine candidate correlate.",
+            "In «Ambito della raccolta» lascia «Pagina attuale e pagine successive» oppure scegli «Cerca anche le pagine collegate» per elencare pagine candidate correlate.",
             "Controlla le candidate. La versione gratuita ne mantiene esattamente una selezionata e la salva a ogni raccolta (puoi aggiungere pagine una alla volta all’HTML salvato l’ultima volta). Con Pro puoi scegliere più pagine, toglierle e stabilirne l’ordine («Nell’ordine trovato», «Per titolo», «Per URL / percorso» o «Ordinate a mano»).",
             "Scegli le opzioni per immagini e file collegati e salva. Pro crea un unico HTML con indice comune e ricerca in tutte le pagine."
           ],
@@ -47555,7 +47555,7 @@
             },
             {
               "q": "Perché nella pagina salvata manca del testo?",
-              "a": "Alcuni siti aggiungono testo solo dopo uno scorrimento o un clic. Apri «Se in una pagina manca del testo: impostazioni di contenuto e JavaScript», attiva «Premi “Mostra altro” per includere la continuazione» e ripeti la raccolta. Se è stata salvata un’altra parte della pagina, usa lì «Seleziona sullo schermo» per indicare il testo principale."
+              "a": "Alcuni siti aggiungono testo solo dopo uno scorrimento o un clic. Apri «Se in una pagina manca del testo: impostazioni di contenuto e JavaScript», attiva «Premi ‘Mostra altro’ per includere la continuazione» e ripeti la raccolta. Se è stata salvata un’altra parte della pagina, usa lì «Seleziona sullo schermo» per indicare il testo principale."
             }
           ]
         },
@@ -47564,7 +47564,7 @@
           "desc": "무료 플랜은 관련 후보를 찾아 선택한 1페이지를 저장합니다. Pro는 선택한 여러 페이지 본문을 공통 목차가 있는 검색·인쇄 가능한 하나의 HTML로 결합합니다.",
           "eyebrow": "웹페이지 HTML 수집",
           "h1": "무료 플랜은 1페이지 저장. Pro는 여러 페이지를 하나의 HTML로.",
-          "lead": "브라우저에 열려 있는 페이지에서 시작하세요. 무료 플랜은 관련 후보를 나열하고 HTML 저장용으로 정확히 1개만 선택된 상태를 유지합니다. Pro는 여러 후보를 선택하고 순서를 바꾼 뒤 읽기 쉬운 본문을 공통 목차가 있는 하나의 HTML로 결합합니다.",
+          "lead": "브라우저에 열려 있는 페이지에서 시작하세요. 무료 플랜은 관련 후보를 나열하고 HTML 저장용으로 1개만 선택된 상태를 유지합니다. Pro는 여러 후보를 선택하고 순서를 바꾼 뒤 읽기 쉬운 본문을 공통 목차가 있는 하나의 HTML로 결합합니다.",
           "best": [
             "여러 페이지에 흩어진 조사 자료, 문서, 설명서 및 참고 사이트.",
             "관련 기사나 공개 정보를 휴대 가능한 하나의 오프라인 문서로 저장.",
@@ -47573,14 +47573,14 @@
           ],
           "steps": [
             "시작 페이지를 열고 Grab All Files 아이콘을 누른 뒤 “페이지를 HTML로 합치기”를 선택합니다.",
-            "“수집 범위”에서 “열려 있는 페이지만”을 그대로 두거나, “링크된 페이지도 찾기”를 골라 관련 후보를 나열합니다.",
-            "후보를 확인합니다. 무료 플랜은 정확히 1개만 선택해 한 번에 저장합니다(지난번에 저장한 HTML에 한 페이지씩 추가할 수도 있습니다). Pro에서는 여러 페이지를 고르고 빼고 순서(“찾은 순서”, “제목순”, “URL·경로순”, “직접 정렬한 순서”)를 정할 수 있습니다.",
+            "“수집 범위”에서 “현재 페이지와 이어지는 페이지”를 그대로 두거나, “링크된 페이지도 찾기”를 골라 관련 후보를 나열합니다.",
+            "후보를 확인합니다. 무료 플랜은 1개만 선택해 한 번에 저장합니다(지난번에 저장한 HTML에 한 페이지씩 추가할 수도 있습니다). Pro에서는 여러 페이지를 고르고 빼고 순서(“찾은 순서”, “제목순”, “URL·경로순”, “직접 정렬한 순서”)를 정할 수 있습니다.",
             "이미지와 링크 파일 옵션을 고르고 저장합니다. Pro는 모든 페이지에 공통 목차와 검색이 있는 하나의 HTML을 만듭니다."
           ],
           "faq": [
             {
               "q": "포함할 페이지를 직접 선택할 수 있나요?",
-              "a": "네. 무료 플랜은 한 번에 정확히 1개의 후보만 선택 상태로 유지하며 다른 페이지를 고르면 선택이 전환됩니다. Pro는 여러 페이지를 선택하고 필요 없는 항목을 제거하며 순서를 바꿀 수 있습니다."
+              "a": "네. 무료 플랜은 한 번에 후보 1개만 선택 상태로 유지하며 다른 페이지를 고르면 선택이 전환됩니다. Pro는 여러 페이지를 선택하고 필요 없는 항목을 제거하며 순서를 바꿀 수 있습니다."
             },
             {
               "q": "결과를 오프라인에서 읽을 수 있나요?",
@@ -47618,7 +47618,7 @@
           ],
           "steps": [
             "Abra a página de partida, clique no ícone do Grab All Files e escolha “Juntar páginas em HTML”.",
-            "Em “Escopo da coleta”, mantenha “Somente a página aberta” ou escolha “Procurar também as páginas vinculadas” para listar candidatas relacionadas.",
+            "Em “Escopo da coleta”, mantenha “Página atual e páginas seguintes” ou escolha “Procurar também as páginas vinculadas” para listar candidatas relacionadas.",
             "Revise as candidatas. A versão gratuita mantém exatamente uma selecionada e a salva a cada coleta (você pode adicionar páginas uma por vez ao HTML salvo da última vez). No Pro, você pode escolher várias páginas, removê-las e definir a ordem (“Na ordem encontrada”, “Por título”, “Por URL / caminho” ou “Ordenadas à mão”).",
             "Escolha as opções de imagens e arquivos vinculados e salve. O Pro cria um HTML com sumário comum e busca em todas as páginas."
           ],
@@ -47663,7 +47663,7 @@
           ],
           "steps": [
             "打开起始页面，点击 Grab All Files 图标并选择“将网页合并为 HTML”。",
-            "在“收集范围”中保持“仅当前打开的页面”，或选择“同时查找链接到的页面”以列出相关候选页面。",
+            "在“收集范围”中保持“当前页和后续页面”，或选择“同时查找链接到的页面”以列出相关候选页面。",
             "检查候选页面。免费版始终只选中 1 个页面并每次保存（也可以每次添加 1 个页面到上次保存的 HTML 中）。Pro 可以选择多个页面，并移除页面、设定顺序（“按找到的顺序”“按标题”“按网址/路径”“手动排列的顺序”）。",
             "选择图片和链接文件选项后保存。Pro 会生成一个带统一目录、可跨页面搜索的 HTML。"
           ],
@@ -47707,8 +47707,8 @@
             "按需準備來源可追溯的 Markdown、JSONL、manifest 和表格資料，用於 AI 分析。"
           ],
           "steps": [
-            "開啟起始頁面，點擊 Grab All Files 圖示並選擇「將網頁合併為 HTML」。",
-            "在「收集範圍」中保持「僅目前開啟的頁面」，或選擇「同時尋找連結到的頁面」以列出相關候選頁面。",
+            "開啟起始頁面，點選 Grab All Files 圖示並選擇「將網頁合併為 HTML」。",
+            "在「收集範圍」中保持「目前頁面與後續頁面」，或選擇「同時尋找連結到的頁面」以列出相關候選頁面。",
             "檢視候選頁面。免費版始終只選取 1 個頁面並每次儲存（也可以每次將 1 個頁面加入上次儲存的 HTML 中）。Pro 可以選取多個頁面，並移除頁面、設定順序（「依找到的順序」「依標題」「依網址／路徑」「手動排列的順序」）。",
             "選擇圖片和連結檔案選項後儲存。Pro 會產生一個附統一目錄、可跨頁面搜尋的 HTML。"
           ],
@@ -47731,11 +47731,11 @@
             },
             {
               "q": "需要登入的頁面怎麼辦？",
-              "a": "收集直接使用您瀏覽器的登入狀態，不收集憑證。頁面顯示「需要登入」時，請點擊「開啟網站進行登入」，在開啟的分頁中登入後點擊「繼續」。仍需登入的頁面不會被儲存，結果中會顯示剩餘頁面數。"
+              "a": "收集直接使用您瀏覽器的登入狀態，不收集憑證。頁面顯示「需要登入」時，請點選「開啟網站進行登入」，在開啟的分頁中登入後點選「繼續」。仍需登入的頁面不會被儲存，結果中會顯示剩餘頁面數。"
             },
             {
               "q": "為什麼儲存的頁面缺少部分文字？",
-              "a": "有些網站要捲動或點擊後才顯示內文。請開啟「頁面缺少文字時：內容和 JavaScript 設定」，開啟「點選『顯示更多』以包含後續內容」，然後重新收集。如果儲存的是頁面的其他部分，可在那裡用「在螢幕上選擇」指定內文範圍。"
+              "a": "有些網站要捲動或點選後才顯示內文。請開啟「頁面缺少文字時：內容和 JavaScript 設定」，開啟「點選『顯示更多』以包含後續內容」，然後重新收集。如果儲存的是頁面的其他部分，可在那裡用「在螢幕上選擇」指定內文範圍。"
             }
           ]
         }
@@ -48011,7 +48011,7 @@
             },
             {
               "q": "Garantisce che ogni PDF venga salvato?",
-              "a": "No. I risultati dipendono dai link trovati, dalla profondità, dall’accesso al sito e dal supporto del browser. Controlla i download non riusciti, riprovali o esporta le URL non riuscite con i motivi. L’estensione non aggira login o restrizioni del sito."
+              "a": "No. I risultati dipendono dai link trovati, dalla profondità, dall’accesso al sito e dal supporto del browser. Controlla i download non riusciti, riprovali o esporta gli URL non riusciti con i motivi. L’estensione non aggira login o restrizioni del sito."
             },
             {
               "q": "E se i PDF richiedono l’accesso?",
@@ -48167,10 +48167,10 @@
             "PDF 位於一到兩層連結之下的課程或檔案資料夾。"
           ],
           "steps": [
-            "開啟列出 PDF 的頁面，點擊工具列上的 Grab All Files 圖示。",
-            "選擇「深度」後點擊「掃描」。「僅此頁面」只檢查本頁。深度 1 還會掃描起始頁面資料夾內連結到的頁面，深度 2 再往下一層。越深耗時越長（最多 100,000 個頁面）。",
+            "開啟列出 PDF 的頁面，點選工具列上的 Grab All Files 圖示。",
+            "選擇「深度」後點選「掃描」。「僅此頁面」只檢查本頁。深度 1 還會掃描起始頁面資料夾內連結到的頁面，深度 2 再往下一層。越深耗時越長（最多 100,000 個頁面）。",
             "將清單篩選為 PDF，確認每個檔案的標題、來源頁面、大小和 URL，勾選需要的 PDF。",
-            "點擊「儲存所選檔案」，或在「其他操作」中使用 ZIP 或「合併PDF」。免費版每次操作最多 10 個。勾選接下來的 PDF 後再次點擊同一按鈕即可。"
+            "點選「儲存所選檔案」，或在「其他操作」中使用 ZIP 或「合併PDF」。免費版每次操作最多 10 個。勾選接下來的 PDF 後再次點選同一按鈕即可。"
           ],
           "faq": [
             {
@@ -48187,7 +48187,7 @@
             },
             {
               "q": "可以免費下載 PDF 嗎？",
-              "a": "可以。免費版的下載、ZIP 和合併每次操作最多處理 10 個選取的 PDF。勾選接下來的 PDF 並再次點擊同一按鈕即可繼續。免費版在一小時內成功儲存 30 個檔案（批次儲存和網頁連結檔案合計）後，會暫停儲存檔案一小時。Pro（$19.99，一次購買，最多 3 台裝置）沒有每次操作的數量限制。"
+              "a": "可以。免費版的下載、ZIP 和合併每次操作最多處理 10 個選取的 PDF。勾選接下來的 PDF 並再次點選同一按鈕即可繼續。免費版在一小時內成功儲存 30 個檔案（批次儲存和網頁連結檔案合計）後，會暫停儲存檔案一小時。Pro（$19.99，一次購買，最多 3 台裝置）沒有每次操作的數量限制。"
             },
             {
               "q": "能保證儲存所有 PDF 嗎？",
@@ -48337,7 +48337,7 @@
           "desc": "Détectez les images visibles, différées, en fond CSS ou blob, puis enregistrez-les en lot, en ZIP ou en liste CSV d’URL, 10 images par lot en version gratuite.",
           "eyebrow": "Collecte d’images",
           "h1": "Téléchargez les images d’une page, y compris les ressources à chargement différé.",
-          "lead": "Les galeries cachent souvent les fichiers dans le chargement différé, les arrière-plans CSS, les attributs srcset, les URL blob et les scripts. Grab All Files affiche les URLs détectables pour filtrer et enregistrer.",
+          "lead": "Les galeries cachent souvent les fichiers dans le chargement différé, les arrière-plans CSS, les attributs srcset, les URL blob et les scripts. Grab All Files affiche les URL détectables pour filtrer et enregistrer.",
           "best": [
             "Galeries et bibliothèques médias.",
             "Pages produit, portfolio ou documentation riches en images.",
@@ -48419,7 +48419,7 @@
           "desc": "Rileva immagini visibili, differite, di sfondo CSS e blob, e salva quelle scelte in blocco, in ZIP o come elenco CSV di URL. Gratis: 10 per volta.",
           "eyebrow": "Raccolta immagini",
           "h1": "Scarica immagini in massa, incluse risorse lazy-loaded.",
-          "lead": "Le gallerie nascondono spesso file in lazy loading, background CSS, srcset, blob URL e script. Grab All Files mostra le URL rilevabili per filtrare, selezionare e salvare.",
+          "lead": "Le gallerie nascondono spesso file in lazy loading, background CSS, srcset, blob URL e script. Grab All Files mostra gli URL rilevabili per filtrare, selezionare e salvare.",
           "best": [
             "Gallerie e librerie media.",
             "Pagine prodotto, portfolio o documentazione con molte immagini.",
@@ -48591,10 +48591,10 @@
             "便於日後核對的圖片 URL CSV 清單。"
           ],
           "steps": [
-            "開啟圖庫或頁面，點擊工具列上的 Grab All Files 圖示。",
-            "對於圖庫和無限捲動頁面，Pro 會自動捲動到底。如需更長時間，請在「掃描設定」中選擇「捲動時間」（標準 45 秒、較長 90 秒、徹底 180 秒）。免費版請先自行捲動到底。然後點擊「掃描」。",
+            "開啟圖庫或頁面，點選工具列上的 Grab All Files 圖示。",
+            "對於圖庫和無限捲動頁面，Pro 會自動捲動到底。如需更長時間，請在「掃描設定」中選擇「捲動時間」（標準 45 秒、較長 90 秒、徹底 180 秒）。免費版請先自行捲動到底。然後點選「掃描」。",
             "將清單篩選為 JPG、PNG、WebP、GIF、SVG 等圖片。在「詳細設定」中設定最小「大小」，即可隱藏縮圖和圖示。",
-            "勾選圖片後點擊「儲存所選檔案」（免費版每次最多 10 個），或在「其他操作」中使用 ZIP、依類型或網域「整理」，或「匯出檔案資訊CSV」。"
+            "勾選圖片後點選「儲存所選檔案」（免費版每次最多 10 個），或在「其他操作」中使用 ZIP、依類型或網域「整理」，或「匯出檔案資訊CSV」。"
           ],
           "faq": [
             {
@@ -48615,7 +48615,7 @@
             },
             {
               "q": "免費版對圖片數量有限制嗎？",
-              "a": "免費版每次下載或 ZIP 最多儲存 10 張選取的圖片。選取接下來的圖片並再次點擊同一按鈕即可繼續。免費版在一小時內成功儲存 30 個檔案（批次儲存和網頁連結檔案合計）後，會暫停儲存檔案一小時。Pro（$19.99，一次購買，最多 3 台裝置）沒有每次下載的數量限制。"
+              "a": "免費版每次下載或 ZIP 最多儲存 10 張選取的圖片。選取接下來的圖片並再次點選同一按鈕即可繼續。免費版在一小時內成功儲存 30 個檔案（批次儲存和網頁連結檔案合計）後，會暫停儲存檔案一小時。Pro（$19.99，一次購買，最多 3 台裝置）沒有每次下載的數量限制。"
             }
           ]
         }
@@ -48639,7 +48639,7 @@
             "Pages with many document, media or archive links.",
             "Pages where files appear through JavaScript, viewers or background requests.",
             "Audits that need a CSV of file URLs, sizes and source pages.",
-            "One-off collection jobs where setting up a crawler is too much."
+            "One-off collections where setting up a crawler is too much."
           ],
           "steps": [
             "Open the page in Chrome, Edge or Firefox and click the Grab All Files icon in the toolbar. The file list is built for the page you are on.",
@@ -48843,7 +48843,7 @@
             },
             {
               "q": "Gibt es in der kostenlosen Version ein Limit?",
-              "a": "Der kostenlose Tarif speichert bis zu 10 ausgewählte Dateien pro Download. Dasselbe Limit gilt für ZIP, „PDFs zusammenführen“ und den CSV-Export. Zum Weitermachen wählen Sie die nächsten Dateien aus und klicken erneut auf die Schaltfläche (nach insgesamt 30 Dateien (Sammeldownloads und verlinkte Dateien gespeicherter Seiten) innerhalb einer Stunde pausiert das Speichern für 1 Stunde). Pro (19,99 $, einmalig, bis zu 3 Geräte) hebt das Limit pro Download und die Pause auf."
+              "a": "Die kostenlose Version speichert bis zu 10 ausgewählte Dateien pro Download. Dasselbe Limit gilt für ZIP, „PDFs zusammenführen“ und den CSV-Export. Zum Weitermachen wählen Sie die nächsten Dateien aus und klicken erneut auf die Schaltfläche (nach insgesamt 30 Dateien (Sammeldownloads und verlinkte Dateien gespeicherter Seiten) innerhalb einer Stunde pausiert das Speichern für 1 Stunde). Pro (19,99 $, einmalig, bis zu 3 Geräte) hebt das Limit pro Download und die Pause auf."
             },
             {
               "q": "Es wurde nichts oder weniger gefunden als erwartet. Was kann ich tun?",
@@ -49056,11 +49056,11 @@
             "不值得特地架設爬蟲的一次性收集作業。"
           ],
           "steps": [
-            "在 Chrome、Edge 或 Firefox 開啟頁面，點擊工具列上的 Grab All Files 圖示。清單會針對目前開啟的頁面產生。",
-            "點擊「掃描」。若要包含連結到的頁面，請先提高「深度」（「僅此頁面」只檢查本頁）。連結只會在起始頁面所在的資料夾內追蹤。",
+            "在 Chrome、Edge 或 Firefox 開啟頁面，點選工具列上的 Grab All Files 圖示。清單會針對目前開啟的頁面產生。",
+            "點選「掃描」。若要包含連結到的頁面，請先提高「深度」（「僅此頁面」只檢查本頁）。連結只會在起始頁面所在的資料夾內追蹤。",
             "用檔案類型清單、檔名／標題搜尋框和「詳細設定」（最小大小、「儲存名稱」）縮小清單，勾選需要的檔案。",
-            "點擊「儲存所選檔案」。ZIP、「合併PDF」、「整理」和「匯出檔案資訊CSV」位於「其他操作」中。免費版每次下載最多儲存 10 個檔案。",
-            "檔案較多時，選取接下來的檔案，再次點擊「儲存所選檔案」。失敗的列會顯示原因，解決存取問題後可重試。"
+            "點選「儲存所選檔案」。ZIP、「合併PDF」、「整理」和「匯出檔案資訊CSV」位於「其他操作」中。免費版每次下載最多儲存 10 個檔案。",
+            "檔案較多時，選取接下來的檔案，再次點選「儲存所選檔案」。失敗的列會顯示原因，解決存取問題後可重試。"
           ],
           "faq": [
             {
@@ -49069,7 +49069,7 @@
             },
             {
               "q": "可以只選擇部分檔案嗎？",
-              "a": "可以。依類型、名稱、標題或大小篩選，依任一欄排序，只勾選需要的列。點擊儲存按鈕之前不會儲存任何內容。"
+              "a": "可以。依類型、名稱、標題或大小篩選，依任一欄排序，只勾選需要的列。點選儲存按鈕之前不會儲存任何內容。"
             },
             {
               "q": "免費版有限制嗎？",
@@ -49505,7 +49505,7 @@
           ]
         },
         "zh_TW": {
-          "title": "從內部入口網站和LMS下載文件 | Grab All Files",
+          "title": "從內部入口網站和LMS下載檔案 | Grab All Files",
           "desc": "使用瀏覽器中既有的登入工作階段，從內網、LMS和會員區儲存您有權存取的檔案。不收集憑證，檔案直接儲存到您的裝置，不經過我們的伺服器。",
           "eyebrow": "已授權入口下載",
           "h1": "無需交出憑證，即可下載內部入口網站檔案。",
@@ -49518,9 +49518,9 @@
           ],
           "steps": [
             "像平常一樣登入入口網站，開啟列有您有權存取之檔案的頁面。",
-            "點擊 Grab All Files 圖示後點擊「掃描」。若要包含起始頁面資料夾內連結到的頁面，請提高「深度」。這些頁面會以目前的登入狀態開啟。",
-            "篩選並勾選需要的檔案，然後點擊「儲存所選檔案」，或在「其他操作」中使用 ZIP、「合併PDF」或「匯出檔案資訊CSV」。免費版每次下載最多儲存 10 個檔案。",
-            "下一批請選取接下來的檔案，再次點擊「儲存所選檔案」。標示「需要登入」的列表示工作階段已結束：請重新登入後重試。"
+            "點選 Grab All Files 圖示後點選「掃描」。若要包含起始頁面資料夾內連結到的頁面，請提高「深度」。這些頁面會以目前的登入狀態開啟。",
+            "篩選並勾選需要的檔案，然後點選「儲存所選檔案」，或在「其他操作」中使用 ZIP、「合併PDF」或「匯出檔案資訊CSV」。免費版每次下載最多儲存 10 個檔案。",
+            "下一批請選取接下來的檔案，再次點選「儲存所選檔案」。標示「需要登入」的列表示工作階段已結束：請重新登入後重試。"
           ],
           "faq": [
             {
@@ -49537,7 +49537,7 @@
             },
             {
               "q": "免費版最多能下載多少個檔案？",
-              "a": "免費版的下載、ZIP 和合併每次操作最多處理 10 個選取的檔案。若要繼續，請選取接下來的檔案並再次點擊「儲存所選檔案」。Pro（$19.99，一次購買，最多 3 台裝置）沒有每次下載的數量限制。"
+              "a": "免費版的下載、ZIP 和合併每次操作最多處理 10 個選取的檔案。若要繼續，請選取接下來的檔案並再次點選「儲存所選檔案」。Pro（$19.99，一次購買，最多 3 台裝置）沒有每次下載的數量限制。"
             },
             {
               "q": "掃描過程中工作階段過期了怎麼辦？",
@@ -49951,9 +49951,9 @@
           ],
           "steps": [
             "掃描列出 PDF 的頁面。若要包含起始頁面資料夾內連結到的頁面，請提高「深度」。",
-            "決定順序：PDF 依清單中顯示的順序合併。可拖曳列調整順序（有篩選或欄位排序時也可以），也可點擊「標題」等欄位標題排序。",
+            "決定順序：PDF 依清單中顯示的順序合併。可拖曳列調整順序（有篩選或欄位排序時也可以），也可點選「標題」等欄位標題排序。",
             "勾選要合併的 PDF（至少 2 個）。免費版每次合併最多 10 個。所選的其他類型檔案不會併入。",
-            "開啟「其他操作」，如有需要在「合併PDF」旁的「儲存名稱」中輸入名稱（留空則為頁面名_日期），然後點擊「合併PDF」。",
+            "開啟「其他操作」，如有需要在「合併PDF」旁的「儲存名稱」中輸入名稱（留空則為頁面名_日期），然後點選「合併PDF」。",
             "檢查結果：受密碼保護、無法讀取或不是 PDF 的回應會被略過，並顯示原因。"
           ],
           "faq": [
@@ -50780,7 +50780,7 @@
       "revisions": {
         "title": "Localizar mudanças e comparar originais",
         "stages": [
-          "Guardar páginas anteriores e atuais",
+          "Salvar páginas anteriores e atuais",
           "Salvar o relatório",
           "Conferir antes e depois"
         ],
@@ -51866,7 +51866,7 @@
   "en": {
     "collect-and-analyze-web-comments": {
       "primaryTitle": "Load the comment section to the end",
-      "primaryPurpose": "Saving a comment section with “Current page only”. The screen shows how many posts have been loaded",
+      "primaryPurpose": "Saving a comment section. The screen shows how many posts have been loaded",
       "detailTitle": "After it finishes: pass it to AI",
       "detailCaption": "Copy the text of the saved comments, or save it as one Markdown or text (.txt) file."
     },
@@ -51886,7 +51886,7 @@
   "ja": {
     "collect-and-analyze-web-comments": {
       "primaryTitle": "コメント欄を最後まで読み込む",
-      "primaryPurpose": "「現在のページのみ」でコメント欄のページを保存しているところ。読み込んだ件数が出ます",
+      "primaryPurpose": "コメント欄のページを保存しているところ。読み込んだ件数が出ます",
       "detailTitle": "読み終わった後：AIに渡す",
       "detailCaption": "保存したコメントの本文をコピーするか、1つのMarkdown・テキスト（.txt）で保存できます。"
     },
@@ -51894,7 +51894,7 @@
       "primaryTitle": "集めるページとAI出力を設定",
       "primaryPurpose": "対象ページを確認し、AI分析用データの「フルパッケージ」を選ぶ設定画面（収集前）",
       "detailTitle": "収集後のAI出力メニュー",
-      "detailCaption": "AI用ZIPの保存や依頼文のコピーを選ぶメニューです。"
+      "detailCaption": "AI用ZIPの保存やプロンプトのコピーを選ぶメニューです。"
     },
     "save-and-compare-document-revisions": {
       "primaryTitle": "再収集するページを確認",
@@ -51906,7 +51906,7 @@
   "es": {
     "collect-and-analyze-web-comments": {
       "primaryTitle": "Cargar la sección de comentarios hasta el final",
-      "primaryPurpose": "Guardando una sección de comentarios con «Solo la página actual». En pantalla se ve cuántas publicaciones se han cargado",
+      "primaryPurpose": "Guardando una sección de comentarios. En pantalla se ve cuántas publicaciones se han cargado",
       "detailTitle": "Al terminar: pásaselo a la IA",
       "detailCaption": "Copia el texto de los comentarios guardados o guárdalo como un solo archivo Markdown o de texto (.txt)."
     },
@@ -51926,7 +51926,7 @@
   "fr": {
     "collect-and-analyze-web-comments": {
       "primaryTitle": "Charger l’espace commentaires jusqu’au bout",
-      "primaryPurpose": "Enregistrement d’un espace commentaires avec « Page actuelle uniquement ». L’écran indique combien de publications ont été chargées",
+      "primaryPurpose": "Enregistrement d’un espace commentaires. L’écran indique combien de publications ont été chargées",
       "detailTitle": "Une fois terminé : confier le tout à une IA",
       "detailCaption": "Copiez le texte des commentaires enregistrés, ou enregistrez-le en un seul fichier Markdown ou texte (.txt)."
     },
@@ -51946,7 +51946,7 @@
   "de": {
     "collect-and-analyze-web-comments": {
       "primaryTitle": "Den Kommentarbereich bis zum Ende laden",
-      "primaryPurpose": "Ein Kommentarbereich wird mit „Nur die aktuelle Seite“ gespeichert. Der Bildschirm zeigt, wie viele Beiträge geladen sind",
+      "primaryPurpose": "Ein Kommentarbereich wird gespeichert. Der Bildschirm zeigt, wie viele Beiträge geladen sind",
       "detailTitle": "Danach: an eine KI übergeben",
       "detailCaption": "Kopieren Sie den Text der gespeicherten Kommentare oder speichern Sie ihn als eine Markdown- oder Textdatei (.txt)."
     },
@@ -51954,7 +51954,7 @@
       "primaryTitle": "Seiten und KI-Ausgabe einstellen",
       "primaryPurpose": "Gewählte Seite prüfen und das vollständige KI-Datenpaket vor der Sammlung auswählen",
       "detailTitle": "Nach der Sammlung: KI-Ausgabemenü",
-      "detailCaption": "Das Menü bietet das Speichern des KI-ZIP und das Kopieren des Auftragstexts."
+      "detailCaption": "Das Menü bietet das Speichern des KI-ZIP und das Kopieren des Prompts."
     },
     "save-and-compare-document-revisions": {
       "primaryTitle": "Seiten für die erneute Sammlung wählen",
@@ -51966,7 +51966,7 @@
   "it": {
     "collect-and-analyze-web-comments": {
       "primaryTitle": "Caricare la sezione commenti fino in fondo",
-      "primaryPurpose": "Salvataggio di una sezione commenti con «Solo la pagina attuale». Lo schermo mostra quanti post sono stati caricati",
+      "primaryPurpose": "Salvataggio di una sezione commenti. Lo schermo mostra quanti post sono stati caricati",
       "detailTitle": "Alla fine: passali all’IA",
       "detailCaption": "Copia il testo dei commenti salvati oppure salvalo come un unico file Markdown o di testo (.txt)."
     },
@@ -51986,7 +51986,7 @@
   "ko": {
     "collect-and-analyze-web-comments": {
       "primaryTitle": "댓글란을 끝까지 불러오기",
-      "primaryPurpose": "“현재 페이지만”으로 댓글란 페이지를 저장하는 중. 불러온 개수가 표시됩니다",
+      "primaryPurpose": "댓글란 페이지를 저장하는 중. 불러온 개수가 표시됩니다",
       "detailTitle": "다 읽은 뒤: AI에 넘기기",
       "detailCaption": "저장한 댓글의 본문을 복사하거나, 하나의 Markdown 또는 텍스트 파일(.txt)로 저장할 수 있습니다."
     },
@@ -51994,7 +51994,7 @@
       "primaryTitle": "페이지와 AI 출력 설정",
       "primaryPurpose": "수집 전 대상 페이지를 확인하고 AI 데이터의 전체 패키지를 선택하는 실제 설정 화면",
       "detailTitle": "수집 후 AI 출력 메뉴",
-      "detailCaption": "AI ZIP 저장과 요청문 복사를 선택하는 메뉴입니다."
+      "detailCaption": "AI ZIP 저장과 프롬프트 복사를 선택하는 메뉴입니다."
     },
     "save-and-compare-document-revisions": {
       "primaryTitle": "다시 수집할 페이지 확인",
@@ -52006,7 +52006,7 @@
   "pt_BR": {
     "collect-and-analyze-web-comments": {
       "primaryTitle": "Carregar os comentários até o fim",
-      "primaryPurpose": "Salvando uma seção de comentários com “Somente a página atual”. A tela mostra quantas publicações foram carregadas",
+      "primaryPurpose": "Salvando uma seção de comentários. A tela mostra quantas publicações foram carregadas",
       "detailTitle": "Depois de terminar: entregar à IA",
       "detailCaption": "Copie o texto dos comentários salvos ou salve tudo como um único Markdown ou arquivo de texto (.txt)."
     },
@@ -52026,7 +52026,7 @@
   "zh_CN": {
     "collect-and-analyze-web-comments": {
       "primaryTitle": "把评论区加载到底",
-      "primaryPurpose": "正在用“仅当前页面”保存评论区页面，界面上会显示已加载的条数",
+      "primaryPurpose": "正在保存评论区页面，界面上会显示已加载的条数",
       "detailTitle": "读取完成后：交给 AI",
       "detailCaption": "可以复制已保存评论的正文，或保存为单个 Markdown 或文本文件（.txt）。"
     },
@@ -52046,7 +52046,7 @@
   "zh_TW": {
     "collect-and-analyze-web-comments": {
       "primaryTitle": "將留言區載入到最後",
-      "primaryPurpose": "正在以「僅目前頁面」儲存留言區頁面，畫面上會顯示已載入的則數",
+      "primaryPurpose": "正在儲存留言區頁面，畫面上會顯示已載入的則數",
       "detailTitle": "讀取完成後：交給 AI",
       "detailCaption": "可以複製已儲存留言的內文，或儲存為單一 Markdown 或文字檔（.txt）。"
     },
@@ -52088,10 +52088,10 @@
   // 2026-10-20: option pictures. Collector guides show the extension's own option cards (exported from
   // collector.html to /assets/illustrations/; names copied verbatim from the extension's _locales);
   // downloader guides show the site's three downloader-flow diagrams. Regenerate with the extension art.
-  var OPTION_ART = {"crawl-current":[96,64,{"en":"Current page only","ja":"現在のページだけ","es":"Solo la página actual","fr":"Page actuelle uniquement","de":"Nur aktuelle Seite","it":"Solo la pagina corrente","ko":"현재 페이지만","pt_BR":"Apenas página atual","zh_CN":"仅当前页面","zh_TW":"僅目前頁面"},{"en":"Combine just the open page","ja":"開いている1ページだけをまとめます","es":"Combinar solo la página abierta","fr":"Regrouper uniquement la page ouverte","de":"Nur die geöffnete Seite übernehmen","it":"Unisci solo la pagina aperta","ko":"열려 있는 페이지만 합칩니다","pt_BR":"Juntar apenas a página aberta","zh_CN":"仅合并当前打开的页面","zh_TW":"僅合併目前開啟的頁面"}],"ai-package":[96,64,{"en":"Full package","ja":"フルパッケージ","es":"Paquete completo","fr":"Paquet complet","de":"Komplettpaket","it":"Pacchetto completo","ko":"전체 패키지","pt_BR":"Pacote completo","zh_CN":"完整包","zh_TW":"完整套件"},{"en":"corpus.md, chunks.jsonl, manifest.json, the AI request text, and the readable HTML in one ZIP.","ja":"corpus.md・chunks.jsonl・manifest.json・依頼文・閲覧用HTMLを1つのZIPに含めます。","es":"corpus.md, chunks.jsonl, manifest.json, el prompt y el HTML legible en un ZIP.","fr":"corpus.md, chunks.jsonl, manifest.json, le prompt et le HTML lisible dans un ZIP.","de":"corpus.md, chunks.jsonl, manifest.json, Anfragetext und lesbares HTML in einem ZIP.","it":"corpus.md, chunks.jsonl, manifest.json, il prompt e l’HTML leggibile in un unico ZIP.","ko":"corpus.md·chunks.jsonl·manifest.json·프롬프트·보기용 HTML을 하나의 ZIP에 담습니다.","pt_BR":"corpus.md, chunks.jsonl, manifest.json, o prompt e o HTML legível em um ZIP.","zh_CN":"将 corpus.md、chunks.jsonl、manifest.json、提示词和浏览用 HTML 放入一个 ZIP。","zh_TW":"將 corpus.md、chunks.jsonl、manifest.json、提示詞與瀏覽用 HTML 放入一個 ZIP。"}],"ai-single":[96,64,{"en":"One Markdown file","ja":"1つのMarkdown","es":"Un solo Markdown","fr":"Un seul Markdown","de":"Eine Markdown-Datei","it":"Un unico Markdown","ko":"하나의 Markdown","pt_BR":"Um único Markdown","zh_CN":"单个Markdown","zh_TW":"單一Markdown"},{"en":"All pages combined into a single .md with per-page sources.","ja":"全ページを出典付きで1つの.mdにまとめます。","es":"Todas las páginas combinadas en un único .md con fuentes por página.","fr":"Toutes les pages réunies dans un seul .md avec les sources par page.","de":"Alle Seiten mit Quellen in einer einzigen .md-Datei.","it":"Tutte le pagine unite in un solo .md con fonti per pagina.","ko":"전체 페이지를 출처와 함께 하나의 .md로 합칩니다.","pt_BR":"Todas as páginas combinadas em um único .md com fontes por página.","zh_CN":"将所有页面连同出处合并为一个.md。","zh_TW":"將所有頁面連同出處合併為一個.md。"}],"ai-text-article":[96,64,{"en":"Main content (default)","ja":"主要本文（既定）","es":"Contenido principal (predeterminado)","fr":"Contenu principal (par défaut)","de":"Hauptinhalt (Standard)","it":"Contenuto principale (predefinito)","ko":"주요 본문(기본)","pt_BR":"Conteúdo principal (padrão)","zh_CN":"主要正文（默认）","zh_TW":"主要內文（預設）"},{"en":"Converts only the article or manual body to Markdown. Menus and ads are excluded.","ja":"記事・マニュアルの本文だけをMarkdown化します。メニューや広告は除外します。","es":"Convierte a Markdown solo el cuerpo del artículo o manual. Menús y anuncios quedan excluidos.","fr":"Convertit en Markdown uniquement le corps de l’article ou du manuel. Menus et publicités exclus.","de":"Wandelt nur den Artikel- oder Handbuchtext in Markdown um. Menüs und Werbung werden ausgeschlossen.","it":"Converte in Markdown solo il corpo dell’articolo o del manuale. Menu e pubblicità esclusi.","ko":"기사·설명서 본문만 Markdown으로 변환합니다. 메뉴와 광고는 제외합니다.","pt_BR":"Converte para Markdown apenas o corpo do artigo ou manual. Menus e anúncios são excluídos.","zh_CN":"仅将文章、手册正文转换为Markdown。排除菜单和广告。","zh_TW":"僅將文章、手冊內文轉換為 Markdown。排除選單與廣告。"}],"ai-text-visible":[96,64,{"en":"Text visible on screen","ja":"画面に表示されるテキスト","es":"Texto visible en pantalla","fr":"Texte visible à l’écran","de":"Auf dem Bildschirm sichtbarer Text","it":"Testo visibile sullo schermo","ko":"화면에 표시되는 텍스트","pt_BR":"Texto visível na tela","zh_CN":"屏幕上显示的文本","zh_TW":"畫面上顯示的文字"},{"en":"Saves visible text in page order, useful for admin screens and price tables. For the most accurate results, choose “Compatible: open in a collection tab”.","ja":"画面上の文字をDOM順で保存します。管理画面や料金表など、画面仕様の分析に向いています。取得方法を「互換性重視」にすると最も正確になります。","es":"Guarda el texto en pantalla en orden DOM, para analizar paneles de administración, tablas de precios y otras UI. Más preciso con el método de obtención «Compatible».","fr":"Enregistre le texte affiché dans l’ordre du DOM ; pratique pour analyser des consoles d’administration, des grilles tarifaires et d’autres interfaces. Le plus précis avec la méthode de récupération « Compatible ».","de":"Speichert Bildschirmtext in DOM-Reihenfolge – für Verwaltungsoberflächen, Preistabellen und andere UI-Analysen. Am genauesten mit der Abrufmethode „Kompatibel“.","it":"Salva il testo a schermo in ordine DOM, utile per analizzare pannelli di amministrazione, listini e altre UI. Più preciso con il metodo di recupero «Compatibile».","ko":"화면의 문자를 DOM 순서로 저장합니다. 관리 화면, 요금표 등 UI 분석용이며 가져오기 방법을 ‘호환 모드’로 하면 가장 정확합니다.","pt_BR":"Salva o texto da tela em ordem DOM, para analisar painéis administrativos, tabelas de preços e outras UIs. Mais preciso com o método de obtenção “Compatível”.","zh_CN":"按DOM顺序保存屏幕文字，适合分析管理界面、价格表等UI。获取方式选“兼容”时最准确。","zh_TW":"依DOM順序儲存畫面文字，適合分析管理介面、價目表等UI。取得方式選「相容」時最準確。"}],"scope-linked-pages":[240,84,{"en":"Also find the pages it links to","ja":"リンク先のページも探す","es":"Buscar también las páginas enlazadas","fr":"Chercher aussi les pages liées","de":"Auch verlinkte Seiten suchen","it":"Cerca anche le pagine collegate","ko":"링크된 페이지도 찾기","pt_BR":"Procurar também as páginas vinculadas","zh_CN":"同时查找链接到的页面","zh_TW":"同時尋找連結到的頁面"},{"en":"Finds the pages this one links to; you choose which to combine.","ja":"目次や本文のリンクから関連ページを探し、選んだページをまとめます。","es":"Busca las páginas enlazadas desde esta; tú eliges cuáles combinar.","fr":"Cherche les pages liées depuis celle-ci ; vous choisissez lesquelles combiner.","de":"Sucht die hier verlinkten Seiten; Sie wählen, welche zusammengefasst werden.","it":"Cerca le pagine collegate da questa; scegli tu quali unire.","ko":"이 페이지가 링크한 페이지를 찾고, 고른 페이지를 합칩니다.","pt_BR":"Procura as páginas vinculadas a esta; você escolhe quais juntar.","zh_CN":"查找此页链接的页面，由您选择要合并的页面。","zh_TW":"尋找此頁連結的頁面，由您選擇要合併的頁面。"}],"look-reader":[240,84,{"en":"Easy to read","ja":"読みやすく整える","es":"Fácil de leer","fr":"Facile à lire","de":"Gut lesbar","it":"Facile da leggere","ko":"읽기 쉽게 정리","pt_BR":"Fácil de ler","zh_CN":"整理为易读格式","zh_TW":"整理為易讀格式"},{"en":"Only the main content, in one matching style. Fast and light; good for reading, printing and AI.","ja":"本文だけを同じ書式にそろえます。速く軽く、読む・印刷・AIに向きます。","es":"Solo el contenido principal, con un mismo estilo. Rápido y ligero; ideal para leer, imprimir y la IA.","fr":"Seulement le contenu principal, dans un même style. Rapide et léger ; idéal pour la lecture, l’impression et l’IA.","de":"Nur der Hauptinhalt, in einem einheitlichen Stil. Schnell und leicht; gut zum Lesen, Drucken und für KI.","it":"Solo il contenuto principale, in uno stile uniforme. Veloce e leggero; adatto a leggere, stampare e all’IA.","ko":"본문만 같은 서식으로 정리합니다. 빠르고 가벼워 읽기·인쇄·AI에 적합합니다.","pt_BR":"Só o conteúdo principal, em um estilo único. Rápido e leve; bom para ler, imprimir e IA.","zh_CN":"只保留正文，统一成同一种格式。快速轻便，适合阅读、打印和交给 AI。","zh_TW":"只保留內文，統一成同一種格式。快速輕便，適合閱讀、列印和交給 AI。"}],"form-contents-search":[160,64,{"en":"HTML with table of contents and search","ja":"目次・検索付きHTML","es":"HTML con índice y búsqueda","fr":"HTML avec sommaire et recherche","de":"HTML mit Inhaltsverzeichnis und Suche","it":"HTML con indice e ricerca","ko":"목차·검색 기능이 있는 HTML","pt_BR":"HTML com índice e pesquisa","zh_CN":"带目录和搜索的HTML","zh_TW":"附目錄及搜尋的HTML"},{"en":"Each page appears in a frame, with a title, table of contents and search box. Choose this format for a smaller file.","ja":"各ページを枠に入れ、題名・目次・検索欄を付けます。ファイルサイズを小さくしたいときに適しています。","es":"Cada página aparece en un marco, con título, índice y cuadro de búsqueda. Elige este formato si quieres un archivo más pequeño.","fr":"Chaque page apparaît dans un cadre, avec un titre, un sommaire et un champ de recherche. Choisissez ce format pour obtenir un fichier plus léger.","de":"Jede Seite erscheint in einem Rahmen, mit Titel, Inhaltsverzeichnis und Suchfeld. Wählen Sie dieses Format für eine kleinere Datei.","it":"Ogni pagina appare in un riquadro, con titolo, indice e casella di ricerca. Scegli questo formato per ottenere un file più piccolo.","ko":"각 페이지를 틀에 넣고 제목, 목차, 검색창을 추가합니다. 파일 크기를 줄이고 싶을 때 적합합니다.","pt_BR":"Cada página aparece em um quadro, com título, sumário e campo de busca. Escolha este formato para obter um arquivo menor.","zh_CN":"每个页面单独显示在框内，附有标题、目录和搜索框。需要较小的文件时可选此格式。","zh_TW":"每個頁面分別顯示在框內，附有標題、目錄和搜尋框。需要較小的檔案時可選擇此格式。"}],"ai-pages":[96,64,{"en":"Per-page Markdown","ja":"ページ別Markdown","es":"Markdown por página","fr":"Markdown par page","de":"Markdown je Seite","it":"Markdown per pagina","ko":"페이지별 Markdown","pt_BR":"Markdown por página","zh_CN":"按页Markdown","zh_TW":"逐頁Markdown"},{"en":"One .md per page plus manifest.json, bundled as a ZIP.","ja":"ページごとの.mdとmanifest.jsonをZIPにまとめます。","es":"Un .md por página más manifest.json, empaquetados en un ZIP.","fr":"Un .md par page plus manifest.json, regroupés dans un ZIP.","de":"Eine .md pro Seite plus manifest.json als ZIP.","it":"Un .md per pagina più manifest.json, in un unico ZIP.","ko":"페이지별 .md와 manifest.json을 ZIP으로 묶습니다.","pt_BR":"Um .md por página mais manifest.json, empacotados em um ZIP.","zh_CN":"每页一个.md加manifest.json，打包为ZIP。","zh_TW":"每頁一個.md加manifest.json，打包為ZIP。"}],"crawl-menu":[96,64,{"en":"In the selected menu","ja":"選んだメニュー内","es":"En el menú seleccionado","fr":"Dans le menu sélectionné","de":"Im ausgewählten Menü","it":"Nel menu selezionato","ko":"선택한 메뉴 내","pt_BR":"No menu selecionado","zh_CN":"在所选菜单中","zh_TW":"在所選選單中"},{"en":"Navigates through links in the table of contents and side menu","ja":"目次やサイドメニューのリンクをたどります","es":"Navega por los enlaces de la tabla de contenido y el menú lateral","fr":"Suivre les liens de la table des matières et du menu latéral","de":"Navigiert durch die Links im Inhaltsverzeichnis und im Seitenmenü","it":"Naviga tra i collegamenti nel sommario e nel menu laterale","ko":"목차나 사이드 메뉴의 링크를 따라 수집","pt_BR":"Navega pelos links no índice e no menu lateral","zh_CN":"通过目录和侧面菜单中的链接导航","zh_TW":"透過目錄和側面選單中的連結導覽"}],"crawl-path":[96,64,{"en":"Under the same path","ja":"同じパス配下","es":"Bajo la misma ruta","fr":"Sous le même chemin","de":"Unter demselben Pfad","it":"Sotto lo stesso percorso","ko":"같은 경로 아래","pt_BR":"Sob o mesmo caminho","zh_CN":"同一路径下","zh_TW":"同一路徑下"},{"en":"Traverses within the hierarchy of the current URL","ja":"現在URLの階層内をたどります","es":"Recorrer la jerarquía de la URL actual","fr":"Parcourir la hiérarchie de l’URL actuelle","de":"Durchläuft die Hierarchie der aktuellen URL","it":"Percorre la gerarchia dell’URL corrente","ko":"현재 URL의 계층 구조를 따릅니다.","pt_BR":"Percorre a hierarquia da URL atual","zh_CN":"在当前 URL 的层次结构内遍历","zh_TW":"只尋找目前 URL 所在階層內的頁面"}],"crawl-links":[96,64,{"en":"Follow the links on this page","ja":"このページのリンクをたどる","es":"Seguir los enlaces de esta página","fr":"Suivre les liens de cette page","de":"Den Links auf dieser Seite folgen","it":"Segui i collegamenti di questa pagina","ko":"이 페이지의 링크를 따라가기","pt_BR":"Seguir os links desta página","zh_CN":"跟随本页的链接","zh_TW":"追蹤本頁的連結"},{"en":"Every link on the page, menus and body alike","ja":"メニューも本文も含め、ページ内のすべてのリンクが対象です","es":"Todos los enlaces de la página, menús y cuerpo por igual","fr":"Tous les liens de la page, menus comme corps de texte","de":"Alle Links der Seite, Menüs wie Fließtext","it":"Tutti i collegamenti della pagina, menu e testo compresi","ko":"메뉴와 본문을 포함한 페이지의 모든 링크가 대상입니다","pt_BR":"Todos os links da página, menus e corpo igualmente","zh_CN":"页面上的所有链接，菜单和正文都包括在内","zh_TW":"頁面上的所有連結，選單與內文都包括在內"}],"form-long-page":[160,64,{"en":"Vertically joined HTML (for printing)","ja":"縦につないだHTML（印刷向け）","es":"HTML vertical (para imprimir)","fr":"HTML vertical (pour l’impression)","de":"Vertikal verbundenes HTML (zum Drucken)","it":"HTML verticale (per la stampa)","ko":"세로로 이은 HTML(인쇄용)","pt_BR":"HTML vertical (para impressão)","zh_CN":"纵向拼接HTML（适合打印）","zh_TW":"縱向拼接 HTML（適合列印）"},{"en":"Saves the pages vertically in one HTML file, with page breaks when printed. To create a PDF afterwards, use your browser’s print function.","ja":"各ページを上から順につなぎ、目次や検索欄のないHTMLを保存します。印刷時はページごとに改ページします。PDFにするには、保存後にブラウザの印刷機能を使います。","es":"Guarda las páginas una debajo de otra en un HTML, con saltos de página al imprimir. Para crear un PDF después, usa la impresión del navegador.","fr":"Enregistre les pages verticalement dans un HTML, avec des sauts de page à l’impression. Pour créer ensuite un PDF, utilisez la fonction d’impression du navigateur.","de":"Speichert die Seiten untereinander in einer HTML-Datei, beim Drucken mit Seitenumbrüchen. Für ein PDF verwenden Sie danach die Druckfunktion des Browsers.","it":"Salva le pagine una sotto l’altra in un HTML, con interruzioni di pagina in stampa. Per creare un PDF dopo, usa la stampa del browser.","ko":"페이지를 세로로 이은 HTML을 저장하며 인쇄할 때 페이지별로 나눕니다. PDF가 필요하면 저장 후 브라우저의 인쇄 기능을 사용하세요.","pt_BR":"Salva as páginas uma abaixo da outra em um HTML, com quebras de página na impressão. Para criar um PDF depois, use a impressão do navegador.","zh_CN":"将各页纵向拼接为HTML，打印时按页分页。需要PDF时，请在保存后使用浏览器的打印功能。","zh_TW":"將各頁縱向拼接為 HTML，列印時依頁分頁。需要 PDF 時，請在儲存後使用瀏覽器的列印功能。"}],"crawl-pasted":[96,64,{"en":"Paste URLs","ja":"URLを貼り付ける","es":"Pegar URL","fr":"Coller des URL","de":"URL einfügen","it":"Incolla l’URL","ko":"URL 붙여넣기","pt_BR":"Colar URL","zh_CN":"粘贴网址","zh_TW":"貼上網址"},{"en":"Groups only the specified URLs in the order they were entered.","ja":"指定したURLだけを入力順にまとめます","es":"Agrupa solo las URL indicadas, en el orden en que las introduces.","fr":"Regrouper uniquement les URL indiquées dans l’ordre de saisie.","de":"Gruppiert nur die angegebenen URLs in der Reihenfolge, in der sie eingegeben wurden.","it":"Raggruppa solo gli URL specificati nell’ordine in cui sono stati immessi.","ko":"지정한 URL만 입력순으로 정리","pt_BR":"Agrupa apenas as URLs especificadas na ordem em que foram inseridas.","zh_CN":"仅按输入顺序把指定的 URL 归为一组。","zh_TW":"只將指定的 URL 依輸入順序歸為一組。"}],"crawl-sitemap":[96,64,{"en":"Sitemap","ja":"サイトマップ","es":"Mapa del sitio","fr":"Plan du site","de":"Sitemap","it":"Mappa del sito","ko":"사이트맵","pt_BR":"Mapa do site","zh_CN":"站点地图","zh_TW":"網站地圖"},{"en":"Loads suggestions from sitemap.xml","ja":"sitemap.xmlから候補を読み込みます","es":"Cargar sugerencias desde sitemap.xml","fr":"Charger des suggestions à partir du sitemap.xml","de":"Lädt Vorschläge aus sitemap.xml","it":"Carica suggerimenti da sitemap.xml","ko":"sitemap.xml에서 후보를 로드합니다.","pt_BR":"Carrega sugestões de sitemap.xml","zh_CN":"从 sitemap.xml 加载建议","zh_TW":"從 sitemap.xml 載入建議"}],"crawl-basket":[96,64,{"en":"Pages in the basket","ja":"かごに集めたページ","es":"Páginas en la cesta","fr":"Pages dans le panier","de":"Seiten im Sammelkorb","it":"Pagine nel carrello","ko":"수집함에 담긴 페이지","pt_BR":"Páginas na cesta","zh_CN":"收集篮中的页面","zh_TW":"收集籃中的頁面"},{"en":"Combines the tabs and links you gathered, in this order","ja":"タブや右クリックで集めた一覧を、この順番のままつなげます","es":"Combina las pestañas y enlaces recopilados, en este orden","fr":"Combine les onglets et liens rassemblés, dans cet ordre","de":"Verknüpft die gesammelten Tabs und Links in dieser Reihenfolge","it":"Unisce le schede e i link raccolti, in questo ordine","ko":"모은 탭과 링크를 이 순서대로 연결합니다","pt_BR":"Combina as abas e links reunidos, nesta ordem","zh_CN":"按此顺序合并收集的标签页和链接","zh_TW":"依此順序合併收集的分頁與連結"}],"form-pages-zip":[160,64,{"en":"Separate HTML pages (ZIP)","ja":"ページ別HTML（ZIP）","es":"Páginas HTML separadas (ZIP)","fr":"Pages HTML séparées (ZIP)","de":"Einzelne HTML-Seiten (ZIP)","it":"Pagine HTML separate (ZIP)","ko":"페이지별 HTML(ZIP)","pt_BR":"Páginas HTML separadas (ZIP)","zh_CN":"分页HTML（ZIP）","zh_TW":"分頁HTML（ZIP）"},{"en":"Each page as its own HTML, just like the page, packed with a contents page (index.html) in one ZIP.","ja":"1ページずつ元のページと同じHTMLにし、目次（index.html）と一緒に1つのZIPにまとめます。","es":"Cada página como su propio HTML, igual que el original, junto con una página de índice (index.html) en un ZIP.","fr":"Chaque page dans son propre HTML, identique à l’original, avec une page de sommaire (index.html) dans un ZIP.","de":"Jede Seite als eigene HTML-Datei wie das Original, zusammen mit einer Inhaltsseite (index.html) in einer ZIP-Datei.","it":"Ogni pagina come HTML a sé, uguale all’originale, con una pagina indice (index.html) in un unico ZIP.","ko":"한 페이지씩 원래 페이지와 같은 HTML로 만들고 목차(index.html)와 함께 ZIP 하나로 묶습니다.","pt_BR":"Cada página como um HTML próprio, igual ao original, junto com uma página de sumário (index.html) em um ZIP.","zh_CN":"将每个页面保存为与原页面相同的 HTML，与目录（index.html）一起打包成一个 ZIP。","zh_TW":"將每個頁面儲存為與原頁面相同的 HTML，與目錄（index.html）一起打包成一個 ZIP。"}],"local-use-archive":[96,64,{"en":"Keep the site","ja":"サイトを保存","es":"Conservar el sitio","fr":"Conserver le site","de":"Website aufbewahren","it":"Conservare il sito","ko":"사이트 보관","pt_BR":"Salvar o site","zh_CN":"保存网站","zh_TW":"儲存網站"},{"en":"Embeds the images and copies linked files (PDF and so on) next to the HTML, so the copy works on its own.","ja":"画像を埋め込み、リンク先のファイル（PDFなど）はHTMLの隣にコピーします。コピーだけで見られる形になります。","es":"Incrusta las imágenes y copia los archivos enlazados (PDF, etc.) junto al HTML, para que la copia funcione por sí sola.","fr":"Intègre les images et copie les fichiers liés (PDF, etc.) à côté du HTML, pour que la copie fonctionne seule.","de":"Bettet die Bilder ein und kopiert verlinkte Dateien (PDF usw.) neben das HTML, sodass die Kopie für sich allein funktioniert.","it":"Incorpora le immagini e copia i file collegati (PDF e così via) accanto all’HTML, così la copia funziona da sola.","ko":"이미지를 포함하고 링크된 파일(PDF 등)을 HTML 옆에 복사해, 복사본만으로 볼 수 있게 합니다.","pt_BR":"Incorpora as imagens e copia os arquivos vinculados (PDF etc.) ao lado do HTML, para que a cópia funcione sozinha.","zh_CN":"嵌入图片，并将链接文件（PDF 等）复制到 HTML 旁边，使副本可以单独使用。","zh_TW":"嵌入圖片，並將連結檔案（PDF 等）複製到 HTML 旁邊，讓副本可單獨使用。"}],"local-use-share":[96,64,{"en":"Share as one file","ja":"1ファイルで配る","es":"Compartir como un archivo","fr":"Partager en un seul fichier","de":"Als eine Datei weitergeben","it":"Condividere come un solo file","ko":"파일 하나로 공유","pt_BR":"Compartilhar como um arquivo","zh_CN":"作为一个文件分享","zh_TW":"以單一檔案分享"},{"en":"Embeds the images and the linked files in the single HTML, so one file is all you send.","ja":"画像もリンク先のファイルも1つのHTMLに埋め込みます。送るのは1ファイルだけです。","es":"Incrusta las imágenes y los archivos enlazados en un único HTML, así solo envías un archivo.","fr":"Intègre les images et les fichiers liés dans un seul HTML : vous n’envoyez qu’un fichier.","de":"Bettet Bilder und verlinkte Dateien in eine einzige HTML-Datei ein, sodass Sie nur eine Datei senden.","it":"Incorpora immagini e file collegati in un unico HTML: invii un solo file.","ko":"이미지와 링크된 파일을 하나의 HTML에 포함해, 파일 하나만 보내면 됩니다.","pt_BR":"Incorpora imagens e arquivos vinculados em um único HTML: você envia só um arquivo.","zh_CN":"将图片和链接文件都嵌入到一个 HTML 中，只需发送一个文件。","zh_TW":"將圖片與連結檔案都嵌入一個 HTML 中，只需傳送一個檔案。"}],"local-use-print":[96,64,{"en":"Print or make a PDF","ja":"印刷・PDF化","es":"Imprimir o crear un PDF","fr":"Imprimer ou créer un PDF","de":"Drucken oder PDF erstellen","it":"Stampare o creare un PDF","ko":"인쇄·PDF 만들기","pt_BR":"Imprimir ou gerar PDF","zh_CN":"打印或生成 PDF","zh_TW":"列印或製作 PDF"},{"en":"Embeds the images and leaves linked files as links: only what appears on the pages.","ja":"ページに見えている内容をまとめ、画像を埋め込みます。リンク先ファイルへのリンクは元の場所を指したまま残ります。","es":"Incrusta las imágenes y deja los archivos enlazados como enlaces: solo lo que aparece en las páginas.","fr":"Intègre les images et laisse les fichiers liés en liens : uniquement ce qui apparaît sur les pages.","de":"Bettet die Bilder ein und belässt verlinkte Dateien als Links: nur was auf den Seiten zu sehen ist.","it":"Incorpora le immagini e lascia i file collegati come link: solo ciò che appare nelle pagine.","ko":"이미지를 포함하고 링크된 파일은 링크로 둡니다. 페이지에 보이는 내용만 담습니다.","pt_BR":"Incorpora as imagens e deixa os arquivos vinculados como links: só o que aparece nas páginas.","zh_CN":"嵌入图片，链接文件保留为链接：只包含页面上显示的内容。","zh_TW":"嵌入圖片，連結檔案保留為連結：只包含頁面上顯示的內容。"}],"local-use-ai":[96,64,{"en":"Give it to an AI","ja":"AIに読ませる","es":"Dárselo a una IA","fr":"Le donner à une IA","de":"Einer KI geben","it":"Darlo a un’IA","ko":"AI에게 읽히기","pt_BR":"Entregar a uma IA","zh_CN":"交给 AI 阅读","zh_TW":"交給 AI 閱讀"},{"en":"Keeps images as names and also prepares the AI analysis package (Markdown with sources).","ja":"閲覧用HTMLと、出典付きMarkdownを含むAI分析用データを作ります。画像は名前だけを残します。","es":"Deja las imágenes como nombres y prepara además el paquete de análisis para IA (Markdown con fuentes).","fr":"Garde les images sous forme de noms et prépare aussi le paquet d’analyse IA (Markdown avec sources).","de":"Belässt Bilder als Namen und erstellt zusätzlich das KI-Analysepaket (Markdown mit Quellen).","it":"Lascia le immagini come nomi e prepara anche il pacchetto di analisi IA (Markdown con fonti).","ko":"이미지는 이름만 남기고, AI 분석용 데이터(출처가 포함된 Markdown)도 만듭니다.","pt_BR":"Mantém as imagens como nomes e também prepara o pacote de análise para IA (Markdown com fontes).","zh_CN":"图片只保留名称，并另外生成 AI 分析数据（带来源的 Markdown）。","zh_TW":"圖片只保留名稱，並另外產生 AI 分析資料（附來源的 Markdown）。"}],"local-order-links":[96,64,{"en":"Follow the links from the top page","ja":"トップページからのリンクの順","es":"Seguir los enlaces desde la página principal","fr":"Suivre les liens depuis la page d’accueil","de":"Den Links ab der Startseite folgen","it":"Seguire i link dalla pagina iniziale","ko":"첫 페이지부터 링크 순서","pt_BR":"Seguir os links a partir da página inicial","zh_CN":"按首页开始的链接顺序","zh_TW":"依首頁開始的連結順序"},{"en":"Starts at index.html (or a similar top page) and follows its links and frames, so the pages appear in the order a reader meets them. Pages nothing links to come last.","ja":"index.html などのトップページから、リンクとフレームをたどった順に並べます。読む人がたどる順になります。どこからもリンクされていないページは最後に並べます。","es":"Empieza en index.html (o una página principal similar) y sigue sus enlaces y marcos, para que las páginas aparezcan en el orden en que las encuentra el lector. Las páginas sin enlaces hacia ellas van al final.","fr":"Part de index.html (ou d’une page d’accueil similaire) et suit ses liens et cadres, pour que les pages apparaissent dans l’ordre où le lecteur les rencontre. Les pages vers lesquelles rien ne pointe viennent en dernier.","de":"Beginnt bei index.html (oder einer ähnlichen Startseite) und folgt deren Links und Frames, sodass die Seiten in der Reihenfolge erscheinen, in der Lesende sie finden. Nicht verlinkte Seiten kommen zuletzt.","it":"Parte da index.html (o una pagina iniziale simile) e ne segue link e frame, così le pagine compaiono nell’ordine in cui il lettore le incontra. Le pagine non collegate vanno in fondo.","ko":"index.html 같은 첫 페이지에서 시작해 링크와 프레임을 따라가며, 읽는 사람이 만나는 순서로 페이지를 놓습니다. 어디에서도 링크되지 않은 페이지는 마지막에 둡니다.","pt_BR":"Começa em index.html (ou uma página inicial parecida) e segue seus links e frames, para que as páginas apareçam na ordem em que o leitor as encontra. Páginas sem links até elas ficam no fim.","zh_CN":"从 index.html 等首页开始，沿着链接和框架排列页面，与读者浏览的顺序一致。没有任何链接指向的页面排在最后。","zh_TW":"從 index.html 等首頁開始，沿著連結與框架排列頁面，與讀者瀏覽的順序一致。沒有任何連結指向的頁面排在最後。"}],"local-order-name":[96,64,{"en":"File name order","ja":"ファイル名の順","es":"Orden por nombre de archivo","fr":"Ordre des noms de fichier","de":"Nach Dateinamen","it":"Ordine per nome file","ko":"파일 이름 순서","pt_BR":"Ordem do nome do arquivo","zh_CN":"按文件名顺序","zh_TW":"依檔名順序"},{"en":"Sorts by folder and file name (2 before 10).","ja":"フォルダ名とファイル名の順に並べます（2 は 10 より前）。","es":"Ordena por carpeta y nombre de archivo (2 antes que 10).","fr":"Trie par dossier et nom de fichier (2 avant 10).","de":"Sortiert nach Ordner- und Dateinamen (2 vor 10).","it":"Ordina per cartella e nome file (2 prima di 10).","ko":"폴더 이름과 파일 이름 순으로 정렬합니다(2가 10보다 앞).","pt_BR":"Ordena por pasta e nome do arquivo (2 antes de 10).","zh_CN":"按文件夹名和文件名排序（2 在 10 之前）。","zh_TW":"依資料夾名稱與檔名排序（2 在 10 之前）。"}],"linked-copy":[96,64,{"en":"Copy next to the HTML","ja":"HTMLの隣にコピーする","es":"Copiar junto al HTML","fr":"Copier à côté du HTML","de":"Neben das HTML kopieren","it":"Copia accanto all’HTML","ko":"HTML 옆에 복사","pt_BR":"Copiar ao lado do HTML","zh_CN":"复制到 HTML 旁边","zh_TW":"複製到 HTML 旁邊"},{"en":"Each linked file is copied into a folder beside the HTML, and the links open those copies. Keep the HTML and the folder together.","ja":"リンク先のファイルをHTMLと同じ場所のフォルダにコピーし、リンクはそのコピーを開きます。HTMLとフォルダは一緒に移動してください。","es":"Cada archivo enlazado se copia en una carpeta junto al HTML y los enlaces abren esas copias. Mantén juntos el HTML y la carpeta.","fr":"Chaque fichier lié est copié dans un dossier à côté du HTML, et les liens ouvrent ces copies. Gardez le HTML et le dossier ensemble.","de":"Jede verlinkte Datei wird in einen Ordner neben dem HTML kopiert, und die Links öffnen diese Kopien. Bewahren Sie HTML und Ordner zusammen auf.","it":"Ogni file collegato viene copiato in una cartella accanto all’HTML e i link aprono quelle copie. Tieni insieme l’HTML e la cartella.","ko":"링크된 각 파일을 HTML 옆의 폴더에 복사하고, 링크는 그 복사본을 엽니다. HTML과 폴더는 함께 보관하세요.","pt_BR":"Cada arquivo vinculado é copiado para uma pasta ao lado do HTML, e os links abrem essas cópias. Mantenha o HTML e a pasta juntos.","zh_CN":"每个链接文件都会复制到 HTML 旁边的文件夹中，链接会打开这些副本。请将 HTML 和文件夹放在一起。","zh_TW":"每個連結檔案都會複製到 HTML 旁邊的資料夾中，連結會開啟這些副本。請將 HTML 與資料夾放在一起。"}],"linked-embed":[96,64,{"en":"Embed in the HTML","ja":"HTMLの中に埋め込む","es":"Incrustar en el HTML","fr":"Intégrer dans le HTML","de":"In das HTML einbetten","it":"Incorpora nell’HTML","ko":"HTML 안에 포함","pt_BR":"Incorporar no HTML","zh_CN":"嵌入到 HTML 中","zh_TW":"嵌入到 HTML 中"},{"en":"The files are stored inside the single HTML file and listed at its end. One file is easy to share, but it grows by the size of the files.","ja":"ファイルを1つのHTMLの中に入れ、末尾に一覧で並べます。1ファイルで渡せますが、その分HTMLが大きくなります。","es":"Los archivos se guardan dentro del único archivo HTML y se enumeran al final. Un solo archivo es fácil de compartir, pero crece según el tamaño de los archivos.","fr":"Les fichiers sont stockés dans l’unique fichier HTML et listés à la fin. Un seul fichier est facile à partager, mais il grossit de la taille des fichiers.","de":"Die Dateien werden in der einen HTML-Datei gespeichert und am Ende aufgelistet. Eine Datei lässt sich leicht weitergeben, wird aber um die Größe der Dateien größer.","it":"I file vengono salvati dentro l’unico file HTML ed elencati alla fine. Un solo file è facile da condividere, ma cresce della dimensione dei file.","ko":"파일을 하나의 HTML 안에 넣고 끝에 목록으로 보여 줍니다. 파일 하나로 공유하기 쉽지만 그만큼 HTML이 커집니다.","pt_BR":"Os arquivos ficam dentro do único arquivo HTML e são listados no final. Um só arquivo é fácil de compartilhar, mas cresce conforme o tamanho dos arquivos.","zh_CN":"文件保存在这一个 HTML 文件中，并在末尾列出。单个文件便于分享，但会随文件大小而变大。","zh_TW":"檔案會存放在這一個 HTML 檔案中，並在末尾列出。單一檔案方便分享，但會隨檔案大小而變大。"}],"linked-none":[96,64,{"en":"Leave them as links","ja":"リンクのまま残す","es":"Dejarlos como enlaces","fr":"Les laisser en liens","de":"Als Links belassen","it":"Lasciali come link","ko":"링크로 그대로 두기","pt_BR":"Deixar como links","zh_CN":"保留为链接","zh_TW":"保留為連結"},{"en":"Linked files are not copied. Their links keep pointing at the original folder.","ja":"リンク先のファイルはコピーしません。リンクは元のフォルダを指したままです。","es":"Los archivos enlazados no se copian. Sus enlaces siguen apuntando a la carpeta original.","fr":"Les fichiers liés ne sont pas copiés. Leurs liens continuent de pointer vers le dossier d’origine.","de":"Verlinkte Dateien werden nicht kopiert. Ihre Links zeigen weiter auf den ursprünglichen Ordner.","it":"I file collegati non vengono copiati. I loro link continuano a puntare alla cartella originale.","ko":"링크된 파일은 복사하지 않습니다. 링크는 원래 폴더를 계속 가리킵니다.","pt_BR":"Os arquivos vinculados não são copiados. Os links continuam apontando para a pasta original.","zh_CN":"不复制链接文件。链接仍指向原文件夹。","zh_TW":"不複製連結檔案。連結仍指向原資料夾。"}],"look-original":[240,84,{"en":"Keep the original look","ja":"元の見た目のまま","es":"Mantener el aspecto original","fr":"Garder l’apparence d’origine","de":"Ursprüngliches Aussehen behalten","it":"Mantieni l’aspetto originale","ko":"원래 모양 그대로","pt_BR":"Manter a aparência original","zh_CN":"保持原样","zh_TW":"保持原樣"},{"en":"Keeps the site's own design.","ja":"サイトのデザインを残します。","es":"Conserva el diseño propio del sitio.","fr":"Garde le design propre du site.","de":"Behält das eigene Design der Website.","it":"Mantiene il design del sito.","ko":"사이트의 디자인을 그대로 남깁니다.","pt_BR":"Mantém o design do próprio site.","zh_CN":"保留网站自己的设计。","zh_TW":"保留網站自己的設計。"}],"form-single-page":[240,64,{"en":"The page as it is","ja":"そのページのまま","es":"La página tal cual","fr":"La page telle quelle","de":"Seite unverändert","it":"La pagina così com’è","ko":"페이지 그대로","pt_BR":"A página como está","zh_CN":"保持页面原样","zh_TW":"保持頁面原樣"},{"en":"One HTML just like the page: the browser's find, printing and PDF work as on the page itself. No list of attachments or collection details.","ja":"元のページと同じ1枚のHTMLです。ブラウザの検索・印刷・PDF化がそのページと同じように使えます。リンク先ファイルの一覧や取得情報は入りません。","es":"Un HTML igual que la página: la búsqueda del navegador, la impresión y el PDF funcionan como en la propia página. Sin lista de adjuntos ni datos de la recopilación.","fr":"Un HTML identique à la page : la recherche du navigateur, l’impression et le PDF fonctionnent comme sur la page elle-même. Sans liste des pièces jointes ni informations de collecte.","de":"Eine HTML-Datei wie die Seite selbst: Suchen, Drucken und PDF funktionieren wie auf der Seite. Ohne Liste der Anhänge und ohne Sammelangaben.","it":"Un HTML uguale alla pagina: la ricerca del browser, la stampa e il PDF funzionano come sulla pagina stessa. Senza elenco degli allegati né dati della raccolta.","ko":"원래 페이지와 같은 HTML 한 장입니다. 브라우저의 찾기·인쇄·PDF 변환을 그 페이지처럼 쓸 수 있습니다. 첨부 문서 목록과 수집 정보는 들어가지 않습니다.","pt_BR":"Um HTML igual à página: a busca do navegador, a impressão e o PDF funcionam como na própria página. Sem lista de anexos nem dados da coleta.","zh_CN":"与原页面相同的一个 HTML。浏览器的查找、打印和转 PDF 都与该页面一样使用。不含附件列表和收集信息。","zh_TW":"與原頁面相同的一個 HTML。瀏覽器的尋找、列印和轉 PDF 都與該頁面一樣使用。不含附件清單和收集資訊。"}],"form-single-framed":[240,64,{"en":"HTML with table of contents and search","ja":"目次・検索付きHTML","es":"HTML con índice y búsqueda","fr":"HTML avec sommaire et recherche","de":"HTML mit Inhaltsverzeichnis und Suche","it":"HTML con indice e ricerca","ko":"목차·검색 기능이 있는 HTML","pt_BR":"HTML com índice e pesquisa","zh_CN":"带目录和搜索的HTML","zh_TW":"附目錄及搜尋的HTML"},{"en":"The page sits in a frame under its title, address and date, with a table of contents and a search box. The attachments found and the collection details can be included.","ja":"ページを枠に入れ、上に題名・取得元・取得日時を付け、目次と検索欄も付けます。見つけたリンク先ファイルの一覧と取得情報も入れられます。","es":"La página va en un marco bajo su título, dirección y fecha, con índice y cuadro de búsqueda. Se pueden incluir los adjuntos encontrados y los datos de la recopilación.","fr":"La page est placée dans un cadre sous son titre, son adresse et sa date, avec un sommaire et un champ de recherche. Les pièces jointes trouvées et les informations de collecte peuvent être ajoutées.","de":"Die Seite steht in einem Rahmen unter Titel, Adresse und Datum, mit Inhaltsverzeichnis und Suchfeld. Die gefundenen Anhänge und die Sammelangaben können hinzugefügt werden.","it":"La pagina è in una cornice sotto titolo, indirizzo e data, con indice e casella di ricerca. Si possono includere gli allegati trovati e i dati della raccolta.","ko":"페이지를 틀에 넣고 위에 제목·출처·수집 일시를 붙이며 목차와 검색창도 붙입니다. 찾은 첨부 문서 목록과 수집 정보도 넣을 수 있습니다.","pt_BR":"A página fica em um quadro abaixo do título, endereço e data, com sumário e caixa de busca. É possível incluir os anexos encontrados e os dados da coleta.","zh_CN":"将页面放入框中，上方加上标题、来源和获取时间，并附目录和搜索框。可以加入找到的附件列表和收集信息。","zh_TW":"將頁面放入框中，上方加上標題、來源和取得時間，並附目錄和搜尋框。可以加入找到的附件清單和收集資訊。"}],"images-offline":[96,64,{"en":"Offline save (default)","ja":"オフライン保存（既定）","es":"Guardar sin conexión (predeterminado)","fr":"Enregistrement hors ligne (par défaut)","de":"Offline-Speicherung (Standard)","it":"Salvataggio offline (predefinito)","ko":"오프라인 저장(기본값)","pt_BR":"Salvar off-line (padrão)","zh_CN":"离线保存（默认）","zh_TW":"離線儲存（預設）"},{"en":"Embed the obtained image into HTML. The file size will become larger.","ja":"取得できた画像をHTML内へ埋め込みます。ファイル容量が大きくなります。","es":"Incrusta la imagen obtenida en el HTML. El tamaño del archivo aumentará.","fr":"Intègre l’image obtenue dans le HTML. Le fichier sera plus volumineux.","de":"Bettet das erhaltene Bild in das HTML ein. Die Datei wird größer.","it":"Incorpora l’immagine ottenuta in HTML. La dimensione del file aumenterà.","ko":"가져온 이미지를 HTML에 삽입합니다. 파일 용량이 커집니다.","pt_BR":"Incorpora a imagem baixada ao HTML. O arquivo fica maior.","zh_CN":"把图片嵌入 HTML，文件会变大。","zh_TW":"將取得的圖片嵌入 HTML。檔案會變大。"}],"images-online":[96,64,{"en":"Online references","ja":"オンライン参照","es":"Referencia en línea","fr":"Référence en ligne","de":"Online-Referenz","it":"Riferimento online","ko":"온라인 참조","pt_BR":"Referência on-line","zh_CN":"在线引用","zh_TW":"線上引用"},{"en":"Leave the image URL. When you open the HTML, it communicates with the original site. Inline SVG diagrams are converted to safe PNG images.","ja":"画像URLを残します。HTMLを開くと元サイトへ通信します。ページ内のSVG図は安全なPNGへ変換します。","es":"Conserva la URL de la imagen. Al abrir el HTML, se conecta con el sitio original. Los diagramas SVG integrados se convierten en imágenes PNG seguras.","fr":"Conserve l’URL de l’image. À l’ouverture du HTML, le site d’origine est contacté. Les diagrammes SVG intégrés sont convertis en images PNG sûres.","de":"Belässt die Bild-URL. Beim Öffnen des HTML wird die Original-Website kontaktiert. Eingebettete SVG-Diagramme werden in sichere PNG-Bilder umgewandelt.","it":"Mantiene l’URL dell’immagine. Quando apri l’HTML, contatta il sito originale. I diagrammi SVG incorporati vengono convertiti in immagini PNG sicure.","ko":"이미지 URL을 유지합니다. HTML을 열면 원래 사이트와 통신합니다. 페이지 안의 SVG 도표는 안전한 PNG 이미지로 변환합니다.","pt_BR":"Mantém a URL da imagem. Ao abrir o HTML, o site original é acessado. Diagramas SVG incorporados são convertidos em imagens PNG seguras.","zh_CN":"保留图片网址。打开 HTML 时会连接原始站点。页面内嵌的 SVG 图表会转换为安全的 PNG 图片。","zh_TW":"保留圖片網址。開啟 HTML 時會連線至原始網站。頁面內嵌的 SVG 圖表會轉換為安全的 PNG 圖片。"}],"images-links":[96,64,{"en":"Do not embed images","ja":"画像を埋め込まない","es":"No incrustar imágenes","fr":"Ne pas intégrer d’images","de":"Bilder nicht einbetten","it":"Non incorporare immagini","ko":"이미지를 포함하지 않음","pt_BR":"Não incorporar imagens","zh_CN":"不要嵌入图像","zh_TW":"不嵌入圖片"},{"en":"Replaces each image with its name, linked to the original URL. This is the lightest option.","ja":"画像名と元URLへのリンクに置き換えます。最も軽量です。","es":"Reemplaza cada imagen por su nombre y un enlace a la URL original. Es la opción más ligera.","fr":"Remplace l’image par son nom, avec un lien vers l’URL d’origine. C’est l’option la plus légère.","de":"Ersetzt jedes Bild durch seinen Namen und verlinkt auf die Original-URL. Das ist die schlankste Variante.","it":"Sostituisce ogni immagine con il suo nome e un link all’URL originale. È l’opzione più leggera.","ko":"이미지 이름과 원래 URL로 연결되는 링크로 바꿉니다. 가장 가볍습니다.","pt_BR":"Troca cada imagem pelo nome dela, com link para a URL original. É a opção mais leve.","zh_CN":"改用图片名称，并链接到原始 URL。体积最小。","zh_TW":"以圖片名稱取代，並連結到原始 URL。檔案最小。"}],"dl-depth":[240,148,{"en":"Follow links by depth","ja":"深さでリンクをたどる","es":"Seguir enlaces por profundidad","fr":"Suivre les liens par profondeur","de":"Links nach Tiefe folgen","it":"Seguire i link per profondità","ko":"깊이에 따라 링크 따라가기","pt_BR":"Seguir links por profundidade","zh_CN":"按深度跟随链接","zh_TW":"依深度跟隨連結"},{"en":"Depth 0 is the open page. Depth 1 adds the pages it links to, and depth 2 goes one step further. Files are listed from every level.","ja":"深さ0は開いているページだけ。深さ1はそのページのリンク先、深さ2はさらにその先までたどり、各段のファイルを一覧にします。","es":"La profundidad 0 es la página abierta. La 1 añade las páginas que enlaza y la 2 va un paso más allá. Se listan los archivos de cada nivel.","fr":"La profondeur 0 correspond à la page ouverte. La 1 ajoute les pages qu’elle lie, la 2 va un cran plus loin. Les fichiers de chaque niveau sont listés.","de":"Tiefe 0 ist die geöffnete Seite. Tiefe 1 nimmt die verlinkten Seiten hinzu, Tiefe 2 geht noch einen Schritt weiter. Die Dateien jeder Ebene werden aufgelistet.","it":"La profondità 0 è la pagina aperta. La 1 aggiunge le pagine collegate e la 2 va un passo oltre. Vengono elencati i file di ogni livello.","ko":"깊이 0은 열려 있는 페이지만, 깊이 1은 그 페이지가 링크한 페이지, 깊이 2는 한 단계 더 나아갑니다. 각 단계의 파일이 목록에 표시됩니다.","pt_BR":"A profundidade 0 é a página aberta. A 1 inclui as páginas que ela vincula e a 2 vai um passo além. Os arquivos de cada nível são listados.","zh_CN":"深度 0 只看当前页面；深度 1 加入它链接的页面，深度 2 再往前一步。每一层的文件都会列出。","zh_TW":"深度 0 只看目前頁面；深度 1 加入它連結的頁面，深度 2 再往前一步。每一層的檔案都會列出。"}],"dl-filter":[240,148,{"en":"Narrow the list","ja":"一覧を絞り込む","es":"Acota la lista","fr":"Affinez la liste","de":"Liste eingrenzen","it":"Restringi l’elenco","ko":"목록 좁히기","pt_BR":"Refine a lista","zh_CN":"缩小列表","zh_TW":"縮小清單"},{"en":"Filter by file type, name or a regular expression, then tick only the files you need.","ja":"種類・名前・正規表現で絞り込み、必要なファイルだけにチェックを入れます。","es":"Filtra por tipo de archivo, nombre o expresión regular y marca solo los archivos que necesitas.","fr":"Filtrez par type de fichier, nom ou expression régulière, puis cochez seulement les fichiers utiles.","de":"Nach Dateityp, Name oder regulärem Ausdruck filtern und nur die benötigten Dateien anhaken.","it":"Filtra per tipo di file, nome o espressione regolare e spunta solo i file che ti servono.","ko":"파일 형식·이름·정규 표현식으로 걸러 필요한 파일만 체크합니다.","pt_BR":"Filtre por tipo de arquivo, nome ou expressão regular e marque só os arquivos de que precisa.","zh_CN":"按文件类型、名称或正则表达式筛选，只勾选需要的文件。","zh_TW":"依檔案類型、名稱或規則運算式篩選，只勾選需要的檔案。"}],"dl-outputs":[240,148,{"en":"Save the way you need","ja":"目的に合わせて保存","es":"Guarda como lo necesites","fr":"Enregistrez comme il vous faut","de":"So speichern, wie Sie es brauchen","it":"Salva come ti serve","ko":"필요한 방식으로 저장","pt_BR":"Salve do jeito que precisar","zh_CN":"按需要保存","zh_TW":"依需要儲存"},{"en":"Save to a folder, bundle into a ZIP, merge PDFs into one, or export the list as CSV.","ja":"フォルダに保存、ZIPにまとめる、PDFを1つに結合、一覧をCSVで書き出す、から選べます。","es":"Guarda en una carpeta, agrupa en un ZIP, combina los PDF en uno o exporta la lista a CSV.","fr":"Enregistrez dans un dossier, regroupez en ZIP, fusionnez les PDF en un seul ou exportez la liste en CSV.","de":"In einen Ordner speichern, als ZIP bündeln, PDFs zu einer Datei zusammenführen oder die Liste als CSV exportieren.","it":"Salva in una cartella, raccogli in uno ZIP, unisci i PDF in uno solo o esporta l’elenco in CSV.","ko":"폴더에 저장, ZIP으로 묶기, PDF를 하나로 병합, 목록을 CSV로 내보내기 중에서 고릅니다.","pt_BR":"Salve em uma pasta, agrupe em um ZIP, mescle os PDFs em um só ou exporte a lista em CSV.","zh_CN":"可保存到文件夹、打包为 ZIP、将 PDF 合并为一个，或把列表导出为 CSV。","zh_TW":"可儲存到資料夾、打包為 ZIP、將 PDF 合併為一個，或將清單匯出為 CSV。"}]};
+  var OPTION_ART = {"crawl-current":[96,64,{"en":"Current page and its continuation","ja":"現在のページと、その続き","es":"Página actual y páginas siguientes","fr":"Page actuelle et pages suivantes","de":"Aktuelle Seite und ihre Folgeseiten","it":"Pagina attuale e pagine successive","ko":"현재 페이지와 이어지는 페이지","pt_BR":"Página atual e páginas seguintes","zh_CN":"当前页和后续页面","zh_TW":"目前頁面與後續頁面"},{"en":"If there’s a “Next” link, the following pages are added to the list of candidates.","ja":"今開いているページと、「次へ」などのリンクで続くページを候補にします。","es":"Si hay un enlace como «Siguiente», las páginas siguientes también se añaden a la lista de candidatas.","fr":"Si un lien « Suivant » est disponible, les pages suivantes sont aussi proposées dans la liste.","de":"Gibt es einen Link wie „Weiter“, werden auch die Folgeseiten zur Auswahl angeboten.","it":"Se c’è un link come «Avanti», anche le pagine successive vengono aggiunte all’elenco delle candidate.","ko":"‘다음’ 링크가 있으면 이어지는 페이지도 후보 목록에 추가합니다.","pt_BR":"Se houver um link como “Próxima”, as páginas seguintes também entram na lista de candidatas.","zh_CN":"如果有“下一页”等链接，后续页面也会加入候选列表。","zh_TW":"如果有「下一頁」等連結，後續頁面也會列入候選清單。"}],"ai-package":[96,64,{"en":"Full package","ja":"フルパッケージ","es":"Paquete completo","fr":"Paquet complet","de":"Komplettpaket","it":"Pacchetto completo","ko":"전체 패키지","pt_BR":"Pacote completo","zh_CN":"完整包","zh_TW":"完整套件"},{"en":"corpus.md, chunks.jsonl, manifest.json, the AI request text, and the readable HTML in one ZIP.","ja":"corpus.md・chunks.jsonl・manifest.json・依頼文・閲覧用HTMLを1つのZIPに含めます。","es":"corpus.md, chunks.jsonl, manifest.json, el prompt y el HTML legible en un ZIP.","fr":"corpus.md, chunks.jsonl, manifest.json, le prompt et le HTML lisible dans un ZIP.","de":"corpus.md, chunks.jsonl, manifest.json, Anfragetext und lesbares HTML in einem ZIP.","it":"corpus.md, chunks.jsonl, manifest.json, il prompt e l’HTML leggibile in un unico ZIP.","ko":"corpus.md·chunks.jsonl·manifest.json·프롬프트·보기용 HTML을 하나의 ZIP에 담습니다.","pt_BR":"corpus.md, chunks.jsonl, manifest.json, o prompt e o HTML legível em um ZIP.","zh_CN":"将 corpus.md、chunks.jsonl、manifest.json、提示词和浏览用 HTML 放入一个 ZIP。","zh_TW":"將 corpus.md、chunks.jsonl、manifest.json、提示詞與瀏覽用 HTML 放入一個 ZIP。"}],"ai-single":[96,64,{"en":"One Markdown file","ja":"1つのMarkdown","es":"Un solo Markdown","fr":"Un seul Markdown","de":"Eine Markdown-Datei","it":"Un unico Markdown","ko":"하나의 Markdown","pt_BR":"Um único Markdown","zh_CN":"单个Markdown","zh_TW":"單一Markdown"},{"en":"All pages combined into a single .md with per-page sources.","ja":"全ページを出典付きで1つの.mdにまとめます。","es":"Todas las páginas combinadas en un único .md con fuentes por página.","fr":"Toutes les pages réunies dans un seul .md avec les sources par page.","de":"Alle Seiten mit Quellen in einer einzigen .md-Datei.","it":"Tutte le pagine unite in un solo .md con fonti per pagina.","ko":"전체 페이지를 출처와 함께 하나의 .md로 합칩니다.","pt_BR":"Todas as páginas combinadas em um único .md com fontes por página.","zh_CN":"将所有页面连同出处合并为一个.md。","zh_TW":"將所有頁面連同出處合併為一個.md。"}],"ai-text-article":[96,64,{"en":"Main content (default)","ja":"主要本文（既定）","es":"Contenido principal (predeterminado)","fr":"Contenu principal (par défaut)","de":"Hauptinhalt (Standard)","it":"Contenuto principale (predefinito)","ko":"주요 본문(기본)","pt_BR":"Conteúdo principal (padrão)","zh_CN":"主要正文（默认）","zh_TW":"主要內文（預設）"},{"en":"Converts only the article or manual body to Markdown. Menus and ads are excluded.","ja":"記事・マニュアルの本文だけをMarkdown化します。メニューや広告は除外します。","es":"Convierte a Markdown solo el cuerpo del artículo o manual. Menús y anuncios quedan excluidos.","fr":"Convertit en Markdown uniquement le corps de l’article ou du manuel. Menus et publicités exclus.","de":"Wandelt nur den Artikel- oder Handbuchtext in Markdown um. Menüs und Werbung werden ausgeschlossen.","it":"Converte in Markdown solo il corpo dell’articolo o del manuale. Menu e pubblicità esclusi.","ko":"기사·설명서 본문만 Markdown으로 변환합니다. 메뉴와 광고는 제외합니다.","pt_BR":"Converte para Markdown apenas o corpo do artigo ou manual. Menus e anúncios são excluídos.","zh_CN":"仅将文章、手册正文转换为Markdown。排除菜单和广告。","zh_TW":"僅將文章、手冊內文轉換為 Markdown。排除選單與廣告。"}],"ai-text-visible":[96,64,{"en":"Text visible on screen","ja":"画面に表示されるテキスト","es":"Texto visible en pantalla","fr":"Texte visible à l’écran","de":"Auf dem Bildschirm sichtbarer Text","it":"Testo visibile sullo schermo","ko":"화면에 표시되는 텍스트","pt_BR":"Texto visível na tela","zh_CN":"屏幕上显示的文本","zh_TW":"畫面上顯示的文字"},{"en":"Saves visible text in page order, useful for admin screens and price tables. For the most accurate results, choose “Compatible: open in a collection tab”.","ja":"画面上の文字をDOM順で保存します。管理画面や料金表など、画面仕様の分析に向いています。取得方法を「互換性重視」にすると最も正確になります。","es":"Guarda el texto en pantalla en orden DOM, para analizar paneles de administración, tablas de precios y otras UI. Más preciso con el método de obtención «Compatible».","fr":"Enregistre le texte affiché dans l’ordre du DOM ; pratique pour analyser des consoles d’administration, des grilles tarifaires et d’autres interfaces. Le plus précis avec la méthode de récupération « Compatible ».","de":"Speichert Bildschirmtext in DOM-Reihenfolge – für Verwaltungsoberflächen, Preistabellen und andere UI-Analysen. Am genauesten mit der Abrufmethode „Kompatibel“.","it":"Salva il testo a schermo in ordine DOM, utile per analizzare pannelli di amministrazione, listini e altre UI. Più preciso con il metodo di recupero «Compatibile».","ko":"화면의 문자를 DOM 순서로 저장합니다. 관리 화면, 요금표 등 UI 분석용이며 가져오기 방법을 ‘호환 모드’로 하면 가장 정확합니다.","pt_BR":"Salva o texto da tela em ordem DOM, para analisar painéis administrativos, tabelas de preços e outras UIs. Mais preciso com o método de obtenção “Compatível”.","zh_CN":"按DOM顺序保存屏幕文字，适合分析管理界面、价格表等UI。获取方式选“兼容”时最准确。","zh_TW":"依DOM順序儲存畫面文字，適合分析管理介面、價目表等UI。取得方式選「相容」時最準確。"}],"scope-linked-pages":[240,84,{"en":"Also find the pages it links to","ja":"リンク先のページも探す","es":"Buscar también las páginas enlazadas","fr":"Chercher aussi les pages liées","de":"Auch verlinkte Seiten suchen","it":"Cerca anche le pagine collegate","ko":"링크된 페이지도 찾기","pt_BR":"Procurar também as páginas vinculadas","zh_CN":"同时查找链接到的页面","zh_TW":"同時尋找連結到的頁面"},{"en":"Finds the pages this one links to; you choose which to combine.","ja":"目次や本文のリンクから関連ページを探し、選んだページをまとめます。","es":"Busca las páginas enlazadas desde esta; tú eliges cuáles combinar.","fr":"Cherche les pages liées depuis celle-ci ; vous choisissez lesquelles combiner.","de":"Sucht die hier verlinkten Seiten; Sie wählen, welche zusammengefasst werden.","it":"Cerca le pagine collegate da questa; scegli tu quali unire.","ko":"이 페이지가 링크한 페이지를 찾고, 고른 페이지를 합칩니다.","pt_BR":"Procura as páginas vinculadas a esta; você escolhe quais juntar.","zh_CN":"查找此页链接的页面，由您选择要合并的页面。","zh_TW":"尋找此頁連結的頁面，由您選擇要合併的頁面。"}],"look-reader":[240,84,{"en":"Easy to read","ja":"読みやすく整える","es":"Fácil de leer","fr":"Facile à lire","de":"Gut lesbar","it":"Facile da leggere","ko":"읽기 쉽게 정리","pt_BR":"Fácil de ler","zh_CN":"整理为易读格式","zh_TW":"整理為易讀格式"},{"en":"Only the main content, in one matching style. Fast and light; good for reading, printing and AI.","ja":"本文だけを同じ書式にそろえます。速く軽く、読む・印刷・AIに向きます。","es":"Solo el contenido principal, con un mismo estilo. Rápido y ligero; ideal para leer, imprimir y la IA.","fr":"Seulement le contenu principal, dans un même style. Rapide et léger ; idéal pour la lecture, l’impression et l’IA.","de":"Nur der Hauptinhalt, in einem einheitlichen Stil. Schnell und leicht; gut zum Lesen, Drucken und für KI.","it":"Solo il contenuto principale, in uno stile uniforme. Veloce e leggero; adatto a leggere, stampare e all’IA.","ko":"본문만 같은 서식으로 정리합니다. 빠르고 가벼워 읽기·인쇄·AI에 적합합니다.","pt_BR":"Só o conteúdo principal, em um estilo único. Rápido e leve; bom para ler, imprimir e IA.","zh_CN":"只保留正文，统一成同一种格式。快速轻便，适合阅读、打印和交给 AI。","zh_TW":"只保留內文，統一成同一種格式。快速輕便，適合閱讀、列印和交給 AI。"}],"form-contents-search":[160,64,{"en":"HTML with table of contents and search","ja":"目次・検索付きHTML","es":"HTML con índice y búsqueda","fr":"HTML avec sommaire et recherche","de":"HTML mit Inhaltsverzeichnis und Suche","it":"HTML con indice e ricerca","ko":"목차·검색 기능이 있는 HTML","pt_BR":"HTML com índice e pesquisa","zh_CN":"带目录和搜索的HTML","zh_TW":"附目錄及搜尋的HTML"},{"en":"Each page appears in a frame, with a title, table of contents and search box. Choose this format for a smaller file.","ja":"各ページを枠に入れ、題名・目次・検索欄を付けます。ファイルサイズを小さくしたいときに適しています。","es":"Cada página aparece en un marco, con título, índice y cuadro de búsqueda. Elige este formato si quieres un archivo más pequeño.","fr":"Chaque page apparaît dans un cadre, avec un titre, un sommaire et un champ de recherche. Choisissez ce format pour obtenir un fichier plus léger.","de":"Jede Seite erscheint in einem Rahmen, mit Titel, Inhaltsverzeichnis und Suchfeld. Wählen Sie dieses Format für eine kleinere Datei.","it":"Ogni pagina appare in un riquadro, con titolo, indice e casella di ricerca. Scegli questo formato per ottenere un file più piccolo.","ko":"각 페이지를 틀에 넣고 제목, 목차, 검색창을 추가합니다. 파일 크기를 줄이고 싶을 때 적합합니다.","pt_BR":"Cada página aparece em um quadro, com título, sumário e campo de busca. Escolha este formato para obter um arquivo menor.","zh_CN":"每个页面单独显示在框内，附有标题、目录和搜索框。需要较小的文件时可选此格式。","zh_TW":"每個頁面分別顯示在框內，附有標題、目錄和搜尋框。需要較小的檔案時可選擇此格式。"}],"ai-pages":[96,64,{"en":"Per-page Markdown","ja":"ページ別Markdown","es":"Markdown por página","fr":"Markdown par page","de":"Markdown je Seite","it":"Markdown per pagina","ko":"페이지별 Markdown","pt_BR":"Markdown por página","zh_CN":"按页Markdown","zh_TW":"逐頁Markdown"},{"en":"One .md per page plus manifest.json, bundled as a ZIP.","ja":"ページごとの.mdとmanifest.jsonをZIPにまとめます。","es":"Un .md por página más manifest.json, empaquetados en un ZIP.","fr":"Un .md par page plus manifest.json, regroupés dans un ZIP.","de":"Eine .md pro Seite plus manifest.json als ZIP.","it":"Un .md per pagina più manifest.json, in un unico ZIP.","ko":"페이지별 .md와 manifest.json을 ZIP으로 묶습니다.","pt_BR":"Um .md por página mais manifest.json, empacotados em um ZIP.","zh_CN":"每页一个.md加manifest.json，打包为ZIP。","zh_TW":"每頁一個.md加manifest.json，打包為ZIP。"}],"crawl-menu":[96,64,{"en":"In the selected menu","ja":"選んだメニュー内","es":"En el menú seleccionado","fr":"Dans le menu sélectionné","de":"Im ausgewählten Menü","it":"Nel menu selezionato","ko":"선택한 메뉴 내","pt_BR":"No menu selecionado","zh_CN":"在所选菜单中","zh_TW":"在所選選單中"},{"en":"Navigates through links in the table of contents and side menu","ja":"目次やサイドメニューのリンクをたどります","es":"Navega por los enlaces de la tabla de contenido y el menú lateral","fr":"Suivre les liens de la table des matières et du menu latéral","de":"Navigiert durch die Links im Inhaltsverzeichnis und im Seitenmenü","it":"Naviga tra i collegamenti nel sommario e nel menu laterale","ko":"목차나 사이드 메뉴의 링크를 따라 수집","pt_BR":"Navega pelos links no índice e no menu lateral","zh_CN":"通过目录和侧面菜单中的链接导航","zh_TW":"透過目錄和側面選單中的連結導覽"}],"crawl-path":[96,64,{"en":"Under the same path","ja":"同じパス配下","es":"Bajo la misma ruta","fr":"Sous le même chemin","de":"Unter demselben Pfad","it":"Sotto lo stesso percorso","ko":"같은 경로 아래","pt_BR":"Sob o mesmo caminho","zh_CN":"同一路径下","zh_TW":"同一路徑下"},{"en":"Traverses within the hierarchy of the current URL","ja":"現在URLの階層内をたどります","es":"Recorrer la jerarquía de la URL actual","fr":"Parcourir la hiérarchie de l’URL actuelle","de":"Durchläuft die Hierarchie der aktuellen URL","it":"Percorre la gerarchia dell’URL corrente","ko":"현재 URL의 계층 구조를 따릅니다.","pt_BR":"Percorre a hierarquia da URL atual","zh_CN":"在当前 URL 的层次结构内遍历","zh_TW":"只尋找目前 URL 所在階層內的頁面"}],"crawl-links":[96,64,{"en":"Follow the links on this page","ja":"このページのリンクをたどる","es":"Seguir los enlaces de esta página","fr":"Suivre les liens de cette page","de":"Den Links auf dieser Seite folgen","it":"Segui i collegamenti di questa pagina","ko":"이 페이지의 링크를 따라가기","pt_BR":"Seguir os links desta página","zh_CN":"跟随本页的链接","zh_TW":"追蹤本頁的連結"},{"en":"Every link on the page, menus and body alike","ja":"メニューも本文も含め、ページ内のすべてのリンクが対象です","es":"Todos los enlaces de la página, menús y cuerpo por igual","fr":"Tous les liens de la page, menus comme corps de texte","de":"Alle Links der Seite, Menüs wie Fließtext","it":"Tutti i collegamenti della pagina, menu e testo compresi","ko":"메뉴와 본문을 포함한 페이지의 모든 링크가 대상입니다","pt_BR":"Todos os links da página, menus e corpo igualmente","zh_CN":"页面上的所有链接，菜单和正文都包括在内","zh_TW":"頁面上的所有連結，選單與內文都包括在內"}],"form-long-page":[160,64,{"en":"Vertically joined HTML (for printing)","ja":"縦につないだHTML（印刷向け）","es":"HTML vertical (para imprimir)","fr":"HTML vertical (pour l’impression)","de":"Vertikal verbundenes HTML (zum Drucken)","it":"HTML verticale (per la stampa)","ko":"세로로 이은 HTML(인쇄용)","pt_BR":"HTML vertical (para impressão)","zh_CN":"纵向拼接HTML（适合打印）","zh_TW":"縱向拼接 HTML（適合列印）"},{"en":"Saves the pages vertically in one HTML file, with page breaks when printed. To create a PDF afterwards, use your browser’s print function.","ja":"各ページを上から順につなぎ、目次や検索欄のないHTMLを保存します。印刷時はページごとに改ページします。PDFにするには、保存後にブラウザの印刷機能を使います。","es":"Guarda las páginas una debajo de otra en un HTML, con saltos de página al imprimir. Para crear un PDF después, usa la impresión del navegador.","fr":"Enregistre les pages verticalement dans un HTML, avec des sauts de page à l’impression. Pour créer ensuite un PDF, utilisez la fonction d’impression du navigateur.","de":"Speichert die Seiten untereinander in einer HTML-Datei, beim Drucken mit Seitenumbrüchen. Für ein PDF verwenden Sie danach die Druckfunktion des Browsers.","it":"Salva le pagine una sotto l’altra in un HTML, con interruzioni di pagina in stampa. Per creare un PDF dopo, usa la stampa del browser.","ko":"페이지를 세로로 이은 HTML을 저장하며 인쇄할 때 페이지별로 나눕니다. PDF가 필요하면 저장 후 브라우저의 인쇄 기능을 사용하세요.","pt_BR":"Salva as páginas uma abaixo da outra em um HTML, com quebras de página na impressão. Para criar um PDF depois, use a impressão do navegador.","zh_CN":"将各页纵向拼接为HTML，打印时按页分页。需要PDF时，请在保存后使用浏览器的打印功能。","zh_TW":"將各頁縱向拼接為 HTML，列印時依頁分頁。需要 PDF 時，請在儲存後使用瀏覽器的列印功能。"}],"crawl-pasted":[96,64,{"en":"Paste URLs","ja":"URLを貼り付ける","es":"Pegar URL","fr":"Coller des URL","de":"URL einfügen","it":"Incolla l’URL","ko":"URL 붙여넣기","pt_BR":"Colar URL","zh_CN":"粘贴网址","zh_TW":"貼上網址"},{"en":"Groups only the specified URLs in the order they were entered.","ja":"指定したURLだけを入力順にまとめます","es":"Agrupa solo las URL indicadas, en el orden en que las introduces.","fr":"Regrouper uniquement les URL indiquées dans l’ordre de saisie.","de":"Gruppiert nur die angegebenen URLs in der Reihenfolge, in der sie eingegeben wurden.","it":"Raggruppa solo gli URL specificati nell’ordine in cui sono stati immessi.","ko":"지정한 URL만 입력순으로 정리","pt_BR":"Agrupa apenas as URLs especificadas na ordem em que foram inseridas.","zh_CN":"仅按输入顺序把指定的 URL 归为一组。","zh_TW":"只將指定的 URL 依輸入順序歸為一組。"}],"crawl-sitemap":[96,64,{"en":"Sitemap","ja":"サイトマップ","es":"Mapa del sitio","fr":"Plan du site","de":"Sitemap","it":"Mappa del sito","ko":"사이트맵","pt_BR":"Mapa do site","zh_CN":"站点地图","zh_TW":"網站地圖"},{"en":"Loads suggestions from sitemap.xml","ja":"sitemap.xmlから候補を読み込みます","es":"Cargar sugerencias desde sitemap.xml","fr":"Charger des suggestions à partir du sitemap.xml","de":"Lädt Vorschläge aus sitemap.xml","it":"Carica suggerimenti da sitemap.xml","ko":"sitemap.xml에서 후보를 로드합니다.","pt_BR":"Carrega sugestões de sitemap.xml","zh_CN":"从 sitemap.xml 加载建议","zh_TW":"從 sitemap.xml 載入建議"}],"crawl-basket":[96,64,{"en":"Pages in the basket","ja":"かごに集めたページ","es":"Páginas en la cesta","fr":"Pages dans le panier","de":"Seiten im Sammelkorb","it":"Pagine nel carrello","ko":"수집함에 담긴 페이지","pt_BR":"Páginas na cesta","zh_CN":"收集篮中的页面","zh_TW":"收集籃中的頁面"},{"en":"Combines the tabs and links you gathered, in this order","ja":"タブや右クリックで集めた一覧を、この順番のままつなげます","es":"Combina las pestañas y enlaces recopilados, en este orden","fr":"Combine les onglets et liens rassemblés, dans cet ordre","de":"Verknüpft die gesammelten Tabs und Links in dieser Reihenfolge","it":"Unisce le schede e i link raccolti, in questo ordine","ko":"모은 탭과 링크를 이 순서대로 연결합니다","pt_BR":"Combina as abas e links reunidos, nesta ordem","zh_CN":"按此顺序合并收集的标签页和链接","zh_TW":"依此順序合併收集的分頁與連結"}],"form-pages-zip":[160,64,{"en":"Separate HTML pages (ZIP)","ja":"ページ別HTML（ZIP）","es":"Páginas HTML separadas (ZIP)","fr":"Pages HTML séparées (ZIP)","de":"Einzelne HTML-Seiten (ZIP)","it":"Pagine HTML separate (ZIP)","ko":"페이지별 HTML(ZIP)","pt_BR":"Páginas HTML separadas (ZIP)","zh_CN":"分页HTML（ZIP）","zh_TW":"分頁HTML（ZIP）"},{"en":"Each page as its own HTML, just like the page, packed with a contents page (index.html) in one ZIP.","ja":"1ページずつ元のページと同じHTMLにし、目次（index.html）と一緒に1つのZIPにまとめます。","es":"Cada página como su propio HTML, igual que el original, junto con una página de índice (index.html) en un ZIP.","fr":"Chaque page dans son propre HTML, identique à l’original, avec une page de sommaire (index.html) dans un ZIP.","de":"Jede Seite als eigene HTML-Datei wie das Original, zusammen mit einer Inhaltsseite (index.html) in einer ZIP-Datei.","it":"Ogni pagina come HTML a sé, uguale all’originale, con una pagina indice (index.html) in un unico ZIP.","ko":"한 페이지씩 원래 페이지와 같은 HTML로 만들고 목차(index.html)와 함께 ZIP 하나로 묶습니다.","pt_BR":"Cada página como um HTML próprio, igual ao original, junto com uma página de sumário (index.html) em um ZIP.","zh_CN":"将每个页面保存为与原页面相同的 HTML，与目录（index.html）一起打包成一个 ZIP。","zh_TW":"將每個頁面儲存為與原頁面相同的 HTML，與目錄（index.html）一起打包成一個 ZIP。"}],"local-use-archive":[96,64,{"en":"Keep the site","ja":"サイトを保存","es":"Conservar el sitio","fr":"Conserver le site","de":"Website aufbewahren","it":"Conservare il sito","ko":"사이트 보관","pt_BR":"Salvar o site","zh_CN":"保存网站","zh_TW":"儲存網站"},{"en":"Embeds the images and copies linked files (PDF and so on) next to the HTML, so the copy works on its own.","ja":"画像を埋め込み、リンク先のファイル（PDFなど）はHTMLの隣にコピーします。コピーだけで見られる形になります。","es":"Incrusta las imágenes y copia los archivos enlazados (PDF, etc.) junto al HTML, para que la copia funcione por sí sola.","fr":"Intègre les images et copie les fichiers liés (PDF, etc.) à côté du HTML, pour que la copie fonctionne seule.","de":"Bettet die Bilder ein und kopiert verlinkte Dateien (PDF usw.) neben das HTML, sodass die Kopie für sich allein funktioniert.","it":"Incorpora le immagini e copia i file collegati (PDF e così via) accanto all’HTML, così la copia funziona da sola.","ko":"이미지를 포함하고 링크된 파일(PDF 등)을 HTML 옆에 복사해, 복사본만으로 볼 수 있게 합니다.","pt_BR":"Incorpora as imagens e copia os arquivos vinculados (PDF etc.) ao lado do HTML, para que a cópia funcione sozinha.","zh_CN":"嵌入图片，并将链接文件（PDF 等）复制到 HTML 旁边，使副本可以单独使用。","zh_TW":"嵌入圖片，並將連結檔案（PDF 等）複製到 HTML 旁邊，讓副本可單獨使用。"}],"local-use-share":[96,64,{"en":"Share as one file","ja":"1ファイルで配る","es":"Compartir como un archivo","fr":"Partager en un seul fichier","de":"Als eine Datei weitergeben","it":"Condividere come un solo file","ko":"파일 하나로 공유","pt_BR":"Compartilhar como um arquivo","zh_CN":"作为一个文件分享","zh_TW":"以單一檔案分享"},{"en":"Embeds the images and the linked files in the single HTML, so one file is all you send.","ja":"画像もリンク先のファイルも1つのHTMLに埋め込みます。送るのは1ファイルだけです。","es":"Incrusta las imágenes y los archivos enlazados en un único HTML, así solo envías un archivo.","fr":"Intègre les images et les fichiers liés dans un seul HTML : vous n’envoyez qu’un fichier.","de":"Bettet Bilder und verlinkte Dateien in eine einzige HTML-Datei ein, sodass Sie nur eine Datei senden.","it":"Incorpora immagini e file collegati in un unico HTML: invii un solo file.","ko":"이미지와 링크된 파일을 하나의 HTML에 포함해, 파일 하나만 보내면 됩니다.","pt_BR":"Incorpora imagens e arquivos vinculados em um único HTML: você envia só um arquivo.","zh_CN":"将图片和链接文件都嵌入到一个 HTML 中，只需发送一个文件。","zh_TW":"將圖片與連結檔案都嵌入一個 HTML 中，只需傳送一個檔案。"}],"local-use-print":[96,64,{"en":"Print or make a PDF","ja":"印刷・PDF化","es":"Imprimir o crear un PDF","fr":"Imprimer ou créer un PDF","de":"Drucken oder PDF erstellen","it":"Stampare o creare un PDF","ko":"인쇄·PDF 만들기","pt_BR":"Imprimir ou gerar PDF","zh_CN":"打印或生成 PDF","zh_TW":"列印或製作 PDF"},{"en":"Embeds the images and leaves linked files as links: only what appears on the pages.","ja":"ページに見えている内容をまとめ、画像を埋め込みます。リンク先ファイルへのリンクは元の場所を指したまま残ります。","es":"Incrusta las imágenes y deja los archivos enlazados como enlaces: solo lo que aparece en las páginas.","fr":"Intègre les images et laisse les fichiers liés en liens : uniquement ce qui apparaît sur les pages.","de":"Bettet die Bilder ein und belässt verlinkte Dateien als Links: nur was auf den Seiten zu sehen ist.","it":"Incorpora le immagini e lascia i file collegati come link: solo ciò che appare nelle pagine.","ko":"이미지를 포함하고 링크된 파일은 링크로 둡니다. 페이지에 보이는 내용만 담습니다.","pt_BR":"Incorpora as imagens e deixa os arquivos vinculados como links: só o que aparece nas páginas.","zh_CN":"嵌入图片，链接文件保留为链接：只包含页面上显示的内容。","zh_TW":"嵌入圖片，連結檔案保留為連結：只包含頁面上顯示的內容。"}],"local-use-ai":[96,64,{"en":"Give it to an AI","ja":"AIに読ませる","es":"Dárselo a una IA","fr":"Le donner à une IA","de":"Einer KI geben","it":"Darlo a un’IA","ko":"AI에게 읽히기","pt_BR":"Entregar a uma IA","zh_CN":"交给 AI 阅读","zh_TW":"交給 AI 閱讀"},{"en":"Keeps images as names and also prepares the AI analysis package (Markdown with sources).","ja":"閲覧用HTMLと、出典付きMarkdownを含むAI分析用データを作ります。画像は名前だけを残します。","es":"Deja las imágenes como nombres y prepara además el paquete de análisis para IA (Markdown con fuentes).","fr":"Garde les images sous forme de noms et prépare aussi le paquet d’analyse IA (Markdown avec sources).","de":"Belässt Bilder als Namen und erstellt zusätzlich das KI-Analysepaket (Markdown mit Quellen).","it":"Lascia le immagini come nomi e prepara anche il pacchetto di analisi IA (Markdown con fonti).","ko":"이미지는 이름만 남기고, AI 분석용 데이터(출처가 포함된 Markdown)도 만듭니다.","pt_BR":"Mantém as imagens como nomes e também prepara o pacote de análise para IA (Markdown com fontes).","zh_CN":"图片只保留名称，并另外生成 AI 分析数据（带来源的 Markdown）。","zh_TW":"圖片只保留名稱，並另外產生 AI 分析資料（附來源的 Markdown）。"}],"local-order-links":[96,64,{"en":"Follow the links from the top page","ja":"トップページからのリンクの順","es":"Seguir los enlaces desde la página principal","fr":"Suivre les liens depuis la page d’accueil","de":"Den Links ab der Startseite folgen","it":"Seguire i link dalla pagina iniziale","ko":"첫 페이지부터 링크 순서","pt_BR":"Seguir os links a partir da página inicial","zh_CN":"按首页开始的链接顺序","zh_TW":"依首頁開始的連結順序"},{"en":"Starts at index.html (or a similar top page) and follows its links and frames, so the pages appear in the order a reader meets them. Pages nothing links to come last.","ja":"index.html などのトップページから、リンクとフレームをたどった順に並べます。読む人がたどる順になります。どこからもリンクされていないページは最後に並べます。","es":"Empieza en index.html (o una página principal similar) y sigue sus enlaces y marcos, para que las páginas aparezcan en el orden en que las encuentra el lector. Las páginas sin enlaces hacia ellas van al final.","fr":"Part de index.html (ou d’une page d’accueil similaire) et suit ses liens et cadres, pour que les pages apparaissent dans l’ordre où le lecteur les rencontre. Les pages vers lesquelles rien ne pointe viennent en dernier.","de":"Beginnt bei index.html (oder einer ähnlichen Startseite) und folgt deren Links und Frames, sodass die Seiten in der Reihenfolge erscheinen, in der Lesende sie finden. Nicht verlinkte Seiten kommen zuletzt.","it":"Parte da index.html (o una pagina iniziale simile) e ne segue link e frame, così le pagine compaiono nell’ordine in cui il lettore le incontra. Le pagine non collegate vanno in fondo.","ko":"index.html 같은 첫 페이지에서 시작해 링크와 프레임을 따라가며, 읽는 사람이 만나는 순서로 페이지를 놓습니다. 어디에서도 링크되지 않은 페이지는 마지막에 둡니다.","pt_BR":"Começa em index.html (ou uma página inicial parecida) e segue seus links e frames, para que as páginas apareçam na ordem em que o leitor as encontra. Páginas sem links até elas ficam no fim.","zh_CN":"从 index.html 等首页开始，沿着链接和框架排列页面，与读者浏览的顺序一致。没有任何链接指向的页面排在最后。","zh_TW":"從 index.html 等首頁開始，沿著連結與框架排列頁面，與讀者瀏覽的順序一致。沒有任何連結指向的頁面排在最後。"}],"local-order-name":[96,64,{"en":"File name order","ja":"ファイル名の順","es":"Orden por nombre de archivo","fr":"Ordre des noms de fichier","de":"Nach Dateinamen","it":"Ordine per nome file","ko":"파일 이름 순서","pt_BR":"Ordem do nome do arquivo","zh_CN":"按文件名顺序","zh_TW":"依檔名順序"},{"en":"Sorts by folder and file name (2 before 10).","ja":"フォルダ名とファイル名の順に並べます（2 は 10 より前）。","es":"Ordena por carpeta y nombre de archivo (2 antes que 10).","fr":"Trie par dossier et nom de fichier (2 avant 10).","de":"Sortiert nach Ordner- und Dateinamen (2 vor 10).","it":"Ordina per cartella e nome file (2 prima di 10).","ko":"폴더 이름과 파일 이름 순으로 정렬합니다(2가 10보다 앞).","pt_BR":"Ordena por pasta e nome do arquivo (2 antes de 10).","zh_CN":"按文件夹名和文件名排序（2 在 10 之前）。","zh_TW":"依資料夾名稱與檔名排序（2 在 10 之前）。"}],"linked-copy":[96,64,{"en":"Copy next to the HTML","ja":"HTMLの隣にコピーする","es":"Copiar junto al HTML","fr":"Copier à côté du HTML","de":"Neben das HTML kopieren","it":"Copia accanto all’HTML","ko":"HTML 옆에 복사","pt_BR":"Copiar ao lado do HTML","zh_CN":"复制到 HTML 旁边","zh_TW":"複製到 HTML 旁邊"},{"en":"Each linked file is copied into a folder beside the HTML, and the links open those copies. Keep the HTML and the folder together.","ja":"リンク先のファイルをHTMLと同じ場所のフォルダにコピーし、リンクはそのコピーを開きます。HTMLとフォルダは一緒に移動してください。","es":"Cada archivo enlazado se copia en una carpeta junto al HTML y los enlaces abren esas copias. Mantén juntos el HTML y la carpeta.","fr":"Chaque fichier lié est copié dans un dossier à côté du HTML, et les liens ouvrent ces copies. Gardez le HTML et le dossier ensemble.","de":"Jede verlinkte Datei wird in einen Ordner neben dem HTML kopiert, und die Links öffnen diese Kopien. Bewahren Sie HTML und Ordner zusammen auf.","it":"Ogni file collegato viene copiato in una cartella accanto all’HTML e i link aprono quelle copie. Tieni insieme l’HTML e la cartella.","ko":"링크된 각 파일을 HTML 옆의 폴더에 복사하고, 링크는 그 복사본을 엽니다. HTML과 폴더는 함께 보관하세요.","pt_BR":"Cada arquivo vinculado é copiado para uma pasta ao lado do HTML, e os links abrem essas cópias. Mantenha o HTML e a pasta juntos.","zh_CN":"每个链接文件都会复制到 HTML 旁边的文件夹中，链接会打开这些副本。请将 HTML 和文件夹放在一起。","zh_TW":"每個連結檔案都會複製到 HTML 旁邊的資料夾中，連結會開啟這些副本。請將 HTML 與資料夾放在一起。"}],"linked-embed":[96,64,{"en":"Embed in the HTML","ja":"HTMLの中に埋め込む","es":"Incrustar en el HTML","fr":"Intégrer dans le HTML","de":"In das HTML einbetten","it":"Incorpora nell’HTML","ko":"HTML 안에 포함","pt_BR":"Incorporar no HTML","zh_CN":"嵌入到 HTML 中","zh_TW":"嵌入到 HTML 中"},{"en":"The files are stored inside the single HTML file and listed at its end. One file is easy to share, but it grows by the size of the files.","ja":"ファイルを1つのHTMLの中に入れ、末尾に一覧で並べます。1ファイルで渡せますが、その分HTMLが大きくなります。","es":"Los archivos se guardan dentro del único archivo HTML y se enumeran al final. Un solo archivo es fácil de compartir, pero crece según el tamaño de los archivos.","fr":"Les fichiers sont stockés dans l’unique fichier HTML et listés à la fin. Un seul fichier est facile à partager, mais il grossit de la taille des fichiers.","de":"Die Dateien werden in der einen HTML-Datei gespeichert und am Ende aufgelistet. Eine Datei lässt sich leicht weitergeben, wird aber um die Größe der Dateien größer.","it":"I file vengono salvati dentro l’unico file HTML ed elencati alla fine. Un solo file è facile da condividere, ma cresce della dimensione dei file.","ko":"파일을 하나의 HTML 안에 넣고 끝에 목록으로 보여 줍니다. 파일 하나로 공유하기 쉽지만 그만큼 HTML이 커집니다.","pt_BR":"Os arquivos ficam dentro do único arquivo HTML e são listados no final. Um só arquivo é fácil de compartilhar, mas cresce conforme o tamanho dos arquivos.","zh_CN":"文件保存在这一个 HTML 文件中，并在末尾列出。单个文件便于分享，但会随文件大小而变大。","zh_TW":"檔案會存放在這一個 HTML 檔案中，並在末尾列出。單一檔案方便分享，但會隨檔案大小而變大。"}],"linked-none":[96,64,{"en":"Leave them as links","ja":"リンクのまま残す","es":"Dejarlos como enlaces","fr":"Les laisser en liens","de":"Als Links belassen","it":"Lasciali come link","ko":"링크로 그대로 두기","pt_BR":"Deixar como links","zh_CN":"保留为链接","zh_TW":"保留為連結"},{"en":"Linked files are not copied. Their links keep pointing at the original folder.","ja":"リンク先のファイルはコピーしません。リンクは元のフォルダを指したままです。","es":"Los archivos enlazados no se copian. Sus enlaces siguen apuntando a la carpeta original.","fr":"Les fichiers liés ne sont pas copiés. Leurs liens continuent de pointer vers le dossier d’origine.","de":"Verlinkte Dateien werden nicht kopiert. Ihre Links zeigen weiter auf den ursprünglichen Ordner.","it":"I file collegati non vengono copiati. I loro link continuano a puntare alla cartella originale.","ko":"링크된 파일은 복사하지 않습니다. 링크는 원래 폴더를 계속 가리킵니다.","pt_BR":"Os arquivos vinculados não são copiados. Os links continuam apontando para a pasta original.","zh_CN":"不复制链接文件。链接仍指向原文件夹。","zh_TW":"不複製連結檔案。連結仍指向原資料夾。"}],"look-original":[240,84,{"en":"Keep the original look","ja":"元の見た目のまま","es":"Mantener el aspecto original","fr":"Garder l’apparence d’origine","de":"Ursprüngliches Aussehen behalten","it":"Mantieni l’aspetto originale","ko":"원래 모양 그대로","pt_BR":"Manter a aparência original","zh_CN":"保持原样","zh_TW":"保持原樣"},{"en":"Keeps the site's own design.","ja":"サイトのデザインを残します。","es":"Conserva el diseño propio del sitio.","fr":"Garde le design propre du site.","de":"Behält das eigene Design der Website.","it":"Mantiene il design del sito.","ko":"사이트의 디자인을 그대로 남깁니다.","pt_BR":"Mantém o design do próprio site.","zh_CN":"保留网站自己的设计。","zh_TW":"保留網站自己的設計。"}],"form-single-page":[240,64,{"en":"The page as it is","ja":"そのページのまま","es":"La página tal cual","fr":"La page telle quelle","de":"Seite unverändert","it":"La pagina così com’è","ko":"페이지 그대로","pt_BR":"A página como está","zh_CN":"保持页面原样","zh_TW":"保持頁面原樣"},{"en":"One HTML just like the page: the browser's find, printing and PDF work as on the page itself. No list of attachments or collection details.","ja":"元のページと同じ1枚のHTMLです。ブラウザの検索・印刷・PDF化がそのページと同じように使えます。リンク先ファイルの一覧や取得情報は入りません。","es":"Un HTML igual que la página: la búsqueda del navegador, la impresión y el PDF funcionan como en la propia página. Sin lista de adjuntos ni datos de la recopilación.","fr":"Un HTML identique à la page : la recherche du navigateur, l’impression et le PDF fonctionnent comme sur la page elle-même. Sans liste des pièces jointes ni informations de collecte.","de":"Eine HTML-Datei wie die Seite selbst: Suchen, Drucken und PDF funktionieren wie auf der Seite. Ohne Liste der Anhänge und ohne Sammelangaben.","it":"Un HTML uguale alla pagina: la ricerca del browser, la stampa e il PDF funzionano come sulla pagina stessa. Senza elenco degli allegati né dati della raccolta.","ko":"원래 페이지와 같은 HTML 한 장입니다. 브라우저의 찾기·인쇄·PDF 변환을 그 페이지처럼 쓸 수 있습니다. 첨부 문서 목록과 수집 정보는 들어가지 않습니다.","pt_BR":"Um HTML igual à página: a busca do navegador, a impressão e o PDF funcionam como na própria página. Sem lista de anexos nem dados da coleta.","zh_CN":"与原页面相同的一个 HTML。浏览器的查找、打印和转 PDF 都与该页面一样使用。不含附件列表和收集信息。","zh_TW":"與原頁面相同的一個 HTML。瀏覽器的尋找、列印和轉 PDF 都與該頁面一樣使用。不含附件清單和收集資訊。"}],"form-single-framed":[240,64,{"en":"HTML with table of contents and search","ja":"目次・検索付きHTML","es":"HTML con índice y búsqueda","fr":"HTML avec sommaire et recherche","de":"HTML mit Inhaltsverzeichnis und Suche","it":"HTML con indice e ricerca","ko":"목차·검색 기능이 있는 HTML","pt_BR":"HTML com índice e pesquisa","zh_CN":"带目录和搜索的HTML","zh_TW":"附目錄及搜尋的HTML"},{"en":"The page sits in a frame under its title, address and date, with a table of contents and a search box. The attachments found and the collection details can be included.","ja":"ページを枠に入れ、上に題名・取得元・取得日時を付け、目次と検索欄も付けます。見つけたリンク先ファイルの一覧と取得情報も入れられます。","es":"La página va en un marco bajo su título, dirección y fecha, con índice y cuadro de búsqueda. Se pueden incluir los adjuntos encontrados y los datos de la recopilación.","fr":"La page est placée dans un cadre sous son titre, son adresse et sa date, avec un sommaire et un champ de recherche. Les pièces jointes trouvées et les informations de collecte peuvent être ajoutées.","de":"Die Seite steht in einem Rahmen unter Titel, Adresse und Datum, mit Inhaltsverzeichnis und Suchfeld. Die gefundenen Anhänge und die Sammelangaben können hinzugefügt werden.","it":"La pagina è in una cornice sotto titolo, indirizzo e data, con indice e casella di ricerca. Si possono includere gli allegati trovati e i dati della raccolta.","ko":"페이지를 틀에 넣고 위에 제목·출처·수집 일시를 붙이며 목차와 검색창도 붙입니다. 찾은 첨부 문서 목록과 수집 정보도 넣을 수 있습니다.","pt_BR":"A página fica em um quadro abaixo do título, endereço e data, com sumário e caixa de busca. É possível incluir os anexos encontrados e os dados da coleta.","zh_CN":"将页面放入框中，上方加上标题、来源和获取时间，并附目录和搜索框。可以加入找到的附件列表和收集信息。","zh_TW":"將頁面放入框中，上方加上標題、來源和取得時間，並附目錄和搜尋框。可以加入找到的附件清單和收集資訊。"}],"images-offline":[96,64,{"en":"Offline save (default)","ja":"オフライン保存（既定）","es":"Guardar sin conexión (predeterminado)","fr":"Enregistrement hors ligne (par défaut)","de":"Offline-Speicherung (Standard)","it":"Salvataggio offline (predefinito)","ko":"오프라인 저장(기본값)","pt_BR":"Salvar off-line (padrão)","zh_CN":"离线保存（默认）","zh_TW":"離線儲存（預設）"},{"en":"Embed the obtained image into HTML. The file size will become larger.","ja":"取得できた画像をHTML内へ埋め込みます。ファイル容量が大きくなります。","es":"Incrusta la imagen obtenida en el HTML. El tamaño del archivo aumentará.","fr":"Intègre l’image obtenue dans le HTML. Le fichier sera plus volumineux.","de":"Bettet das erhaltene Bild in das HTML ein. Die Datei wird größer.","it":"Incorpora l’immagine ottenuta in HTML. La dimensione del file aumenterà.","ko":"가져온 이미지를 HTML에 삽입합니다. 파일 용량이 커집니다.","pt_BR":"Incorpora a imagem baixada ao HTML. O arquivo fica maior.","zh_CN":"把图片嵌入 HTML，文件会变大。","zh_TW":"將取得的圖片嵌入 HTML。檔案會變大。"}],"images-online":[96,64,{"en":"Online references","ja":"オンライン参照","es":"Referencia en línea","fr":"Référence en ligne","de":"Online-Referenz","it":"Riferimento online","ko":"온라인 참조","pt_BR":"Referência on-line","zh_CN":"在线引用","zh_TW":"線上引用"},{"en":"Leave the image URL. When you open the HTML, it communicates with the original site. Inline SVG diagrams are converted to safe PNG images.","ja":"画像URLを残します。HTMLを開くと元サイトへ通信します。ページ内のSVG図は安全なPNGへ変換します。","es":"Conserva la URL de la imagen. Al abrir el HTML, se conecta con el sitio original. Los diagramas SVG integrados se convierten en imágenes PNG seguras.","fr":"Conserve l’URL de l’image. À l’ouverture du HTML, le site d’origine est contacté. Les diagrammes SVG intégrés sont convertis en images PNG sûres.","de":"Belässt die Bild-URL. Beim Öffnen des HTML wird die Original-Website kontaktiert. Eingebettete SVG-Diagramme werden in sichere PNG-Bilder umgewandelt.","it":"Mantiene l’URL dell’immagine. Quando apri l’HTML, contatta il sito originale. I diagrammi SVG incorporati vengono convertiti in immagini PNG sicure.","ko":"이미지 URL을 유지합니다. HTML을 열면 원래 사이트와 통신합니다. 페이지 안의 SVG 도표는 안전한 PNG 이미지로 변환합니다.","pt_BR":"Mantém a URL da imagem. Ao abrir o HTML, o site original é acessado. Diagramas SVG incorporados são convertidos em imagens PNG seguras.","zh_CN":"保留图片网址。打开 HTML 时会连接原始站点。页面内嵌的 SVG 图表会转换为安全的 PNG 图片。","zh_TW":"保留圖片網址。開啟 HTML 時會連線至原始網站。頁面內嵌的 SVG 圖表會轉換為安全的 PNG 圖片。"}],"images-links":[96,64,{"en":"Do not embed images","ja":"画像を埋め込まない","es":"No incrustar imágenes","fr":"Ne pas intégrer d’images","de":"Bilder nicht einbetten","it":"Non incorporare immagini","ko":"이미지를 포함하지 않음","pt_BR":"Não incorporar imagens","zh_CN":"不要嵌入图像","zh_TW":"不嵌入圖片"},{"en":"Replaces each image with its name, linked to the original URL. This is the lightest option.","ja":"画像名と元URLへのリンクに置き換えます。最も軽量です。","es":"Reemplaza cada imagen por su nombre y un enlace a la URL original. Es la opción más ligera.","fr":"Remplace l’image par son nom, avec un lien vers l’URL d’origine. C’est l’option la plus légère.","de":"Ersetzt jedes Bild durch seinen Namen und verlinkt auf die Original-URL. Das ist die schlankste Variante.","it":"Sostituisce ogni immagine con il suo nome e un link all’URL originale. È l’opzione più leggera.","ko":"이미지 이름과 원래 URL로 연결되는 링크로 바꿉니다. 가장 가볍습니다.","pt_BR":"Troca cada imagem pelo nome dela, com link para a URL original. É a opção mais leve.","zh_CN":"改用图片名称，并链接到原始 URL。体积最小。","zh_TW":"以圖片名稱取代，並連結到原始 URL。檔案最小。"}],"dl-depth":[240,148,{"en":"Follow links by depth","ja":"深さでリンクをたどる","es":"Seguir enlaces por profundidad","fr":"Suivre les liens par profondeur","de":"Links nach Tiefe folgen","it":"Seguire i link per profondità","ko":"깊이에 따라 링크 따라가기","pt_BR":"Seguir links por profundidade","zh_CN":"按深度跟随链接","zh_TW":"依深度跟隨連結"},{"en":"Depth 0 is the open page. Depth 1 adds the pages it links to, and depth 2 goes one step further. Files are listed from every level.","ja":"深さ0は開いているページだけ。深さ1はそのページのリンク先、深さ2はさらにその先までたどり、各段のファイルを一覧にします。","es":"La profundidad 0 es la página abierta. La 1 añade las páginas que enlaza y la 2 va un paso más allá. Se listan los archivos de cada nivel.","fr":"La profondeur 0 correspond à la page ouverte. La 1 ajoute les pages qu’elle lie, la 2 va un cran plus loin. Les fichiers de chaque niveau sont listés.","de":"Tiefe 0 ist die geöffnete Seite. Tiefe 1 nimmt die verlinkten Seiten hinzu, Tiefe 2 geht noch einen Schritt weiter. Die Dateien jeder Ebene werden aufgelistet.","it":"La profondità 0 è la pagina aperta. La 1 aggiunge le pagine collegate e la 2 va un passo oltre. Vengono elencati i file di ogni livello.","ko":"깊이 0은 열려 있는 페이지만, 깊이 1은 그 페이지가 링크한 페이지, 깊이 2는 한 단계 더 나아갑니다. 각 단계의 파일이 목록에 표시됩니다.","pt_BR":"A profundidade 0 é a página aberta. A 1 inclui as páginas que ela vincula e a 2 vai um passo além. Os arquivos de cada nível são listados.","zh_CN":"深度 0 只看当前页面；深度 1 加入它链接的页面，深度 2 再往前一步。每一层的文件都会列出。","zh_TW":"深度 0 只看目前頁面；深度 1 加入它連結的頁面，深度 2 再往前一步。每一層的檔案都會列出。"}],"dl-filter":[240,148,{"en":"Narrow the list","ja":"一覧を絞り込む","es":"Acota la lista","fr":"Affinez la liste","de":"Liste eingrenzen","it":"Restringi l’elenco","ko":"목록 좁히기","pt_BR":"Refine a lista","zh_CN":"缩小列表","zh_TW":"縮小清單"},{"en":"Filter by file type, name or a regular expression, then tick only the files you need.","ja":"種類・名前・正規表現で絞り込み、必要なファイルだけにチェックを入れます。","es":"Filtra por tipo de archivo, nombre o expresión regular y marca solo los archivos que necesitas.","fr":"Filtrez par type de fichier, nom ou expression régulière, puis cochez seulement les fichiers utiles.","de":"Nach Dateityp, Name oder regulärem Ausdruck filtern und nur die benötigten Dateien anhaken.","it":"Filtra per tipo di file, nome o espressione regolare e spunta solo i file che ti servono.","ko":"파일 형식·이름·정규 표현식으로 걸러 필요한 파일만 체크합니다.","pt_BR":"Filtre por tipo de arquivo, nome ou expressão regular e marque só os arquivos de que precisa.","zh_CN":"按文件类型、名称或正则表达式筛选，只勾选需要的文件。","zh_TW":"依檔案類型、名稱或規則運算式篩選，只勾選需要的檔案。"}],"dl-outputs":[240,148,{"en":"Save the way you need","ja":"目的に合わせて保存","es":"Guarda como lo necesites","fr":"Enregistrez comme il vous faut","de":"So speichern, wie Sie es brauchen","it":"Salva come ti serve","ko":"필요한 방식으로 저장","pt_BR":"Salve do jeito que precisar","zh_CN":"按需要保存","zh_TW":"依需要儲存"},{"en":"Save to a folder, bundle into a ZIP, merge PDFs into one, or export the list as CSV.","ja":"フォルダに保存、ZIPにまとめる、PDFを1つに結合、一覧をCSVで書き出す、から選べます。","es":"Guarda en una carpeta, agrupa en un ZIP, combina los PDF en uno o exporta la lista a CSV.","fr":"Enregistrez dans un dossier, regroupez en ZIP, fusionnez les PDF en un seul ou exportez la liste en CSV.","de":"In einen Ordner speichern, als ZIP bündeln, PDFs zu einer Datei zusammenführen oder die Liste als CSV exportieren.","it":"Salva in una cartella, raccogli in uno ZIP, unisci i PDF in uno solo o esporta l’elenco in CSV.","ko":"폴더에 저장, ZIP으로 묶기, PDF를 하나로 병합, 목록을 CSV로 내보내기 중에서 고릅니다.","pt_BR":"Salve em uma pasta, agrupe em um ZIP, mescle os PDFs em um só ou exporte a lista em CSV.","zh_CN":"可保存到文件夹、打包为 ZIP、将 PDF 合并为一个，或把列表导出为 CSV。","zh_TW":"可儲存到資料夾、打包為 ZIP、將 PDF 合併為一個，或將清單匯出為 CSV。"}]};
   var OPTION_ART_CASES = {"collect-and-analyze-web-comments":["look-original","look-reader","form-single-page","form-contents-search","ai-single"],"web-tables-to-csv-for-excel-ai":["crawl-current","ai-package","ai-single","ai-text-article","ai-text-visible"],"save-and-compare-document-revisions":["scope-linked-pages","look-reader","form-contents-search","ai-pages"],"save-web-pages-as-markdown":["ai-single","ai-pages","ai-package","ai-text-article","ai-text-visible"],"save-online-manuals-and-knowledge-pages":["crawl-menu","crawl-path","crawl-links","form-contents-search","form-long-page"],"web-pages-for-reading-and-ai-analysis":["look-reader","form-contents-search","ai-single","ai-package"],"combine-web-pages-into-one-html":["crawl-links","crawl-menu","crawl-pasted","crawl-sitemap","crawl-basket","form-contents-search","form-long-page","form-pages-zip"],"combine-local-html-files-into-one":["local-use-archive","local-use-share","local-use-print","local-use-ai","local-order-links","local-order-name","linked-copy","linked-embed","linked-none"],"save-web-pages-with-original-design":["look-original","look-reader","form-single-page","form-single-framed","images-offline","images-online","images-links"]};
   var OPTION_ART_DOWNLOADER = ["dl-depth", "dl-filter", "dl-outputs"];
-  var OPTION_ART_TEXT = {"en":{"h2":"Choose settings using pictures from the extension","note":"Pictures and names are the extension’s own cards.","flow":"How the file downloader works"},"ja":{"h2":"選べる設定：拡張機能の絵で見る","note":"絵と名前は、拡張機能の画面にあるカードと同じです。","flow":"ファイル一括ダウンロードの流れ"},"es":{"h2":"Ajustes que puedes elegir: imágenes de la extensión","note":"Las imágenes y los nombres son las tarjetas de la propia extensión.","flow":"Cómo funciona la descarga de archivos"},"fr":{"h2":"Réglages disponibles : les images de l’extension","note":"Les images et les noms sont ceux des cartes de l’extension.","flow":"Fonctionnement du téléchargement de fichiers"},"de":{"h2":"Wählbare Einstellungen – Bilder aus der Erweiterung","note":"Bilder und Namen sind die Karten der Erweiterung selbst.","flow":"So funktioniert der Datei-Download"},"it":{"h2":"Impostazioni disponibili: le immagini dell’estensione","note":"Immagini e nomi sono quelli delle schede dell’estensione.","flow":"Come funziona il download dei file"},"ko":{"h2":"고를 수 있는 설정: 확장 프로그램의 그림으로 보기","note":"그림과 이름은 확장 프로그램 화면의 카드와 같습니다.","flow":"파일 일괄 다운로드의 흐름"},"pt_BR":{"h2":"Configurações que você pode escolher: imagens da extensão","note":"As imagens e os nomes são os cartões da própria extensão.","flow":"Como funciona o download de arquivos"},"zh_CN":{"h2":"可选的设置：用扩展中的图示查看","note":"图示和名称与扩展界面中的卡片相同。","flow":"文件批量下载的流程"},"zh_TW":{"h2":"可選的設定：用擴充功能中的圖示查看","note":"圖示和名稱與擴充功能畫面中的卡片相同。","flow":"檔案批次下載的流程"}};
+  var OPTION_ART_TEXT = {"en":{"h2":"Choose settings using pictures from the extension","note":"Pictures and names are the extension’s own cards.","flow":"How the file downloader works"},"ja":{"h2":"選べる設定：拡張機能の絵で見る","note":"絵と名前は、拡張機能の画面にあるカードと同じです。","flow":"ファイル一括ダウンロードの流れ"},"es":{"h2":"Ajustes que puedes elegir: imágenes de la extensión","note":"Las imágenes y los nombres son las tarjetas de la propia extensión.","flow":"Cómo funciona la descarga de archivos"},"fr":{"h2":"Réglages disponibles : les images de l’extension","note":"Les images et les noms sont ceux des cartes de l’extension.","flow":"Fonctionnement du téléchargement de fichiers"},"de":{"h2":"Wählbare Einstellungen – Bilder aus der Erweiterung","note":"Bilder und Namen sind die Karten der Erweiterung selbst.","flow":"So funktioniert der Datei-Download"},"it":{"h2":"Impostazioni disponibili: le immagini dell’estensione","note":"Immagini e nomi sono quelli delle schede dell’estensione.","flow":"Come funziona il download dei file"},"ko":{"h2":"고를 수 있는 설정: 확장 프로그램의 그림으로 보기","note":"그림과 이름은 확장 프로그램 화면의 카드와 같습니다.","flow":"파일 일괄 다운로드의 흐름"},"pt_BR":{"h2":"Configurações que você pode escolher: imagens da extensão","note":"As imagens e os nomes são os cartões da própria extensão.","flow":"Como funciona o download de arquivos"},"zh_CN":{"h2":"可选的设置：用扩展中的图示查看","note":"图示和名称与扩展界面中的卡片相同。","flow":"文件批量下载的流程"},"zh_TW":{"h2":"可選的設定：用擴充功能中的圖示檢視","note":"圖示和名稱與擴充功能畫面中的卡片相同。","flow":"檔案批次下載的流程"}};
 
   function renderOptionArt(current, lang) {
     var names = OPTION_ART_CASES[current.id], collector = !!names;
@@ -52108,7 +52108,7 @@
   // 2026-10-20 (search brief, five focus guides, JA/EN): hero CTA pair, real output samples and three nearby
   // guides with context. Samples live under /samples/<lang>/<set>/ (real files saved by the released extension
   // from fictional pages under /samples/source/). Guides without an entry here render exactly as before.
-  var GUIDE_SAMPLES = {"download-all-pdfs":{"ja":{"primary":"無料でPDF保存を試す","secondary":"実際に保存したPDFセットを見る","href":"/samples/ja/pdf-set/","note":"無料プラン：1回の保存で10件まで。Pro版（$19.99・買い切り）は件数の上限なしで1回に保存できます。見つかる範囲はページの作りとアクセス権限によって変わります。","items":[{"plan":"free","href":"/samples/ja/pdf-set/","title":"架空の町の資料ページから保存したPDF 8件","text":"スキャンで見つかった10件から、種類の絞り込みでPDFだけを選び、1回で保存しました。保存名・件数・作成条件を確認できます。"},{"plan":"pro","href":"/samples/ja/pdf-archive/","title":"架空の町の議事録保管庫から、PDF 24件を1回で保存","text":"2年分・毎月の議事録（PDF 24件）を全部選び、1回で保存しました。無料プランなら10件ずつ3回に分ける量です。保存名・件数・保存直前の画面を確認できます。"}]},"en":{"primary":"Try saving PDFs for free","secondary":"See a real saved PDF set","href":"/samples/en/pdf-set/","note":"Free: up to 10 files per download. Pro ($19.99 one-time) saves them all in one run. What can be found depends on the page and your access.","items":[{"plan":"free","href":"/samples/en/pdf-set/","title":"8 PDFs saved from a fictional town documents page","text":"Of the 10 files the scan found, the type filter kept only the PDFs, saved in one run. See the file names, count and settings used."},{"plan":"pro","href":"/samples/en/pdf-archive/","title":"24 PDFs saved in one run from a fictional council minutes archive","text":"Two years of monthly minutes (24 PDFs), all selected and saved in one run. On Free this takes three runs of up to 10. See the file names, count and the screen just before saving."}]},"nearby":{"download-files-from-webpage":{"ja":"PDF以外のファイル（Office・画像・ZIPなど）もまとめて保存したいとき","en":"Office files, images, ZIPs and other file types as well","es":"También archivos de Office, imágenes, ZIP y otros tipos","fr":"Aussi des fichiers Office, des images, des ZIP et d’autres types","de":"Auch Office-Dateien, Bilder, ZIPs und andere Dateitypen","it":"Anche file Office, immagini, ZIP e altri tipi di file","ko":"PDF 말고도 Office 파일·이미지·ZIP 등을 함께 저장하고 싶을 때","pt_BR":"Também arquivos do Office, imagens, ZIPs e outros tipos","zh_CN":"除 PDF 外，还想一起保存 Office 文件、图片、ZIP 等","zh_TW":"除了 PDF，也想一起儲存 Office 檔案、圖片、ZIP 等"},"rename-and-organize-bulk-pdf-downloads":{"ja":"保存したPDFの名前やフォルダを整えたい場合","en":"Tidier file names and folders for saved PDFs","es":"Nombres y carpetas más ordenados para los PDF guardados","fr":"Des noms et des dossiers plus clairs pour les PDF enregistrés","de":"Übersichtlichere Dateinamen und Ordner für gespeicherte PDFs","it":"Nomi e cartelle più ordinati per i PDF salvati","ko":"저장한 PDF의 이름과 폴더를 정리하고 싶을 때","pt_BR":"Nomes e pastas mais organizados para os PDFs salvos","zh_CN":"想整理已保存 PDF 的文件名和文件夹","zh_TW":"想整理已儲存 PDF 的檔名與資料夾"},"merge-pdfs-locally":{"ja":"選んだPDFを1つのPDFにまとめたいとき（通常の保存とは別の操作です）","en":"Chosen PDFs combined into one PDF (a separate action from saving)","es":"Unir los PDF elegidos en un solo PDF (una acción aparte del guardado)","fr":"Fusionner les PDF choisis en un seul PDF (une action distincte de l’enregistrement)","de":"Ausgewählte PDFs zu einer PDF zusammenführen (getrennt vom Speichern)","it":"Unire i PDF scelti in un unico PDF (un’azione separata dal salvataggio)","ko":"고른 PDF를 하나의 PDF로 합치고 싶을 때 (일반 저장과는 별도 작업)","pt_BR":"Juntar os PDFs escolhidos em um só PDF (uma ação separada do salvamento)","zh_CN":"想把选中的 PDF 合并为一个 PDF（与普通保存是不同的操作）","zh_TW":"想把選取的 PDF 合併為一個 PDF（與一般儲存是不同的操作）"}},"es":{"primary":"Prueba gratis a guardar PDF","secondary":"Ver un conjunto real de PDF guardados","href":"/samples/es/pdf-set/","note":"Gratis: hasta 10 archivos por descarga. Pro ($19.99, pago único) los guarda todos de una vez. Lo que se encuentra depende de la página y de tus permisos de acceso.","items":[{"plan":"free","href":"/samples/es/pdf-set/","title":"8 PDF guardados de una página ficticia de documentos municipales","text":"De los 10 archivos que encontró el escaneo, el filtro por tipo dejó solo los PDF, guardados de una vez. Puedes ver los nombres, el número de archivos y los ajustes usados."},{"plan":"pro","href":"/samples/es/pdf-archive/","title":"24 PDF guardados de una vez desde un archivo ficticio de actas municipales","text":"Dos años de actas mensuales (24 PDF), todos seleccionados y guardados de una vez. Con el plan gratuito serían tres descargas de 10 como máximo. Puedes ver los nombres, el número de archivos y la pantalla justo antes de guardar."}]},"fr":{"primary":"Essayer gratuitement l’enregistrement de PDF","secondary":"Voir un vrai lot de PDF enregistrés","href":"/samples/fr/pdf-set/","note":"Gratuit : jusqu’à 10 fichiers par téléchargement. Pro (19,99 $, achat unique) les enregistre tous en une fois. Ce qui est trouvé dépend de la page et de vos droits d’accès.","items":[{"plan":"free","href":"/samples/fr/pdf-set/","title":"8 PDF enregistrés depuis une page fictive de documents municipaux","text":"Sur les 10 fichiers trouvés par l’analyse, le filtre par type n’a gardé que les PDF, enregistrés en une fois. Vous pouvez voir les noms, le nombre de fichiers et les réglages utilisés."},{"plan":"pro","href":"/samples/fr/pdf-archive/","title":"24 PDF enregistrés en une fois depuis des archives fictives de procès-verbaux","text":"Deux ans de procès-verbaux mensuels (24 PDF), tous sélectionnés et enregistrés en une fois. En version gratuite, il faudrait trois téléchargements de 10 au plus. Vous pouvez voir les noms, le nombre de fichiers et l’écran juste avant l’enregistrement."}]},"de":{"primary":"PDFs kostenlos speichern","secondary":"Echte gespeicherte PDFs ansehen","href":"/samples/de/pdf-set/","note":"Kostenlos: bis zu 10 Dateien pro Download. Pro (19,99 $, einmalig) speichert alle auf einmal. Was gefunden wird, hängt von der Seite und Ihren Zugriffsrechten ab.","items":[{"plan":"free","href":"/samples/de/pdf-set/","title":"8 PDFs von einer erfundenen Seite mit Gemeindedokumenten","text":"Von den 10 gefundenen Dateien hat der Typfilter nur die PDFs übrig gelassen, die dann auf einmal gespeichert wurden. Dateinamen, Anzahl und Einstellungen sind zu sehen."},{"plan":"pro","href":"/samples/de/pdf-archive/","title":"24 PDFs auf einmal aus einem erfundenen Archiv mit Ratsprotokollen","text":"Zwei Jahre monatliche Protokolle (24 PDFs), alle ausgewählt und auf einmal gespeichert. In der kostenlosen Version wären das drei Downloads mit höchstens 10 Dateien. Dateinamen, Anzahl und der Bildschirm kurz vor dem Speichern sind zu sehen."}]},"it":{"primary":"Prova gratis a salvare i PDF","secondary":"Guarda un vero gruppo di PDF salvati","href":"/samples/it/pdf-set/","note":"Gratis: fino a 10 file per download. Pro ($19.99, una tantum) li salva tutti in una volta. Cosa si trova dipende dalla pagina e dai tuoi permessi di accesso.","items":[{"plan":"free","href":"/samples/it/pdf-set/","title":"8 PDF salvati da una pagina di fantasia con documenti comunali","text":"Dei 10 file trovati dalla scansione, il filtro per tipo ha tenuto solo i PDF, salvati in una volta. Puoi vedere i nomi, il numero di file e le impostazioni usate."},{"plan":"pro","href":"/samples/it/pdf-archive/","title":"24 PDF salvati in una volta da un archivio di fantasia di verbali comunali","text":"Due anni di verbali mensili (24 PDF), tutti selezionati e salvati in una volta. Con la versione gratuita servirebbero tre download da massimo 10. Puoi vedere i nomi, il numero di file e la schermata subito prima del salvataggio."}]},"ko":{"primary":"무료로 PDF 저장해 보기","secondary":"실제로 저장한 PDF 보기","href":"/samples/ko/pdf-set/","note":"무료: 다운로드 1회에 10개까지. Pro($19.99, 1회 결제)는 한 번에 모두 저장합니다. 찾을 수 있는 범위는 페이지 구조와 접근 권한에 따라 달라집니다.","items":[{"plan":"free","href":"/samples/ko/pdf-set/","title":"가상의 마을 자료 페이지에서 저장한 PDF 8개","text":"스캔으로 찾은 10개 파일 중 종류 필터로 PDF만 골라 한 번에 저장했습니다. 파일 이름, 개수, 사용한 설정을 확인할 수 있습니다."},{"plan":"pro","href":"/samples/ko/pdf-archive/","title":"가상의 의회 회의록 보관함에서 PDF 24개를 한 번에 저장","text":"2년 치 월별 회의록(PDF 24개)을 모두 골라 한 번에 저장했습니다. 무료라면 10개씩 세 번 나눠야 하는 양입니다. 파일 이름, 개수, 저장 직전 화면을 확인할 수 있습니다."}]},"pt_BR":{"primary":"Experimente salvar PDFs de graça","secondary":"Ver um conjunto real de PDFs salvos","href":"/samples/pt_BR/pdf-set/","note":"Grátis: até 10 arquivos por download. O Pro ($19.99, compra única) salva todos de uma vez. O que é encontrado depende da página e das suas permissões de acesso.","items":[{"plan":"free","href":"/samples/pt_BR/pdf-set/","title":"8 PDFs salvos de uma página fictícia de documentos da prefeitura","text":"Dos 10 arquivos encontrados na varredura, o filtro por tipo deixou só os PDFs, salvos de uma vez. Dá para ver os nomes, a quantidade e as configurações usadas."},{"plan":"pro","href":"/samples/pt_BR/pdf-archive/","title":"24 PDFs salvos de uma vez de um arquivo fictício de atas da câmara","text":"Dois anos de atas mensais (24 PDFs), todas selecionadas e salvas de uma vez. Na versão gratuita seriam três downloads de até 10. Dá para ver os nomes, a quantidade e a tela logo antes de salvar."}]},"zh_CN":{"primary":"免费试用 PDF 保存","secondary":"查看实际保存的 PDF","href":"/samples/zh_CN/pdf-set/","note":"免费版：每次下载最多 10 个文件。Pro（$19.99，一次性购买）可一次全部保存。能找到哪些文件取决于网页结构和您的访问权限。","items":[{"plan":"free","href":"/samples/zh_CN/pdf-set/","title":"从虚构的镇政府资料页面保存的 8 个 PDF","text":"扫描找到 10 个文件，用类型筛选只保留 PDF，一次保存。可以查看文件名、数量和所用设置。"},{"plan":"pro","href":"/samples/zh_CN/pdf-archive/","title":"从虚构的议会会议记录库一次保存 24 个 PDF","text":"两年的每月会议记录（24 个 PDF）全部选中，一次保存。免费版需要分 3 次、每次最多 10 个。可以查看文件名、数量和保存前的界面。"}]},"zh_TW":{"primary":"免費試用 PDF 儲存","secondary":"查看實際儲存的 PDF","href":"/samples/zh_TW/pdf-set/","note":"免費版：每次下載最多 10 個檔案。Pro（$19.99，一次購買）可一次全部儲存。能找到哪些檔案取決於網頁結構與您的存取權限。","items":[{"plan":"free","href":"/samples/zh_TW/pdf-set/","title":"從虛構的鎮公所資料頁面儲存的 8 個 PDF","text":"掃描找到 10 個檔案，用類型篩選只保留 PDF，一次儲存。可以查看檔名、數量與所用設定。"},{"plan":"pro","href":"/samples/zh_TW/pdf-archive/","title":"從虛構的議會會議紀錄庫一次儲存 24 個 PDF","text":"兩年的每月會議紀錄（24 個 PDF）全部選取，一次儲存。免費版需要分 3 次、每次最多 10 個。可以查看檔名、數量與儲存前的畫面。"}]}},"combine-web-pages-into-one-html":{"ja":{"primary":"無料で1ページ保存を試す","secondary":"複数ページの完成HTMLを開く","href":"/samples/ja/manual-combined/","note":"無料プラン：1回1ページ。複数ページを1つのHTMLにまとめるのはPro版（$19.99・買い切り）です。","items":[{"plan":"free","href":"/samples/ja/manual-page/","title":"架空の手順書の1章を、1ページのHTMLに保存","text":"無料プランで保存した1ページの実物です。表・番号付きの手順・図が保存されています。複数ページを結合したものではありません。"},{"plan":"pro","href":"/samples/ja/manual-combined/","title":"架空の手順書4ページを、目次・検索つきの1つのHTMLに","text":"目次ページと3つの章を1つにまとめた実物です。目次から各章へ移動でき、検索欄で文書全体を探せます。章どうしのリンクはファイルの中で移動します。"}]},"en":{"primary":"Try saving one page for free","secondary":"Open a real multi-page HTML file","href":"/samples/en/manual-combined/","note":"Free: one page per run. Combining several pages into one HTML file is Pro ($19.99 one-time).","items":[{"plan":"free","href":"/samples/en/manual-page/","title":"One chapter of a fictional handbook, saved as one HTML page","text":"A real one-page file saved with Free, with its table, numbered steps and figure. It is not a multi-page combination."},{"plan":"pro","href":"/samples/en/manual-combined/","title":"Four pages of a fictional handbook in one HTML file with contents and search","text":"The real combined file: the contents page and three chapters. The contents jump to each chapter, the search box searches the whole document, and links between chapters move inside the file."}]},"nearby":{"save-online-manuals-and-knowledge-pages":{"ja":"章に分かれたマニュアルを、研修や日常の参照用に保存するとき","en":"A multi-chapter manual kept for training or daily reference","es":"Un manual de varios capítulos para formación o consulta diaria","fr":"Un manuel en plusieurs chapitres pour la formation ou la consultation au quotidien","de":"Ein Handbuch mit mehreren Kapiteln für Schulung oder Nachschlagen","it":"Un manuale in più capitoli per la formazione o la consultazione quotidiana","ko":"교육이나 업무 참고용으로 여러 장짜리 매뉴얼을 보관할 때","pt_BR":"Um manual com vários capítulos para treinamento ou consulta no dia a dia","zh_CN":"想保存多章节手册，用于培训或日常查阅","zh_TW":"想保存多章節手冊，用於訓練或日常查閱"},"save-web-pages-with-original-design":{"ja":"文字より、サイトのレイアウトや配色を残したい場合","en":"Pages where layout and colors matter more than the text","es":"Páginas en las que importan más el diseño y los colores que el texto","fr":"Des pages où la mise en page et les couleurs comptent plus que le texte","de":"Seiten, bei denen Layout und Farben wichtiger sind als der Text","it":"Pagine in cui layout e colori contano più del testo","ko":"글보다 레이아웃과 색이 중요한 페이지","pt_BR":"Páginas em que o layout e as cores importam mais que o texto","zh_CN":"布局和配色比文字更重要的网页","zh_TW":"版面和配色比文字更重要的網頁"},"combine-local-html-files-into-one":{"ja":"パソコンに保存済みのHTMLファイルを1つにまとめたい場合","en":"When the HTML files are already on your computer","es":"Cuando los archivos HTML ya están en tu equipo","fr":"Quand les fichiers HTML sont déjà sur votre ordinateur","de":"Wenn die HTML-Dateien schon auf Ihrem Computer liegen","it":"Quando i file HTML sono già sul tuo computer","ko":"HTML 파일이 이미 내 컴퓨터에 있을 때","pt_BR":"Quando os arquivos HTML já estão no seu computador","zh_CN":"HTML 文件已经在您的电脑上时","zh_TW":"HTML 檔案已經在您的電腦上時"}},"es":{"primary":"Prueba gratis a guardar una página","secondary":"Abrir un HTML real con varias páginas","href":"/samples/es/manual-combined/","note":"Gratis: una página por vez. Combinar varias páginas en un solo HTML es una función Pro ($19.99, pago único).","items":[{"plan":"free","href":"/samples/es/manual-page/","title":"Un capítulo de un manual ficticio, guardado como una página HTML","text":"Un archivo real de una página guardado con el plan gratuito, con su tabla, sus pasos numerados y su figura. No es una combinación de varias páginas."},{"plan":"pro","href":"/samples/es/manual-combined/","title":"Cuatro páginas de un manual ficticio en un solo HTML con índice y búsqueda","text":"El archivo combinado real: la página de índice y tres capítulos. El índice lleva a cada capítulo, el cuadro de búsqueda busca en todo el documento y los enlaces entre capítulos se mueven dentro del archivo."}]},"fr":{"primary":"Essayer gratuitement avec une page","secondary":"Ouvrir un vrai HTML de plusieurs pages","href":"/samples/fr/manual-combined/","note":"Gratuit : une page par passage. Fusionner plusieurs pages en un seul HTML est une fonction Pro (19,99 $, achat unique).","items":[{"plan":"free","href":"/samples/fr/manual-page/","title":"Un chapitre d’un manuel fictif, enregistré en une page HTML","text":"Un vrai fichier d’une page enregistré avec la version gratuite, avec son tableau, ses étapes numérotées et sa figure. Ce n’est pas une fusion de plusieurs pages."},{"plan":"pro","href":"/samples/fr/manual-combined/","title":"Quatre pages d’un manuel fictif dans un seul HTML avec sommaire et recherche","text":"Le vrai fichier fusionné : la page de sommaire et trois chapitres. Le sommaire mène à chaque chapitre, le champ de recherche cherche dans tout le document et les liens entre chapitres restent dans le fichier."}]},"de":{"primary":"Eine Seite kostenlos speichern","secondary":"Eine echte HTML-Datei mit mehreren Seiten öffnen","href":"/samples/de/manual-combined/","note":"Kostenlos: eine Seite pro Durchgang. Mehrere Seiten zu einer HTML-Datei zusammenführen ist eine Pro-Funktion (19,99 $, einmalig).","items":[{"plan":"free","href":"/samples/de/manual-page/","title":"Ein Kapitel eines erfundenen Handbuchs als eine HTML-Seite","text":"Eine echte einseitige Datei aus der kostenlosen Version, mit Tabelle, nummerierten Schritten und Abbildung. Keine Zusammenführung mehrerer Seiten."},{"plan":"pro","href":"/samples/de/manual-combined/","title":"Vier Seiten eines erfundenen Handbuchs in einer HTML-Datei mit Inhaltsverzeichnis und Suche","text":"Die echte zusammengeführte Datei: die Inhaltsseite und drei Kapitel. Das Inhaltsverzeichnis springt zu jedem Kapitel, das Suchfeld durchsucht das ganze Dokument, und Links zwischen Kapiteln bleiben in der Datei."}]},"it":{"primary":"Prova gratis a salvare una pagina","secondary":"Apri un vero HTML con più pagine","href":"/samples/it/manual-combined/","note":"Gratis: una pagina per volta. Unire più pagine in un solo HTML è una funzione Pro ($19.99, una tantum).","items":[{"plan":"free","href":"/samples/it/manual-page/","title":"Un capitolo di un manuale di fantasia, salvato come una pagina HTML","text":"Un vero file di una pagina salvato con la versione gratuita, con tabella, passaggi numerati e figura. Non è un’unione di più pagine."},{"plan":"pro","href":"/samples/it/manual-combined/","title":"Quattro pagine di un manuale di fantasia in un solo HTML con indice e ricerca","text":"Il vero file unito: la pagina indice e tre capitoli. L’indice porta a ogni capitolo, la casella di ricerca cerca in tutto il documento e i link tra capitoli restano all’interno del file."}]},"ko":{"primary":"무료로 한 페이지 저장해 보기","secondary":"여러 페이지를 합친 실제 HTML 열기","href":"/samples/ko/manual-combined/","note":"무료: 1회에 한 페이지. 여러 페이지를 HTML 하나로 합치는 것은 Pro($19.99, 1회 결제) 기능입니다.","items":[{"plan":"free","href":"/samples/ko/manual-page/","title":"가상 매뉴얼의 한 장을 HTML 한 페이지로 저장","text":"무료로 저장한 실제 한 페이지 파일입니다. 표, 번호 매긴 절차, 그림이 들어 있습니다. 여러 페이지를 합친 파일은 아닙니다."},{"plan":"pro","href":"/samples/ko/manual-combined/","title":"가상 매뉴얼 4페이지를 목차·검색이 있는 HTML 하나로","text":"실제로 합친 파일입니다. 목차 페이지와 3개 장이 들어 있습니다. 목차에서 각 장으로 이동하고, 검색창으로 문서 전체를 찾을 수 있으며, 장 사이의 링크는 파일 안에서 이동합니다."}]},"pt_BR":{"primary":"Experimente salvar uma página de graça","secondary":"Abrir um HTML real com várias páginas","href":"/samples/pt_BR/manual-combined/","note":"Grátis: uma página por vez. Juntar várias páginas em um só HTML é um recurso do Pro ($19.99, compra única).","items":[{"plan":"free","href":"/samples/pt_BR/manual-page/","title":"Um capítulo de um manual fictício, salvo como uma página HTML","text":"Um arquivo real de uma página salvo com a versão gratuita, com tabela, passos numerados e figura. Não é uma junção de várias páginas."},{"plan":"pro","href":"/samples/pt_BR/manual-combined/","title":"Quatro páginas de um manual fictício em um só HTML com sumário e busca","text":"O arquivo combinado real: a página de sumário e três capítulos. O sumário leva a cada capítulo, a caixa de busca procura no documento inteiro e os links entre capítulos navegam dentro do arquivo."}]},"zh_CN":{"primary":"免费试试保存一个网页","secondary":"打开实际合并的多页 HTML","href":"/samples/zh_CN/manual-combined/","note":"免费版：每次一个网页。把多个网页合并为一个 HTML 是 Pro（$19.99，一次性购买）的功能。","items":[{"plan":"free","href":"/samples/zh_CN/manual-page/","title":"把虚构手册的一章保存为一个 HTML 网页","text":"用免费版实际保存的单页文件，包含表格、编号步骤和插图。这不是多页合并的结果。"},{"plan":"pro","href":"/samples/zh_CN/manual-combined/","title":"把虚构手册的 4 个网页合并为一个带目录和搜索的 HTML","text":"实际合并后的文件：目录页和 3 个章节。可从目录跳到各章节，用搜索框搜索整个文档，章节之间的链接在文件内跳转。"}]},"zh_TW":{"primary":"免費試試儲存一個網頁","secondary":"開啟實際合併的多頁 HTML","href":"/samples/zh_TW/manual-combined/","note":"免費版：每次一個網頁。把多個網頁合併為一個 HTML 是 Pro（$19.99，一次購買）的功能。","items":[{"plan":"free","href":"/samples/zh_TW/manual-page/","title":"把虛構手冊的一章儲存為一個 HTML 網頁","text":"用免費版實際儲存的單頁檔案，包含表格、編號步驟和插圖。這不是多頁合併的結果。"},{"plan":"pro","href":"/samples/zh_TW/manual-combined/","title":"把虛構手冊的 4 個網頁合併為一個附目錄和搜尋的 HTML","text":"實際合併後的檔案：目錄頁和 3 個章節。可從目錄跳到各章節，用搜尋框搜尋整份文件，章節之間的連結在檔案內跳轉。"}]}},"save-online-manuals-and-knowledge-pages":{"ja":{"primary":"無料で1章の保存を試す","secondary":"完成したマニュアル資料集を見る","href":"/samples/ja/manual-combined/","note":"無料プラン：1回1ページ。複数の章を1つにまとめるのはPro版です。PDFの資料はファイルの一括保存で別に保存します。","items":[{"plan":"free","href":"/samples/ja/manual-page/","title":"架空の手順書の第1章を保存したHTML","text":"見出し・表・番号付きの手順・図・次の章へのリンクが、読みやすい形で保存されています。サイトのメニューは「読みやすく整える」で省かれます。"},{"plan":"pro","href":"/samples/ja/manual-combined/","title":"架空の手順書4ページを、目次・検索つきの1つのHTMLに","text":"目次ページと3つの章を1つにまとめた実物です。目次から各章へ移動でき、検索欄で文書全体を探せます。章どうしのリンクはファイルの中で移動します。"}]},"en":{"primary":"Try saving one chapter for free","secondary":"See a finished manual collection","href":"/samples/en/manual-combined/","note":"Free: one page per run. Combining several chapters into one file is Pro. PDF documents are saved separately with the file download.","items":[{"plan":"free","href":"/samples/en/manual-page/","title":"Chapter 1 of a fictional handbook, saved as HTML","text":"Headings, the table, numbered steps, the figure and the link to the next chapter are saved in an easy-to-read layout. “Easy to read” leaves out the site menu."},{"plan":"pro","href":"/samples/en/manual-combined/","title":"Four pages of a fictional handbook in one HTML file with contents and search","text":"The real combined file: the contents page and three chapters. The contents jump to each chapter, the search box searches the whole document, and links between chapters move inside the file."}]},"nearby":{"combine-web-pages-into-one-html":{"ja":"マニュアル以外の関連ページも1つのHTMLにまとめるとき","en":"Related pages combined when they are not a manual","es":"Páginas relacionadas que no son un manual, reunidas en una","fr":"Des pages liées qui ne forment pas un manuel, réunies en une","de":"Zusammengehörige Seiten, die kein Handbuch sind","it":"Pagine collegate che non sono un manuale, riunite in una","ko":"매뉴얼이 아닌 관련 페이지를 하나로 합칠 때","pt_BR":"Páginas relacionadas que não são um manual, reunidas em uma","zh_CN":"想合并的相关网页不是手册时","zh_TW":"想合併的相關網頁不是手冊時"},"internal-portal-downloads":{"ja":"ポータルに置かれたPDFやOffice資料を、ファイルのまま保存したい場合","en":"A portal that holds PDFs and Office files you want kept as files","es":"Un portal con PDF y archivos de Office que quieres guardar como archivos","fr":"Un portail avec des PDF et des fichiers Office à garder en tant que fichiers","de":"Ein Portal mit PDFs und Office-Dateien, die als Dateien bleiben sollen","it":"Un portale con PDF e file Office da tenere come file","ko":"PDF와 Office 파일을 파일 그대로 보관하고 싶은 포털","pt_BR":"Um portal com PDFs e arquivos do Office que você quer guardar como arquivos","zh_CN":"门户网站里的 PDF 和 Office 文件想按文件保存","zh_TW":"入口網站裡的 PDF 和 Office 檔案想按檔案儲存"},"save-web-pages-as-markdown":{"ja":"章の本文をMarkdownのノートとして使いたいとき","en":"Chapter text saved as Markdown notes","es":"El texto de los capítulos guardado como notas en Markdown","fr":"Le texte des chapitres enregistré en notes Markdown","de":"Kapiteltext als Markdown-Notizen speichern","it":"Il testo dei capitoli salvato come note in Markdown","ko":"각 장의 본문을 Markdown 메모로 저장할 때","pt_BR":"O texto dos capítulos salvo como notas em Markdown","zh_CN":"把章节內文保存为 Markdown 笔记","zh_TW":"把章節內文儲存為 Markdown 筆記"}},"es":{"primary":"Prueba gratis a guardar un capítulo","secondary":"Ver un manual ya reunido","href":"/samples/es/manual-combined/","note":"Gratis: una página por vez. Reunir varios capítulos en un solo archivo es una función Pro. Los documentos PDF se guardan aparte con la descarga de archivos.","items":[{"plan":"free","href":"/samples/es/manual-page/","title":"El capítulo 1 de un manual ficticio, guardado como HTML","text":"Los títulos, la tabla, los pasos numerados, la figura y el enlace al capítulo siguiente se guardan con un diseño fácil de leer. «Fácil de leer» deja fuera el menú del sitio."},{"plan":"pro","href":"/samples/es/manual-combined/","title":"Cuatro páginas de un manual ficticio en un solo HTML con índice y búsqueda","text":"El archivo combinado real: la página de índice y tres capítulos. El índice lleva a cada capítulo, el cuadro de búsqueda busca en todo el documento y los enlaces entre capítulos se mueven dentro del archivo."}]},"fr":{"primary":"Essayer gratuitement avec un chapitre","secondary":"Voir un manuel déjà réuni","href":"/samples/fr/manual-combined/","note":"Gratuit : une page par passage. Réunir plusieurs chapitres dans un seul fichier est une fonction Pro. Les documents PDF s’enregistrent à part avec le téléchargement de fichiers.","items":[{"plan":"free","href":"/samples/fr/manual-page/","title":"Le chapitre 1 d’un manuel fictif, enregistré en HTML","text":"Les titres, le tableau, les étapes numérotées, la figure et le lien vers le chapitre suivant sont enregistrés dans une mise en page facile à lire. « Facile à lire » laisse de côté le menu du site."},{"plan":"pro","href":"/samples/fr/manual-combined/","title":"Quatre pages d’un manuel fictif dans un seul HTML avec sommaire et recherche","text":"Le vrai fichier fusionné : la page de sommaire et trois chapitres. Le sommaire mène à chaque chapitre, le champ de recherche cherche dans tout le document et les liens entre chapitres restent dans le fichier."}]},"de":{"primary":"Ein Kapitel kostenlos speichern","secondary":"Ein fertig gesammeltes Handbuch ansehen","href":"/samples/de/manual-combined/","note":"Kostenlos: eine Seite pro Durchgang. Mehrere Kapitel in einer Datei zusammenzuführen ist eine Pro-Funktion. PDF-Dokumente werden getrennt mit dem Datei-Download gespeichert.","items":[{"plan":"free","href":"/samples/de/manual-page/","title":"Kapitel 1 eines erfundenen Handbuchs als HTML","text":"Überschriften, Tabelle, nummerierte Schritte, Abbildung und der Link zum nächsten Kapitel werden in einem gut lesbaren Layout gespeichert. „Gut lesbar“ lässt das Menü der Website weg."},{"plan":"pro","href":"/samples/de/manual-combined/","title":"Vier Seiten eines erfundenen Handbuchs in einer HTML-Datei mit Inhaltsverzeichnis und Suche","text":"Die echte zusammengeführte Datei: die Inhaltsseite und drei Kapitel. Das Inhaltsverzeichnis springt zu jedem Kapitel, das Suchfeld durchsucht das ganze Dokument, und Links zwischen Kapiteln bleiben in der Datei."}]},"it":{"primary":"Prova gratis a salvare un capitolo","secondary":"Guarda un manuale già raccolto","href":"/samples/it/manual-combined/","note":"Gratis: una pagina per volta. Riunire più capitoli in un solo file è una funzione Pro. I documenti PDF si salvano a parte con il download dei file.","items":[{"plan":"free","href":"/samples/it/manual-page/","title":"Il capitolo 1 di un manuale di fantasia, salvato in HTML","text":"Titoli, tabella, passaggi numerati, figura e link al capitolo successivo vengono salvati in un layout facile da leggere. «Facile da leggere» lascia fuori il menu del sito."},{"plan":"pro","href":"/samples/it/manual-combined/","title":"Quattro pagine di un manuale di fantasia in un solo HTML con indice e ricerca","text":"Il vero file unito: la pagina indice e tre capitoli. L’indice porta a ogni capitolo, la casella di ricerca cerca in tutto il documento e i link tra capitoli restano all’interno del file."}]},"ko":{"primary":"무료로 한 장 저장해 보기","secondary":"완성된 매뉴얼 모음 보기","href":"/samples/ko/manual-combined/","note":"무료: 1회에 한 페이지. 여러 장을 파일 하나로 합치는 것은 Pro 기능입니다. PDF 문서는 파일 다운로드로 따로 저장합니다.","items":[{"plan":"free","href":"/samples/ko/manual-page/","title":"가상 매뉴얼 1장을 HTML로 저장","text":"제목, 표, 번호 매긴 절차, 그림, 다음 장으로 가는 링크가 읽기 쉬운 형태로 저장됩니다. “읽기 쉽게 정리”는 사이트 메뉴를 빼고 저장합니다."},{"plan":"pro","href":"/samples/ko/manual-combined/","title":"가상 매뉴얼 4페이지를 목차·검색이 있는 HTML 하나로","text":"실제로 합친 파일입니다. 목차 페이지와 3개 장이 들어 있습니다. 목차에서 각 장으로 이동하고, 검색창으로 문서 전체를 찾을 수 있으며, 장 사이의 링크는 파일 안에서 이동합니다."}]},"pt_BR":{"primary":"Experimente salvar um capítulo de graça","secondary":"Ver um manual já reunido","href":"/samples/pt_BR/manual-combined/","note":"Grátis: uma página por vez. Reunir vários capítulos em um só arquivo é um recurso do Pro. Documentos PDF são salvos à parte com o download de arquivos.","items":[{"plan":"free","href":"/samples/pt_BR/manual-page/","title":"O capítulo 1 de um manual fictício, salvo em HTML","text":"Títulos, tabela, passos numerados, figura e o link para o próximo capítulo são salvos em um layout fácil de ler. “Fácil de ler” deixa de fora o menu do site."},{"plan":"pro","href":"/samples/pt_BR/manual-combined/","title":"Quatro páginas de um manual fictício em um só HTML com sumário e busca","text":"O arquivo combinado real: a página de sumário e três capítulos. O sumário leva a cada capítulo, a caixa de busca procura no documento inteiro e os links entre capítulos navegam dentro do arquivo."}]},"zh_CN":{"primary":"免费试试保存一章","secondary":"查看已整理好的手册","href":"/samples/zh_CN/manual-combined/","note":"免费版：每次一个网页。把多个章节合并为一个文件是 Pro 的功能。PDF 文档用文件下载另行保存。","items":[{"plan":"free","href":"/samples/zh_CN/manual-page/","title":"把虚构手册的第 1 章保存为 HTML","text":"标题、表格、编号步骤、插图和指向下一章的链接都以易读的版式保存。“整理为易读格式”会去掉网站的菜单。"},{"plan":"pro","href":"/samples/zh_CN/manual-combined/","title":"把虚构手册的 4 个网页合并为一个带目录和搜索的 HTML","text":"实际合并后的文件：目录页和 3 个章节。可从目录跳到各章节，用搜索框搜索整个文档，章节之间的链接在文件内跳转。"}]},"zh_TW":{"primary":"免費試試儲存一章","secondary":"查看已整理好的手冊","href":"/samples/zh_TW/manual-combined/","note":"免費版：每次一個網頁。把多個章節合併為一個檔案是 Pro 的功能。PDF 文件用檔案下載另行儲存。","items":[{"plan":"free","href":"/samples/zh_TW/manual-page/","title":"把虛構手冊的第 1 章儲存為 HTML","text":"標題、表格、編號步驟、插圖和前往下一章的連結都以易讀的版面儲存。「整理為易讀格式」會去掉網站的選單。"},{"plan":"pro","href":"/samples/zh_TW/manual-combined/","title":"把虛構手冊的 4 個網頁合併為一個附目錄和搜尋的 HTML","text":"實際合併後的檔案：目錄頁和 3 個章節。可從目錄跳到各章節，用搜尋框搜尋整份文件，章節之間的連結在檔案內跳轉。"}]}},"save-web-pages-with-original-design":{"ja":{"primary":"無料で1ページの見た目を保存する","secondary":"元ページと保存後HTMLを見比べる","href":"/samples/ja/original-look/","note":"無料プラン：1回1ページ。複数ページを1つのHTMLにまとめるのはPro版（$19.99・買い切り）です。動画・地図・ログインが必要な画面など、動きのある部分は保存後に動かないことがあります。","items":[{"plan":"free","href":"/samples/ja/original-look/","title":"架空のイベントページを「元の見た目のまま」保存","text":"同じ画面幅で撮った元ページと保存後のHTMLを並べています。「そのページのまま」で保存した単体のHTMLなので、目次や検索の画面は付きません（取得元のアドレスと日時はHTML冒頭のコメントに入っています）。画像はファイルの中に取り込み、オフラインでも表示できます。"},{"plan":"pro","href":"/samples/ja/original-combined/","title":"架空のイベントサイト3ページを、元の見た目のまま目次・検索付きの1つのHTMLに","text":"「目次・検索付きHTML」でまとめた実物です。各ページは元のデザインのまま枠に入り、枠の上に取得元のアドレスと取得日時が出ます。目次から各ページへ移動でき、検索欄で3ページ全体を探せます。"}],"limits":{"h":"残るものと、残らないことがあるもの","keep":["レイアウト・配色・文字の大きさ","画像（「オフライン保存」を選んだ場合）","取得できたフォント"],"lose":["元サイトのスクリプトの動き（保存時に取り除かれます）","動画・地図・ログインが必要な画面","フォームの送信や検索など、サーバーとやり取りする機能"]}},"en":{"primary":"Save one page’s look for free","secondary":"Compare the source page and the saved HTML","href":"/samples/en/original-look/","note":"Free: one page per run. Combining several pages into one HTML file is Pro ($19.99 one-time). Videos, maps, sign-in screens and other interactive parts may not work in the saved file.","items":[{"plan":"free","href":"/samples/en/original-look/","title":"A fictional event page saved with “Keep the original look”","text":"The source page and the saved HTML, shot at the same window width, side by side. It was saved with “The page as it is”, so it is a single HTML file with no contents or search panel (the source address and time are in a comment at the top of the HTML). The images are stored in the file, so it displays offline."},{"plan":"pro","href":"/samples/en/original-combined/","title":"Three pages of a fictional event site in one HTML file, original look, with contents and search","text":"The real file saved with “HTML with contents and search”. Each page keeps its original design inside a frame, with the source address and capture time above it. The contents jump to each page, and the search box searches all three."}],"limits":{"h":"What is kept, and what may not be","keep":["Layout, colors and text sizes","Images (when stored in the file)","Fonts that could be fetched"],"lose":["The site’s own scripts (removed when saving)","Videos, maps and screens that need sign-in","Form submission, site search and anything that talks to the server"]}},"nearby":{"combine-web-pages-into-one-html":{"ja":"複数のページを目次・検索つきの1つのHTMLにまとめるとき","en":"Several pages in one file with contents and search","es":"Varias páginas en un solo archivo con índice y búsqueda","fr":"Plusieurs pages dans un seul fichier avec sommaire et recherche","de":"Mehrere Seiten in einer Datei mit Inhaltsverzeichnis und Suche","it":"Più pagine in un solo file con indice e ricerca","ko":"여러 페이지를 목차·검색이 있는 파일 하나로","pt_BR":"Várias páginas em um só arquivo com sumário e busca","zh_CN":"把多个网页合并为一个带目录和搜索的文件","zh_TW":"把多個網頁合併為一個附目錄和搜尋的檔案"},"combine-local-html-files-into-one":{"ja":"パソコンに保存済みのHTMLファイルを1つにまとめたい場合","en":"When the HTML files are already on your computer","es":"Cuando los archivos HTML ya están en tu equipo","fr":"Quand les fichiers HTML sont déjà sur votre ordinateur","de":"Wenn die HTML-Dateien schon auf Ihrem Computer liegen","it":"Quando i file HTML sono già sul tuo computer","ko":"HTML 파일이 이미 내 컴퓨터에 있을 때","pt_BR":"Quando os arquivos HTML já estão no seu computador","zh_CN":"HTML 文件已经在您的电脑上时","zh_TW":"HTML 檔案已經在您的電腦上時"},"save-online-manuals-and-knowledge-pages":{"ja":"見た目より、マニュアルを探しやすく読むことが大事なとき","en":"Easy reading and search ahead of the original look","es":"Cuando importan más la lectura fácil y la búsqueda que el aspecto original","fr":"Quand la lecture et la recherche comptent plus que l’apparence d’origine","de":"Wenn gute Lesbarkeit und Suche wichtiger sind als das Originalaussehen","it":"Quando lettura facile e ricerca contano più dell’aspetto originale","ko":"원래 모양보다 읽기 쉬움과 검색이 중요할 때","pt_BR":"Quando leitura fácil e busca importam mais que a aparência original","zh_CN":"比起原有外观，更看重易读和搜索时","zh_TW":"比起原有外觀，更重視易讀與搜尋時"}},"es":{"primary":"Guarda gratis el aspecto de una página","secondary":"Comparar la página original y el HTML guardado","href":"/samples/es/original-look/","note":"Gratis: una página por vez. Combinar varias páginas en un solo HTML es una función Pro ($19.99, pago único). Los vídeos, mapas, pantallas con inicio de sesión y otras partes interactivas pueden no funcionar en el archivo guardado.","items":[{"plan":"free","href":"/samples/es/original-look/","title":"Una página ficticia de un evento guardada con «Mantener el aspecto original»","text":"La página original y el HTML guardado, capturados con el mismo ancho de ventana, uno al lado del otro. Se guardó con «La página tal cual», así que es un solo archivo HTML sin índice ni panel de búsqueda (la dirección de origen y la hora están en un comentario al principio del HTML). Las imágenes van dentro del archivo, así que se ve sin conexión."},{"plan":"pro","href":"/samples/es/original-combined/","title":"Tres páginas de un sitio ficticio de un evento en un solo HTML, con su aspecto original, índice y búsqueda","text":"El archivo real guardado con «HTML con índice y búsqueda». Cada página conserva su diseño original dentro de un marco, con la dirección de origen y la hora de captura encima. El índice lleva a cada página y el cuadro de búsqueda busca en las tres."}],"limits":{"h":"Lo que se conserva y lo que puede no conservarse","keep":["El diseño, los colores y el tamaño del texto","Las imágenes (si se guardan dentro del archivo)","Las fuentes que se pudieron obtener"],"lose":["Los scripts del propio sitio (se quitan al guardar)","Vídeos, mapas y pantallas que piden iniciar sesión","El envío de formularios, la búsqueda del sitio y todo lo que se comunica con el servidor"]}},"fr":{"primary":"Enregistrer gratuitement l’apparence d’une page","secondary":"Comparer la page d’origine et le HTML enregistré","href":"/samples/fr/original-look/","note":"Gratuit : une page par passage. Fusionner plusieurs pages en un seul HTML est une fonction Pro (19,99 $, achat unique). Les vidéos, les cartes, les écrans avec connexion et les autres parties interactives peuvent ne pas fonctionner dans le fichier enregistré.","items":[{"plan":"free","href":"/samples/fr/original-look/","title":"Une page fictive d’événement enregistrée avec « Garder l’apparence d’origine »","text":"La page d’origine et le HTML enregistré, capturés à la même largeur de fenêtre, côte à côte. L’enregistrement a été fait avec « La page telle quelle » : c’est un seul fichier HTML, sans sommaire ni panneau de recherche (l’adresse d’origine et l’heure sont dans un commentaire en tête du HTML). Les images sont dans le fichier, qui s’affiche donc hors ligne."},{"plan":"pro","href":"/samples/fr/original-combined/","title":"Trois pages d’un site fictif d’événement dans un seul HTML, avec leur apparence d’origine, un sommaire et une recherche","text":"Le vrai fichier enregistré avec « HTML avec sommaire et recherche ». Chaque page garde son design d’origine dans un cadre, avec l’adresse d’origine et l’heure de capture au-dessus. Le sommaire mène à chaque page et le champ de recherche cherche dans les trois."}],"limits":{"h":"Ce qui est conservé, et ce qui peut ne pas l’être","keep":["La mise en page, les couleurs et la taille du texte","Les images (si elles sont enregistrées dans le fichier)","Les polices qui ont pu être récupérées"],"lose":["Les scripts du site (retirés à l’enregistrement)","Les vidéos, les cartes et les écrans qui demandent une connexion","L’envoi de formulaires, la recherche du site et tout ce qui échange avec le serveur"]}},"de":{"primary":"Das Aussehen einer Seite kostenlos speichern","secondary":"Originalseite und gespeichertes HTML vergleichen","href":"/samples/de/original-look/","note":"Kostenlos: eine Seite pro Durchgang. Mehrere Seiten zu einer HTML-Datei zusammenführen ist eine Pro-Funktion (19,99 $, einmalig). Videos, Karten, Anmeldebildschirme und andere interaktive Teile funktionieren in der gespeicherten Datei eventuell nicht.","items":[{"plan":"free","href":"/samples/de/original-look/","title":"Eine erfundene Veranstaltungsseite, gespeichert mit „Ursprüngliches Aussehen behalten“","text":"Originalseite und gespeichertes HTML, bei gleicher Fensterbreite aufgenommen, nebeneinander. Gespeichert wurde mit „Seite unverändert“, also eine einzelne HTML-Datei ohne Inhaltsverzeichnis oder Suchfeld (Herkunftsadresse und Zeit stehen in einem Kommentar am Anfang der HTML-Datei). Die Bilder sind in der Datei enthalten, sie wird also auch offline angezeigt."},{"plan":"pro","href":"/samples/de/original-combined/","title":"Drei Seiten einer erfundenen Veranstaltungswebsite in einer HTML-Datei, im Originalaussehen, mit Inhaltsverzeichnis und Suche","text":"Die echte Datei, gespeichert mit „HTML mit Inhaltsverzeichnis und Suche“. Jede Seite behält ihr ursprüngliches Design in einem Rahmen, darüber stehen Herkunftsadresse und Erfassungszeit. Das Inhaltsverzeichnis springt zu jeder Seite, das Suchfeld durchsucht alle drei."}],"limits":{"h":"Was erhalten bleibt und was eventuell nicht","keep":["Layout, Farben und Schriftgrößen","Bilder (wenn sie in der Datei gespeichert werden)","Schriften, die abgerufen werden konnten"],"lose":["Die Skripte der Website (beim Speichern entfernt)","Videos, Karten und Bildschirme mit Anmeldung","Formulare absenden, die Suche der Website und alles, was mit dem Server kommuniziert"]}},"it":{"primary":"Salva gratis l’aspetto di una pagina","secondary":"Confronta la pagina originale e l’HTML salvato","href":"/samples/it/original-look/","note":"Gratis: una pagina per volta. Unire più pagine in un solo HTML è una funzione Pro ($19.99, una tantum). Video, mappe, schermate con accesso e altre parti interattive potrebbero non funzionare nel file salvato.","items":[{"plan":"free","href":"/samples/it/original-look/","title":"Una pagina di fantasia di un evento salvata con «Mantieni l’aspetto originale»","text":"La pagina originale e l’HTML salvato, catturati con la stessa larghezza di finestra, uno accanto all’altro. È stata salvata con «La pagina così com’è», quindi è un solo file HTML senza indice né pannello di ricerca (indirizzo di provenienza e ora sono in un commento all’inizio dell’HTML). Le immagini sono dentro il file, che quindi si vede anche offline."},{"plan":"pro","href":"/samples/it/original-combined/","title":"Tre pagine di un sito di fantasia di un evento in un solo HTML, con l’aspetto originale, indice e ricerca","text":"Il vero file salvato con «HTML con indice e ricerca». Ogni pagina mantiene il design originale in una cornice, con l’indirizzo di provenienza e l’ora di acquisizione sopra. L’indice porta a ogni pagina e la casella di ricerca cerca in tutte e tre."}],"limits":{"h":"Cosa si conserva e cosa potrebbe non conservarsi","keep":["Layout, colori e dimensioni del testo","Immagini (se salvate nel file)","I font che è stato possibile scaricare"],"lose":["Gli script del sito (rimossi al salvataggio)","Video, mappe e schermate che richiedono l’accesso","Invio di moduli, ricerca del sito e tutto ciò che comunica con il server"]}},"ko":{"primary":"무료로 한 페이지의 모양 저장하기","secondary":"원래 페이지와 저장한 HTML 비교하기","href":"/samples/ko/original-look/","note":"무료: 1회에 한 페이지. 여러 페이지를 HTML 하나로 합치는 것은 Pro($19.99, 1회 결제) 기능입니다. 동영상, 지도, 로그인이 필요한 화면 등 움직이는 부분은 저장한 뒤에 작동하지 않을 수 있습니다.","items":[{"plan":"free","href":"/samples/ko/original-look/","title":"가상 이벤트 페이지를 “원래 모양 그대로”로 저장","text":"같은 창 너비로 찍은 원래 페이지와 저장한 HTML을 나란히 놓았습니다. “페이지 그대로”로 저장한 HTML 파일 하나이므로 목차나 검색 화면은 없습니다(가져온 주소와 시각은 HTML 맨 앞의 주석에 들어 있습니다). 이미지는 파일 안에 넣었기 때문에 오프라인에서도 보입니다."},{"plan":"pro","href":"/samples/ko/original-combined/","title":"가상 이벤트 사이트 3페이지를 원래 모양 그대로 목차·검색이 있는 HTML 하나로","text":"“목차·검색 기능이 있는 HTML”로 저장한 실제 파일입니다. 각 페이지는 원래 디자인 그대로 틀 안에 들어가고, 틀 위에 가져온 주소와 저장한 시각이 표시됩니다. 목차에서 각 페이지로 이동하고, 검색창으로 3페이지 전체를 찾을 수 있습니다."}],"limits":{"h":"남는 것과 남지 않을 수 있는 것","keep":["레이아웃·색·글자 크기","이미지 (파일 안에 넣었을 때)","가져올 수 있었던 글꼴"],"lose":["원래 사이트의 스크립트 동작 (저장할 때 제거됩니다)","동영상·지도·로그인이 필요한 화면","양식 보내기, 사이트 검색 등 서버와 주고받는 기능"]}},"pt_BR":{"primary":"Salve de graça a aparência de uma página","secondary":"Comparar a página original e o HTML salvo","href":"/samples/pt_BR/original-look/","note":"Grátis: uma página por vez. Juntar várias páginas em um só HTML é um recurso do Pro ($19.99, compra única). Vídeos, mapas, telas com login e outras partes interativas podem não funcionar no arquivo salvo.","items":[{"plan":"free","href":"/samples/pt_BR/original-look/","title":"Uma página fictícia de evento salva com “Manter a aparência original”","text":"A página original e o HTML salvo, capturados com a mesma largura de janela, lado a lado. Foi salva com “A página como está”, então é um só arquivo HTML sem sumário nem painel de busca (o endereço de origem e o horário ficam em um comentário no início do HTML). As imagens ficam dentro do arquivo, que por isso abre sem internet."},{"plan":"pro","href":"/samples/pt_BR/original-combined/","title":"Três páginas de um site fictício de evento em um só HTML, com a aparência original, sumário e busca","text":"O arquivo real salvo com “HTML com índice e pesquisa”. Cada página mantém o design original dentro de um quadro, com o endereço de origem e o horário da captura acima. O sumário leva a cada página e a caixa de busca procura nas três."}],"limits":{"h":"O que é mantido e o que pode não ser","keep":["Layout, cores e tamanho do texto","Imagens (quando salvas dentro do arquivo)","As fontes que puderam ser obtidas"],"lose":["Os scripts do próprio site (removidos ao salvar)","Vídeos, mapas e telas que pedem login","Envio de formulários, busca do site e tudo o que conversa com o servidor"]}},"zh_CN":{"primary":"免费保存一个网页的外观","secondary":"对比原网页和保存后的 HTML","href":"/samples/zh_CN/original-look/","note":"免费版：每次一个网页。把多个网页合并为一个 HTML 是 Pro（$19.99，一次性购买）的功能。视频、地图、需要登录的界面等交互部分，保存后可能无法使用。","items":[{"plan":"free","href":"/samples/zh_CN/original-look/","title":"用“保持原样”保存的虚构活动网页","text":"把同一窗口宽度下截取的原网页和保存后的 HTML 并排展示。用“保持页面原样”保存，是一个单独的 HTML 文件，没有目录和搜索界面（来源网址和时间记录在 HTML 开头的注释中）。图片已存入文件，离线也能显示。"},{"plan":"pro","href":"/samples/zh_CN/original-combined/","title":"把虚构活动网站的 3 个网页按原样合并为一个带目录和搜索的 HTML","text":"用“带目录和搜索的HTML”实际保存的文件。每个网页以原有设计放在框中，框的上方显示来源网址和抓取时间。可从目录跳到各网页，用搜索框搜索全部 3 个网页。"}],"limits":{"h":"会保留的内容和可能无法保留的内容","keep":["布局、配色和文字大小","图片（选择存入文件时）","能够获取到的字体"],"lose":["原网站脚本的动作（保存时会被移除）","视频、地图和需要登录的界面","提交表单、站内搜索等与服务器通信的功能"]}},"zh_TW":{"primary":"免費儲存一個網頁的外觀","secondary":"對照原網頁與儲存後的 HTML","href":"/samples/zh_TW/original-look/","note":"免費版：每次一個網頁。把多個網頁合併為一個 HTML 是 Pro（$19.99，一次購買）的功能。影片、地圖、需要登入的畫面等互動部分，儲存後可能無法使用。","items":[{"plan":"free","href":"/samples/zh_TW/original-look/","title":"用「保持原樣」儲存的虛構活動網頁","text":"把同一視窗寬度下擷取的原網頁與儲存後的 HTML 並排呈現。用「保持頁面原樣」儲存，是一個單獨的 HTML 檔案，沒有目錄與搜尋介面（來源網址與時間記錄在 HTML 開頭的註解中）。圖片已存入檔案，離線也能顯示。"},{"plan":"pro","href":"/samples/zh_TW/original-combined/","title":"把虛構活動網站的 3 個網頁按原樣合併為一個附目錄和搜尋的 HTML","text":"用「附目錄及搜尋的HTML」實際儲存的檔案。每個網頁以原有設計放在框中，框的上方顯示來源網址與擷取時間。可從目錄跳到各網頁，用搜尋框搜尋全部 3 個網頁。"}],"limits":{"h":"會保留的內容與可能無法保留的內容","keep":["版面、配色與文字大小","圖片（選擇存入檔案時）","能夠取得的字型"],"lose":["原網站指令碼的動作（儲存時會被移除）","影片、地圖與需要登入的畫面","送出表單、站內搜尋等與伺服器通訊的功能"]}}},"save-web-pages-as-markdown":{"ja":{"primary":"無料で1ページをMarkdownにする","secondary":"実際のMarkdown出力を見る","href":"/samples/ja/markdown-page/","note":"無料プラン：1回1ページ。AIへ自動で送る機能はありません。どこに貼り付けるかは自分で決めます。","items":[{"plan":"free","href":"/samples/ja/markdown-page/","title":"架空の手順書の第2章を、1つのMarkdownに","text":"保存後の.mdファイルそのものです。先頭に出典URLと取得日時があり、見出し・番号付きの手順・表・前後の章へのリンクがMarkdownになっています。"},{"plan":"pro","href":"/samples/ja/markdown-pages/","title":"4ページを、ページ別Markdown（ZIP）に","text":"ページごとの.md、表のCSV、出典と件数を書いた manifest.json などが入ったZIPの実物です。"}]},"en":{"primary":"Turn one page into Markdown for free","secondary":"See real Markdown output","href":"/samples/en/markdown-page/","note":"Free: one page per run. Nothing is sent to an AI automatically; you decide where to paste it.","items":[{"plan":"free","href":"/samples/en/markdown-page/","title":"Chapter 2 of a fictional handbook as one Markdown file","text":"The saved .md file itself: the source URL and retrieval time at the top, then headings, numbered steps, the table and links to the other chapters in Markdown."},{"plan":"pro","href":"/samples/en/markdown-pages/","title":"Four pages as per-page Markdown (ZIP)","text":"The real ZIP: one .md per page, the tables as CSV, a manifest.json with sources and counts, and more."}]},"nearby":{"web-pages-for-reading-and-ai-analysis":{"ja":"AIに渡す資料を、読む用のHTMLと一緒に準備するとき","en":"AI material prepared alongside a readable HTML copy","es":"Material para IA preparado junto con una copia HTML fácil de leer","fr":"Des données pour l’IA préparées avec une copie HTML facile à lire","de":"KI-Material zusammen mit einer gut lesbaren HTML-Kopie","it":"Materiale per l’IA preparato insieme a una copia HTML facile da leggere","ko":"읽기 쉬운 HTML 사본과 함께 AI용 자료를 만들 때","pt_BR":"Material para IA preparado junto com uma cópia HTML fácil de ler","zh_CN":"在易读的 HTML 副本之外，同时准备给 AI 的资料","zh_TW":"在易讀的 HTML 副本之外，同時準備給 AI 的資料"},"web-tables-to-csv-for-excel-ai":{"ja":"ページの表をCSVにして、Excelなどで使いたい場合","en":"A page’s tables as CSV for Excel and similar tools","es":"Las tablas de una página en CSV para Excel y herramientas parecidas","fr":"Les tableaux d’une page en CSV pour Excel et des outils semblables","de":"Tabellen einer Seite als CSV für Excel und ähnliche Programme","it":"Le tabelle di una pagina in CSV per Excel e strumenti simili","ko":"페이지의 표를 Excel 등에서 쓸 CSV로","pt_BR":"As tabelas de uma página em CSV para o Excel e ferramentas parecidas","zh_CN":"把网页里的表格保存为 CSV，用于 Excel 等工具","zh_TW":"把網頁裡的表格儲存為 CSV，用於 Excel 等工具"},"save-online-manuals-and-knowledge-pages":{"ja":"章立てのマニュアルを、目次・検索つきで保存するとき","en":"A multi-chapter manual with contents and search","es":"Un manual de varios capítulos con índice y búsqueda","fr":"Un manuel en plusieurs chapitres avec sommaire et recherche","de":"Ein Handbuch mit mehreren Kapiteln, mit Inhaltsverzeichnis und Suche","it":"Un manuale in più capitoli con indice e ricerca","ko":"목차·검색이 있는 여러 장짜리 매뉴얼","pt_BR":"Um manual com vários capítulos, com sumário e busca","zh_CN":"带目录和搜索的多章节手册","zh_TW":"附目錄和搜尋的多章節手冊"}},"es":{"primary":"Convierte gratis una página en Markdown","secondary":"Ver una salida real en Markdown","href":"/samples/es/markdown-page/","note":"Gratis: una página por vez. No se envía nada a ninguna IA automáticamente; tú decides dónde pegarlo.","items":[{"plan":"free","href":"/samples/es/markdown-page/","title":"El capítulo 2 de un manual ficticio en un archivo Markdown","text":"El propio archivo .md guardado: la URL de origen y la hora de obtención arriba, y después los títulos, los pasos numerados, la tabla y los enlaces a los otros capítulos en Markdown."},{"plan":"pro","href":"/samples/es/markdown-pages/","title":"Cuatro páginas en Markdown, un archivo por página (ZIP)","text":"El ZIP real: un .md por página, las tablas en CSV, un manifest.json con las fuentes y los recuentos, y más."}]},"fr":{"primary":"Convertir gratuitement une page en Markdown","secondary":"Voir un vrai résultat en Markdown","href":"/samples/fr/markdown-page/","note":"Gratuit : une page par passage. Rien n’est envoyé automatiquement à une IA ; c’est vous qui choisissez où le coller.","items":[{"plan":"free","href":"/samples/fr/markdown-page/","title":"Le chapitre 2 d’un manuel fictif dans un fichier Markdown","text":"Le fichier .md enregistré lui-même : l’URL d’origine et l’heure de récupération en tête, puis les titres, les étapes numérotées, le tableau et les liens vers les autres chapitres en Markdown."},{"plan":"pro","href":"/samples/fr/markdown-pages/","title":"Quatre pages en Markdown, un fichier par page (ZIP)","text":"Le vrai ZIP : un .md par page, les tableaux en CSV, un manifest.json avec les sources et les décomptes, et d’autres fichiers."}]},"de":{"primary":"Eine Seite kostenlos in Markdown umwandeln","secondary":"Echte Markdown-Ausgabe ansehen","href":"/samples/de/markdown-page/","note":"Kostenlos: eine Seite pro Durchgang. Nichts wird automatisch an eine KI gesendet; Sie entscheiden selbst, wo Sie es einfügen.","items":[{"plan":"free","href":"/samples/de/markdown-page/","title":"Kapitel 2 eines erfundenen Handbuchs als eine Markdown-Datei","text":"Die gespeicherte .md-Datei selbst: oben die Quell-URL und der Abrufzeitpunkt, darunter Überschriften, nummerierte Schritte, die Tabelle und Links zu den anderen Kapiteln in Markdown."},{"plan":"pro","href":"/samples/de/markdown-pages/","title":"Vier Seiten als Markdown, eine Datei pro Seite (ZIP)","text":"Die echte ZIP-Datei: eine .md pro Seite, die Tabellen als CSV, eine manifest.json mit Quellen und Zahlen und weitere Dateien."}]},"it":{"primary":"Trasforma gratis una pagina in Markdown","secondary":"Guarda un vero risultato in Markdown","href":"/samples/it/markdown-page/","note":"Gratis: una pagina per volta. Niente viene inviato automaticamente a un’IA; decidi tu dove incollarlo.","items":[{"plan":"free","href":"/samples/it/markdown-page/","title":"Il capitolo 2 di un manuale di fantasia in un file Markdown","text":"Il file .md salvato: in cima l’URL di provenienza e l’ora di recupero, poi titoli, passaggi numerati, la tabella e i link agli altri capitoli in Markdown."},{"plan":"pro","href":"/samples/it/markdown-pages/","title":"Quattro pagine in Markdown, un file per pagina (ZIP)","text":"Il vero ZIP: un .md per pagina, le tabelle in CSV, un manifest.json con fonti e conteggi, e altro."}]},"ko":{"primary":"무료로 한 페이지를 Markdown으로 바꾸기","secondary":"실제 Markdown 출력 보기","href":"/samples/ko/markdown-page/","note":"무료: 1회에 한 페이지. AI로 자동으로 보내지 않습니다. 어디에 붙여 넣을지는 직접 정합니다.","items":[{"plan":"free","href":"/samples/ko/markdown-page/","title":"가상 매뉴얼 2장을 Markdown 파일 하나로","text":"저장한 .md 파일 그대로입니다. 맨 앞에 원래 URL과 가져온 시각이 있고, 이어서 제목, 번호 매긴 절차, 표, 다른 장으로 가는 링크가 Markdown으로 들어 있습니다."},{"plan":"pro","href":"/samples/ko/markdown-pages/","title":"4페이지를 페이지별 Markdown으로 (ZIP)","text":"실제 ZIP입니다. 페이지마다 .md 하나, 표는 CSV, 출처와 개수를 적은 manifest.json 등이 들어 있습니다."}]},"pt_BR":{"primary":"Transforme uma página em Markdown de graça","secondary":"Ver um resultado real em Markdown","href":"/samples/pt_BR/markdown-page/","note":"Grátis: uma página por vez. Nada é enviado automaticamente para uma IA; você decide onde colar.","items":[{"plan":"free","href":"/samples/pt_BR/markdown-page/","title":"O capítulo 2 de um manual fictício em um arquivo Markdown","text":"O próprio arquivo .md salvo: no topo, a URL de origem e o horário da coleta; depois, títulos, passos numerados, a tabela e os links para os outros capítulos em Markdown."},{"plan":"pro","href":"/samples/pt_BR/markdown-pages/","title":"Quatro páginas em Markdown, um arquivo por página (ZIP)","text":"O ZIP real: um .md por página, as tabelas em CSV, um manifest.json com as fontes e as contagens, e mais."}]},"zh_CN":{"primary":"免费把一个网页转成 Markdown","secondary":"查看实际的 Markdown 输出","href":"/samples/zh_CN/markdown-page/","note":"免费版：每次一个网页。不会自动发送给任何 AI，粘贴到哪里由您决定。","items":[{"plan":"free","href":"/samples/zh_CN/markdown-page/","title":"把虚构手册的第 2 章保存为一个 Markdown 文件","text":"保存的 .md 文件本身：开头是来源网址和获取时间，后面是用 Markdown 写的标题、编号步骤、表格和指向其他章节的链接。"},{"plan":"pro","href":"/samples/zh_CN/markdown-pages/","title":"把 4 个网页按页保存为 Markdown（ZIP）","text":"实际的 ZIP：每页一个 .md、表格的 CSV、记录来源和数量的 manifest.json 等。"}]},"zh_TW":{"primary":"免費把一個網頁轉成 Markdown","secondary":"查看實際的 Markdown 輸出","href":"/samples/zh_TW/markdown-page/","note":"免費版：每次一個網頁。不會自動傳送給任何 AI，貼到哪裡由您決定。","items":[{"plan":"free","href":"/samples/zh_TW/markdown-page/","title":"把虛構手冊的第 2 章儲存為一個 Markdown 檔案","text":"儲存的 .md 檔案本身：開頭是來源網址與取得時間，後面是用 Markdown 寫的標題、編號步驟、表格與前往其他章節的連結。"},{"plan":"pro","href":"/samples/zh_TW/markdown-pages/","title":"把 4 個網頁按頁儲存為 Markdown（ZIP）","text":"實際的 ZIP：每頁一個 .md、表格的 CSV、記錄來源與數量的 manifest.json 等。"}]}},"collect-and-analyze-web-comments":{"ja":{"primary":"無料でコメント欄を保存してみる","secondary":"実際に保存したコメントのHTMLを見る","href":"/samples/ja/comment-thread/","note":"無料プラン：1回1ページ。コメントの件数に上限はなく、1,000件ごとに続けるか確認します。複数のページのコメントを1つのHTMLにまとめるのはPro版（$19.99・買い切り）です。","items":[{"plan":"free","href":"/samples/ja/comment-thread/","title":"架空のお知らせ記事のコメント欄（120件）を1つのHTMLに保存","text":"最初は20件しか表示されず、スクロールすると続きが出てくるコメント欄を、「現在のページのみ」で保存しました。保存したHTMLに120件すべてと返信が入っていることを、元のページとの比較画像で確かめられます。"}],"limits":{"h":"入るものと、入らないことがあるもの","keep":["スクロールで読み込まれるコメントと返信","投稿者の名前・日時・いいねの数"],"lose":["ログインしないと見えないコメント","動画ファイルそのもの","サイトの作りによっては、閉じたままの返信"]},"intro":"このサイトに置いた架空のページを、Grab All Files で実際に保存したファイルです。ストアで公開中の 5.8.68 を、無料プランの設定で Firefox に読み込んで作りました。作成条件と各ファイルのハッシュ値も載せています。"},"en":{"primary":"Save a comment section for free","secondary":"See a real saved comments file","href":"/samples/en/comment-thread/","note":"Free: one page per run. There is no limit on the number of comments; it asks whether to keep reading every 1,000 posts. Combining comments from several pages into one HTML file is Pro ($19.99 one-time).","items":[{"plan":"free","href":"/samples/en/comment-thread/","title":"A fictional news post’s comment section (120 comments) saved as one HTML file","text":"The comments start with only 20 shown and load more as you scroll. It was saved with “Current page only”. Comparison images of the source page and the saved HTML show that all 120 comments and their replies are in the file."}],"limits":{"h":"What is included, and what may not be","keep":["Comments and replies that load as you scroll","Author names, dates and like counts"],"lose":["Comments that need a sign-in to see","The video file itself","On some sites, replies that stay collapsed"]},"intro":"A file actually saved by Grab All Files from a fictional page hosted on this site, using version 5.8.68 as released in the stores, loaded in Firefox with Free plan settings. The settings used and the file’s hash are listed."},"nearby":{"web-pages-for-reading-and-ai-analysis":{"ja":"AIに渡す資料を、読む用のHTMLと一緒に準備するとき","en":"AI material prepared alongside a readable HTML copy","es":"Material para IA preparado junto con una copia HTML fácil de leer","fr":"Des données pour l’IA préparées avec une copie HTML facile à lire","de":"KI-Material zusammen mit einer gut lesbaren HTML-Kopie","it":"Materiale per l’IA preparato insieme a una copia HTML facile da leggere","ko":"읽기 쉬운 HTML 사본과 함께 AI용 자료를 만들 때","pt_BR":"Material para IA preparado junto com uma cópia HTML fácil de ler","zh_CN":"在易读的 HTML 副本之外，同时准备给 AI 的资料","zh_TW":"在易讀的 HTML 副本之外，同時準備給 AI 的資料"},"combine-web-pages-into-one-html":{"ja":"複数のページを目次・検索つきの1つのHTMLにまとめるとき","en":"Several pages in one file with contents and search","es":"Varias páginas en un solo archivo con índice y búsqueda","fr":"Plusieurs pages dans un seul fichier avec sommaire et recherche","de":"Mehrere Seiten in einer Datei mit Inhaltsverzeichnis und Suche","it":"Più pagine in un solo file con indice e ricerca","ko":"여러 페이지를 목차·검색이 있는 파일 하나로","pt_BR":"Várias páginas em um só arquivo com sumário e busca","zh_CN":"把多个网页合并为一个带目录和搜索的文件","zh_TW":"把多個網頁合併為一個附目錄和搜尋的檔案"},"save-web-pages-with-original-design":{"ja":"文字より、サイトのレイアウトや配色を残したい場合","en":"Pages where layout and colors matter more than the text","es":"Páginas en las que importan más el diseño y los colores que el texto","fr":"Des pages où la mise en page et les couleurs comptent plus que le texte","de":"Seiten, bei denen Layout und Farben wichtiger sind als der Text","it":"Pagine in cui layout e colori contano più del testo","ko":"글보다 레이아웃과 색이 중요한 페이지","pt_BR":"Páginas em que o layout e as cores importam mais que o texto","zh_CN":"布局和配色比文字更重要的网页","zh_TW":"版面和配色比文字更重要的網頁"}},"es":{"primary":"Prueba gratis a guardar una sección de comentarios","secondary":"Ver un archivo real de comentarios guardados","href":"/samples/es/comment-thread/","note":"Gratis: una página por vez. No hay límite en el número de comentarios; cada 1.000 publicaciones te pregunta si quieres seguir leyendo. Combinar los comentarios de varias páginas en un solo HTML es una función Pro ($19.99, pago único).","items":[{"plan":"free","href":"/samples/es/comment-thread/","title":"La sección de comentarios de una noticia ficticia (120 comentarios) guardada en un solo HTML","text":"Al principio solo se ven 20 comentarios y el resto se carga al desplazarte. Se guardó con «Solo la página actual». Las imágenes que comparan la página original con el HTML guardado muestran que los 120 comentarios y sus respuestas están en el archivo."}],"limits":{"h":"Lo que se incluye y lo que puede no incluirse","keep":["Los comentarios y respuestas que se cargan al desplazarte","Nombres de los autores, fechas y número de «me gusta»"],"lose":["Comentarios que solo se ven con la sesión iniciada","El archivo de vídeo en sí","En algunos sitios, las respuestas que quedan sin desplegar"]},"intro":"Un archivo guardado de verdad con Grab All Files a partir de una página ficticia alojada en este sitio, usando la versión 5.8.68 publicada en las tiendas, cargada en Firefox con la configuración del plan gratuito. Se indican los ajustes usados y el hash del archivo."},"fr":{"primary":"Essayer gratuitement avec un espace commentaires","secondary":"Voir un vrai fichier de commentaires enregistré","href":"/samples/fr/comment-thread/","note":"Gratuit : une page par passage. Le nombre de commentaires n’est pas limité ; toutes les 1 000 publications, l’extension demande s’il faut continuer la lecture. Fusionner les commentaires de plusieurs pages en un seul HTML est une fonction Pro (19,99 $, achat unique).","items":[{"plan":"free","href":"/samples/fr/comment-thread/","title":"L’espace commentaires d’un article fictif (120 commentaires) enregistré dans un seul HTML","text":"Au départ, seuls 20 commentaires s’affichent ; les suivants se chargent au défilement. L’enregistrement a été fait avec « Page actuelle uniquement ». Les images comparant la page d’origine et le HTML enregistré montrent que les 120 commentaires et leurs réponses sont dans le fichier."}],"limits":{"h":"Ce qui est inclus, et ce qui peut ne pas l’être","keep":["Les commentaires et réponses chargés au défilement","Noms des auteurs, dates et nombre de « J’aime »"],"lose":["Les commentaires visibles seulement une fois connecté","Le fichier vidéo lui-même","Sur certains sites, les réponses qui restent repliées"]},"intro":"Un fichier réellement enregistré par Grab All Files à partir d’une page fictive hébergée sur ce site, avec la version 5.8.68 publiée dans les boutiques, chargée dans Firefox avec les réglages du forfait gratuit. Les réglages utilisés et l’empreinte du fichier sont indiqués."},"de":{"primary":"Einen Kommentarbereich kostenlos speichern","secondary":"Eine echte gespeicherte Kommentardatei ansehen","href":"/samples/de/comment-thread/","note":"Kostenlos: eine Seite pro Durchgang. Die Zahl der Kommentare ist nicht begrenzt; alle 1.000 Beiträge fragt die Erweiterung, ob sie weiterlesen soll. Die Kommentare mehrerer Seiten in einer HTML-Datei zusammenführen ist eine Pro-Funktion (19,99 $, einmalig).","items":[{"plan":"free","href":"/samples/de/comment-thread/","title":"Der Kommentarbereich einer erfundenen Meldung (120 Kommentare) als eine HTML-Datei gespeichert","text":"Anfangs sind nur 20 Kommentare zu sehen, der Rest lädt beim Scrollen nach. Gespeichert wurde mit „Nur die aktuelle Seite“. Die Vergleichsbilder von Originalseite und gespeicherter HTML-Datei zeigen, dass alle 120 Kommentare samt Antworten in der Datei sind."}],"limits":{"h":"Was enthalten ist und was eventuell nicht","keep":["Kommentare und Antworten, die beim Scrollen nachladen","Namen der Verfasser, Datum und Anzahl der Likes"],"lose":["Kommentare, die nur nach dem Anmelden sichtbar sind","Die Videodatei selbst","Auf manchen Websites Antworten, die zugeklappt bleiben"]},"intro":"Eine Datei, die Grab All Files tatsächlich von einer erfundenen Seite auf dieser Website gespeichert hat, erstellt mit der in den Stores veröffentlichten Version 5.8.68 in Firefox mit den Einstellungen des kostenlosen Tarifs. Die verwendeten Einstellungen und der Hash der Datei sind angegeben."},"it":{"primary":"Prova gratis a salvare una sezione commenti","secondary":"Guarda un vero file di commenti salvati","href":"/samples/it/comment-thread/","note":"Gratis: una pagina per volta. Non c’è un limite al numero di commenti; ogni 1.000 post l’estensione chiede se continuare a leggere. Unire i commenti di più pagine in un solo HTML è una funzione Pro ($19.99, una tantum).","items":[{"plan":"free","href":"/samples/it/comment-thread/","title":"La sezione commenti di una notizia di fantasia (120 commenti) salvata in un solo HTML","text":"All’inizio si vedono solo 20 commenti e gli altri si caricano scorrendo. È stata salvata con «Solo la pagina attuale». Le immagini che confrontano la pagina originale e l’HTML salvato mostrano che nel file ci sono tutti i 120 commenti con le risposte."}],"limits":{"h":"Cosa è incluso e cosa potrebbe non esserlo","keep":["I commenti e le risposte che si caricano scorrendo","Nomi degli autori, date e numero di «Mi piace»"],"lose":["I commenti visibili solo dopo l’accesso","Il file video in sé","Su alcuni siti, le risposte che restano chiuse"]},"intro":"Un file salvato davvero con Grab All Files da una pagina di fantasia ospitata su questo sito, usando la versione 5.8.68 pubblicata negli store, caricata in Firefox con le impostazioni del piano gratuito. Sono indicati le impostazioni usate e l’hash del file."},"ko":{"primary":"무료로 댓글란 저장해 보기","secondary":"실제로 저장한 댓글 HTML 보기","href":"/samples/ko/comment-thread/","note":"무료: 1회에 한 페이지. 댓글 개수에 제한은 없으며, 1,000개를 읽을 때마다 계속 읽을지 묻습니다. 여러 페이지의 댓글을 HTML 하나로 합치는 것은 Pro($19.99, 1회 결제) 기능입니다.","items":[{"plan":"free","href":"/samples/ko/comment-thread/","title":"가상의 뉴스 기사 댓글란(120개)을 HTML 하나로 저장","text":"처음에는 댓글이 20개만 보이고, 스크롤하면 나머지가 이어서 나옵니다. “현재 페이지만”으로 저장했습니다. 원래 페이지와 저장한 HTML을 비교한 이미지로 120개 댓글과 답글이 모두 들어 있음을 확인할 수 있습니다."}],"limits":{"h":"들어가는 것과 들어가지 않을 수 있는 것","keep":["스크롤하면 불러오는 댓글과 답글","작성자 이름·날짜·좋아요 수"],"lose":["로그인해야 보이는 댓글","동영상 파일 자체","사이트에 따라 접힌 채로 남는 답글"]},"intro":"이 사이트에 올린 가상의 페이지를 Grab All Files로 실제로 저장한 파일입니다. 스토어에 공개된 5.8.68 버전을 무료 플랜 설정으로 Firefox에 불러와 만들었습니다. 사용한 설정과 파일의 해시값도 함께 실었습니다."},"pt_BR":{"primary":"Experimente salvar uma seção de comentários de graça","secondary":"Ver um arquivo real de comentários salvos","href":"/samples/pt_BR/comment-thread/","note":"Grátis: uma página por vez. Não há limite no número de comentários; a cada 1.000 publicações, a extensão pergunta se deve continuar lendo. Juntar os comentários de várias páginas em um só HTML é um recurso do Pro ($19.99, compra única).","items":[{"plan":"free","href":"/samples/pt_BR/comment-thread/","title":"A seção de comentários de uma notícia fictícia (120 comentários) salva em um só HTML","text":"No começo aparecem só 20 comentários, e o restante carrega conforme a rolagem. O salvamento foi feito com “Somente a página atual”. As imagens que comparam a página original e o HTML salvo mostram que os 120 comentários e as respostas estão no arquivo."}],"limits":{"h":"O que entra e o que pode não entrar","keep":["Comentários e respostas que carregam ao rolar","Nomes dos autores, datas e número de curtidas"],"lose":["Comentários que só aparecem com login","O arquivo de vídeo em si","Em alguns sites, respostas que continuam recolhidas"]},"intro":"Um arquivo salvo de verdade pelo Grab All Files a partir de uma página fictícia hospedada neste site, usando a versão 5.8.68 publicada nas lojas, carregada no Firefox com as configurações do plano gratuito. As configurações usadas e o hash do arquivo estão listados."},"zh_CN":{"primary":"免费试试保存评论区","secondary":"查看实际保存的评论 HTML","href":"/samples/zh_CN/comment-thread/","note":"免费版：每次一个网页。评论条数没有上限，每读取 1,000 条会询问是否继续。把多个网页的评论合并为一个 HTML 是 Pro（$19.99，一次性购买）的功能。","items":[{"plan":"free","href":"/samples/zh_CN/comment-thread/","title":"把一篇虚构新闻报道的评论区（120 条）保存为一个 HTML","text":"一开始只显示 20 条评论，向下滚动才会继续加载。使用“仅当前页面”保存。通过原网页与保存后 HTML 的对比图，可以确认 120 条评论和回复都在文件里。"}],"limits":{"h":"会保存的内容和可能无法保存的内容","keep":["滚动时加载的评论和回复","作者名、日期和点赞数"],"lose":["需要登录才能看到的评论","视频文件本身","部分网站上一直折叠的回复"]},"intro":"这是用 Grab All Files 实际保存本站上一个虚构网页得到的文件，使用应用商店已发布的 5.8.68 版在 Firefox 中按免费版设置生成。同时列出了所用设置和文件的哈希值。"},"zh_TW":{"primary":"免費試試儲存留言區","secondary":"查看實際儲存的留言 HTML","href":"/samples/zh_TW/comment-thread/","note":"免費版：每次一個網頁。留言則數沒有上限，每讀取 1,000 則會詢問是否繼續。把多個網頁的留言合併為一個 HTML 是 Pro（$19.99，一次購買）的功能。","items":[{"plan":"free","href":"/samples/zh_TW/comment-thread/","title":"把一篇虛構新聞報導的留言區（120 則）儲存為一個 HTML","text":"一開始只顯示 20 則留言，往下捲動才會繼續載入。使用「僅目前頁面」儲存。透過原網頁與儲存後 HTML 的比較圖，可以確認 120 則留言和回覆都在檔案裡。"}],"limits":{"h":"會儲存的內容與可能無法儲存的內容","keep":["捲動時載入的留言和回覆","作者名稱、日期和按讚數"],"lose":["需要登入才看得到的留言","影片檔案本身","部分網站上一直收合的回覆"]},"intro":"這是用 Grab All Files 實際儲存本站上一個虛構網頁得到的檔案，使用線上商店已發布的 5.8.68 版在 Firefox 中依免費版設定產生。同時列出了所用設定和檔案的雜湊值。"}}};
+  var GUIDE_SAMPLES = {"download-all-pdfs":{"ja":{"primary":"無料でPDF保存を試す","secondary":"実際に保存したPDFセットを見る","href":"/samples/ja/pdf-set/","note":"無料プラン：1回の保存で10件まで。Pro版（$19.99・買い切り）は件数の上限なしで1回に保存できます。見つかる範囲はページの作りとアクセス権限によって変わります。","items":[{"plan":"free","href":"/samples/ja/pdf-set/","title":"架空の町の資料ページから保存したPDF 8件","text":"スキャンで見つかった10件から、種類の絞り込みでPDFだけを選び、1回で保存しました。保存名・件数・作成条件を確認できます。"},{"plan":"pro","href":"/samples/ja/pdf-archive/","title":"架空の町の議事録保管庫から、PDF 24件を1回で保存","text":"2年分・毎月の議事録（PDF 24件）を全部選び、1回で保存しました。無料プランなら10件ずつ3回に分ける量です。保存名・件数・保存直前の画面を確認できます。"}]},"en":{"primary":"Try saving PDFs for free","secondary":"See a real saved PDF set","href":"/samples/en/pdf-set/","note":"Free: up to 10 files per download. Pro ($19.99 one-time) saves them all in one run. What can be found depends on the page and your access.","items":[{"plan":"free","href":"/samples/en/pdf-set/","title":"8 PDFs saved from a fictional town documents page","text":"Of the 10 files the scan found, the type filter kept only the PDFs, saved in one run. See the file names, count and settings used."},{"plan":"pro","href":"/samples/en/pdf-archive/","title":"24 PDFs saved in one run from a fictional council minutes archive","text":"Two years of monthly minutes (24 PDFs), all selected and saved in one run. On Free this takes three runs of up to 10. See the file names, count and the screen just before saving."}]},"nearby":{"download-files-from-webpage":{"ja":"PDF以外のファイル（Office・画像・ZIPなど）もまとめて保存したいとき","en":"Office files, images, ZIPs and other file types as well","es":"También archivos de Office, imágenes, ZIP y otros tipos","fr":"Aussi des fichiers Office, des images, des ZIP et d’autres types","de":"Auch Office-Dateien, Bilder, ZIPs und andere Dateitypen","it":"Anche file Office, immagini, ZIP e altri tipi di file","ko":"PDF 말고도 Office 파일·이미지·ZIP 등을 함께 저장하고 싶을 때","pt_BR":"Também arquivos do Office, imagens, ZIPs e outros tipos","zh_CN":"除 PDF 外，还想一起保存 Office 文件、图片、ZIP 等","zh_TW":"除了 PDF，也想一起儲存 Office 檔案、圖片、ZIP 等"},"rename-and-organize-bulk-pdf-downloads":{"ja":"保存したPDFの名前やフォルダを整えたい場合","en":"Tidier file names and folders for saved PDFs","es":"Nombres y carpetas más ordenados para los PDF guardados","fr":"Des noms et des dossiers plus clairs pour les PDF enregistrés","de":"Übersichtlichere Dateinamen und Ordner für gespeicherte PDFs","it":"Nomi e cartelle più ordinati per i PDF salvati","ko":"저장한 PDF의 이름과 폴더를 정리하고 싶을 때","pt_BR":"Nomes e pastas mais organizados para os PDFs salvos","zh_CN":"想整理已保存 PDF 的文件名和文件夹","zh_TW":"想整理已儲存 PDF 的檔名與資料夾"},"merge-pdfs-locally":{"ja":"選んだPDFを1つのPDFにまとめたいとき（通常の保存とは別の操作です）","en":"Chosen PDFs combined into one PDF (a separate action from saving)","es":"Unir los PDF elegidos en un solo PDF (una acción aparte del guardado)","fr":"Fusionner les PDF choisis en un seul PDF (une action distincte de l’enregistrement)","de":"Ausgewählte PDFs zu einer PDF zusammenführen (getrennt vom Speichern)","it":"Unire i PDF scelti in un unico PDF (un’azione separata dal salvataggio)","ko":"고른 PDF를 하나의 PDF로 합치고 싶을 때 (일반 저장과는 별도 작업)","pt_BR":"Juntar os PDFs escolhidos em um só PDF (uma ação separada do salvamento)","zh_CN":"想把选中的 PDF 合并为一个 PDF（与普通保存是不同的操作）","zh_TW":"想把選取的 PDF 合併為一個 PDF（與一般儲存是不同的操作）"}},"es":{"primary":"Prueba gratis a guardar PDF","secondary":"Ver un conjunto real de PDF guardados","href":"/samples/es/pdf-set/","note":"Gratis: hasta 10 archivos por descarga. Pro ($19.99, pago único) los guarda todos de una vez. Lo que se encuentra depende de la página y de tus permisos de acceso.","items":[{"plan":"free","href":"/samples/es/pdf-set/","title":"8 PDF guardados de una página ficticia de documentos municipales","text":"De los 10 archivos que encontró el escaneo, el filtro por tipo dejó solo los PDF, guardados de una vez. Puedes ver los nombres, el número de archivos y los ajustes usados."},{"plan":"pro","href":"/samples/es/pdf-archive/","title":"24 PDF guardados de una vez desde un archivo ficticio de actas municipales","text":"Dos años de actas mensuales (24 PDF), todos seleccionados y guardados de una vez. Con el plan gratuito serían tres descargas de 10 como máximo. Puedes ver los nombres, el número de archivos y la pantalla justo antes de guardar."}]},"fr":{"primary":"Essayer gratuitement l’enregistrement de PDF","secondary":"Voir un vrai lot de PDF enregistrés","href":"/samples/fr/pdf-set/","note":"Gratuit : jusqu’à 10 fichiers par téléchargement. Pro (19,99 $, achat unique) les enregistre tous en une fois. Ce qui est trouvé dépend de la page et de vos droits d’accès.","items":[{"plan":"free","href":"/samples/fr/pdf-set/","title":"8 PDF enregistrés depuis une page fictive de documents municipaux","text":"Sur les 10 fichiers trouvés par l’analyse, le filtre par type n’a gardé que les PDF, enregistrés en une fois. Vous pouvez voir les noms, le nombre de fichiers et les réglages utilisés."},{"plan":"pro","href":"/samples/fr/pdf-archive/","title":"24 PDF enregistrés en une fois depuis des archives fictives de procès-verbaux","text":"Deux ans de procès-verbaux mensuels (24 PDF), tous sélectionnés et enregistrés en une fois. En version gratuite, il faudrait trois téléchargements de 10 au plus. Vous pouvez voir les noms, le nombre de fichiers et l’écran juste avant l’enregistrement."}]},"de":{"primary":"PDFs kostenlos speichern","secondary":"Echte gespeicherte PDFs ansehen","href":"/samples/de/pdf-set/","note":"Kostenlos: bis zu 10 Dateien pro Download. Pro (19,99 $, einmalig) speichert alle auf einmal. Was gefunden wird, hängt von der Seite und Ihren Zugriffsrechten ab.","items":[{"plan":"free","href":"/samples/de/pdf-set/","title":"8 PDFs von einer erfundenen Seite mit Gemeindedokumenten","text":"Von den 10 gefundenen Dateien hat der Typfilter nur die PDFs übrig gelassen, die dann auf einmal gespeichert wurden. Dateinamen, Anzahl und Einstellungen sind zu sehen."},{"plan":"pro","href":"/samples/de/pdf-archive/","title":"24 PDFs auf einmal aus einem erfundenen Archiv mit Ratsprotokollen","text":"Zwei Jahre monatliche Protokolle (24 PDFs), alle ausgewählt und auf einmal gespeichert. In der kostenlosen Version wären das drei Downloads mit höchstens 10 Dateien. Dateinamen, Anzahl und der Bildschirm kurz vor dem Speichern sind zu sehen."}]},"it":{"primary":"Prova gratis a salvare i PDF","secondary":"Guarda un vero gruppo di PDF salvati","href":"/samples/it/pdf-set/","note":"Gratis: fino a 10 file per download. Pro ($19.99, una tantum) li salva tutti in una volta. Cosa si trova dipende dalla pagina e dai tuoi permessi di accesso.","items":[{"plan":"free","href":"/samples/it/pdf-set/","title":"8 PDF salvati da una pagina di fantasia con documenti comunali","text":"Dei 10 file trovati dalla scansione, il filtro per tipo ha tenuto solo i PDF, salvati in una volta. Puoi vedere i nomi, il numero di file e le impostazioni usate."},{"plan":"pro","href":"/samples/it/pdf-archive/","title":"24 PDF salvati in una volta da un archivio di fantasia di verbali comunali","text":"Due anni di verbali mensili (24 PDF), tutti selezionati e salvati in una volta. Con la versione gratuita servirebbero tre download da massimo 10. Puoi vedere i nomi, il numero di file e la schermata subito prima del salvataggio."}]},"ko":{"primary":"무료로 PDF 저장해 보기","secondary":"실제로 저장한 PDF 보기","href":"/samples/ko/pdf-set/","note":"무료: 다운로드 1회에 10개까지. Pro($19.99, 1회 결제)는 한 번에 모두 저장합니다. 찾을 수 있는 범위는 페이지 구조와 접근 권한에 따라 달라집니다.","items":[{"plan":"free","href":"/samples/ko/pdf-set/","title":"가상의 마을 자료 페이지에서 저장한 PDF 8개","text":"스캔으로 찾은 10개 파일 중 종류 필터로 PDF만 골라 한 번에 저장했습니다. 파일 이름, 개수, 사용한 설정을 확인할 수 있습니다."},{"plan":"pro","href":"/samples/ko/pdf-archive/","title":"가상의 의회 회의록 보관함에서 PDF 24개를 한 번에 저장","text":"2년 치 월별 회의록(PDF 24개)을 모두 골라 한 번에 저장했습니다. 무료라면 10개씩 세 번 나눠야 하는 양입니다. 파일 이름, 개수, 저장 직전 화면을 확인할 수 있습니다."}]},"pt_BR":{"primary":"Experimente salvar PDFs de graça","secondary":"Ver um conjunto real de PDFs salvos","href":"/samples/pt_BR/pdf-set/","note":"Grátis: até 10 arquivos por download. O Pro ($19.99, compra única) salva todos de uma vez. O que é encontrado depende da página e das suas permissões de acesso.","items":[{"plan":"free","href":"/samples/pt_BR/pdf-set/","title":"8 PDFs salvos de uma página fictícia de documentos da prefeitura","text":"Dos 10 arquivos encontrados na varredura, o filtro por tipo deixou só os PDFs, salvos de uma vez. Dá para ver os nomes, a quantidade e as configurações usadas."},{"plan":"pro","href":"/samples/pt_BR/pdf-archive/","title":"24 PDFs salvos de uma vez de um arquivo fictício de atas da câmara","text":"Dois anos de atas mensais (24 PDFs), todas selecionadas e salvas de uma vez. Na versão gratuita seriam três downloads de até 10. Dá para ver os nomes, a quantidade e a tela logo antes de salvar."}]},"zh_CN":{"primary":"免费试用 PDF 保存","secondary":"查看实际保存的 PDF","href":"/samples/zh_CN/pdf-set/","note":"免费版：每次下载最多 10 个文件。Pro（$19.99，一次性购买）可一次全部保存。能找到哪些文件取决于网页结构和您的访问权限。","items":[{"plan":"free","href":"/samples/zh_CN/pdf-set/","title":"从虚构的镇政府资料页面保存的 8 个 PDF","text":"扫描找到 10 个文件，用类型筛选只保留 PDF，一次保存。可以查看文件名、数量和所用设置。"},{"plan":"pro","href":"/samples/zh_CN/pdf-archive/","title":"从虚构的议会会议记录库一次保存 24 个 PDF","text":"两年的每月会议记录（24 个 PDF）全部选中，一次保存。免费版需要分 3 次、每次最多 10 个。可以查看文件名、数量和保存前的界面。"}]},"zh_TW":{"primary":"免費試用 PDF 儲存","secondary":"檢視實際儲存的 PDF","href":"/samples/zh_TW/pdf-set/","note":"免費版：每次下載最多 10 個檔案。Pro（$19.99，一次購買）可一次全部儲存。能找到哪些檔案取決於網頁結構與您的存取權限。","items":[{"plan":"free","href":"/samples/zh_TW/pdf-set/","title":"從虛構的鎮公所資料頁面儲存的 8 個 PDF","text":"掃描找到 10 個檔案，用類型篩選只保留 PDF，一次儲存。可以檢視檔名、數量與所用設定。"},{"plan":"pro","href":"/samples/zh_TW/pdf-archive/","title":"從虛構的議會會議紀錄庫一次儲存 24 個 PDF","text":"兩年的每月會議紀錄（24 個 PDF）全部選取，一次儲存。免費版需要分 3 次、每次最多 10 個。可以檢視檔名、數量與儲存前的畫面。"}]}},"combine-web-pages-into-one-html":{"ja":{"primary":"無料で1ページ保存を試す","secondary":"複数ページの完成HTMLを開く","href":"/samples/ja/manual-combined/","note":"無料プラン：1回1ページ。複数ページを1つのHTMLにまとめるのはPro版（$19.99・買い切り）です。","items":[{"plan":"free","href":"/samples/ja/manual-page/","title":"架空の手順書の1章を、1ページのHTMLに保存","text":"無料プランで保存した1ページの実物です。表・番号付きの手順・図が保存されています。複数ページを結合したものではありません。"},{"plan":"pro","href":"/samples/ja/manual-combined/","title":"架空の手順書4ページを、目次・検索つきの1つのHTMLに","text":"目次ページと3つの章を1つにまとめた実物です。目次から各章へ移動でき、検索欄で文書全体を探せます。章どうしのリンクはファイルの中で移動します。"}]},"en":{"primary":"Try saving one page for free","secondary":"Open a real multi-page HTML file","href":"/samples/en/manual-combined/","note":"Free: one page per run. Combining several pages into one HTML file is Pro ($19.99 one-time).","items":[{"plan":"free","href":"/samples/en/manual-page/","title":"One chapter of a fictional handbook, saved as one HTML page","text":"A real one-page file saved with Free, with its table, numbered steps and figure. It is not a multi-page combination."},{"plan":"pro","href":"/samples/en/manual-combined/","title":"Four pages of a fictional handbook in one HTML file with contents and search","text":"The real combined file: the contents page and three chapters. The contents jump to each chapter, the search box searches the whole document, and links between chapters move inside the file."}]},"nearby":{"save-online-manuals-and-knowledge-pages":{"ja":"章に分かれたマニュアルを、研修や日常の参照用に保存するとき","en":"A multi-chapter manual kept for training or daily reference","es":"Un manual de varios capítulos para formación o consulta diaria","fr":"Un manuel en plusieurs chapitres pour la formation ou la consultation au quotidien","de":"Ein Handbuch mit mehreren Kapiteln für Schulung oder Nachschlagen","it":"Un manuale in più capitoli per la formazione o la consultazione quotidiana","ko":"교육이나 업무 참고용으로 여러 장짜리 매뉴얼을 보관할 때","pt_BR":"Um manual com vários capítulos para treinamento ou consulta no dia a dia","zh_CN":"想保存多章节手册，用于培训或日常查阅","zh_TW":"想保存多章節手冊，用於訓練或日常查閱"},"save-web-pages-with-original-design":{"ja":"文字より、サイトのレイアウトや配色を残したい場合","en":"Pages where layout and colors matter more than the text","es":"Páginas en las que importan más el diseño y los colores que el texto","fr":"Des pages où la mise en page et les couleurs comptent plus que le texte","de":"Seiten, bei denen Layout und Farben wichtiger sind als der Text","it":"Pagine in cui layout e colori contano più del testo","ko":"글보다 레이아웃과 색이 중요한 페이지","pt_BR":"Páginas em que o layout e as cores importam mais que o texto","zh_CN":"布局和配色比文字更重要的网页","zh_TW":"版面和配色比文字更重要的網頁"},"combine-local-html-files-into-one":{"ja":"パソコンに保存済みのHTMLファイルを1つにまとめたい場合","en":"When the HTML files are already on your computer","es":"Cuando los archivos HTML ya están en tu equipo","fr":"Quand les fichiers HTML sont déjà sur votre ordinateur","de":"Wenn die HTML-Dateien schon auf Ihrem Computer liegen","it":"Quando i file HTML sono già sul tuo computer","ko":"HTML 파일이 이미 내 컴퓨터에 있을 때","pt_BR":"Quando os arquivos HTML já estão no seu computador","zh_CN":"HTML 文件已经在您的电脑上时","zh_TW":"HTML 檔案已經在您的電腦上時"}},"es":{"primary":"Prueba gratis a guardar una página","secondary":"Abrir un HTML real con varias páginas","href":"/samples/es/manual-combined/","note":"Gratis: una página por vez. Combinar varias páginas en un solo HTML es una función Pro ($19.99, pago único).","items":[{"plan":"free","href":"/samples/es/manual-page/","title":"Un capítulo de un manual ficticio, guardado como una página HTML","text":"Un archivo real de una página guardado con el plan gratuito, con su tabla, sus pasos numerados y su figura. No es una combinación de varias páginas."},{"plan":"pro","href":"/samples/es/manual-combined/","title":"Cuatro páginas de un manual ficticio en un solo HTML con índice y búsqueda","text":"El archivo combinado real: la página de índice y tres capítulos. El índice lleva a cada capítulo, el cuadro de búsqueda busca en todo el documento y los enlaces entre capítulos se mueven dentro del archivo."}]},"fr":{"primary":"Essayer gratuitement avec une page","secondary":"Ouvrir un vrai HTML de plusieurs pages","href":"/samples/fr/manual-combined/","note":"Gratuit : une page par passage. Fusionner plusieurs pages en un seul HTML est une fonction Pro (19,99 $, achat unique).","items":[{"plan":"free","href":"/samples/fr/manual-page/","title":"Un chapitre d’un manuel fictif, enregistré en une page HTML","text":"Un vrai fichier d’une page enregistré avec la version gratuite, avec son tableau, ses étapes numérotées et sa figure. Ce n’est pas une fusion de plusieurs pages."},{"plan":"pro","href":"/samples/fr/manual-combined/","title":"Quatre pages d’un manuel fictif dans un seul HTML avec sommaire et recherche","text":"Le vrai fichier fusionné : la page de sommaire et trois chapitres. Le sommaire mène à chaque chapitre, le champ de recherche cherche dans tout le document et les liens entre chapitres restent dans le fichier."}]},"de":{"primary":"Eine Seite kostenlos speichern","secondary":"Eine echte HTML-Datei mit mehreren Seiten öffnen","href":"/samples/de/manual-combined/","note":"Kostenlos: eine Seite pro Durchgang. Mehrere Seiten zu einer HTML-Datei zusammenführen ist eine Pro-Funktion (19,99 $, einmalig).","items":[{"plan":"free","href":"/samples/de/manual-page/","title":"Ein Kapitel eines erfundenen Handbuchs als eine HTML-Seite","text":"Eine echte einseitige Datei aus der kostenlosen Version, mit Tabelle, nummerierten Schritten und Abbildung. Keine Zusammenführung mehrerer Seiten."},{"plan":"pro","href":"/samples/de/manual-combined/","title":"Vier Seiten eines erfundenen Handbuchs in einer HTML-Datei mit Inhaltsverzeichnis und Suche","text":"Die echte zusammengeführte Datei: die Inhaltsseite und drei Kapitel. Das Inhaltsverzeichnis springt zu jedem Kapitel, das Suchfeld durchsucht das ganze Dokument, und Links zwischen Kapiteln bleiben in der Datei."}]},"it":{"primary":"Prova gratis a salvare una pagina","secondary":"Apri un vero HTML con più pagine","href":"/samples/it/manual-combined/","note":"Gratis: una pagina per volta. Unire più pagine in un solo HTML è una funzione Pro ($19.99, una tantum).","items":[{"plan":"free","href":"/samples/it/manual-page/","title":"Un capitolo di un manuale di fantasia, salvato come una pagina HTML","text":"Un vero file di una pagina salvato con la versione gratuita, con tabella, passaggi numerati e figura. Non è un’unione di più pagine."},{"plan":"pro","href":"/samples/it/manual-combined/","title":"Quattro pagine di un manuale di fantasia in un solo HTML con indice e ricerca","text":"Il vero file unito: la pagina indice e tre capitoli. L’indice porta a ogni capitolo, la casella di ricerca cerca in tutto il documento e i link tra capitoli restano all’interno del file."}]},"ko":{"primary":"무료로 한 페이지 저장해 보기","secondary":"여러 페이지를 합친 실제 HTML 열기","href":"/samples/ko/manual-combined/","note":"무료: 1회에 한 페이지. 여러 페이지를 HTML 하나로 합치는 것은 Pro($19.99, 1회 결제) 기능입니다.","items":[{"plan":"free","href":"/samples/ko/manual-page/","title":"가상 매뉴얼의 한 장을 HTML 한 페이지로 저장","text":"무료로 저장한 실제 한 페이지 파일입니다. 표, 번호 매긴 절차, 그림이 들어 있습니다. 여러 페이지를 합친 파일은 아닙니다."},{"plan":"pro","href":"/samples/ko/manual-combined/","title":"가상 매뉴얼 4페이지를 목차·검색이 있는 HTML 하나로","text":"실제로 합친 파일입니다. 목차 페이지와 3개 장이 들어 있습니다. 목차에서 각 장으로 이동하고, 검색창으로 문서 전체를 찾을 수 있으며, 장 사이의 링크는 파일 안에서 이동합니다."}]},"pt_BR":{"primary":"Experimente salvar uma página de graça","secondary":"Abrir um HTML real com várias páginas","href":"/samples/pt_BR/manual-combined/","note":"Grátis: uma página por vez. Juntar várias páginas em um só HTML é um recurso do Pro ($19.99, compra única).","items":[{"plan":"free","href":"/samples/pt_BR/manual-page/","title":"Um capítulo de um manual fictício, salvo como uma página HTML","text":"Um arquivo real de uma página salvo com a versão gratuita, com tabela, passos numerados e figura. Não é uma junção de várias páginas."},{"plan":"pro","href":"/samples/pt_BR/manual-combined/","title":"Quatro páginas de um manual fictício em um só HTML com sumário e busca","text":"O arquivo combinado real: a página de sumário e três capítulos. O sumário leva a cada capítulo, a caixa de busca procura no documento inteiro e os links entre capítulos navegam dentro do arquivo."}]},"zh_CN":{"primary":"免费试试保存一个网页","secondary":"打开实际合并的多页 HTML","href":"/samples/zh_CN/manual-combined/","note":"免费版：每次一个网页。把多个网页合并为一个 HTML 是 Pro（$19.99，一次性购买）的功能。","items":[{"plan":"free","href":"/samples/zh_CN/manual-page/","title":"把虚构手册的一章保存为一个 HTML 网页","text":"用免费版实际保存的单页文件，包含表格、编号步骤和插图。这不是多页合并的结果。"},{"plan":"pro","href":"/samples/zh_CN/manual-combined/","title":"把虚构手册的 4 个网页合并为一个带目录和搜索的 HTML","text":"实际合并后的文件：目录页和 3 个章节。可从目录跳到各章节，用搜索框搜索整个文档，章节之间的链接在文件内跳转。"}]},"zh_TW":{"primary":"免費試試儲存一個網頁","secondary":"開啟實際合併的多頁 HTML","href":"/samples/zh_TW/manual-combined/","note":"免費版：每次一個網頁。把多個網頁合併為一個 HTML 是 Pro（$19.99，一次購買）的功能。","items":[{"plan":"free","href":"/samples/zh_TW/manual-page/","title":"把虛構手冊的一章儲存為一個 HTML 網頁","text":"用免費版實際儲存的單頁檔案，包含表格、編號步驟和插圖。這不是多頁合併的結果。"},{"plan":"pro","href":"/samples/zh_TW/manual-combined/","title":"把虛構手冊的 4 個網頁合併為一個附目錄和搜尋的 HTML","text":"實際合併後的檔案：目錄頁和 3 個章節。可從目錄跳到各章節，用搜尋框搜尋整份文件，章節之間的連結在檔案內移動。"}]}},"save-online-manuals-and-knowledge-pages":{"ja":{"primary":"無料で1章の保存を試す","secondary":"完成したマニュアル資料集を見る","href":"/samples/ja/manual-combined/","note":"無料プラン：1回1ページ。複数の章を1つにまとめるのはPro版です。PDFの資料はファイルの一括保存で別に保存します。","items":[{"plan":"free","href":"/samples/ja/manual-page/","title":"架空の手順書の第1章を保存したHTML","text":"見出し・表・番号付きの手順・図・次の章へのリンクが、読みやすい形で保存されています。サイトのメニューは「読みやすく整える」で省かれます。"},{"plan":"pro","href":"/samples/ja/manual-combined/","title":"架空の手順書4ページを、目次・検索つきの1つのHTMLに","text":"目次ページと3つの章を1つにまとめた実物です。目次から各章へ移動でき、検索欄で文書全体を探せます。章どうしのリンクはファイルの中で移動します。"}]},"en":{"primary":"Try saving one chapter for free","secondary":"See a finished manual collection","href":"/samples/en/manual-combined/","note":"Free: one page per run. Combining several chapters into one file is Pro. PDF documents are saved separately with the file download.","items":[{"plan":"free","href":"/samples/en/manual-page/","title":"Chapter 1 of a fictional handbook, saved as HTML","text":"Headings, the table, numbered steps, the figure and the link to the next chapter are saved in an easy-to-read layout. “Easy to read” leaves out the site menu."},{"plan":"pro","href":"/samples/en/manual-combined/","title":"Four pages of a fictional handbook in one HTML file with contents and search","text":"The real combined file: the contents page and three chapters. The contents jump to each chapter, the search box searches the whole document, and links between chapters move inside the file."}]},"nearby":{"combine-web-pages-into-one-html":{"ja":"マニュアル以外の関連ページも1つのHTMLにまとめるとき","en":"Related pages combined when they are not a manual","es":"Páginas relacionadas que no son un manual, reunidas en una","fr":"Des pages liées qui ne forment pas un manuel, réunies en une","de":"Zusammengehörige Seiten, die kein Handbuch sind","it":"Pagine collegate che non sono un manuale, riunite in una","ko":"매뉴얼이 아닌 관련 페이지를 하나로 합칠 때","pt_BR":"Páginas relacionadas que não são um manual, reunidas em uma","zh_CN":"想合并的相关网页不是手册时","zh_TW":"想合併的相關網頁不是手冊時"},"internal-portal-downloads":{"ja":"ポータルに置かれたPDFやOffice資料を、ファイルのまま保存したい場合","en":"A portal that holds PDFs and Office files you want kept as files","es":"Un portal con PDF y archivos de Office que quieres guardar como archivos","fr":"Un portail avec des PDF et des fichiers Office à garder en tant que fichiers","de":"Ein Portal mit PDFs und Office-Dateien, die als Dateien bleiben sollen","it":"Un portale con PDF e file Office da tenere come file","ko":"PDF와 Office 파일을 파일 그대로 보관하고 싶은 포털","pt_BR":"Um portal com PDFs e arquivos do Office que você quer salvar como arquivos","zh_CN":"门户网站里的 PDF 和 Office 文件想按文件保存","zh_TW":"入口網站裡的 PDF 和 Office 檔案想按檔案儲存"},"save-web-pages-as-markdown":{"ja":"章の本文をMarkdownのノートとして使いたいとき","en":"Chapter text saved as Markdown notes","es":"El texto de los capítulos guardado como notas en Markdown","fr":"Le texte des chapitres enregistré en notes Markdown","de":"Kapiteltext als Markdown-Notizen speichern","it":"Il testo dei capitoli salvato come note in Markdown","ko":"각 장의 본문을 Markdown 메모로 저장할 때","pt_BR":"O texto dos capítulos salvo como notas em Markdown","zh_CN":"把章节正文保存为 Markdown 笔记","zh_TW":"把章節內文儲存為 Markdown 筆記"}},"es":{"primary":"Prueba gratis a guardar un capítulo","secondary":"Ver un manual ya reunido","href":"/samples/es/manual-combined/","note":"Gratis: una página por vez. Reunir varios capítulos en un solo archivo es una función Pro. Los documentos PDF se guardan aparte con la descarga de archivos.","items":[{"plan":"free","href":"/samples/es/manual-page/","title":"El capítulo 1 de un manual ficticio, guardado como HTML","text":"Los títulos, la tabla, los pasos numerados, la figura y el enlace al capítulo siguiente se guardan con un diseño fácil de leer. «Fácil de leer» deja fuera el menú del sitio."},{"plan":"pro","href":"/samples/es/manual-combined/","title":"Cuatro páginas de un manual ficticio en un solo HTML con índice y búsqueda","text":"El archivo combinado real: la página de índice y tres capítulos. El índice lleva a cada capítulo, el cuadro de búsqueda busca en todo el documento y los enlaces entre capítulos se mueven dentro del archivo."}]},"fr":{"primary":"Essayer gratuitement avec un chapitre","secondary":"Voir un manuel déjà réuni","href":"/samples/fr/manual-combined/","note":"Gratuit : une page par passage. Réunir plusieurs chapitres dans un seul fichier est une fonction Pro. Les documents PDF s’enregistrent à part avec le téléchargement de fichiers.","items":[{"plan":"free","href":"/samples/fr/manual-page/","title":"Le chapitre 1 d’un manuel fictif, enregistré en HTML","text":"Les titres, le tableau, les étapes numérotées, la figure et le lien vers le chapitre suivant sont enregistrés dans une mise en page facile à lire. « Facile à lire » laisse de côté le menu du site."},{"plan":"pro","href":"/samples/fr/manual-combined/","title":"Quatre pages d’un manuel fictif dans un seul HTML avec sommaire et recherche","text":"Le vrai fichier fusionné : la page de sommaire et trois chapitres. Le sommaire mène à chaque chapitre, le champ de recherche cherche dans tout le document et les liens entre chapitres restent dans le fichier."}]},"de":{"primary":"Ein Kapitel kostenlos speichern","secondary":"Ein fertig gesammeltes Handbuch ansehen","href":"/samples/de/manual-combined/","note":"Kostenlos: eine Seite pro Durchgang. Mehrere Kapitel in einer Datei zusammenzuführen ist eine Pro-Funktion. PDF-Dokumente werden getrennt mit dem Datei-Download gespeichert.","items":[{"plan":"free","href":"/samples/de/manual-page/","title":"Kapitel 1 eines erfundenen Handbuchs als HTML","text":"Überschriften, Tabelle, nummerierte Schritte, Abbildung und der Link zum nächsten Kapitel werden in einem gut lesbaren Layout gespeichert. „Gut lesbar“ lässt das Menü der Website weg."},{"plan":"pro","href":"/samples/de/manual-combined/","title":"Vier Seiten eines erfundenen Handbuchs in einer HTML-Datei mit Inhaltsverzeichnis und Suche","text":"Die echte zusammengeführte Datei: die Inhaltsseite und drei Kapitel. Das Inhaltsverzeichnis springt zu jedem Kapitel, das Suchfeld durchsucht das ganze Dokument, und Links zwischen Kapiteln bleiben in der Datei."}]},"it":{"primary":"Prova gratis a salvare un capitolo","secondary":"Guarda un manuale già raccolto","href":"/samples/it/manual-combined/","note":"Gratis: una pagina per volta. Riunire più capitoli in un solo file è una funzione Pro. I documenti PDF si salvano a parte con il download dei file.","items":[{"plan":"free","href":"/samples/it/manual-page/","title":"Il capitolo 1 di un manuale di fantasia, salvato in HTML","text":"Titoli, tabella, passaggi numerati, figura e link al capitolo successivo vengono salvati in un layout facile da leggere. «Facile da leggere» lascia fuori il menu del sito."},{"plan":"pro","href":"/samples/it/manual-combined/","title":"Quattro pagine di un manuale di fantasia in un solo HTML con indice e ricerca","text":"Il vero file unito: la pagina indice e tre capitoli. L’indice porta a ogni capitolo, la casella di ricerca cerca in tutto il documento e i link tra capitoli restano all’interno del file."}]},"ko":{"primary":"무료로 한 장 저장해 보기","secondary":"완성된 매뉴얼 모음 보기","href":"/samples/ko/manual-combined/","note":"무료: 1회에 한 페이지. 여러 장을 파일 하나로 합치는 것은 Pro 기능입니다. PDF 문서는 파일 다운로드로 따로 저장합니다.","items":[{"plan":"free","href":"/samples/ko/manual-page/","title":"가상 매뉴얼 1장을 HTML로 저장","text":"제목, 표, 번호 매긴 절차, 그림, 다음 장으로 가는 링크가 읽기 쉬운 형태로 저장됩니다. “읽기 쉽게 정리”는 사이트 메뉴를 빼고 저장합니다."},{"plan":"pro","href":"/samples/ko/manual-combined/","title":"가상 매뉴얼 4페이지를 목차·검색이 있는 HTML 하나로","text":"실제로 합친 파일입니다. 목차 페이지와 3개 장이 들어 있습니다. 목차에서 각 장으로 이동하고, 검색창으로 문서 전체를 찾을 수 있으며, 장 사이의 링크는 파일 안에서 이동합니다."}]},"pt_BR":{"primary":"Experimente salvar um capítulo de graça","secondary":"Ver um manual já reunido","href":"/samples/pt_BR/manual-combined/","note":"Grátis: uma página por vez. Reunir vários capítulos em um só arquivo é um recurso do Pro. Documentos PDF são salvos à parte com o download de arquivos.","items":[{"plan":"free","href":"/samples/pt_BR/manual-page/","title":"O capítulo 1 de um manual fictício, salvo em HTML","text":"Títulos, tabela, passos numerados, figura e o link para o próximo capítulo são salvos em um layout fácil de ler. “Fácil de ler” deixa de fora o menu do site."},{"plan":"pro","href":"/samples/pt_BR/manual-combined/","title":"Quatro páginas de um manual fictício em um só HTML com sumário e busca","text":"O arquivo combinado real: a página de sumário e três capítulos. O sumário leva a cada capítulo, a caixa de busca procura no documento inteiro e os links entre capítulos navegam dentro do arquivo."}]},"zh_CN":{"primary":"免费试试保存一章","secondary":"查看已整理好的手册","href":"/samples/zh_CN/manual-combined/","note":"免费版：每次一个网页。把多个章节合并为一个文件是 Pro 的功能。PDF 文档用文件下载另行保存。","items":[{"plan":"free","href":"/samples/zh_CN/manual-page/","title":"把虚构手册的第 1 章保存为 HTML","text":"标题、表格、编号步骤、插图和指向下一章的链接都以易读的版式保存。“整理为易读格式”会去掉网站的菜单。"},{"plan":"pro","href":"/samples/zh_CN/manual-combined/","title":"把虚构手册的 4 个网页合并为一个带目录和搜索的 HTML","text":"实际合并后的文件：目录页和 3 个章节。可从目录跳到各章节，用搜索框搜索整个文档，章节之间的链接在文件内跳转。"}]},"zh_TW":{"primary":"免費試試儲存一章","secondary":"檢視已整理好的手冊","href":"/samples/zh_TW/manual-combined/","note":"免費版：每次一個網頁。把多個章節合併為一個檔案是 Pro 的功能。PDF 文件用檔案下載另行儲存。","items":[{"plan":"free","href":"/samples/zh_TW/manual-page/","title":"把虛構手冊的第 1 章儲存為 HTML","text":"標題、表格、編號步驟、插圖和前往下一章的連結都以易讀的版面儲存。「整理為易讀格式」會去掉網站的選單。"},{"plan":"pro","href":"/samples/zh_TW/manual-combined/","title":"把虛構手冊的 4 個網頁合併為一個附目錄和搜尋的 HTML","text":"實際合併後的檔案：目錄頁和 3 個章節。可從目錄跳到各章節，用搜尋框搜尋整份文件，章節之間的連結在檔案內移動。"}]}},"save-web-pages-with-original-design":{"ja":{"primary":"無料で1ページの見た目を保存する","secondary":"元ページと保存後HTMLを見比べる","href":"/samples/ja/original-look/","note":"無料プラン：1回1ページ。複数ページを1つのHTMLにまとめるのはPro版（$19.99・買い切り）です。動画・地図・ログインが必要な画面など、動きのある部分は保存後に動かないことがあります。","items":[{"plan":"free","href":"/samples/ja/original-look/","title":"架空のイベントページを「元の見た目のまま」保存","text":"同じ画面幅で撮った元ページと保存後のHTMLを並べています。「そのページのまま」で保存した単体のHTMLなので、目次や検索の画面は付きません（取得元のアドレスと日時はHTML冒頭のコメントに入っています）。画像はファイルの中に取り込み、オフラインでも表示できます。"},{"plan":"pro","href":"/samples/ja/original-combined/","title":"架空のイベントサイト3ページを、元の見た目のまま目次・検索付きの1つのHTMLに","text":"「目次・検索付きHTML」でまとめた実物です。各ページは元のデザインのまま枠に入り、枠の上に取得元のアドレスと取得日時が出ます。目次から各ページへ移動でき、検索欄で3ページ全体を探せます。"}],"limits":{"h":"残るものと、残らないことがあるもの","keep":["レイアウト・配色・文字の大きさ","画像（「オフライン保存」を選んだ場合）","取得できたフォント"],"lose":["元サイトのスクリプトの動き（保存時に取り除かれます）","動画・地図・ログインが必要な画面","フォームの送信や検索など、サーバーとやり取りする機能"]}},"en":{"primary":"Save one page’s look for free","secondary":"Compare the source page and the saved HTML","href":"/samples/en/original-look/","note":"Free: one page per run. Combining several pages into one HTML file is Pro ($19.99 one-time). Videos, maps, sign-in screens and other interactive parts may not work in the saved file.","items":[{"plan":"free","href":"/samples/en/original-look/","title":"A fictional event page saved with “Keep the original look”","text":"The source page and the saved HTML, shot at the same window width, side by side. It was saved with “The page as it is”, so it is a single HTML file with no contents or search panel (the source address and time are in a comment at the top of the HTML). The images are stored in the file, so it displays offline."},{"plan":"pro","href":"/samples/en/original-combined/","title":"Three pages of a fictional event site in one HTML file, original look, with contents and search","text":"The real file saved with “HTML with contents and search”. Each page keeps its original design inside a frame, with the source address and capture time above it. The contents jump to each page, and the search box searches all three."}],"limits":{"h":"What is kept, and what may not be","keep":["Layout, colors and text sizes","Images (when stored in the file)","Fonts that could be fetched"],"lose":["The site’s own scripts (removed when saving)","Videos, maps and screens that need sign-in","Form submission, site search and anything that talks to the server"]}},"nearby":{"combine-web-pages-into-one-html":{"ja":"複数のページを目次・検索つきの1つのHTMLにまとめるとき","en":"Several pages in one file with contents and search","es":"Varias páginas en un solo archivo con índice y búsqueda","fr":"Plusieurs pages dans un seul fichier avec sommaire et recherche","de":"Mehrere Seiten in einer Datei mit Inhaltsverzeichnis und Suche","it":"Più pagine in un solo file con indice e ricerca","ko":"여러 페이지를 목차·검색이 있는 파일 하나로","pt_BR":"Várias páginas em um só arquivo com sumário e busca","zh_CN":"把多个网页合并为一个带目录和搜索的文件","zh_TW":"把多個網頁合併為一個附目錄和搜尋的檔案"},"combine-local-html-files-into-one":{"ja":"パソコンに保存済みのHTMLファイルを1つにまとめたい場合","en":"When the HTML files are already on your computer","es":"Cuando los archivos HTML ya están en tu equipo","fr":"Quand les fichiers HTML sont déjà sur votre ordinateur","de":"Wenn die HTML-Dateien schon auf Ihrem Computer liegen","it":"Quando i file HTML sono già sul tuo computer","ko":"HTML 파일이 이미 내 컴퓨터에 있을 때","pt_BR":"Quando os arquivos HTML já estão no seu computador","zh_CN":"HTML 文件已经在您的电脑上时","zh_TW":"HTML 檔案已經在您的電腦上時"},"save-online-manuals-and-knowledge-pages":{"ja":"見た目より、マニュアルを探しやすく読むことが大事なとき","en":"Easy reading and search ahead of the original look","es":"Cuando importan más la lectura fácil y la búsqueda que el aspecto original","fr":"Quand la lecture et la recherche comptent plus que l’apparence d’origine","de":"Wenn gute Lesbarkeit und Suche wichtiger sind als das Originalaussehen","it":"Quando lettura facile e ricerca contano più dell’aspetto originale","ko":"원래 모양보다 읽기 쉬움과 검색이 중요할 때","pt_BR":"Quando leitura fácil e busca importam mais que a aparência original","zh_CN":"比起原有外观，更看重易读和搜索时","zh_TW":"比起原有外觀，更重視易讀與搜尋時"}},"es":{"primary":"Guarda gratis el aspecto de una página","secondary":"Comparar la página original y el HTML guardado","href":"/samples/es/original-look/","note":"Gratis: una página por vez. Combinar varias páginas en un solo HTML es una función Pro ($19.99, pago único). Los vídeos, mapas, pantallas con inicio de sesión y otras partes interactivas pueden no funcionar en el archivo guardado.","items":[{"plan":"free","href":"/samples/es/original-look/","title":"Una página ficticia de un evento guardada con «Mantener el aspecto original»","text":"La página original y el HTML guardado, capturados con el mismo ancho de ventana, uno al lado del otro. Se guardó con «La página tal cual», así que es un solo archivo HTML sin índice ni panel de búsqueda (la dirección de origen y la hora están en un comentario al principio del HTML). Las imágenes van dentro del archivo, así que se ve sin conexión."},{"plan":"pro","href":"/samples/es/original-combined/","title":"Tres páginas de un sitio ficticio de un evento en un solo HTML, con su aspecto original, índice y búsqueda","text":"El archivo real guardado con «HTML con índice y búsqueda». Cada página conserva su diseño original dentro de un marco, con la dirección de origen y la hora de captura encima. El índice lleva a cada página y el cuadro de búsqueda busca en las tres."}],"limits":{"h":"Lo que se conserva y lo que puede no conservarse","keep":["El diseño, los colores y el tamaño del texto","Las imágenes (si se guardan dentro del archivo)","Las fuentes que se pudieron obtener"],"lose":["Los scripts del propio sitio (se quitan al guardar)","Vídeos, mapas y pantallas que piden iniciar sesión","El envío de formularios, la búsqueda del sitio y todo lo que se comunica con el servidor"]}},"fr":{"primary":"Enregistrer gratuitement l’apparence d’une page","secondary":"Comparer la page d’origine et le HTML enregistré","href":"/samples/fr/original-look/","note":"Gratuit : une page par passage. Fusionner plusieurs pages en un seul HTML est une fonction Pro (19,99 $, achat unique). Les vidéos, les cartes, les écrans avec connexion et les autres parties interactives peuvent ne pas fonctionner dans le fichier enregistré.","items":[{"plan":"free","href":"/samples/fr/original-look/","title":"Une page fictive d’événement enregistrée avec « Garder l’apparence d’origine »","text":"La page d’origine et le HTML enregistré, capturés à la même largeur de fenêtre, côte à côte. L’enregistrement a été fait avec « La page telle quelle » : c’est un seul fichier HTML, sans sommaire ni panneau de recherche (l’adresse d’origine et l’heure sont dans un commentaire en tête du HTML). Les images sont dans le fichier, qui s’affiche donc hors ligne."},{"plan":"pro","href":"/samples/fr/original-combined/","title":"Trois pages d’un site fictif d’événement dans un seul HTML, avec leur apparence d’origine, un sommaire et une recherche","text":"Le vrai fichier enregistré avec « HTML avec sommaire et recherche ». Chaque page garde son design d’origine dans un cadre, avec l’adresse d’origine et l’heure de capture au-dessus. Le sommaire mène à chaque page et le champ de recherche cherche dans les trois."}],"limits":{"h":"Ce qui est conservé, et ce qui peut ne pas l’être","keep":["La mise en page, les couleurs et la taille du texte","Les images (si elles sont enregistrées dans le fichier)","Les polices qui ont pu être récupérées"],"lose":["Les scripts du site (retirés à l’enregistrement)","Les vidéos, les cartes et les écrans qui demandent une connexion","L’envoi de formulaires, la recherche du site et tout ce qui échange avec le serveur"]}},"de":{"primary":"Das Aussehen einer Seite kostenlos speichern","secondary":"Originalseite und gespeichertes HTML vergleichen","href":"/samples/de/original-look/","note":"Kostenlos: eine Seite pro Durchgang. Mehrere Seiten zu einer HTML-Datei zusammenführen ist eine Pro-Funktion (19,99 $, einmalig). Videos, Karten, Anmeldebildschirme und andere interaktive Teile funktionieren in der gespeicherten Datei eventuell nicht.","items":[{"plan":"free","href":"/samples/de/original-look/","title":"Eine erfundene Veranstaltungsseite, gespeichert mit „Ursprüngliches Aussehen behalten“","text":"Originalseite und gespeichertes HTML, bei gleicher Fensterbreite aufgenommen, nebeneinander. Gespeichert wurde mit „Seite unverändert“, also eine einzelne HTML-Datei ohne Inhaltsverzeichnis oder Suchfeld (Herkunftsadresse und Zeit stehen in einem Kommentar am Anfang der HTML-Datei). Die Bilder sind in der Datei enthalten, sie wird also auch offline angezeigt."},{"plan":"pro","href":"/samples/de/original-combined/","title":"Drei Seiten einer erfundenen Veranstaltungswebsite in einer HTML-Datei, im Originalaussehen, mit Inhaltsverzeichnis und Suche","text":"Die echte Datei, gespeichert mit „HTML mit Inhaltsverzeichnis und Suche“. Jede Seite behält ihr ursprüngliches Design in einem Rahmen, darüber stehen Herkunftsadresse und Erfassungszeit. Das Inhaltsverzeichnis springt zu jeder Seite, das Suchfeld durchsucht alle drei."}],"limits":{"h":"Was erhalten bleibt und was eventuell nicht","keep":["Layout, Farben und Schriftgrößen","Bilder (wenn sie in der Datei gespeichert werden)","Schriften, die abgerufen werden konnten"],"lose":["Die Skripte der Website (beim Speichern entfernt)","Videos, Karten und Bildschirme mit Anmeldung","Formulare absenden, die Suche der Website und alles, was mit dem Server kommuniziert"]}},"it":{"primary":"Salva gratis l’aspetto di una pagina","secondary":"Confronta la pagina originale e l’HTML salvato","href":"/samples/it/original-look/","note":"Gratis: una pagina per volta. Unire più pagine in un solo HTML è una funzione Pro ($19.99, una tantum). Video, mappe, schermate con accesso e altre parti interattive potrebbero non funzionare nel file salvato.","items":[{"plan":"free","href":"/samples/it/original-look/","title":"Una pagina di fantasia di un evento salvata con «Mantieni l’aspetto originale»","text":"La pagina originale e l’HTML salvato, catturati con la stessa larghezza di finestra, uno accanto all’altro. È stata salvata con «La pagina così com’è», quindi è un solo file HTML senza indice né pannello di ricerca (indirizzo di provenienza e ora sono in un commento all’inizio dell’HTML). Le immagini sono dentro il file, che quindi si vede anche offline."},{"plan":"pro","href":"/samples/it/original-combined/","title":"Tre pagine di un sito di fantasia di un evento in un solo HTML, con l’aspetto originale, indice e ricerca","text":"Il vero file salvato con «HTML con indice e ricerca». Ogni pagina mantiene il design originale in una cornice, con l’indirizzo di provenienza e l’ora di acquisizione sopra. L’indice porta a ogni pagina e la casella di ricerca cerca in tutte e tre."}],"limits":{"h":"Cosa si conserva e cosa potrebbe non conservarsi","keep":["Layout, colori e dimensioni del testo","Immagini (se salvate nel file)","I font che è stato possibile scaricare"],"lose":["Gli script del sito (rimossi al salvataggio)","Video, mappe e schermate che richiedono l’accesso","Invio di moduli, ricerca del sito e tutto ciò che comunica con il server"]}},"ko":{"primary":"무료로 한 페이지의 모양 저장하기","secondary":"원래 페이지와 저장한 HTML 비교하기","href":"/samples/ko/original-look/","note":"무료: 1회에 한 페이지. 여러 페이지를 HTML 하나로 합치는 것은 Pro($19.99, 1회 결제) 기능입니다. 동영상, 지도, 로그인이 필요한 화면 등 움직이는 부분은 저장한 뒤에 작동하지 않을 수 있습니다.","items":[{"plan":"free","href":"/samples/ko/original-look/","title":"가상 이벤트 페이지를 “원래 모양 그대로”로 저장","text":"같은 창 너비로 찍은 원래 페이지와 저장한 HTML을 나란히 놓았습니다. “페이지 그대로”로 저장한 HTML 파일 하나이므로 목차나 검색 화면은 없습니다(가져온 주소와 시각은 HTML 맨 앞의 주석에 들어 있습니다). 이미지는 파일 안에 넣었기 때문에 오프라인에서도 보입니다."},{"plan":"pro","href":"/samples/ko/original-combined/","title":"가상 이벤트 사이트 3페이지를 원래 모양 그대로 목차·검색이 있는 HTML 하나로","text":"“목차·검색 기능이 있는 HTML”로 저장한 실제 파일입니다. 각 페이지는 원래 디자인 그대로 틀 안에 들어가고, 틀 위에 가져온 주소와 저장한 시각이 표시됩니다. 목차에서 각 페이지로 이동하고, 검색창으로 3페이지 전체를 찾을 수 있습니다."}],"limits":{"h":"남는 것과 남지 않을 수 있는 것","keep":["레이아웃·색·글자 크기","이미지 (파일 안에 넣었을 때)","가져올 수 있었던 글꼴"],"lose":["원래 사이트의 스크립트 동작 (저장할 때 제거됩니다)","동영상·지도·로그인이 필요한 화면","양식 보내기, 사이트 검색 등 서버와 주고받는 기능"]}},"pt_BR":{"primary":"Salve de graça a aparência de uma página","secondary":"Comparar a página original e o HTML salvo","href":"/samples/pt_BR/original-look/","note":"Grátis: uma página por vez. Juntar várias páginas em um só HTML é um recurso do Pro ($19.99, compra única). Vídeos, mapas, telas com login e outras partes interativas podem não funcionar no arquivo salvo.","items":[{"plan":"free","href":"/samples/pt_BR/original-look/","title":"Uma página fictícia de evento salva com “Manter a aparência original”","text":"A página original e o HTML salvo, capturados com a mesma largura de janela, lado a lado. Foi salva com “A página como está”, então é um só arquivo HTML sem sumário nem painel de busca (o endereço de origem e o horário ficam em um comentário no início do HTML). As imagens ficam dentro do arquivo, que por isso abre sem internet."},{"plan":"pro","href":"/samples/pt_BR/original-combined/","title":"Três páginas de um site fictício de evento em um só HTML, com a aparência original, sumário e busca","text":"O arquivo real salvo com “HTML com índice e pesquisa”. Cada página mantém o design original dentro de um quadro, com o endereço de origem e o horário da captura acima. O sumário leva a cada página e a caixa de busca procura nas três."}],"limits":{"h":"O que é mantido e o que pode não ser","keep":["Layout, cores e tamanho do texto","Imagens (quando salvas dentro do arquivo)","As fontes que puderam ser obtidas"],"lose":["Os scripts do próprio site (removidos ao salvar)","Vídeos, mapas e telas que pedem login","Envio de formulários, busca do site e tudo o que conversa com o servidor"]}},"zh_CN":{"primary":"免费保存一个网页的外观","secondary":"对比原网页和保存后的 HTML","href":"/samples/zh_CN/original-look/","note":"免费版：每次一个网页。把多个网页合并为一个 HTML 是 Pro（$19.99，一次性购买）的功能。视频、地图、需要登录的界面等交互部分，保存后可能无法使用。","items":[{"plan":"free","href":"/samples/zh_CN/original-look/","title":"用“保持原样”保存的虚构活动网页","text":"把同一窗口宽度下截取的原网页和保存后的 HTML 并排展示。用“保持页面原样”保存，是一个单独的 HTML 文件，没有目录和搜索界面（来源网址和时间记录在 HTML 开头的注释中）。图片已存入文件，离线也能显示。"},{"plan":"pro","href":"/samples/zh_CN/original-combined/","title":"把虚构活动网站的 3 个网页按原样合并为一个带目录和搜索的 HTML","text":"用“带目录和搜索的HTML”实际保存的文件。每个网页以原有设计放在框中，框的上方显示来源网址和抓取时间。可从目录跳到各网页，用搜索框搜索全部 3 个网页。"}],"limits":{"h":"会保留的内容和可能无法保留的内容","keep":["布局、配色和文字大小","图片（选择存入文件时）","能够获取到的字体"],"lose":["原网站脚本的动作（保存时会被移除）","视频、地图和需要登录的界面","提交表单、站内搜索等与服务器通信的功能"]}},"zh_TW":{"primary":"免費儲存一個網頁的外觀","secondary":"對照原網頁與儲存後的 HTML","href":"/samples/zh_TW/original-look/","note":"免費版：每次一個網頁。把多個網頁合併為一個 HTML 是 Pro（$19.99，一次購買）的功能。影片、地圖、需要登入的畫面等互動部分，儲存後可能無法使用。","items":[{"plan":"free","href":"/samples/zh_TW/original-look/","title":"用「保持原樣」儲存的虛構活動網頁","text":"把同一視窗寬度下擷取的原網頁與儲存後的 HTML 並排呈現。用「保持頁面原樣」儲存，是一個單獨的 HTML 檔案，沒有目錄與搜尋介面（來源網址與時間記錄在 HTML 開頭的註解中）。圖片已存入檔案，離線也能顯示。"},{"plan":"pro","href":"/samples/zh_TW/original-combined/","title":"把虛構活動網站的 3 個網頁按原樣合併為一個附目錄和搜尋的 HTML","text":"用「附目錄及搜尋的HTML」實際儲存的檔案。每個網頁以原有設計放在框中，框的上方顯示來源網址與擷取時間。可從目錄跳到各網頁，用搜尋框搜尋全部 3 個網頁。"}],"limits":{"h":"會保留的內容與可能無法保留的內容","keep":["版面、配色與文字大小","圖片（選擇存入檔案時）","能夠取得的字型"],"lose":["原網站指令碼的動作（儲存時會被移除）","影片、地圖與需要登入的畫面","送出表單、站內搜尋等與伺服器通訊的功能"]}}},"save-web-pages-as-markdown":{"ja":{"primary":"無料で1ページをMarkdownにする","secondary":"実際のMarkdown出力を見る","href":"/samples/ja/markdown-page/","note":"無料プラン：1回1ページ。AIへ自動で送る機能はありません。どこに貼り付けるかは自分で決めます。","items":[{"plan":"free","href":"/samples/ja/markdown-page/","title":"架空の手順書の第2章を、1つのMarkdownに","text":"保存後の.mdファイルそのものです。先頭に出典URLと取得日時があり、見出し・番号付きの手順・表・前後の章へのリンクがMarkdownになっています。"},{"plan":"pro","href":"/samples/ja/markdown-pages/","title":"4ページを、ページ別Markdown（ZIP）に","text":"ページごとの.md、表のCSV、出典と件数を書いた manifest.json などが入ったZIPの実物です。"}]},"en":{"primary":"Turn one page into Markdown for free","secondary":"See real Markdown output","href":"/samples/en/markdown-page/","note":"Free: one page per run. Nothing is sent to an AI automatically; you decide where to paste it.","items":[{"plan":"free","href":"/samples/en/markdown-page/","title":"Chapter 2 of a fictional handbook as one Markdown file","text":"The saved .md file itself: the source URL and retrieval time at the top, then headings, numbered steps, the table and links to the other chapters in Markdown."},{"plan":"pro","href":"/samples/en/markdown-pages/","title":"Four pages as per-page Markdown (ZIP)","text":"The real ZIP: one .md per page, the tables as CSV, a manifest.json with sources and counts, and more."}]},"nearby":{"web-pages-for-reading-and-ai-analysis":{"ja":"AIに渡す資料を、読む用のHTMLと一緒に準備するとき","en":"AI material prepared alongside a readable HTML copy","es":"Material para IA preparado junto con una copia HTML fácil de leer","fr":"Des données pour l’IA préparées avec une copie HTML facile à lire","de":"KI-Material zusammen mit einer gut lesbaren HTML-Kopie","it":"Materiale per l’IA preparato insieme a una copia HTML facile da leggere","ko":"읽기 쉬운 HTML 사본과 함께 AI용 자료를 만들 때","pt_BR":"Material para IA preparado junto com uma cópia HTML fácil de ler","zh_CN":"在易读的 HTML 副本之外，同时准备给 AI 的资料","zh_TW":"在易讀的 HTML 副本之外，同時準備給 AI 的資料"},"web-tables-to-csv-for-excel-ai":{"ja":"ページの表をCSVにして、Excelなどで使いたい場合","en":"A page’s tables as CSV for Excel and similar tools","es":"Las tablas de una página en CSV para Excel y herramientas parecidas","fr":"Les tableaux d’une page en CSV pour Excel et des outils semblables","de":"Tabellen einer Seite als CSV für Excel und ähnliche Programme","it":"Le tabelle di una pagina in CSV per Excel e strumenti simili","ko":"페이지의 표를 Excel 등에서 쓸 CSV로","pt_BR":"As tabelas de uma página em CSV para o Excel e ferramentas parecidas","zh_CN":"把网页里的表格保存为 CSV，用于 Excel 等工具","zh_TW":"把網頁裡的表格儲存為 CSV，用於 Excel 等工具"},"save-online-manuals-and-knowledge-pages":{"ja":"章立てのマニュアルを、目次・検索つきで保存するとき","en":"A multi-chapter manual with contents and search","es":"Un manual de varios capítulos con índice y búsqueda","fr":"Un manuel en plusieurs chapitres avec sommaire et recherche","de":"Ein Handbuch mit mehreren Kapiteln, mit Inhaltsverzeichnis und Suche","it":"Un manuale in più capitoli con indice e ricerca","ko":"목차·검색이 있는 여러 장짜리 매뉴얼","pt_BR":"Um manual com vários capítulos, com sumário e busca","zh_CN":"带目录和搜索的多章节手册","zh_TW":"附目錄和搜尋的多章節手冊"}},"es":{"primary":"Convierte gratis una página en Markdown","secondary":"Ver una salida real en Markdown","href":"/samples/es/markdown-page/","note":"Gratis: una página por vez. No se envía nada a ninguna IA automáticamente; tú decides dónde pegarlo.","items":[{"plan":"free","href":"/samples/es/markdown-page/","title":"El capítulo 2 de un manual ficticio en un archivo Markdown","text":"El propio archivo .md guardado: la URL de origen y la hora de obtención arriba, y después los títulos, los pasos numerados, la tabla y los enlaces a los otros capítulos en Markdown."},{"plan":"pro","href":"/samples/es/markdown-pages/","title":"Cuatro páginas en Markdown, un archivo por página (ZIP)","text":"El ZIP real: un .md por página, las tablas en CSV, un manifest.json con las fuentes y los recuentos, y más."}]},"fr":{"primary":"Convertir gratuitement une page en Markdown","secondary":"Voir un vrai résultat en Markdown","href":"/samples/fr/markdown-page/","note":"Gratuit : une page par passage. Rien n’est envoyé automatiquement à une IA ; c’est vous qui choisissez où le coller.","items":[{"plan":"free","href":"/samples/fr/markdown-page/","title":"Le chapitre 2 d’un manuel fictif dans un fichier Markdown","text":"Le fichier .md enregistré lui-même : l’URL d’origine et l’heure de récupération en tête, puis les titres, les étapes numérotées, le tableau et les liens vers les autres chapitres en Markdown."},{"plan":"pro","href":"/samples/fr/markdown-pages/","title":"Quatre pages en Markdown, un fichier par page (ZIP)","text":"Le vrai ZIP : un .md par page, les tableaux en CSV, un manifest.json avec les sources et les décomptes, et d’autres fichiers."}]},"de":{"primary":"Eine Seite kostenlos in Markdown umwandeln","secondary":"Echte Markdown-Ausgabe ansehen","href":"/samples/de/markdown-page/","note":"Kostenlos: eine Seite pro Durchgang. Nichts wird automatisch an eine KI gesendet; Sie entscheiden selbst, wo Sie es einfügen.","items":[{"plan":"free","href":"/samples/de/markdown-page/","title":"Kapitel 2 eines erfundenen Handbuchs als eine Markdown-Datei","text":"Die gespeicherte .md-Datei selbst: oben die Quell-URL und der Abrufzeitpunkt, darunter Überschriften, nummerierte Schritte, die Tabelle und Links zu den anderen Kapiteln in Markdown."},{"plan":"pro","href":"/samples/de/markdown-pages/","title":"Vier Seiten als Markdown, eine Datei pro Seite (ZIP)","text":"Die echte ZIP-Datei: eine .md pro Seite, die Tabellen als CSV, eine manifest.json mit Quellen und Zahlen und weitere Dateien."}]},"it":{"primary":"Trasforma gratis una pagina in Markdown","secondary":"Guarda un vero risultato in Markdown","href":"/samples/it/markdown-page/","note":"Gratis: una pagina per volta. Niente viene inviato automaticamente a un’IA; decidi tu dove incollarlo.","items":[{"plan":"free","href":"/samples/it/markdown-page/","title":"Il capitolo 2 di un manuale di fantasia in un file Markdown","text":"Il file .md salvato: in cima l’URL di provenienza e l’ora di recupero, poi titoli, passaggi numerati, la tabella e i link agli altri capitoli in Markdown."},{"plan":"pro","href":"/samples/it/markdown-pages/","title":"Quattro pagine in Markdown, un file per pagina (ZIP)","text":"Il vero ZIP: un .md per pagina, le tabelle in CSV, un manifest.json con fonti e conteggi, e altro."}]},"ko":{"primary":"무료로 한 페이지를 Markdown으로 바꾸기","secondary":"실제 Markdown 출력 보기","href":"/samples/ko/markdown-page/","note":"무료: 1회에 한 페이지. AI로 자동으로 보내지 않습니다. 어디에 붙여 넣을지는 직접 정합니다.","items":[{"plan":"free","href":"/samples/ko/markdown-page/","title":"가상 매뉴얼 2장을 Markdown 파일 하나로","text":"저장한 .md 파일 그대로입니다. 맨 앞에 원래 URL과 가져온 시각이 있고, 이어서 제목, 번호 매긴 절차, 표, 다른 장으로 가는 링크가 Markdown으로 들어 있습니다."},{"plan":"pro","href":"/samples/ko/markdown-pages/","title":"4페이지를 페이지별 Markdown으로 (ZIP)","text":"실제 ZIP입니다. 페이지마다 .md 하나, 표는 CSV, 출처와 개수를 적은 manifest.json 등이 들어 있습니다."}]},"pt_BR":{"primary":"Transforme uma página em Markdown de graça","secondary":"Ver um resultado real em Markdown","href":"/samples/pt_BR/markdown-page/","note":"Grátis: uma página por vez. Nada é enviado automaticamente para uma IA; você decide onde colar.","items":[{"plan":"free","href":"/samples/pt_BR/markdown-page/","title":"O capítulo 2 de um manual fictício em um arquivo Markdown","text":"O próprio arquivo .md salvo: no topo, a URL de origem e o horário da coleta; depois, títulos, passos numerados, a tabela e os links para os outros capítulos em Markdown."},{"plan":"pro","href":"/samples/pt_BR/markdown-pages/","title":"Quatro páginas em Markdown, um arquivo por página (ZIP)","text":"O ZIP real: um .md por página, as tabelas em CSV, um manifest.json com as fontes e as contagens, e mais."}]},"zh_CN":{"primary":"免费把一个网页转成 Markdown","secondary":"查看实际的 Markdown 输出","href":"/samples/zh_CN/markdown-page/","note":"免费版：每次一个网页。不会自动发送给任何 AI，粘贴到哪里由您决定。","items":[{"plan":"free","href":"/samples/zh_CN/markdown-page/","title":"把虚构手册的第 2 章保存为一个 Markdown 文件","text":"保存的 .md 文件本身：开头是来源网址和获取时间，后面是用 Markdown 写的标题、编号步骤、表格和指向其他章节的链接。"},{"plan":"pro","href":"/samples/zh_CN/markdown-pages/","title":"把 4 个网页按页保存为 Markdown（ZIP）","text":"实际的 ZIP：每页一个 .md、表格的 CSV、记录来源和数量的 manifest.json 等。"}]},"zh_TW":{"primary":"免費把一個網頁轉成 Markdown","secondary":"檢視實際的 Markdown 輸出","href":"/samples/zh_TW/markdown-page/","note":"免費版：每次一個網頁。不會自動傳送給任何 AI，貼到哪裡由您決定。","items":[{"plan":"free","href":"/samples/zh_TW/markdown-page/","title":"把虛構手冊的第 2 章儲存為一個 Markdown 檔案","text":"儲存的 .md 檔案本身：開頭是來源網址與取得時間，後面是用 Markdown 寫的標題、編號步驟、表格與前往其他章節的連結。"},{"plan":"pro","href":"/samples/zh_TW/markdown-pages/","title":"把 4 個網頁按頁儲存為 Markdown（ZIP）","text":"實際的 ZIP：每頁一個 .md、表格的 CSV、記錄來源與數量的 manifest.json 等。"}]}},"collect-and-analyze-web-comments":{"ja":{"primary":"無料でコメント欄を保存してみる","secondary":"実際に保存したコメントのHTMLを見る","href":"/samples/ja/comment-thread/","note":"無料プラン：1回1ページ。コメントの件数に上限はなく、1,000件ごとに続けるか確認します。複数のページのコメントを1つのHTMLにまとめるのはPro版（$19.99・買い切り）です。","items":[{"plan":"free","href":"/samples/ja/comment-thread/","title":"架空のお知らせ記事のコメント欄（120件）を1つのHTMLに保存","text":"最初は20件しか表示されず、スクロールすると続きが出てくるコメント欄を、「現在のページのみ」で保存しました。保存したHTMLに120件すべてと返信が入っていることを、元のページとの比較画像で確かめられます。"}],"limits":{"h":"入るものと、入らないことがあるもの","keep":["スクロールで読み込まれるコメントと返信","投稿者の名前・日時・いいねの数"],"lose":["ログインしないと見えないコメント","動画ファイルそのもの","サイトの作りによっては、閉じたままの返信"]},"intro":"このサイトに置いた架空のページを、Grab All Files で実際に保存したファイルです。ストアで公開中の 5.8.68 を、無料プランの設定で Firefox に読み込んで作りました。作成条件と各ファイルのハッシュ値も載せています。"},"en":{"primary":"Save a comment section for free","secondary":"See a real saved comments file","href":"/samples/en/comment-thread/","note":"Free: one page per run. There is no limit on the number of comments; it asks whether to keep reading every 1,000 posts. Combining comments from several pages into one HTML file is Pro ($19.99 one-time).","items":[{"plan":"free","href":"/samples/en/comment-thread/","title":"A fictional news post’s comment section (120 comments) saved as one HTML file","text":"The comments start with only 20 shown and load more as you scroll. It was saved with “Current page only”. Comparison images of the source page and the saved HTML show that all 120 comments and their replies are in the file."}],"limits":{"h":"What is included, and what may not be","keep":["Comments and replies that load as you scroll","Author names, dates and like counts"],"lose":["Comments that need a sign-in to see","The video file itself","On some sites, replies that stay collapsed"]},"intro":"A file actually saved by Grab All Files from a fictional page hosted on this site, using version 5.8.68 as released in the stores, loaded in Firefox with Free plan settings. The settings used and the file’s hash are listed."},"nearby":{"web-pages-for-reading-and-ai-analysis":{"ja":"AIに渡す資料を、読む用のHTMLと一緒に準備するとき","en":"AI material prepared alongside a readable HTML copy","es":"Material para IA preparado junto con una copia HTML fácil de leer","fr":"Des données pour l’IA préparées avec une copie HTML facile à lire","de":"KI-Material zusammen mit einer gut lesbaren HTML-Kopie","it":"Materiale per l’IA preparato insieme a una copia HTML facile da leggere","ko":"읽기 쉬운 HTML 사본과 함께 AI용 자료를 만들 때","pt_BR":"Material para IA preparado junto com uma cópia HTML fácil de ler","zh_CN":"在易读的 HTML 副本之外，同时准备给 AI 的资料","zh_TW":"在易讀的 HTML 副本之外，同時準備給 AI 的資料"},"combine-web-pages-into-one-html":{"ja":"複数のページを目次・検索つきの1つのHTMLにまとめるとき","en":"Several pages in one file with contents and search","es":"Varias páginas en un solo archivo con índice y búsqueda","fr":"Plusieurs pages dans un seul fichier avec sommaire et recherche","de":"Mehrere Seiten in einer Datei mit Inhaltsverzeichnis und Suche","it":"Più pagine in un solo file con indice e ricerca","ko":"여러 페이지를 목차·검색이 있는 파일 하나로","pt_BR":"Várias páginas em um só arquivo com sumário e busca","zh_CN":"把多个网页合并为一个带目录和搜索的文件","zh_TW":"把多個網頁合併為一個附目錄和搜尋的檔案"},"save-web-pages-with-original-design":{"ja":"文字より、サイトのレイアウトや配色を残したい場合","en":"Pages where layout and colors matter more than the text","es":"Páginas en las que importan más el diseño y los colores que el texto","fr":"Des pages où la mise en page et les couleurs comptent plus que le texte","de":"Seiten, bei denen Layout und Farben wichtiger sind als der Text","it":"Pagine in cui layout e colori contano più del testo","ko":"글보다 레이아웃과 색이 중요한 페이지","pt_BR":"Páginas em que o layout e as cores importam mais que o texto","zh_CN":"布局和配色比文字更重要的网页","zh_TW":"版面和配色比文字更重要的網頁"}},"es":{"primary":"Prueba gratis a guardar una sección de comentarios","secondary":"Ver un archivo real de comentarios guardados","href":"/samples/es/comment-thread/","note":"Gratis: una página por vez. No hay límite en el número de comentarios; cada 1.000 publicaciones te pregunta si quieres seguir leyendo. Combinar los comentarios de varias páginas en un solo HTML es una función Pro ($19.99, pago único).","items":[{"plan":"free","href":"/samples/es/comment-thread/","title":"La sección de comentarios de una noticia ficticia (120 comentarios) guardada en un solo HTML","text":"Al principio solo se ven 20 comentarios y el resto se carga al desplazarte. Se guardó con «Solo la página actual». Las imágenes que comparan la página original con el HTML guardado muestran que los 120 comentarios y sus respuestas están en el archivo."}],"limits":{"h":"Lo que se incluye y lo que puede no incluirse","keep":["Los comentarios y respuestas que se cargan al desplazarte","Nombres de los autores, fechas y número de «me gusta»"],"lose":["Comentarios que solo se ven con la sesión iniciada","El archivo de vídeo en sí","En algunos sitios, las respuestas que quedan sin desplegar"]},"intro":"Un archivo guardado de verdad con Grab All Files a partir de una página ficticia alojada en este sitio, usando la versión 5.8.68 publicada en las tiendas, cargada en Firefox con la configuración del plan gratuito. Se indican los ajustes usados y el hash del archivo."},"fr":{"primary":"Essayer gratuitement avec un espace commentaires","secondary":"Voir un vrai fichier de commentaires enregistré","href":"/samples/fr/comment-thread/","note":"Gratuit : une page par passage. Le nombre de commentaires n’est pas limité ; toutes les 1 000 publications, l’extension demande s’il faut continuer la lecture. Fusionner les commentaires de plusieurs pages en un seul HTML est une fonction Pro (19,99 $, achat unique).","items":[{"plan":"free","href":"/samples/fr/comment-thread/","title":"L’espace commentaires d’un article fictif (120 commentaires) enregistré dans un seul HTML","text":"Au départ, seuls 20 commentaires s’affichent ; les suivants se chargent au défilement. L’enregistrement a été fait avec « Page actuelle uniquement ». Les images comparant la page d’origine et le HTML enregistré montrent que les 120 commentaires et leurs réponses sont dans le fichier."}],"limits":{"h":"Ce qui est inclus, et ce qui peut ne pas l’être","keep":["Les commentaires et réponses chargés au défilement","Noms des auteurs, dates et nombre de « J’aime »"],"lose":["Les commentaires visibles seulement une fois connecté","Le fichier vidéo lui-même","Sur certains sites, les réponses qui restent repliées"]},"intro":"Un fichier réellement enregistré par Grab All Files à partir d’une page fictive hébergée sur ce site, avec la version 5.8.68 publiée dans les boutiques, chargée dans Firefox avec les réglages du forfait gratuit. Les réglages utilisés et l’empreinte du fichier sont indiqués."},"de":{"primary":"Einen Kommentarbereich kostenlos speichern","secondary":"Eine echte gespeicherte Kommentardatei ansehen","href":"/samples/de/comment-thread/","note":"Kostenlos: eine Seite pro Durchgang. Die Zahl der Kommentare ist nicht begrenzt; alle 1.000 Beiträge fragt die Erweiterung, ob sie weiterlesen soll. Die Kommentare mehrerer Seiten in einer HTML-Datei zusammenführen ist eine Pro-Funktion (19,99 $, einmalig).","items":[{"plan":"free","href":"/samples/de/comment-thread/","title":"Der Kommentarbereich einer erfundenen Meldung (120 Kommentare) als eine HTML-Datei gespeichert","text":"Anfangs sind nur 20 Kommentare zu sehen, der Rest lädt beim Scrollen nach. Gespeichert wurde mit „Nur die aktuelle Seite“. Die Vergleichsbilder von Originalseite und gespeicherter HTML-Datei zeigen, dass alle 120 Kommentare samt Antworten in der Datei sind."}],"limits":{"h":"Was enthalten ist und was eventuell nicht","keep":["Kommentare und Antworten, die beim Scrollen nachladen","Namen der Verfasser, Datum und Anzahl der Likes"],"lose":["Kommentare, die nur nach dem Anmelden sichtbar sind","Die Videodatei selbst","Auf manchen Websites Antworten, die zugeklappt bleiben"]},"intro":"Eine Datei, die Grab All Files tatsächlich von einer erfundenen Seite auf dieser Website gespeichert hat, erstellt mit der in den Stores veröffentlichten Version 5.8.68 in Firefox mit den Einstellungen der kostenlosen Version. Die verwendeten Einstellungen und der Hash der Datei sind angegeben."},"it":{"primary":"Prova gratis a salvare una sezione commenti","secondary":"Guarda un vero file di commenti salvati","href":"/samples/it/comment-thread/","note":"Gratis: una pagina per volta. Non c’è un limite al numero di commenti; ogni 1.000 post l’estensione chiede se continuare a leggere. Unire i commenti di più pagine in un solo HTML è una funzione Pro ($19.99, una tantum).","items":[{"plan":"free","href":"/samples/it/comment-thread/","title":"La sezione commenti di una notizia di fantasia (120 commenti) salvata in un solo HTML","text":"All’inizio si vedono solo 20 commenti e gli altri si caricano scorrendo. È stata salvata con «Solo la pagina attuale». Le immagini che confrontano la pagina originale e l’HTML salvato mostrano che nel file ci sono tutti i 120 commenti con le risposte."}],"limits":{"h":"Cosa è incluso e cosa potrebbe non esserlo","keep":["I commenti e le risposte che si caricano scorrendo","Nomi degli autori, date e numero di «Mi piace»"],"lose":["I commenti visibili solo dopo l’accesso","Il file video in sé","Su alcuni siti, le risposte che restano chiuse"]},"intro":"Un file salvato davvero con Grab All Files da una pagina di fantasia ospitata su questo sito, usando la versione 5.8.68 pubblicata negli store, caricata in Firefox con le impostazioni del piano gratuito. Sono indicati le impostazioni usate e l’hash del file."},"ko":{"primary":"무료로 댓글란 저장해 보기","secondary":"실제로 저장한 댓글 HTML 보기","href":"/samples/ko/comment-thread/","note":"무료: 1회에 한 페이지. 댓글 개수에 제한은 없으며, 1,000개를 읽을 때마다 계속 읽을지 묻습니다. 여러 페이지의 댓글을 HTML 하나로 합치는 것은 Pro($19.99, 1회 결제) 기능입니다.","items":[{"plan":"free","href":"/samples/ko/comment-thread/","title":"가상의 뉴스 기사 댓글란(120개)을 HTML 하나로 저장","text":"처음에는 댓글이 20개만 보이고, 스크롤하면 나머지가 이어서 나옵니다. “현재 페이지만”으로 저장했습니다. 원래 페이지와 저장한 HTML을 비교한 이미지로 120개 댓글과 답글이 모두 들어 있음을 확인할 수 있습니다."}],"limits":{"h":"들어가는 것과 들어가지 않을 수 있는 것","keep":["스크롤하면 불러오는 댓글과 답글","작성자 이름·날짜·좋아요 수"],"lose":["로그인해야 보이는 댓글","동영상 파일 자체","사이트에 따라 접힌 채로 남는 답글"]},"intro":"이 사이트에 올린 가상의 페이지를 Grab All Files로 실제로 저장한 파일입니다. 스토어에 공개된 5.8.68 버전을 무료 플랜 설정으로 Firefox에 불러와 만들었습니다. 사용한 설정과 파일의 해시값도 함께 실었습니다."},"pt_BR":{"primary":"Experimente salvar uma seção de comentários de graça","secondary":"Ver um arquivo real de comentários salvos","href":"/samples/pt_BR/comment-thread/","note":"Grátis: uma página por vez. Não há limite no número de comentários; a cada 1.000 publicações, a extensão pergunta se deve continuar lendo. Juntar os comentários de várias páginas em um só HTML é um recurso do Pro ($19.99, compra única).","items":[{"plan":"free","href":"/samples/pt_BR/comment-thread/","title":"A seção de comentários de uma notícia fictícia (120 comentários) salva em um só HTML","text":"No começo aparecem só 20 comentários, e o restante carrega conforme a rolagem. O salvamento foi feito com “Somente a página atual”. As imagens que comparam a página original e o HTML salvo mostram que os 120 comentários e as respostas estão no arquivo."}],"limits":{"h":"O que entra e o que pode não entrar","keep":["Comentários e respostas que carregam ao rolar","Nomes dos autores, datas e número de curtidas"],"lose":["Comentários que só aparecem com login","O arquivo de vídeo em si","Em alguns sites, respostas que continuam recolhidas"]},"intro":"Um arquivo salvo de verdade pelo Grab All Files a partir de uma página fictícia hospedada neste site, usando a versão 5.8.68 publicada nas lojas, carregada no Firefox com as configurações do plano gratuito. As configurações usadas e o hash do arquivo estão listados."},"zh_CN":{"primary":"免费试试保存评论区","secondary":"查看实际保存的评论 HTML","href":"/samples/zh_CN/comment-thread/","note":"免费版：每次一个网页。评论条数没有上限，每读取 1,000 条会询问是否继续。把多个网页的评论合并为一个 HTML 是 Pro（$19.99，一次性购买）的功能。","items":[{"plan":"free","href":"/samples/zh_CN/comment-thread/","title":"把一篇虚构新闻报道的评论区（120 条）保存为一个 HTML","text":"一开始只显示 20 条评论，向下滚动才会继续加载。使用“仅当前页面”保存。通过原网页与保存后 HTML 的对比图，可以确认 120 条评论和回复都在文件里。"}],"limits":{"h":"会保存的内容和可能无法保存的内容","keep":["滚动时加载的评论和回复","作者名、日期和点赞数"],"lose":["需要登录才能看到的评论","视频文件本身","部分网站上一直折叠的回复"]},"intro":"这是用 Grab All Files 实际保存本站上一个虚构网页得到的文件，使用应用商店已发布的 5.8.68 版在 Firefox 中按免费版设置生成。同时列出了所用设置和文件的哈希值。"},"zh_TW":{"primary":"免費試試儲存留言區","secondary":"檢視實際儲存的留言 HTML","href":"/samples/zh_TW/comment-thread/","note":"免費版：每次一個網頁。留言則數沒有上限，每讀取 1,000 則會詢問是否繼續。把多個網頁的留言合併為一個 HTML 是 Pro（$19.99，一次購買）的功能。","items":[{"plan":"free","href":"/samples/zh_TW/comment-thread/","title":"把一篇虛構新聞報導的留言區（120 則）儲存為一個 HTML","text":"一開始只顯示 20 則留言，往下捲動才會繼續載入。使用「僅目前頁面」儲存。透過原網頁與儲存後 HTML 的比較圖，可以確認 120 則留言和回覆都在檔案裡。"}],"limits":{"h":"會儲存的內容與可能無法儲存的內容","keep":["捲動時載入的留言和回覆","作者名稱、日期和按讚數"],"lose":["需要登入才看得到的留言","影片檔案本身","部分網站上一直收合的回覆"]},"intro":"這是用 Grab All Files 實際儲存本站上一個虛構網頁得到的檔案，使用線上商店已發布的 5.8.68 版在 Firefox 中依免費版設定產生。同時列出了所用設定和檔案的雜湊值。"}}};
   var GUIDE_SAMPLE_TEXT = {"ja":{"h2":"実際の出力サンプル","intro":"このサイトに置いた架空のページを、Grab All Files 5.8.48 で実際に保存したファイルです。作成条件と各ファイルのハッシュ値も載せています。無料プランはリリース版で、Pro版は同じソースから作った開発用ビルドで作りました。","free":"無料プラン","pro":"Pro版","open":"サンプルを開く","keep":"残るもの","lose":"残らないことがあるもの","nearby":"このガイドと近い用途"},"en":{"h2":"Real output samples","intro":"Files actually saved by Grab All Files 5.8.48 from fictional pages hosted on this site, with the settings used and each file’s hash. Free samples come from the released build; Pro samples from a developer build of the same source.","free":"Free","pro":"Pro","open":"Open the sample","keep":"Kept","lose":"May not be kept","nearby":"Guides for nearby tasks"},"es":{"h2":"Muestras reales de salida","intro":"Archivos guardados de verdad con Grab All Files 5.8.48 a partir de páginas ficticias alojadas en este sitio, con los ajustes usados y el hash de cada archivo. Las muestras gratuitas salen de la versión publicada y las Pro, de una versión de desarrollo hecha con el mismo código.","free":"Gratis","pro":"Pro","open":"Abrir la muestra","keep":"Se conserva","lose":"Puede no conservarse","nearby":"Guías para tareas parecidas"},"fr":{"h2":"Exemples réels de résultat","intro":"Des fichiers réellement enregistrés avec Grab All Files 5.8.48 à partir de pages fictives hébergées sur ce site, avec les réglages utilisés et l’empreinte de chaque fichier. Les exemples gratuits viennent de la version publiée, les exemples Pro d’une version de développement construite à partir du même code.","free":"Gratuit","pro":"Pro","open":"Ouvrir l’exemple","keep":"Conservé","lose":"Peut ne pas être conservé","nearby":"Guides pour des usages proches"},"de":{"h2":"Echte Beispielergebnisse","intro":"Dateien, die Grab All Files 5.8.48 tatsächlich aus erfundenen Seiten auf dieser Website gespeichert hat, mit den verwendeten Einstellungen und dem Hashwert jeder Datei. Die kostenlosen Beispiele stammen aus der veröffentlichten Version, die Pro-Beispiele aus einer Entwicklerversion aus demselben Quellcode.","free":"Kostenlos","pro":"Pro","open":"Beispiel öffnen","keep":"Bleibt erhalten","lose":"Bleibt eventuell nicht erhalten","nearby":"Anleitungen für ähnliche Aufgaben"},"it":{"h2":"Esempi reali di risultato","intro":"File salvati davvero con Grab All Files 5.8.48 da pagine di fantasia ospitate su questo sito, con le impostazioni usate e l’hash di ogni file. Gli esempi gratuiti vengono dalla versione pubblicata, quelli Pro da una versione di sviluppo creata dallo stesso codice.","free":"Gratis","pro":"Pro","open":"Apri l’esempio","keep":"Si conserva","lose":"Potrebbe non conservarsi","nearby":"Guide per usi simili"},"ko":{"h2":"실제 출력 샘플","intro":"이 사이트에 올려 둔 가상의 페이지를 Grab All Files 5.8.48으로 실제로 저장한 파일입니다. 사용한 설정과 각 파일의 해시값도 함께 실었습니다. 무료 샘플은 공개 버전으로, Pro 샘플은 같은 소스로 만든 개발용 빌드로 만들었습니다.","free":"무료","pro":"Pro","open":"샘플 열기","keep":"남는 것","lose":"남지 않을 수 있는 것","nearby":"이 가이드와 가까운 용도"},"pt_BR":{"h2":"Amostras reais de resultado","intro":"Arquivos salvos de verdade com o Grab All Files 5.8.48 a partir de páginas fictícias hospedadas neste site, com as configurações usadas e o hash de cada arquivo. As amostras grátis vêm da versão publicada, e as Pro, de uma versão de desenvolvimento feita com o mesmo código.","free":"Grátis","pro":"Pro","open":"Abrir a amostra","keep":"É mantido","lose":"Pode não ser mantido","nearby":"Guias para usos parecidos"},"zh_CN":{"h2":"实际输出示例","intro":"这些是用 Grab All Files 5.8.48 从本站上的虚构网页实际保存的文件，并附有所用设置和每个文件的哈希值。免费版示例用正式发布的版本制作，Pro 示例用同一份源代码构建的开发版制作。","free":"免费版","pro":"Pro","open":"打开示例","keep":"会保留的内容","lose":"可能无法保留的内容","nearby":"与本指南相近的用途"},"zh_TW":{"h2":"實際輸出範例","intro":"這些是用 Grab All Files 5.8.48 從本站上的虛構網頁實際儲存的檔案，並附上所用設定與每個檔案的雜湊值。免費版範例用正式發布的版本製作，Pro 範例用同一份原始碼建置的開發版製作。","free":"免費版","pro":"Pro","open":"開啟範例","keep":"會保留的內容","lose":"可能無法保留的內容","nearby":"與本指南相近的用途"}};
 
   function guideSample(current, lang) {

@@ -10,7 +10,8 @@ This file is excluded from the published site (`_config.yml` → `exclude`).
   the build stops instead of overwriting the edit. Move the edit into `_src/index.html`, then
   `git checkout -- index.html && node build-locales.mjs`.
 - After any edit to `_src/index.html`, `security.html` or `use-cases/`: run `node build-locales.mjs`,
-  then `node check-homepage-seo.mjs` and `node check-seo-integrity.mjs`, and commit the generated files too.
+  then `node check-homepage-seo.mjs`, `node check-seo-integrity.mjs` and `node check-wording.mjs` (retired words
+  per language; add a word there when you retire one), and commit the generated files too.
 
 ## Publishing
 

@@ -22,12 +22,12 @@ const locales = [
 
 const planTerms = {
   en: ['Choose exactly 1 candidate', 'Select multiple related candidates'],
-  ja: ['候補から常に1ページだけ', '複数の関連候補ページ'],
+  ja: ['候補から1ページだけ', '複数の関連候補ページ'],
   es: ['Elige exactamente 1 candidata', 'Selecciona varias páginas relacionadas'],
   fr: ['Choisissez exactement 1 candidate', 'Sélectionnez plusieurs pages associées'],
   de: ['Genau 1 Kandidaten', 'Mehrere zugehörige Seiten'],
   it: ['Scegli esattamente 1 candidata', 'Seleziona più pagine correlate'],
-  ko: ['후보 중 정확히 1개', '여러 관련 후보 페이지'],
+  ko: ['후보 중 1개만', '여러 관련 후보 페이지'],
   pt_BR: ['Escolha exatamente 1 candidata', 'Selecione várias páginas relacionadas'],
   zh_CN: ['候选中始终只选 1 页', '选择多个相关候选页面'],
   zh_TW: ['候選中始終只選 1 頁', '選擇多個相關候選頁面'],

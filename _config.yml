@@ -4,6 +4,7 @@ exclude:
   - build-locales.mjs
   - check-homepage-seo.mjs
   - check-seo-integrity.mjs
+  - check-wording.mjs
   - prerender-cases.mjs
   - prerender-security.mjs
   - tmp
