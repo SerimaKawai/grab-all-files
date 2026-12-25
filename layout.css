@@ -1,4 +1,4 @@
-/* レイアウト・余白 共通仕様 v1.0（2026-12-25）
+/* レイアウト・余白 共通仕様 v1.1（2026-12-26）
    値はすべて px。サイトによって 1rem が 10px と 16px に分かれるため、rem は使わない。
    名前は --ly- と .ly- で始め、既存の --space-*・--sp-* と重ならないようにする。 */
 
@@ -18,6 +18,7 @@
   /* 3. 役割。ホームページのスマホ（767px 以下） */
   --ly-icon: var(--ly-8);      /* アイコンと文字 */
   --ly-item: var(--ly-12);     /* 同じまとまりの中 */
+  --ly-field: var(--ly-16);    /* フォームの項目と項目 */
   --ly-pad: var(--ly-16);      /* カードや枠の内側 */
   --ly-group: var(--ly-24);    /* まとまりとまとまり */
   --ly-section: var(--ly-48);  /* 章と章 */
@@ -26,6 +27,7 @@
 }
 @media (min-width: 768px) {
   :root {
+    --ly-field: var(--ly-24);
     --ly-pad: var(--ly-24);
     --ly-group: var(--ly-32);
     --ly-section: var(--ly-64);
@@ -44,6 +46,7 @@
   --ly-content: 100%;  /* 窓の幅いっぱいに使う */
   --ly-icon: var(--ly-4);
   --ly-item: var(--ly-8);
+  --ly-field: var(--ly-12);
   --ly-pad: var(--ly-12);
   --ly-group: var(--ly-12);
   --ly-section: var(--ly-24);
@@ -55,6 +58,7 @@
   --ly-content: 1100px;
   --ly-icon: var(--ly-8);
   --ly-item: var(--ly-12);
+  --ly-field: var(--ly-16);
   --ly-pad: var(--ly-16);
   --ly-group: var(--ly-24);
   --ly-section: var(--ly-48);
@@ -72,6 +76,7 @@
   padding-right: max(var(--ly-gutter), env(safe-area-inset-right, 0px));
 }
 .ly-stack { display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; gap: var(--ly-item); }
+.ly-stack--field { gap: var(--ly-field); }  /* フォーム。入力欄は横に並べない */
 .ly-stack--group { gap: var(--ly-group); }
 .ly-stack--section { gap: var(--ly-section); }
 .ly-stack > * { margin-block: 0; }
