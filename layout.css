@@ -1,0 +1,131 @@
+/* レイアウト・余白 共通仕様 v1.0（2026-12-25）
+   値はすべて px。サイトによって 1rem が 10px と 16px に分かれるため、rem は使わない。
+   名前は --ly- と .ly- で始め、既存の --space-*・--sp-* と重ならないようにする。 */
+
+:root {
+  /* 1. 余白の値。--ly-6 はアイコンまわりと詰めた画面だけで使う */
+  --ly-2: 2px;   --ly-4: 4px;   --ly-6: 6px;   --ly-8: 8px;
+  --ly-12: 12px; --ly-16: 16px; --ly-20: 20px; --ly-24: 24px;
+  --ly-32: 32px; --ly-40: 40px; --ly-48: 48px; --ly-64: 64px; --ly-80: 80px;
+
+  /* 2. 幅 */
+  --ly-content: 1100px;  /* 本文全体の最大幅 */
+  --ly-prose: 40em;      /* 長い文章の最大幅（全角40字） */
+  --ly-side: 360px;      /* 補助欄の幅 */
+  --ly-list: 240px;      /* 左に置く一覧や絞り込みの幅 */
+  --ly-card-min: 280px;  /* カード1枚の最小幅 */
+
+  /* 3. 役割。ホームページのスマホ（767px 以下） */
+  --ly-icon: var(--ly-8);      /* アイコンと文字 */
+  --ly-item: var(--ly-12);     /* 同じまとまりの中 */
+  --ly-pad: var(--ly-16);      /* カードや枠の内側 */
+  --ly-group: var(--ly-24);    /* まとまりとまとまり */
+  --ly-section: var(--ly-48);  /* 章と章 */
+  --ly-gutter: var(--ly-16);   /* 画面の左右の端 */
+  --ly-target: 44px;           /* 押すものの最小の高さ */
+}
+@media (min-width: 768px) {
+  :root {
+    --ly-pad: var(--ly-24);
+    --ly-group: var(--ly-32);
+    --ly-section: var(--ly-64);
+    --ly-gutter: var(--ly-24);
+  }
+}
+@media (min-width: 1024px) {
+  :root {
+    --ly-section: var(--ly-80);
+    --ly-gutter: var(--ly-32);
+  }
+}
+
+/* 4. 拡張機能など、詰めた画面。<html data-ly="compact"> で切り替える */
+[data-ly="compact"] {
+  --ly-content: 100%;  /* 窓の幅いっぱいに使う */
+  --ly-icon: var(--ly-4);
+  --ly-item: var(--ly-8);
+  --ly-pad: var(--ly-12);
+  --ly-group: var(--ly-12);
+  --ly-section: var(--ly-24);
+  --ly-gutter: var(--ly-16);
+  --ly-target: 32px;
+}
+/* 確認・エラー・同意の画面は詰めない。その部分だけ data-ly="normal" を付けて元に戻す */
+[data-ly="normal"] {
+  --ly-content: 1100px;
+  --ly-icon: var(--ly-8);
+  --ly-item: var(--ly-12);
+  --ly-pad: var(--ly-16);
+  --ly-group: var(--ly-24);
+  --ly-section: var(--ly-48);
+  --ly-gutter: var(--ly-16);
+  --ly-target: 44px;
+}
+
+/* 5. 並べ方の部品。余白は親の gap で決め、子の margin は使わない */
+.ly-container {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: calc(var(--ly-content) + 2 * var(--ly-gutter));
+  margin-inline: auto;
+  padding-left: max(var(--ly-gutter), env(safe-area-inset-left, 0px));
+  padding-right: max(var(--ly-gutter), env(safe-area-inset-right, 0px));
+}
+.ly-stack { display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; gap: var(--ly-item); }
+.ly-stack--group { gap: var(--ly-group); }
+.ly-stack--section { gap: var(--ly-section); }
+.ly-stack > * { margin-block: 0; }
+.ly-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--ly-item); }
+.ly-row > * { min-width: 0; }
+.ly-prose { max-width: var(--ly-prose); }
+.ly-pad { padding: var(--ly-pad); }
+.ly-target {
+  display: inline-flex; align-items: center; justify-content: center;
+  box-sizing: border-box;
+  min-width: var(--ly-target); min-height: var(--ly-target);
+}
+.ly-target--main { min-height: 48px; }  /* ページでいちばん大事なボタン */
+[data-ly="compact"] .ly-target--main { min-height: 40px; }
+[data-ly="normal"] .ly-target--main { min-height: 48px; }
+
+/* 6. 画面の型。.ly-scope は「置いた場所の幅」で切り替えるための外枠 */
+.ly-scope { container-type: inline-size; }
+/* 型A カードの一覧：入る列数は幅で自動に決まる */
+.ly-cards {
+  display: grid; gap: var(--ly-group);
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--ly-card-min)), 1fr));
+}
+/* 型B 本文と補助：1024px 以上で補助を右に置き、それより狭いと本文の下に置く */
+.ly-support { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--ly-group); }
+.ly-support > * { min-width: 0; }
+@media (min-width: 1024px) {
+  .ly-support { grid-template-columns: minmax(0, 1fr) var(--ly-side); }
+}
+/* 左に 240px の欄を置く形。絞り込みなど幅の狭い補助に使い、768px 以上で並べる */
+@media (min-width: 768px) {
+  .ly-support.ly-support--start { grid-template-columns: var(--ly-list) minmax(0, 1fr); }
+}
+/* 詰めた画面では、文字の拡大（zoom）に合わせるため .ly-scope の幅で切り替える */
+[data-ly="compact"] .ly-support { grid-template-columns: minmax(0, 1fr); }
+@container (min-width: 1024px) {
+  [data-ly="compact"] .ly-support { grid-template-columns: minmax(0, 1fr) var(--ly-side); }
+}
+@container (min-width: 768px) {
+  [data-ly="compact"] .ly-support.ly-support--start { grid-template-columns: var(--ly-list) minmax(0, 1fr); }
+}
+/* 型C 一覧と詳細：置いた場所の幅が 768px 未満なら、どちらか片方だけを出す。
+   ホームページでも、必ず .ly-scope の中に置く */
+.ly-list-detail { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--ly-group); }
+.ly-list-detail > * { min-width: 0; }
+@container (max-width: 767.98px) {
+  .ly-list-detail[data-view="list"] > .ly-detail,
+  .ly-list-detail[data-view="detail"] > .ly-list { display: none; }
+}
+@container (min-width: 768px) {
+  .ly-list-detail { grid-template-columns: var(--ly-list) minmax(0, 1fr); }
+  .ly-list-detail .ly-back { display: none; }
+}
+
+/* 7. hidden を付けた要素と閉じた dialog は、上の display の指定に負けずに隠す */
+:is(.ly-stack, .ly-row, .ly-target, .ly-cards, .ly-support, .ly-list-detail)[hidden],
+dialog:is(.ly-stack, .ly-row, .ly-cards, .ly-support, .ly-list-detail):not([open]) { display: none; }
