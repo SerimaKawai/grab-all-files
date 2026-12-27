@@ -11,18 +11,18 @@ const L = ['en', 'ja', 'es', 'fr', 'de', 'it', 'ko', 'pt_BR', 'zh_CN', 'zh_TW'];
 const w = (s) => `(?<![A-Za-zÀ-ÿ])(?:${s})(?![A-Za-zÀ-ÿ])`;
 const BANNED = {
   en: [[w('[Jj]obs'), 'collections / downloads']],
-  ja: [['ジョブ', '収集・ダウンロード'], ['ブラウザー', 'ブラウザ'], ['Web ページ', 'Webページ'], ['(?<!AIへの)依頼文', 'プロンプト'], ['仮名化利用統計', '仮名化した利用統計'], ['それがリンクする|持っていないログイン', '直訳を言い換える']],
+  ja: [['ジョブ', '収集・ダウンロード'], ['ブラウザー', 'ブラウザ'], ['Web ページ', 'Webページ'], ['依頼文', 'プロンプト'], ['仮名化利用統計', '仮名化した利用統計'], ['それがリンクする|持っていないログイン', '直訳を言い換える']],
   es: [[w('trabajos'), 'recopilaciones / descargas'], [w('Free'), 'plan gratuito / Gratis'], [w('[Uu]sted|[Pp]egue|[Hh]aga clic|[Pp]ulse'), 'tú に統一']],
   fr: [[w('URLs'), 'URL'], ['MiB', 'Mo（アプリと同じ単位）'], ['gros travaux', 'gros volumes'], [w('Free'), 'version gratuite / Gratuit']],
-  de: [['[Aa]uftr[aä]g', 'Sammlung / Download'], ['[Kk]ostenlose[rnms]? Tarif|Kostenloser Plan|Free-Plan|Tarifgrenze', 'kostenlose Version'], [w('Free'), 'kostenlose Version / Kostenlos'], ['Schwerstarbeit', '別の言い方']],
-  it: [['[“”]', '« » の中は ‘ ’'], [w('lavori'), 'raccolte / download'], [w('[Ll]e URL|[Ll]a URL|molte URL'), 'URL は男性名詞'], [w('vengono scorse|viene scorsa'), 'scorre'], [w('Free'), 'versione gratuita / Gratis']],
-  ko: [['휴지(?!통)', '일시 중지'], ['요청문', '프롬프트'], ['그것을', '指すものを書く'], ['순회', '탐색'], ['Markdown를', 'Markdown을'], ['“선택한 파일 저장”를', '을']],
+  de: [['Anfragetext', 'Prompt（アプリと同じ語）'], ['[Aa]uftr[aä]g', 'Sammlung / Download'], ['[Kk]ostenlose[rnms]? Tarif|Kostenloser Plan|Free-Plan|Tarifgrenze', 'kostenlose Version'], [w('Free'), 'kostenlose Version / Kostenlos'], ['Schwerstarbeit', '別の言い方']],
+  it: [['URL complet[ea]', 'URL は男性名詞'], ['[“”]', '« » の中は ‘ ’'], [w('lavori'), 'raccolte / download'], [w('[Ll]e URL|[Ll]a URL|molte URL'), 'URL は男性名詞'], [w('vengono scorse|viene scorsa'), 'scorre'], [w('Free'), 'versione gratuita / Gratis']],
+  ko: [['휴지(?!통)', '일시 중지'], ['요청문', '프롬프트'], ['그것을', '指すものを書く'], ['순회', '탐색'], ['Markdown를', 'Markdown을'], ['Markdown와', 'Markdown과'], ['“선택한 파일 저장”를', '을']],
   pt_BR: [[w('[Gg]uard(?:ar|a|am|e|o|ad[oa]s?|á-l[oa]s?|e-[oa]s?)'), 'salvar / registrar'], [w('trabalhos'), 'coletas / downloads'], [w('Free'), 'versão gratuita']],
   zh_CN: [['・', '、'], ['你', '您 または主語を書く'], ['內|檢|點|尋', '繁体字の混入']],
-  zh_TW: [['・', '、'], ['點擊', '點選'], ['查看', '檢視 / 確認'], ['跳轉', '前往'], ['(?<!檢)查找', '尋找'], ['運行', '執行'], ['直向串接', '縱向拼接'], ['下載文件', '下載檔案']],
+  zh_TW: [['你們', '您 または名前を書く'], ['・', '、'], ['點擊', '點選'], ['查看', '檢視 / 確認'], ['跳轉', '前往'], ['(?<!檢)查找', '尋找'], ['運行', '執行'], ['直向串接', '縱向拼接'], ['下載文件', '下載檔案']],
 };
 // 公開中のアプリの文言をそのまま写している所。アプリの次の版が公開されたら、写し直してここから消す。
-const ALLOW = { ja: ['依頼文・閲覧用HTMLを1つのZIPに含めます'] };
+const ALLOW = {};
 // 規約とプライバシーポリシーは法務文として別に扱うので対象外。
 const SHARED = ['purchase/index.html', 'purchase/success.html', 'legal.html', 'uninstall/index.html', 'uninstall/follow-up/index.html', 'contact/index.html', 'changelog/index.html', '404.html'];
 
